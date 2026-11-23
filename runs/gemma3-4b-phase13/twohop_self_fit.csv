@@ -1,0 +1,117 @@
+question,top1_id,cos,self_margin,self_first_token,kept
+In what year was the actor who played the part of Dr Mark Sloan in the TV series Diagnosis Murder born?,1,0.9510253667831421,-14.5,No,False
+Who directed the 1956 film in which Gina Lollobrigida made her American film debut?,2,0.9816524386405945,17.25,Yes,True
+In which city is the Velodrome in the Olympic Park located?,3,0.8479204177856445,-15.25,No,False
+"Which broadcaster aired the British TV comedy series of the 1970s and early 1980s (74 episodes) co-created and co-written by and co-starring Tim Brooke-Taylor, Graeme Garden and Bill Oddie?",4,0.9608644247055054,20.75,Yes,True
+"The sentence ""pack my red box with five dozen quality jugs"" is an example of a sentence that uses every letter of the alphabet at least once. How many letters are in the English alphabet?",5,0.7283158302307129,-9.25,No,False
+The material traditionally used to caulk the seams of wooden ships was picked as hard labor by inmates in what type of 19th-century British institution?,7,0.7203234434127808,18.5,Yes,True
+Who was the president of the United States in the year Reference Point won the Derby and Maori Venture won the Grand National?,8,0.8175661563873291,16.0,Yes,True
+In which city was the person announced as the next presenter of QI born?,9,0.9077393412590027,14.75,Yes,True
+In which city was the American singer/actor who wrote the 1959 autobiography 'Steps in Time' born?,10,0.9326578378677368,10.0,Yes,True
+"What is the capital of the US state where Saint Fidelis Church, otherwise known as The Cathedral of the Plains, is located?",11,0.9288085103034973,22.0,Yes,True
+Who composed the music for the epitaph on Frank Sinatra's tombstone?,12,0.8674290180206299,-16.0,No,False
+"The person who, from her first US film musical ""Down Argentina Way"" (1940), became famous for extravagant hats, jewellery and dresses, was born in which country?",14,0.9410202503204346,16.0,Yes,True
+In which city was the player Andy Murray defeated in the Wimbledon men's singles final in 2013 born?,15,0.9279108643531799,-17.25,No,False
+What year did the art duo Proesch and Passmore win the Turner Prize?,17,0.7430949211120605,-14.25,No,False
+Which composer wrote the musical work of 1898 that features a section called 'Nimrod'?,18,0.905929684638977,19.25,Yes,True
+In what year was the 'Smokey' Robinson hit that took 'Japan' to number nine in 1982 first released?,20,0.9764331579208374,20.0,Yes,True
+What is the last name of the legendary music producer whose first name is the same as cartoon character Mr. Magoo's first name?,21,0.7807183265686035,-8.25,No,False
+In what year was the suffragette killed during the 1913 Derby born?,22,0.9636881351470947,17.0,Yes,True
+Stalactites grow down from the top of a cave. What grows up from the floor of a cave is composed mainly of which mineral?,24,0.9097089171409607,12.25,Yes,True
+In which year was the cricketer who holds the record of taking the most wickets in Test Matches for England born?,25,0.9187108874320984,16.5,Yes,True
+In which London district did the person who in 1476 brought his painting press from Bruges to London establish England's first printing press?,26,0.8813509941101074,18.5,Yes,True
+"Which country did the singer born Rosemary Brown on August 30th 1951, who became very famous in 1970 and, since marrying in 1978, has been known as Rosemary Scallon, represent at the Eurovision Song Contest in 1970?",27,0.736798107624054,16.75,Yes,True
+In which New York City neighborhood was the first US sitcom exported to Britain set?,29,0.7977765798568726,-5.0,No,False
+"In which Welsh town was the person who said of Lord Astor's denial ""Well he would, wouldn't he"" during an infamous court case born?",30,0.7862262725830078,-2.5,No,False
+In what year was the condition whose effects American neuroscientist Dr Gary Arendash claimed in June 2009 could be prevented or reversed by drinking a few cups of coffee a day first described in a medical case report?,31,0.8858300447463989,6.5,Yes,True
+What is the nationality of the former diplomat and ambassador to Russia who is generally considered the toughest questioner of the Chilcot Inquiry committee?,32,0.9558236002922058,24.0,Yes,True
+The fruit of which Careless is a variety is the main ingredient in a traditional dessert of which country?,33,0.7774078249931335,16.0,Yes,True
+In what year was the Nobel-prize winning Russian writer who died on August 3rd 2008 awarded the Nobel Prize in Literature?,35,0.9613540768623352,18.25,Yes,True
+In which country was the aid to racing invented by Dutch motor racer Maurice Gatsonides that has become a curse to drivers first used?,36,0.9664201140403748,15.75,Yes,True
+"Which city is considered the global capital of the fashion industry most closely associated with the French word that prefixes couture, cuisine and ecole meaning high quality or advanced?",37,0.761833906173706,11.0,Yes,True
+"In which city was the boxer who famously said, ""If I can't beat this bum take my name off the record books,"" born?",38,0.9106162190437317,12.75,Yes,True
+Which major river flows through the city named by VisitEngland as the ‘Home of English Sport’ in October 2015?,40,0.8696934580802917,16.25,Yes,True
+The gulf that connects the Red Sea to the Indian Ocean lies along the southern coast of which country?,41,0.939680278301239,18.5,Yes,True
+In which city were the Winter Olympics held in the year curling was first played as a Winter Olympic sport?,42,0.8885401487350464,8.5,Yes,True
+"In which year did the sport in which Geoff Capes, twice the world's strongest man, won 2 Olympic Games gold medals first appear at the modern Olympic Games?",43,0.9637812972068787,17.0,Yes,True
+Who wrote the original story that inspired the Disney character brought to life by the Blue Fairy?,45,0.8723950386047363,-11.0,No,False
+"The artist for whom the oil painting ""Nude Sitting on a Divan"" sold for $68.9 million on 2 November 2010 was born in which city?",46,0.9327281713485718,22.0,Yes,True
+In which city was the musician inducted into the Rock and Roll Hall of Fame in 2014 born?,47,0.8418515920639038,9.0,Yes,True
+"In which city was the Italian nobel prize winner (1934) who wrote novels such as ""Mal Gioconda"" and switched to writing plays in 1910 born?",48,0.9781802296638489,5.0,Yes,True
+In which town was the entertainer who had a gospel minister character called Brother Lee Love born?,49,0.9599983096122742,5.5,Yes,True
+The sport developed in 1895 when the Rugby Union refused to allow professionalism was founded in which English town?,50,0.9689940810203552,20.5,Yes,True
+Who originally recorded Billy Connolly's only No. 1 hit?,52,0.9440495371818542,-6.0,No,False
+In which year did the famous huntsman who was known for wearing a grey coat and was buried in Caldbeck cemetery die?,53,0.9659829139709473,13.75,Yes,True
+In what year was bandleader Joe Loss's signature tune first recorded by Glenn Miller?,54,0.7939161062240601,-10.0,No,False
+"In which city was the former US President whose children are Michael, John, Steven and Susan born?",57,0.9397115707397461,-10.25,No,False
+"Which iconic former royal residence, now open to the public, stands in the coastal resort in East Sussex that the A23 road connects to London?",58,0.7975878119468689,21.75,Yes,True
+What nationality was the St Helens born ex Rugby League player who died recently after a seven year battle with cancer during which he raised thousands of pounds for charity?,59,0.9774198532104492,22.5,Yes,True
+Which country has sovereignty over the islands formerly known as the Blessed or Fortunate Isles?,60,0.7880658507347107,5.0,Yes,True
+Which country is the person whose portrait was on the back of the last English pound note issued from?,61,0.9412845969200134,-4.25,No,False
+What is the capital of the Asian country where the Wang River is located?,62,0.8897709846496582,17.75,Yes,True
+"Where was the King of England when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels"" born?",64,0.9563969969749451,2.5,Yes,True
+Who invented the instrument with which you associate British jazz musician Stan Tracey?,65,0.9318846464157104,-0.5,No,False
+In which US state was the person born Lesley Lynch King Jr born?,67,0.8994389772415161,-14.0,No,False
+In which present-day French region did the brother of Ragnar in the historical drama television series ‘Vikings’ become the first duke?,68,0.8390646576881409,20.5,Yes,True
+"In MASH, what is the hometown of the character Radar?",69,0.8692258596420288,-19.75,No,False
+What is the capital city of the country that in 2001 became the first to decriminalize recreational drug use?,70,0.8842889666557312,21.75,Yes,True
+"Which city is the home of the English football club that won the FA Cup Final in 1946, the first after World War Two?",71,0.946931004524231,17.5,Yes,True
+What country is the birthplace of the style of music synonymous with Perez Prado?,74,0.88924241065979,-3.5,No,False
+Who hosted the game show on which Bobby Charlton was once a contestant and winner?,75,0.944624125957489,14.5,Yes,True
+Tsar Nicholas I abdicated in 1917. In what city was the other monarch to abdicate during this period born?,76,0.9268505573272705,11.0,Yes,True
+"In what year did the show featuring characters Nankey Poo, Poo Bah and Pish Tush premiere?",77,0.8913335800170898,11.25,Yes,True
+What is the capital city of the country whose name is the word representing the letter I in the NATO phonetic alphabet?,78,0.8145185112953186,-4.5,No,False
+In which town in England was the English actor who wrote the 1981 autobiography 'Before I Forget' born?,80,0.9295201301574707,7.5,Yes,True
+The highest mountain in North America is part of a mountain range located in which U.S. state?,81,0.9267082810401917,11.75,Yes,True
+"New Zealander Jack Lovelock gained fame in the 1930's in which field? In which country were the first modern Olympic Games held, where that field is a central sport?",82,0.7736680507659912,17.0,Yes,True
+In what year was the highest placed Lancashire side in the 2006/7 Vauxhall Conference founded?,83,0.9392605423927307,9.5,Yes,True
+Who wrote the 1958 novel set in Nottingham whose hero is Arthur Seaton?,84,0.9831529855728149,23.0,Yes,True
+In which city is the person who lives on Drury Lane according to the nursery rhyme said to live?,86,0.954376757144928,-10.25,No,False
+In which district of London did the famous London events which occurred between April 10th and April 12th 1981 and were dealt with in the Scarman report take place?,87,0.9622361063957214,24.5,Yes,True
+What is the capital of the country where Europe's highest waterfall is located?,88,0.9445320963859558,16.75,Yes,True
+How many of the longest length below are in one mile?,91,0.7727677226066589,-9.0,No,False
+"Which animation studio created the cartoon adversary of Pixie and Dixie, who would often say ""I hate those meeces to pieces""?",93,0.8563458323478699,19.25,Yes,True
+The Meltdown (2006) is the second in which series of films? In what year was the first film of that series released?,94,0.9724978804588318,16.25,Yes,True
+The pianist born in 1927 who had hits with 'Side Saddle' and 'Roulette' was born in which city?,95,0.9748095273971558,20.25,Yes,True
+The yesteryear actress profiled in a 2002 article titled 'What's Sarong with this Picture?' in an online film journal was born in which city?,96,0.9436547160148621,6.5,Yes,True
+What is the capital of the European country that has 227 inhabited islands?,97,0.9235607385635376,17.0,Yes,True
+In which U.S. state was the singer who had a big 60s No 1 with Roses Are Red born?,98,0.8181372284889221,14.75,Yes,True
+In which Dutch town was the Dutch admiral who boasted in 1667 that he had swept the British from the sea born?,100,0.9422770142555237,22.0,Yes,True
+In which city was the writer of the 1818 poem 'Written in the Cottage where Burns was born' born?,101,0.9738828539848328,-12.25,No,False
+Who composed the opera featuring the characters 'Ned Keene' and 'Bob Boles'?,102,0.9275292158126831,15.75,Yes,True
+What is the name of the famous Test cricket series contested by the two countries that compete for the Cook Cup challenge cup in rugby union?,103,0.801167368888855,-7.5,No,False
+"In which city and state was the contemporary actress about whom Bette Davis said, ""She has slept with every star in Hollywood, except Lassie,"" born?",105,0.9314264059066772,21.25,Yes,True
+In what year was the film for which Chaplin wrote the music and from which Petula Clark had a Number One with 'This Is My Song' released?,106,0.978701651096344,19.0,Yes,True
+"The island that is home to Hedonism, the famous resort for the sexually liberated, is the birthplace of which reggae legend?",108,0.7687164545059204,19.25,Yes,True
+The bird known as 'rud' or ruddock is the national bird of which country?,109,0.9676744937896729,15.75,Yes,True
+"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is that son's nationality?",110,0.9048603773117065,-18.75,No,False
+In which English city was the actor who played Detective Sergeant Trotter in the original 1952 West End cast of The Mousetrap born?,111,0.9614148139953613,3.5,Yes,True
+In what year did the Islamic African republic whose capital is Nouakchott gain independence?,113,0.8413941860198975,16.25,Yes,True
+In what year was the poem beginning with the first line of the poem 'The Soldier' by Rupert Brooke written?,114,0.93150395154953,-15.75,No,False
+"In transport, the feature classified using the Whyte Notation or the UIC Classification is also defined by a standard from an international organization headquartered in which city?",115,0.8930083513259888,15.25,Yes,True
+"What year was the author of the novel 'The Kill List', published in 2013, born?",116,0.9521092176437378,9.0,Yes,True
+In which city was the 'nursery rhyme' that was originally a satire on political instability during the reign of Charles II first published?,117,0.9454463720321655,6.0,Yes,True
+In which country is the city where the action of the Shakespeare play Measure for Measure takes place located?,118,0.9526733756065369,1.5,Yes,True
+Arthur Thistlewood led a failed conspiracy in 1820. In which city is the street where those conspirators were arrested located?,119,0.8663938641548157,18.75,Yes,True
+Who is the author who created Long John Silver's parrot in Treasure Island?,120,0.8867995142936707,-14.25,No,False
+Which country is the group that recorded the 1976 album 'Rastaman Vibration' from?,121,0.9693921804428101,-7.0,No,False
+In what year was the footballer who scored a record six international hat-tricks for England born?,122,0.9422591328620911,25.0,Yes,True
+In what year was the company that advertised itself with the slogan “We’ll leave a light on for you” founded?,123,0.9084250926971436,18.25,Yes,True
+"In which city was the person whose ""left hand"" rule can predict the direction of motion of an electric motor born?",124,0.8519776463508606,15.5,Yes,True
+"What is the nationality of the writer A.J. Cronin, whose Christian name is the answer to 'Give either Christian name of the writer A.J. Cronin?'?",125,0.9069592356681824,-12.25,No,False
+In which U.S. city was the war veteran who was Director of News & Special Events for ABC before finding fame as a TV cop born?,126,0.9108296036720276,3.0,Yes,True
+In which city was the northern English beer originally launched by Col. James Porter in 1927 first brewed?,127,0.9717617034912109,-6.0,No,False
+In which city was the three times Formula One champion who was burnt in a crash in the 1976 F1 World Championship born?,128,0.9406862854957581,13.5,Yes,True
+"In what city was the company whose current advertising slogan is ""What can brown do for you?"" founded?",129,0.8867236375808716,18.5,Yes,True
+In which country is the city where King George II was born located?,130,0.9610592126846313,17.0,Yes,True
+Who was the first Black president of the country where Earl Spencer's acrimonious divorce settlement was heard?,131,0.7713974118232727,20.5,Yes,True
+Which English author wrote an 1866 novel about the man who led a revolt against the Normans in 1070 from a stronghold on the Isle of Ely?,132,0.7512080073356628,17.5,Yes,True
+In which city was the musical instrument patented in Berlin by Friedrich Buschmann in 1822 given the name it bears today?,133,0.9004011154174805,18.75,Yes,True
+Which mineral is the plant used to wrap Cornish Yarg cheese especially known for containing in high amounts?,134,0.7358096837997437,10.0,Yes,True
+Where was the winner of the young PFA player of the year 2011 born?,135,0.9287996292114258,20.75,Yes,True
+In what year was the American film titled with the one word that appeared as main headline news on the front page of the Sun newspaper the day after the sinking of the Belgrano in May 1982 released?,136,0.8750584721565247,19.75,Yes,True
+Who holds the men's world record in the second event of a men's decathlon?,137,0.8602080345153809,-13.25,No,False
+The last European capital city to be liberated from the Germans in W.W.II is the capital of which country?,138,0.9683765769004822,22.5,Yes,True
+Which national park in the western United States shares its name with the colour of Batman's sidekick Robin's cape in the 1960's television series?,139,0.781477689743042,17.5,Yes,True
+"What is the nationality of the first female to deliver football commentary on BBC's ""Match of the Day"" in 2007?",140,0.8976340889930725,23.0,Yes,True
+Who directed the 1986 film starring Goldie Hawn as a high school football coach?,141,0.9727749228477478,6.5,Yes,True

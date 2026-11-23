@@ -16,6 +16,9 @@ MEMORY_MODES = ("lessons", "corrections", "both", "placebo_lorem", "placebo_rand
 # Phase 4 gate: use corrections only if the nearest stored question has cosine similarity >= this.
 # None = no gate. A gated-out question gets the memory-off prompt exactly.
 CORRECTION_GATE = float(os.environ["CORRECTION_GATE"]) if os.getenv("CORRECTION_GATE") else None
+# Phase 13: after the gate, "self" asks Gemma whether the top-1 correction fits the question (fit_check.py) and
+# drops the corrections if it says No. Local backend only. FIT_LOG gets one row per question the gate let through.
+FIT_LOG = []
 
 LOREM = (
     "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut "
@@ -87,7 +90,7 @@ def build_prompt(question, lessons, corrections=None, correction_block=None, sty
     )
 
 
-def answer(question, use_memory=True, memory_mode=None, gate=None, query=None, style=None):
+def answer(question, use_memory=True, memory_mode=None, gate=None, query=None, style=None, fit_check=None):
     """query: retrieve corrections with this text instead of the question (phase 6 "oracle" retrieval:
     the two-hop question's own source question, so retrieval always finds the right correction)."""
     mode = memory_mode or MEMORY_MODE
@@ -102,6 +105,15 @@ def answer(question, use_memory=True, memory_mode=None, gate=None, query=None, s
             corrections = retrieve_corrections(query or question, top_k=TOP_K_CORRECTIONS)
             if gate is not None and corrections and corrections[0]["sim"] < gate:
                 corrections = []
+            if fit_check == "self" and corrections:
+                from fit_check import self_margin
+                from llm_client import load_local
+                top = corrections[0]
+                margin, first = self_margin(*load_local(), top["question"], top["correct_answer"], question)
+                FIT_LOG.append({"question": question, "top1_id": top["id"], "cos": top["sim"],
+                                "self_margin": margin, "self_first_token": first, "kept": margin > 0})
+                if margin <= 0:
+                    corrections = []
         elif mode == "placebo_random":
             corrections = random_corrections(question, k=TOP_K_CORRECTIONS)
         elif mode == "placebo_lorem":

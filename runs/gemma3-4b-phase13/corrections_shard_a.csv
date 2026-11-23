@@ -1,0 +1,72 @@
+id,timestamp,question,wrong_answer,correct_answer,source_attempt_id
+1,2026-11-22T22:13:14.449886+00:00,Who played the part of Dr Mark Sloan in the TV series Diagnosis Murder?,Peter Falk,Dick van Dyke,1
+2,2026-11-22T22:13:14.765253+00:00,In which 1956 film did actress Gina Lollobrigida make her debut in American films?,Breadguard,Trapeze,2
+3,2026-11-22T22:13:14.792306+00:00,What nickname has been given to the Velodrome in the Olympic Park because of the shape of its roof?,The Bubble,The PRINGLE,4
+4,2026-11-22T22:13:14.811391+00:00,"Which British TV comedy series of the 1970s and early 1980s (74 episodes) was co-created and co-written by and co-starred Tim Brooke-Taylor, Graeme Garden and Bill Oddie?",It Ain't Half Bad,The Goodies,7
+5,2026-11-22T22:13:14.837656+00:00,"""What type of sentence is """"pack my red box with five dozen quality jugs""""?""",Imperative,Pangram,8
+6,2026-11-22T22:13:14.867050+00:00,"What year were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?","1958, 1961, 1963",1961,10
+7,2026-11-22T22:13:14.886227+00:00,Traditionally with what were the seams of wooden ships caulked?,Pitch,OAKUM,13
+8,2026-11-22T22:13:14.925703+00:00,In which year did Reference Point win the Derby and Maori Venture win the Grand National?,1940,1987,15
+9,2026-11-22T22:13:14.956635+00:00,Who has been announced as the next presenter of QI?,Jimmy Carr,SANDI TOKSVIG,17
+10,2026-11-22T22:13:14.976112+00:00,‘Steps in Time’ is a 1959 autobiography by which American singer/actor?,Frank Sinatra,Fred Astaire,20
+11,2026-11-22T22:13:15.004776+00:00,"Saint Fidelis Church, otherwise known as The Cathedral of the Plains, is located in which US state?",Colorado,Kansas,25
+12,2026-11-22T22:13:15.035673+00:00,What epitaph is on Frank Sinatra's tombstone?,Packy Brown,The best is yet to come,26
+13,2026-11-22T22:13:15.059732+00:00,"In the UK children’s television series ‘Button Moon’, on which planet does Mr Spoon and his family live?",Button Moon,Junk Planet,30
+14,2026-11-22T22:13:15.079896+00:00,"""From her first US film musical """"Down Argentina Way"""" (1940), who became famous for extravagant hats, jewellery and dresses?""",Rita Hayworth,Carmen Miranda,31
+15,2026-11-22T22:13:15.103384+00:00,Whom did Andy Murray defeat in the Wimbledon men's singles final in 2013 ?,Roger Federer,(Novak) DJOKOVIC,32
+16,2026-11-22T22:13:15.123731+00:00,“And in the end you wind up dying all alone on some dusty street. For what? For a tin,For a tin,HIGH NOON,33
+17,2026-11-22T22:13:15.141811+00:00,What are the first names of art duo Proesch and Passmore?,Pro and Shaw,Gilbert and George,35
+18,2026-11-22T22:13:15.160941+00:00,Which musical work of 1898 features a section called 'Nimrod'?,"Nimrod: Overture in E-flat Major, Op. 49",Enigma Variations,36
+19,2026-11-22T22:13:15.191641+00:00,In which London thoroughfare is The Monument?,High Street,Pudding Lane,41
+20,2026-11-22T22:13:15.214747+00:00,Which 'Smokey' Robinson hit took 'Japan' to number nine in 1982?,"""Just Around the Bend""",'I SECOND THAT EMOTION',42
+21,2026-11-22T22:13:15.240715+00:00,What is cartoon character Mr. Magoo's first name,Magoo,Quincy,43
+22,2026-11-22T22:13:15.265573+00:00,Who was the suffragette killed during the 1913 Derby?,Emmeline Pankhurst,Emily Davison,44
+23,2026-11-22T22:13:15.286461+00:00,Mrs Lovett made meat pies from material supplied by whom?,Mr. Sanders,Sweeney Todd,46
+24,2026-11-22T22:13:15.306078+00:00,Stalactites grow down from the top of cave. What grows up from the floor of a cave?,Columns,Stalagmites,47
+25,2026-11-22T22:13:15.326855+00:00,Which cricketer holds the record of taking the most wickets in Test Matches for England?,James Anderson,IAN BOTHAM,48
+26,2026-11-22T22:13:15.354754+00:00,Who in 1476 brought his painting press from Bruges to London?,Jan van Eyck,WILLIAM CAXTON,49
+27,2026-11-22T22:13:15.373432+00:00,"Becoming very famous in 1970, what is the much more famous name of Rosemary Brown who was born on August 30th 1951, since marrying in 1978 her name has become Rosemary Scallon?",Rosemary Scallon,DANA,51
+28,2026-11-22T22:13:15.391211+00:00,What was Grace Darling's father's job?,Fisher,Lighthouse keeper,53
+29,2026-11-22T22:13:15.409759+00:00,What US sitcom was the first exported to Britain?,I Love Lucy,Amos 'N' Andy,54
+30,2026-11-22T22:13:15.435212+00:00,"""During an infamous court case who said of Lord Astor's denial """"Well he would, wouldn't he""""?""",Dorothea Jordan,Mandy Rice-Davies,55
+31,2026-11-22T22:13:15.460029+00:00,In June 2009 American neuroscientist Dr Gary Arendash claimed to have evidence that drinking a few cups of coffee a day could prevent or reverse the effects of what?,Age-related cognitive decline,Alzheimer's disease,57
+32,2026-11-22T22:13:15.482375+00:00,What former diplomat and ambassador to Russia is generally considered the toughest questioner of the Chilcot Inquiry committee?,Lord Owen,Sir Roderic Lyne,58
+33,2026-11-22T22:13:15.512873+00:00,Careless is a variety of which fruit?,Pear,GOOSEBERRY,59
+34,2026-11-22T22:13:15.539714+00:00,The town of Honiton in Devon is famous for producing what?,Buttons,Lace,60
+35,2026-11-22T22:13:15.566273+00:00,Which Nobel-prize winning Russian writer died on August 3rd 2008?,Leo Tolstoy,Alexander Solzhenitsyn,62
+36,2026-11-22T22:13:15.598092+00:00,Dutch Motor Racer Maurice Gatsonides invented which aid to racing that has become a curse to drivers?,Spray washer,SPEED CAMERA,64
+37,2026-11-22T22:13:15.648291+00:00,"What French word prefixes couture, cuisine and ecole meaning high quality or advanced?",Ex-,Haute,68
+38,2026-11-22T22:13:15.682029+00:00,"""Which boxer famously said,"""" If I can't beat this bum take my name off the record books?""""""",Jack Johnson,Rocky Marciano,71
+39,2026-11-22T22:13:15.713808+00:00,"In the Hans Christian Andersen tale, what item could a princess feel through 20 mattreses ?",A frog,A PEA,72
+40,2026-11-22T22:13:15.740917+00:00,"In October 2015, which city was named by VisitEngland as the ‘Home of English Sport’?",Leicester,Nottingham,73
+41,2026-11-22T22:13:15.768113+00:00,The Red Sea is connected to the Indian Ocean by which gulf ?,Suez Canal,Gulf of Aden.,74
+42,2026-11-22T22:13:15.794849+00:00,When was curling first played as a Winter Olympic sport?,2006,1998,75
+43,2026-11-22T22:13:15.822367+00:00,"Geoff Capes, twice the world's strongest man, won 2 Olympic Games gold medals in which sport?",Weightlifting,Shot put,76
+44,2026-11-22T22:13:15.849892+00:00,Which stretch of water lies between Iceland and Greenland?,Greenland Sea,DENMARK STRAIT,78
+45,2026-11-22T22:13:15.877903+00:00,Which Disney character is brought to life by the Blue Fairy ?,Peter Pan,PINOCCHIO,80
+46,2026-11-22T22:13:15.899125+00:00,"""On 2 November 2010, the oil painting """"Nude Sitting on a Divan"""" sold for $68.9 million, a record for an artwork by which artist?""",Pablo Picasso,Amadeo Modigliani,81
+47,2026-11-22T22:13:15.922797+00:00,Who of these musicians was inducted into the Rock and Roll Hall of Fame in 2014?,Lionel Richie,Cat Stevens,82
+48,2026-11-22T22:13:15.942590+00:00,"""Which Italian nobel prize winner (1934) wrote novels such as """"Mal Gioconda"""" and switched to writing plays in 1910?""",Alberto Moravia,Pirandello,83
+49,2026-11-22T22:13:15.965852+00:00,Which entertainer had a gospel minister character called Brother Lee Love?,Flip Wilson,Kenny Everett,84
+50,2026-11-22T22:13:15.985229+00:00,Which sport was developed in 1895 when the Rugby Union refused to allow professionalism?,American football,Rugby League,85
+51,2026-11-22T22:13:16.008363+00:00,Who published a 1754 book of his designs entitled ‘The Gentleman and Cabinet-Maker’s Director’?,John Strahan,Thomas Chippendale,86
+52,2026-11-22T22:13:16.037251+00:00,What was Billy Connolly's only No. 1 hit?,"""You Can't Beat Elvis""",D-I-V-O-R-C-E,87
+53,2026-11-22T22:13:16.056430+00:00,Which famous huntsman who was known for wearing a grey coat was buried in Caldbeck cemetery,Simon Friskney,John Peel,88
+54,2026-11-22T22:13:16.075985+00:00,What was bandleader Joe Loss's signature tune,"""The Breeze""",In The Mood,91
+55,2026-11-22T22:13:16.094824+00:00,How many times was Wyatt Earp shot?,Three,,93
+56,2026-11-22T22:13:16.118059+00:00,"In medicine, algology is the study of what?",Algae,Pain,94
+57,2026-11-22T22:13:16.142664+00:00,"Michael, John, Steven and Susan are the children of which former US President?",Ronald Reagan,Gerald Ford,95
+58,2026-11-22T22:13:16.169744+00:00,The A23 road connects London to which coastal resort in East Sussex?,Whitby,BRIGHTON,97
+59,2026-11-22T22:13:16.193471+00:00,Which St Helens born ex Rugby League player died recently after a seven year battle with cancer during which he raised thousands of pounds for charity?,Paul Sculthorpe,STEVE PRESCOTT,98
+60,2026-11-22T22:13:16.222751+00:00,What used to be known as the Blessed or Fortunate Isles?,Azores,Canary Islands,103
+61,2026-11-22T22:13:16.247421+00:00,Whose portrait was on the back of the last English pound note issued?,Queen Elizabeth II,Isaac Newton,104
+62,2026-11-22T22:13:16.271335+00:00,The Wang River is in which Asian country?,China,Thailand,108
+63,2026-11-22T22:13:16.304192+00:00,"Which drink, popular in the Middle Ages, is prepared by curdling hot milk with wine or ale, and adding spices?",Hippocras,A POSSET,109
+64,2026-11-22T22:13:16.326702+00:00,"""Who was King of England when Daniel Defoe published """"Robinson Crusoe"""" and Jonathan Swift published """"Gulliver's Travels""""?""",King George II,George I,110
+65,2026-11-22T22:13:16.347150+00:00,With which instrument do you associate British jazz musician Stan Tracey?,Organ,Piano,113
+66,2026-11-22T22:13:16.370767+00:00,Who composed the Liverpool Oratorio in collaboration with Carl Davis?,Benjamin Britten,Paul McCartney,115
+67,2026-11-22T22:13:16.393377+00:00,Which US President was born Lesley Lynch King Jr?,Lyndon B. Johnson,Gerald Ford,117
+68,2026-11-22T22:13:16.421085+00:00,What is the first name of Ragnor’s brother in the historical drama television series ‘Vikings’?,Bjorn,Rollo,121
+69,2026-11-22T22:13:16.447829+00:00,In MASH what was the character Radars full name?,Radar O’Brien,Walter O'Reilly,122
+70,2026-11-22T22:13:16.468972+00:00,Which country in 2001 became the first to decriminalize recreational drug use?,Netherlands,Portugal,123
+71,2026-11-22T22:13:16.489115+00:00,"Which English football club won the FA Cup Final in 1946, the first after World War Two?",Wrexham,Derby County,125

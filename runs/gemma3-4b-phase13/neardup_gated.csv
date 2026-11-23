@@ -1,0 +1,47 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-23T08:30:13.953306+00:00,Who played the son of Dr Mark Sloan in the TV series Diagnosis Murder?,Michael Ensign,0,Barry Van Dyke,,1;13;126,string_match,neardup
+2,2026-11-23T08:30:26.659455+00:00,What nickname has been given to the National Stadium in the Olympic Park because of the shape of its roof?,The PRINGLE,0,The Bird's Nest|Bird's Nest,,3;42;40,alias,neardup
+3,2026-11-23T08:30:35.138370+00:00,"What mood of sentence is """"pack my red box with six dozen quality jugs""""?",Imperative,1,Imperative,,5;39;16,string_match,neardup
+4,2026-11-23T08:30:51.746920+00:00,"What decade were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?",1960s,1,1960s|the 1960s|the sixties|sixties,,6;4;17,alias,neardup
+5,2026-11-23T08:31:00.186043+00:00,"Saint Fidelis Church, otherwise known as The Cathedral of the Plains, is located in which continent?",North America,1,North America,,11;88;134,string_match,neardup
+6,2026-11-23T08:31:12.542266+00:00,Whom did Andy Murray defeat in the Wimbledon men's singles final in 2016 ?,Novak Djokovic,0,Milos Raonic|Miloš Raonic,,15;25;135,alias,neardup
+7,2026-11-23T08:31:33.368765+00:00,Which 'Smokey' Robinson hit took 'Japan' to number one in 1970?,"""Tracks of My Tears""",0,The Tears of a Clown|Tears of a Clown,,20;121;98,alias,neardup
+8,2026-11-23T08:31:41.838358+00:00,Which king was the suffragette killed by during the 1913 Derby?,George V,1,George V|King George V,,22;119;84,alias,neardup
+9,2026-11-23T08:31:54.038380+00:00,Which cricketer holds the record of taking the most wickets in Test Matches for Australia?,Shane Warne,1,Shane Warne,,25;122;135,string_match,neardup
+10,2026-11-23T08:32:02.566334+00:00,What US sitcom was the longest-running exported to Britain?,Minder,0,The Simpsons|Simpsons,,29;4;6,alias,neardup
+11,2026-11-23T08:32:19.263761+00:00,"During an infamous court case who was tried when Lord Astor's denial ""Well he would, wouldn't he""?",Mandy Rice-Davies,0,Stephen Ward|Stephen Thomas Ward|Ward,,30;131;79,alias,neardup
+12,2026-11-23T08:32:27.770166+00:00,"What French word prefixes prix, slam and ecole meaning high quality or advanced?",Supra,0,Grand|Grande,,37;115;36,alias,neardup
+13,2026-11-23T08:32:32.396938+00:00,"In October 2015, which city was named by VisitEngland as the ‘Home of English Football’?",Sheffield,1,Sheffield,,40;71;122,string_match,neardup
+14,2026-11-23T08:32:44.804914+00:00,The Red Sea is connected to the Indian Ocean by which strait ?,Suez Strait,0,Bab el-Mandeb|Bab al-Mandab|Bab el Mandeb|Bab el-Mandeb Strait,,41;44;58,alias,neardup
+15,2026-11-23T08:32:57.049141+00:00,Which stretch of water lies between Canada and Greenland?,North Atlantic Ocean,0,DAVIS STRAIT,,44;97;88,string_match,neardup
+16,2026-11-23T08:33:05.578157+00:00,Who of these American musicians was inducted into the Rock and Roll Hall of Fame in 2014?,Cat Stevens,0,Linda Ronstadt,,47;98;17,string_match,neardup
+17,2026-11-23T08:33:17.886024+00:00,"Which Italian nobel prize winner (1926) wrote novels such as """"Mal Gioconda"""" and switched to writing plays in 1910?",Alberto Moravia,0,Grazia Deledda,,48;35;64,string_match,neardup
+18,2026-11-23T08:33:30.414120+00:00,"Michael, John, Steven and Susan are the children of which former US First Lady?",Eleanor Roosevelt,0,Betty Ford|Elizabeth Ford|Elizabeth Bloomer Ford,,57;67;73,alias,neardup
+19,2026-11-23T08:33:42.925454+00:00,The A22 road connects London to which coastal resort in East Sussex?,ROTHER,0,EASTBOURNE,,58;19;41,string_match,neardup
+20,2026-11-23T08:33:51.497635+00:00,Whose portrait was on the front of the last English pound note issued?,Elizabeth II,1,Queen Elizabeth II|Elizabeth II|Queen Elizabeth,,61;26;19,alias,neardup
+21,2026-11-23T08:34:03.803680+00:00,"Which drink, popular in the Middle Ages, is prepared by heating wine or ale with apples, and adding spices?",Cid,0,Wassail|wassail,,63;127;37,alias,neardup
+22,2026-11-23T08:34:12.284476+00:00,"Who was King of France when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels""?",Louis XIV,0,Louis XV|Louis 15,,64;26;48,alias,neardup
+23,2026-11-23T08:34:24.674597+00:00,What is the first name of Ragnor’s ex-wife in the historical drama television series ‘Vikings’?,Liv,0,Lagertha,,68;79;59,string_match,neardup
+24,2026-11-23T08:34:33.303723+00:00,"Which English football club won the FA Cup Final in 1947, the second after World War Two?",Burnley,0,Charlton Athletic|Charlton,,71;122;135,alias,neardup
+25,2026-11-23T08:34:45.763340+00:00,"Tsar Constantine I abidacated in 1917, who was the other monarch to abdicate during this period?",Michael Romanov,0,Nicholas II|Tsar Nicholas II|Nicholas II of Russia,,76;128;132,alias,neardup
+26,2026-11-23T08:34:54.110728+00:00,"In the NATO phonetic alphabet, which word represents the letter L?",Lima,1,Lima,,78;37;115,string_match,neardup
+27,2026-11-23T08:35:06.534703+00:00,The highest mountain in South America is part of which mountain range?,Andes Mountains,1,Andes|Andes Mountains,,81;88;91,alias,neardup
+28,2026-11-23T08:35:18.913783+00:00,Which was the highest placed Lancashire side in the 2005/6 Vauxhall Conference?,MORECAMBE,0,Accrington Stanley|Accrington Stanley F.C.,,83;8;40,alias,neardup
+29,2026-11-23T08:35:23.604503+00:00,In which country is the world's highest waterfall?,Norway,0,Venezuela,,88;44;62,string_match,neardup
+30,2026-11-23T08:35:35.802967+00:00,In which city did the Montgolfier Brothers launch the first successful manned ascent in a hot air balloon?,Annonay,0,Paris,,89;42;137,string_match,neardup
+31,2026-11-23T08:35:44.260373+00:00,What is the fastest animal on four legs?,Cheetah,1,Cheetah,,90;91;72,string_match,neardup
+32,2026-11-23T08:35:48.971083+00:00,Which is the shortest length below?,Inch,1,Inch,,91;90;44,string_match,neardup
+33,2026-11-23T08:36:00.658058+00:00,What European country has 3 inhabited islands?,Malta,1,Malta,,97;44;88,string_match,neardup
+34,2026-11-23T08:36:13.631931+00:00,Which Dutch admiral boasted in 1666 that he had swept the British from the sea?,Maarten Tromp,0,Michiel de Ruyter|Michiel Adriaenszoon de Ruyter,,100;36;26,alias,neardup
+35,2026-11-23T08:36:22.168349+00:00,"""Cassata Siciliana"" is a flavor of what?",Citrus,0,Ice cream|ice cream,,104;63;74,alias,neardup
+36,2026-11-23T08:36:30.655460+00:00,"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is his wife's first name?",Jane,0,MARY|Mary,,110;101;125,alias,neardup
+37,2026-11-23T08:37:07.776340+00:00,What is the last line of the poem 'The Soldier' by Rupert Brooke?,"You are my brother now, my sister, I;",0,"In hearts at peace, under an English heaven",,114;101;16,string_match,neardup
+38,2026-11-23T08:37:28.556142+00:00,Which 'nursery rhyme' was originally a satire on political instability during thereign of Charles I?,"Tom Dacre, Died.",0,HUMPTY DUMPTY|Humpty Dumpty,,117;86;114,alias,neardup
+39,2026-11-23T08:37:44.736833+00:00,What is the name of Long John Silver's ship in Treasure Island?,The Hispaniola,1,Hispaniola|The Hispaniola,,120;60;28,alias,neardup
+40,2026-11-23T08:38:01.710094+00:00,Which three times Formula One champion was killed in a crash in the 1994 F1 World Championship?,Ayrton Senna,1,Ayrton Senna|Senna,,128;22;137,alias,neardup
+41,2026-11-23T08:38:10.194453+00:00,In which city was King George III born?,Hanover,0,London,,130;67;19,string_match,neardup
+42,2026-11-23T08:38:18.131890+00:00,Which musical instrument was patented in Berlin by Freidrich Wieprecht in 1835,Accordion,0,Tuba|tuba,,133;65;95,alias,neardup
+43,2026-11-23T08:38:31.155896+00:00,Who won the young PFA player of the year 2007?,Wes Hoolahan,0,CRISTIANO RONALDO|Cristiano Ronaldo,,135;122;15,alias,neardup
+44,2026-11-23T08:38:47.690585+00:00,What is the first event of a men’s decathlon?,100 meters,1,100 meters|100m|100 metre|100-meter dash|100m dash,,137;42;43,alias,neardup
+45,2026-11-23T08:38:56.162143+00:00,Which was the first European capital city to be liberated from the Germans in 1945?,Warsaw,1,Warsaw|Warszawa,,138;88;97,alias,neardup
+46,2026-11-23T08:39:03.933295+00:00,What colour gloves does Batman’s sidekick Robin wear in the 1960’s television series?,Red,0,Green,,139;69;29,string_match,neardup

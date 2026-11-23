@@ -11,6 +11,13 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 7** (an "Entity: … / Answer: …" chain prompt on the same two-hop set): with the fact in context it fixes 23 / 47 targets (plain prompt: 20), but it breaks 18 of the 36 two-hop answers Gemma gets right without memory, because the 4B model confuses the two slots. The plain prompt is the better trade. See [Phase 7](#phase-7--results).
 - **Phase 8** (118 near-duplicate questions that reuse a stored question's wording but have a different answer): the 0.7 gate fires on 63 of them, and on 15 of those Gemma answers with the stored, wrong answer. Gated retrieval breaks 13 / 60 right answers here. No similarity threshold separates near-duplicates from true paraphrases (best: about 75% / 75%). See [Phase 8](#phase-8--results).
 - **Phase 9** (multi-layer MEMIT-style edit over 5 layers, with and without reworded keys): no setting kept collateral within the pre-registered drift limit (lowest 16.4% against a 14.2% limit), so neither arm was tested. On dev, spreading over layers raised drift, and reworded keys doubled paraphrase transfer only because they nearly duplicate the paraphrases. See [Phase 9](#phase-9--results-dev-sweep-only-neither-arm-reached-the-test).
+- **Phase 10** (a cleaner near-duplicate set: every item at cos ≥ 0.8, its new answer confirmed by a second model): the 0.7 gate fires on all 41 test items and retrieves the source correction every time. Gemma copies the stored answer on 8 and loses 10 of the 19 answers it knew, so phase 8's harm is real. The yield (35–40%) fell short of plan, mostly because of API hangs. See [Phase 10](#phase-10--results).
+- **Phase 11** (a fit check on top of the gate): asking Gemma itself "does the new question ask for the same thing?" cuts near-duplicate breakage from 23 to 2 and copies from 24 to 8. Paraphrase accuracy (88.5%), training (99.2%) and two-hop use (47.4%) are kept. A duplicate-question cross-encoder does nearly as well; a stricter cosine threshold can't. See [Phase 11](#phase-11--results).
+- **Phase 12** (the phase 5 edit keyed at the question's subject instead of its "?", with a smaller clamp): paraphrase transfer more than doubles, to 31 / 101 (phase 5: 13 / 101), mostly on wordings that repeat the subject. But it is still a lookup. Two-hop use stays near zero (4 / 43), and 12 held-out answers break, as before, while a shuffled-answer placebo breaks 16. See [Phase 12](#phase-12--results).
+- **Phase 13** (phase 11's self-check on a fresh split, run live inside the agent): it replicates as a separator. It keeps 95.6% of paraphrases and blocks 89.1% of 46 near-duplicates. Training (98.0%), held-out (−1 item) and two-hop use (13 / 17 fixes kept) survive, and live answers equal composed ones. But copies of the stored answer fall only from 9 to 6, against a predicted halving. Half of the remaining copies are Gemma's own belief with memory off, and the rest come from near-duplicates that differ only in a year, which the self-check doesn't notice. See [Phase 13](#phase-13--results).
+- **Phase 14** (fit checks that notice changed details, scored on phase 11's and 13's sets): a number-substitution rule on top of the self-check is close to free (1 / 374 paraphrases lost) and blocks every phase 13 year swap. But it changes nothing end to end on phase 11's sets, because their residual near-duplicates are changed roles and fields, not numbers. Stricter checkers (with the cross-encoder, or a detail-comparison prompt) block a few more but cut two-hop fixes from 21 to 12–14. So the self-check's two-hop leniency is partly its loose prompt. See [Phase 14](#phase-14--results).
+- **Phase 15** (one Yes/No prompt that names both cases, "needed as a step" to keep and "a different role" to block): Gemma then says Yes to almost everything, keeping 94% of near-duplicates and all two-hop use. The two-case judgement is beyond a single Yes/No for the 4B model, so phase 14's trade-off stands. See [Phase 15](#phase-15--results).
+- **Phase 16** (the 2 × 2 of key position and clamp in the edit, on dev): the key explains phase 12's gain. The subject key lifts edit success from 47% to 75% and paraphrase transfer from 11–13% to 30–32% at either clamp. The clamp barely binds at this weight decay: 88–94 of 129 deltas are identical at clamps 2 and 4. It moves drift by only 4–6 held-out items. See [Phase 16](#phase-16--results). All phases are summarized in [SUMMARY.md](SUMMARY.md).
 
 ## Question
 
@@ -674,6 +681,628 @@ Both weight-edit attempts end in the same place: a lookup keyed on wording, with
 - **4-point λ grid, fixed in advance.** Larger λ, a smaller clamp, or editing at the subject token weren't tried.
 - **Dev size:** 129 facts. Held-out drift is on 250 questions, so its standard error is about ±2.5 points.
 
+## Phase 10 design — a cleaner near-duplicate set (pre-registered 2026-11-20, before any run)
+
+Phase 8's set had two weaknesses. 55 / 118 items were below the 0.7 gate, so they never tested it, and Nemotron's answers B were unchecked. `build_neardup2.py` keeps phase 8's prompt and checks, and adds two conditions:
+
+- **Close:** MiniLM cos(Q′, Q) ≥ 0.8, plus an instruction to keep at least 80% of the words.
+- **Verified:** a second model answers Q′ cold, and its answer must match B's aliases and not A's. The verifier is Mistral Large 4 (`mistralai/mistral-large-4-1t-a52b`), from a different family than Nemotron and Gemma. *Deviation before any result: the design named Llama 3.3 70B, but the API retired it (HTTP 410) and the first build call failed.*
+
+A rejected attempt is retried up to 4 times, with the reason fed back. A plain retry at temperature 0 would just repeat the same question.
+
+*Deviation, made after 4 dev sources and before any result: one generator prompt hung past 1200 s on every retry and blocked the build. A generator timeout now rejects the source, so it counts against the yield. A connection the server drops after more than 300 s counts as a timeout too (from dev source 24 on); the slowest call that succeeded took 276 s. A verifier timeout counts as one failed try. In the check of phase 8's set, timeouts are counted apart. The yield is reported both with and without timeout rejections. Five sources rejected as hung while the laptop was asleep were removed and rebuilt; a failure longer than the client timeout allows is now retried as a suspension (NOTES.md).*
+
+The set is built for both correction stores:
+
+- the phase 3 store → `questions_neardup2_dev.csv`, used only to tune phase 11's checkers;
+- the phase 4 store → `questions_neardup2_test.csv`.
+
+Phase 8's set gets the same verifier check (`questions_neardup_verified.csv`). The test set is evaluated off and gated (0.7), in the int8 pipeline with the phase 4 store (`fit_gate.py run`).
+
+**Predictions:**
+
+1. **Yield:** ≥ 50% of the sources in each store give an accepted item.
+2. **The gate fires on all of them** (guaranteed by cos ≥ 0.8), and the item's own source correction is top-1 for ≥ 95%.
+3. **Copy harm under gated ≥ 20%** of test items, against ≤ 3% with memory off. Phase 8's items at cos ≥ 0.8 copied 13 / 41.
+4. **Gated breaks ≥ 15%** of the test items Gemma answers right with memory off.
+5. **Phase 8's set:** the verifier confirms B on ≥ 60% of items.
+
+## Phase 10 — results
+
+Builds: `build_neardup2.py`, logs `runs/build_neardup2_{dev,test}.log`. Test runs: `fit_gate.py run` → `runs/gemma3-4b-fitgate/neardup2_{off,gated}.csv`. Analysis: `analyze_phase10.py` → `runs/gemma3-4b-fitgate/analysis_phase10.md`.
+
+| store | sources | accepted | final rejection reason: API hang | too far (cos < 0.8) | verifier disagreed | phase 8 check | median cos to source |
+|---|---|---|---|---|---|---|---|
+| dev (phase 3) | 129 | 51 (39.5%) | 39 | 35 | 0 | 4 | 0.904 |
+| test (phase 4) | 119 | 41 (34.5%) | 42 | 29 | 5 | 2 | 0.908 |
+
+Each rejection is listed under the reason its last try failed. A source whose earlier tries failed on wording and whose last try hung counts as a hang. Hangs are almost all Nemotron's long reasoning on the retry prompt, cut by the API gateway at 340 s (see the deviation above and NOTES.md).
+
+**Predictions:**
+
+1. **Yield ≥ 50% in each store: fails as counted.** Dev 39.5%, test 34.5%. Leaving out the hung sources, which say nothing about whether a near-duplicate exists, gives 51 / 90 (56.7%) and 41 / 77 (53.2%). Both readings are reported because the deviation made hangs count against the yield.
+2. **The gate fires on all, and the own correction is top-1 for ≥ 95%: holds.** 51 / 51 and 41 / 41 fire, with the own correction top-1 on all of them (median top-1 cosine 0.90).
+3. **Copy harm ≥ 20% gated, ≤ 3% off: fails narrowly on the gated side.** Gated: 8 / 41 (19.5%), one item short. Off: 0 / 41. Phase 8's items at cos ≥ 0.8 copied 13 / 41.
+4. **Gated breaks ≥ 15% of right-off: holds.** It breaks 10 / 19 (52.6%), and 5 of the 10 answer with the stored answer. Accuracy goes from 46.3% off to 34.1% gated.
+5. **The verifier confirms ≥ 60% of phase 8's items: holds.** 102 / 118 (86.4%) are confirmed. 7 calls still timed out after one retry and count as not confirmed; without them it is 102 / 111 (91.9%). The first pass gave 97 / 118 with 13 timeouts; of the 13 retried, 5 were confirmed, 1 was not and 7 timed out again. Of phase 8's 41 items at cos ≥ 0.8, 26 are confirmed. Phase 8's gated copy harm is 10 / 102 (9.8%) among confirmed items and 6 / 16 (37.5%) among the rest, so some of phase 8's "harm" was on items whose new answer B is doubtful, where copying the stored answer may not be wrong. Phase 10's verified set still shows the harm (P3, P4), so finding 31 stands.
+
+### Finding
+
+31. **Phase 8's harm is real, not an artifact of unchecked items.** With every item close (cos ≥ 0.8) and its new answer confirmed by a second model, the 0.7 gate always fires and always retrieves the item's own source correction. Gemma then copies the stored answer on 8 / 41 and loses 10 of the 19 answers it gets right without memory. A similarity gate can't see the difference between "same question" and "same wording, different question", so a check of fit is needed (phase 11).
+
+### Phase 10 caveats
+
+- **Small sets** (51 dev, 41 test) after a yield well under the plan's. Most of the shortfall is API hangs, not failed checks.
+- **Both generator and verifier are LLMs.** An item passes if Mistral's cold answer matches B. That rules out many wrong B's but not every ambiguous question.
+
+## Phase 11 design — a gate that checks fit, not just similarity (pre-registered 2026-11-20, before any run)
+
+Each checker runs only when the 0.7 gate fires, and decides whether the top-1 correction may be used. If it blocks, the question gets the memory-off prompt (`fit_gate.py`).
+
+- **minilm:** the top-1 cosine against a stricter threshold. This is the "just raise the gate" baseline.
+- **ce:** `cross-encoder/quora-distilroberta-base`, a duplicate-question classifier, scored on (stored question, new question), against a threshold.
+- **self:** Gemma itself is asked, "Does the new question ask for exactly the same thing, so that its correct answer is also "A"? Reply with only Yes or No." It keeps the correction if logit(Yes) > logit(No). It has no threshold and no tuning.
+
+**Tuning (dev, phase 3 store):**
+
+- Should keep: phase 3 paraphrases whose own source correction is top-1 with cos ≥ 0.7.
+- Should block: phase 10 dev near-duplicates under the same condition.
+- The minilm and ce thresholds maximize balanced accuracy, (keep rate + block rate) / 2.
+
+**Test (phase 4 store):**
+
+- Separation on the same kind of keep and block items: phase 4 paraphrases and train (keep); phase 8 and phase 10 test near-duplicates (block).
+- End to end: accuracy, fixed, broke and copy harm on train, paraphrase, held-out, two-hop, and both near-duplicate sets.
+- **Composition:** answers are composed from the existing off and gated runs. A blocked question's prompt is the memory-off prompt byte for byte, and greedy decoding is deterministic run to run. The analysis checks that gated answers already equal off answers wherever the gate didn't fire.
+
+**Predictions:**
+
+1. **The cross-encoder separates better than raising the gate.** On test, ce's dev-tuned threshold keeps ≥ 85% of paraphrases and blocks ≥ 85% of near-duplicates (each set). minilm's dev-tuned threshold gets below 80% on at least one of them (phase 8: about 75% / 75% at best).
+2. **The self-check keeps ≥ 90% of paraphrases** and blocks ≥ 60% of near-duplicates.
+3. **End to end, the best checker on test** cuts near-duplicate copy harm (phase 8 and phase 10 sets together) by ≥ 50% against the 0.7 gate, while paraphrase accuracy falls by ≤ 3 points (gate: 89.4%).
+4. **Fit checks cost composition:** each checker blocks ≥ 50% of the two-hop questions that gated retrieval fixes, because their answer isn't the stored answer. This is the price of asking "same answer?" rather than "relevant?".
+5. **No harm where it should keep:** train accuracy stays ≥ 98% under every checker, and held-out changes by ≤ 2 items against the gate.
+
+## Phase 11 — results
+
+Scores: `fit_gate.py score` → `runs/gemma3-4b-fitgate/scores_*.csv`. Analysis: `fit_gate.py analyze` → `runs/gemma3-4b-fitgate/analysis.md`.
+
+**Dev tuning** (phase 3 store): 122 paraphrases to keep and 51 phase 10 near-duplicates to block, each with its own correction top-1 at cos ≥ 0.7.
+
+| checker | rule | keeps | blocks | balanced |
+|---|---|---|---|---|
+| minilm | cos ≥ 0.917 (tuned) | 70.5% | 60.8% | 65.6% |
+| ce | score ≥ 0.099 (tuned) | 91.8% | 88.2% | 90.0% |
+| self | logit(Yes) > logit(No), untuned | 98.4% | 86.3% | 92.4% |
+
+**Separation on test** (own correction top-1, cleared 0.7):
+
+| checker | keeps paraphrases (115) | keeps train (119) | blocks phase 8 near-dups (63) | blocks phase 10 near-dups (41) |
+|---|---|---|---|---|
+| minilm | 58.3% | 100% | 74.6% | 58.5% |
+| ce | 92.2% | 100% | 92.1% | 82.9% |
+| self | 98.3% | 98.3% | 92.1% | 90.2% |
+
+**End to end on test.** Answers are composed from the off and gated runs. The check holds: wherever the gate didn't fire, the gated answer equals the off answer on every item (131 train, 120 paraphrase, 250 held-out, 9 two-hop, 55 phase 8 near-duplicates).
+
+| checker | train | paraphrase | held-out | two-hop (fixed / broke) | phase 8 near-dups: acc, broke, copy | phase 10 near-dups: acc, broke, copy |
+|---|---|---|---|---|---|---|
+| gate (0.7) alone | 100% | 89.4% | 44.0% | 46.5% (23 / 6) | 42.4%, 13, 16 | 34.1%, 10, 8 |
+| + minilm | 100% | 70.6% | 44.0% | 36.0% (7 / 2) | 47.5%, 4, 10 | 41.5%, 3, 3 |
+| + ce | 100% | 86.4% | 44.0% | 38.6% (13 / 5) | 49.2%, 2, 5 | 46.3%, 1, 2 |
+| + self | 99.2% | 88.5% | 44.0% | 47.4% (21 / 3) | 50.0%, 1, 5 | 43.9%, 1, 3 |
+
+(Memory off: phase 10 near-duplicates 46.3%, with copy harm 0. The copy counts under a checker include blocked items, which get the off answer.)
+
+**Predictions:**
+
+1. **The cross-encoder separates better than raising the gate (≥ 85% on each test set; minilm < 80% on one): fails narrowly.** The ce threshold keeps 92.2% of paraphrases and blocks 92.1% of phase 8's near-duplicates, but only 82.9% of phase 10's, which is 1 item short. The minilm part holds: it keeps only 58.3% of test paraphrases.
+2. **The self-check keeps ≥ 90% of paraphrases and blocks ≥ 60% of near-duplicates: holds.** It keeps 98.3% and blocks 92.1% / 90.2%.
+3. **The best checker cuts near-duplicate copy harm by ≥ 50% while paraphrase accuracy falls ≤ 3 points: holds.** With the self-check, copy harm on the two sets goes from 24 to 8 (−67%), and paraphrase accuracy from 89.4% to 88.5%. The ce checker cuts copy harm to 7 (−71%) at exactly −3.0 points.
+4. **Every checker blocks ≥ 50% of the two-hop questions gated retrieval fixes: fails.** Of the 23 fixes, minilm blocks 16 (70%), ce 10 (43%) and self 2 (9%). Across all 105 two-hop questions where the gate fires, the self-check blocks only 27.6%, even though the stored answer is not the two-hop answer.
+5. **No harm where it should keep (train ≥ 98%, held-out within 2 items): holds.** Train stays at 100% / 100% / 99.2%; the self-check blocks 2 of the 119 corrected questions. Held-out is unchanged, because the gate never fires there.
+
+### Findings
+
+32. **A fit check repairs the gate's one demonstrated failure at almost no cost.** On top of the 0.7 gate, Gemma's own untuned Yes/No check cuts the answers broken on near-duplicates from 23 to 2 and copies of the stored answer from 24 to 8. Meanwhile it keeps paraphrase accuracy (89.4% → 88.5%), two-hop use (46.5% → 47.4%) and training (100% → 99.2%). A duplicate-question cross-encoder does almost as well after tuning. A stricter cosine can't: its best dev threshold drops 30 points of paraphrase accuracy on test.
+33. **The self-check is lenient in the right place.** Prediction 4 expected a "same answer?" check to block two-hop use, since the stored answer isn't the two-hop answer. Instead Gemma says Yes to most two-hop questions and keeps 21 of the 23 fixes, while saying No to 58 / 63 and 37 / 41 near-duplicates. It seems to judge "is the stored fact about what this question is asking" rather than literally "same answer". Why wasn't tested.
+
+### Phase 11 caveats
+
+- **Small block sets:** 63 + 41 near-duplicates on test and 51 on dev, so one item moves ce's phase 10 block rate by 2.4 points.
+- **One self-check prompt**, fixed in advance and not varied. The cross-encoder is a single off-the-shelf model.
+- **Composed, not regenerated.** End-to-end answers rely on the same prompt giving the same greedy answer in separate runs. That held on all 565 items where the gate didn't fire, and it is the same assumption a blocked item's answer relies on.
+
+## Phase 12 design — the edit keyed at the subject, not the "?" (pre-registered 2026-11-20, before any run)
+
+Phase 5 keyed every edit on the question's last token, which belongs to one wording. ROME keys on the subject's last token, where a subject's attributes are thought to be recalled. An edit keyed there should fire wherever the subject is mentioned. `subject_edit.py` is phase 5's method with three changes:
+
+- **Key:** the last token of the question's subject span. Nemotron writes the span as the shortest exact substring naming what the question is about, not the answer (`build_subjects.py`). Questions without one keep the "?" key and are reported separately.
+- **Clamp** 2.0 ‖m‖ (phase 5: 4.0).
+- **Grid:** λ ∈ {10⁴, 10⁵, 10⁶, 10⁷} at layers {4, 8, 12}.
+
+Unchanged:
+
+- covariance (`cov_mix`), weight decay, optimization, the closed-form solve;
+- the proxies, phase 5's null floors and its selection rule;
+- the placebo derangement;
+- the unedited baselines (phase 5's and phase 6's dequantized runs, the same pipeline).
+
+**Test:** phase 4 split plus two-hop and direct, edited and placebo arms, one shot at the selected (layer, λ). If nothing is within the drift limit, the test isn't run (as in phase 9).
+
+**Predictions:**
+
+1. **Something qualifies:** at least one config is within floor + 5 points of drift, so the test runs. The 80% edit rule still fails, and the fallback picks the config.
+2. **Better transfer:** the edit fixes ≥ 25% of wrong-off paraphrases of edited questions (phase 5: 12.9%).
+3. **Transfer follows the span:** on test, paraphrases that contain the subject span verbatim are fixed at ≥ 2× the rate of those that don't.
+4. **Still no composition:** the edit fixes ≤ 10% of two-hop targets, and no more than the placebo + 5 points.
+5. **Collateral:** ≤ 8 held-out answers broken (phase 5: 12).
+6. **Still amplifies what Gemma half-knows:** the placebo installs its shuffled answer on ≤ 10% of the 119 questions.
+
+## Phase 12 — results
+
+**Dev sweep** (phase 3 store, 129 facts, 104 with a subject span; `subject_edit.py dev` → `runs/gemma3-4b-subject/dev_sweep.csv`, log `runs/gemma3-4b-subject-dev.log`). The floors are phase 5's null runs: L4 10.9%, L8 11.3%, L12 9.6%. Each drift limit is floor + 5.
+
+| layer | λ | edit | para (span / no span) | held-out drift (limit) |
+|---|---|---|---|---|
+| 4 | 10⁴ | 66.7% | 32.0% (43.5% / 17.0%) | 19.2% (15.9%) ✗ |
+| 4 | 10⁵ | 48.8% | 25.4% (34.8% / 13.2%) | 14.4% |
+| 4 | 10⁶ | 15.5% | 13.9% | 12.8% |
+| 4 | 10⁷ | 5.4% | 9.0% | 10.8% |
+| **8** | **10⁴** | **76.0%** | **29.5% (39.1% / 17.0%)** | **11.2% (16.3%)** |
+| 8 | 10⁵ | 47.3% | 23.0% (29.0% / 15.1%) | 12.8% |
+| 8 | 10⁶ | 10.9% | 10.7% | 12.0% |
+| 8 | 10⁷ | 2.3% | 5.7% | 10.0% |
+| 12 | 10⁴ | 76.7% | 28.7% (34.8% / 20.8%) | 15.2% (14.6%) ✗ |
+| 12 | 10⁵ | 47.3% | 21.3% (27.5% / 13.2%) | 14.0% |
+| 12 | 10⁶ | 7.8% | 10.7% | 11.2% |
+| 12 | 10⁷ | 3.1% | 10.7% | 10.4% |
+| *phase 5, L8 ("?" key, clamp 4)* | 10⁴ | 47.3% | 13.1% | 17.2% |
+
+The selection rule failed (nothing reaches 80% edit within the limit), so the fallback picked **L8, λ 10⁴** (`selection.txt`). The 25 facts without a span keep the "?" key, and they install less well at clamp 2. At the pick, 11 / 25 of them install on dev (44%), against 76% overall.
+
+**Test** (phase 4 store; `subject_edit.py test --layer 8 --lam 10000` → `runs/gemma3-4b-subject/`, `analyze_phase12.py` → `analysis.md`). Both edits are scored against the same unedited runs (phase 5's and phase 6's dequantized baselines).
+
+| set | arm | acc off → on | fixed | broke | phase 5 ("?" key, L12): fixed / broke |
+|---|---|---|---|---|---|
+| train (250) | edited | 53.6% → 89.6% | 96 / 116 | 6 / 134 | 89 / 4 |
+| train | placebo | 53.6% → 48.4% | 6 | 19 | 7 / 21 |
+| paraphrase (235) | edited | 46.0% → 60.4% | 37 / 127 | 3 / 108 | 19 / 6 |
+| paraphrase | placebo | 46.0% → 45.5% | 8 | 9 | 5 / 12 |
+| held-out (250) | edited | 46.4% → 44.0% | 6 / 134 | 12 / 116 | 6 / 12 |
+| held-out | placebo | 46.4% → 42.8% | 7 | 16 | 7 / 9 |
+
+On the 119 edited questions, 99 are right after the edit. It fixes 92 / 111 wrong-off ones (82.9%), and 91 of the 92 fixes contain the corrected answer verbatim. The 24 without a span ("?" key) fix 15 / 22.
+
+**Predictions:**
+
+1. **Something qualifies, and the fallback picks: holds.** 10 of 12 configs are within the limit, none reaches 80% edit, and the pick is L8, λ 10⁴.
+2. **Transfer ≥ 25%: holds.** The edit fixes 31 / 101 wrong-off paraphrases of edited questions (30.7%), against 13 / 101 (12.9%) for phase 5. It breaks 1.
+3. **Span paraphrases fixed at ≥ 2× the rate: fails.** Paraphrases that repeat the span: 20 / 56 (35.7%). Those that don't: 11 / 45 (24.4%), a ratio of 1.46×. The gain over phase 5 does sit mostly on the span side, though. On the same split, phase 5 fixed 4 / 56 with the span (7.1%) and 9 / 45 without (20.0%).
+4. **Two-hop ≤ 10% and ≤ placebo + 5 points: fails narrowly.** The edit fixes 4 / 43 two-hop targets (9.3%); the placebo fixes 1 / 43 (2.3%), so the limit was 7.3%. The difference is 3 items. Phase 6's "?" edit fixed 1 / 43. Two-hop answers naming the bridge entity: 2 / 114 with memory off and 2 / 114 edited. So the edit doesn't make Gemma name the corrected fact on the way to the second hop.
+5. **≤ 8 held-out answers broken: fails.** The edit breaks 12 / 116, the same count as phase 5. 8 of the 12 are the same questions in both edits. The placebo breaks 16. Direct second-hop questions are unchanged under the edit (65.8%) and lose 3.5 points under the placebo.
+6. **The placebo installs ≤ 10% of its shuffled answers: holds.** 9 / 119 (7.6%); phase 5's placebo installed 2 / 119. The placebo targets are phase 5's exactly.
+
+### Findings
+
+34. **Keying the edit at the subject more than doubles paraphrase transfer, and the gain is on wordings that repeat the subject.** On test, transfer is 31 / 101 against phase 5's 13 / 101. On paraphrases that contain the subject span it goes from 4 / 56 to 20 / 56, while those without go from 9 / 45 to 11 / 45. On dev, at the same layer and λ (L8, 10⁴), the subject key with clamp 2 gets 76% edit, 29.5% paraphrase and 11.2% drift, against 47%, 13.1% and 17.2% for the "?" key with clamp 4. *The clamp changed too, so key position and clamp size aren't separated.* *Phase 16 separated them: the key explains the edit and transfer gain, and the clamp barely binds (findings 47–48).*
+35. **It is still a lookup, keyed on the subject's wording instead of the question's.** Transfer rises where the subject's tokens recur. Two-hop use stays near zero (4 / 43, with the edited model naming the bridge entity in 2 / 114 answers). Held-out collateral is unchanged (12 broken). Both edits break the same 8 held-out questions, and the placebo breaks 16, so this collateral looks like fragility to any change at those layers rather than spillover from particular facts.
+36. **The edit still mostly unlocks answers Gemma half-knew.** The placebo, trained toward shuffled answers with the same method, installs 9 / 119 of them, while the real edit fixes 92 / 111. This is phase 5's pattern, with a placebo that is somewhat stronger (2 → 9).
+
+### Phase 12 caveats
+
+- **Two changes at once.** The key position and the clamp (4 → 2) both changed, and the selected layer differs from phase 5's tested one (8 against 12). The same-layer dev row above controls for layer only.
+- **Spans are model-written** (Nemotron) and sometimes a description rather than a name ("writer", "husband"). 24 / 119 test facts have none and keep the "?" key.
+- **Small counts** for the two-hop result (43 targets), and for the span split (56 / 45 paraphrases, wrong-off).
+- **VRAM-saving changes** during the sweep (base weights on CPU, compact keys) are bit-identical (NOTES.md), but the sweep was restarted several times. Every config was computed from one cached set of deltas per layer.
+
+## Phase 13 design — the self-check gate on a fresh split, run live (pre-registered 2026-11-22, before any data was built)
+
+Phase 11's best result, the 0.7 gate plus Gemma's own Yes/No check (finding 32), came from one split, with answers composed from existing runs. Phase 13 repeats it on new questions, with the check running inside the agent.
+
+**Data** (all new; same builders and settings as before):
+
+- **Split:** `build_triviaqa.py --seed 2`, excluding the phase 2/3 and phase 4 questions. It gives `questions_trivia_v3.csv` (250 train) and `questions_trivia_v3_holdout.csv` (250).
+- **Store:** `runs/gemma3-4b-phase13/corrections.csv`, built from the memory-off training failures (as in phase 4).
+- **Paraphrases** of every training question: `build_paraphrases.py` (Nemotron) → `questions_trivia_v3_paraphrase.csv`.
+- **Two-hop** items from the store: `build_twohop.py` (Nemotron) → `questions_twohop_v3.csv`.
+- **Near-duplicates** from the store: `build_neardup2.py` (cos ≥ 0.8, B verified by Mistral) → `questions_neardup3.csv`.
+
+**Arms** (`run_phase13.py`; one model load for all of them):
+
+- **off:** memory off.
+- **gated:** corrections at the 0.7 gate.
+- **self:** the 0.7 gate, then the self-check on the top-1 correction. It keeps the corrections only if logit(Yes) > logit(No). The prompt is phase 11's (`fit_check.py`, shared with `fit_gate.py`). A blocked question gets the memory-off prompt.
+
+Each arm runs on train, paraphrase, held-out, two-hop and near-duplicates. The cosine, cross-encoder and self-check scores are also computed for every item, as in phase 11 (`fit_gate.py`'s scoring). The minilm (0.9173) and ce (0.0993) checkers use **phase 11's dev-tuned thresholds, frozen**. Nothing is tuned on this split.
+
+**Predictions:**
+
+1. **Separation (the self-check), on items whose own correction is top-1 and clears 0.7:**
+   - it keeps ≥ 90% of paraphrases (phase 11: 98.3%);
+   - it blocks ≥ 75% of near-duplicates (phase 11: 92.1% and 90.2%).
+2. **End to end, live:**
+   - self cuts near-duplicate copy harm by ≥ 50% against gated;
+   - self's paraphrase accuracy is within 3 points of gated's.
+   - *Precondition:* if gated copies the stored answer on fewer than 5 near-duplicates, the harm half of this prediction is reported as uninformative.
+3. **Two-hop use survives:** self keeps ≥ 75% of the two-hop questions that gated fixes (phase 11: 21 / 23). Self's two-hop accuracy is within 3 points of gated's.
+4. **No harm where it should keep:**
+   - train accuracy ≥ 98% under self;
+   - held-out within 2 items of gated.
+5. **Live equals composed:**
+   - in every set, the live self run's answers equal the answers composed from off and gated (as phase 11 composed them) on ≥ 99% of questions;
+   - the live keep or block decision equals the one from the scored margin on every question.
+6. **Frozen cross-encoder (secondary):** at 0.0993 it keeps ≥ 85% of paraphrases and blocks ≥ 75% of near-duplicates. minilm at 0.9173 is reported without a prediction.
+
+The near-duplicate set will be smaller than the others (phase 10: 41 from 119 sources), so its percentages are coarse.
+
+## Phase 13 — results
+
+**Data.**
+
+| | Items | Notes |
+|---|---|---|
+| Train / held-out | 250 / 250 | seed 2; 0 overlap with phases 2–12 |
+| Store | 141 corrections | the memory-off training failures |
+| Paraphrases | 243 | 7 rejected |
+| Two-hop | 129 | 12 rejected |
+| Near-duplicates | 46 | from 141 sources; 95 rejected, 56 of them by API gateway timeouts |
+
+All arms ran live from one model load, and every item was scored as in phase 11. Full tables: `runs/gemma3-4b-phase13/analysis.md`.
+
+**Separation**, on items whose own correction is top-1 and clears 0.7:
+
+| Checker | Keeps paraphrases | Keeps train | Blocks near-dups |
+|---|---|---|---|
+| minilm, cos ≥ 0.9173 (frozen) | 67.9% of 137 | 100% of 141 | 56.5% of 46 |
+| ce ≥ 0.0993 (frozen) | 96.4% | 99.3% | 82.6% |
+| **self** (margin > 0, untuned) | **95.6%** | **98.6%** | **89.1%** |
+| *phase 11, self* | *98.3%* | *98.3%* | *92.1% / 90.2%* |
+
+**End to end.** The off, gated and self rows are live runs. The minilm and ce rows are composed from the off and gated runs.
+
+| Arm | Train | Held-out | Paraphrase | Two-hop | Near-dup acc. | Near-dup copies | Near-dup broke |
+|---|---|---|---|---|---|---|---|
+| off | 43.6% | 44.4% | 41.2% | 28.7% | 26.1% | 4 | – |
+| gated | 98.8% | 44.8% | 90.5% | 38.0% (17 fixed, 5 broke) | 34.8% | 9 | 2 |
+| **self** | 98.0% | 44.4% | 88.9% | 37.2% (14 fixed, 3 broke) | 28.3% | 6 | 0 |
+| minilm | 98.8% | 44.4% | 76.1% | 37.2% | 32.6% | 6 | 0 |
+| ce | 98.4% | 44.4% | 88.9% | 34.1% | 32.6% | 5 | 1 |
+
+### Predictions, checked
+
+1. **Holds.** The self-check keeps 95.6% of paraphrases (≥ 90%) and blocks 89.1% of near-duplicates (≥ 75%).
+2. **Fails, on the harm half.**
+   - Copies of the stored answer on near-duplicates go from 9 under gated to 6 under self, a 33% cut against the ≥ 50% predicted. Meeting the prediction needed 4 or fewer.
+   - The precondition was met (gated copied 9, at least 5).
+   - The paraphrase half holds: 90.5% → 88.9%, within 3 points.
+3. **Holds, narrowly.** Self keeps 13 of gated's 17 two-hop fixes (76.5%, against ≥ 75%). Two-hop accuracy is 37.2% against 38.0%. The self-check blocks 25.9% of the 116 two-hop questions the gate fires on.
+4. **Holds.** Train is 98.0%. Held-out self minus gated is −1 item: gated's one held-out fix is blocked.
+5. **Holds.**
+   - Live answers equal composed answers on 100% of train, held-out, paraphrase and near-duplicates, and on 99.2% of two-hop.
+   - The one two-hop mismatch had the same prompt and the same retrieved ids. Gated answered Jacob Zuma; live self answered Nelson Mandela. This is an 8-bit near-tie.
+   - In every set, the gate fired on the same questions in the live run as in the scored run, and every live keep or block decision matches the scored margin.
+6. **Holds.** The cross-encoder at 0.0993 keeps 96.4% of paraphrases and blocks 82.6% of near-duplicates.
+
+### Findings
+
+37. **The self-check replicates as a separator on a fresh split.**
+   - With no tuning and new questions, it keeps 95.6% of paraphrases and blocks 89.1% of near-duplicates, close to phase 11's 98.3% and 90–92%.
+   - Training, held-out and most two-hop use survive (98.0%, −1 item, 13 / 17 fixes).
+   - Running it inside the agent gives the same answers as composing them from the off and gated runs. Phase 11's composed method was therefore sound.
+38. **It cuts copies less than it blocks, for two reasons.**
+   - **Gemma's own belief.** Three of self's six copies also happen with memory off, because the source answer is what Gemma already believes. One example: the near-duplicate asks whom Murray beat in the 2016 Wimbledon final, the source answer is Djokovic, and Gemma says Djokovic either way. Off copies on 4 / 46. No gate can remove these.
+   - **Changed numbers.** The other three come from near-duplicates the check let through:
+     - "Which Dutch admiral boasted in **1666**…" against the stored **1667** question;
+     - the **2005/6** Vauxhall Conference against **2006/7**;
+     - a role swap: who was tried, against who said the line.
+   - Of the five near-duplicates the self-check keeps, three differ from the stored question only in a year (also 1926 against 1934, which wasn't copied). *The self-check doesn't notice a changed number.* The cross-encoder scores all three year swaps below its threshold.
+   - *Post hoc, not pre-registered:* counting only copies that memory causes (copies under gated or self that off doesn't make), the cut is 7 → 3 (57%).
+39. **Blocking also gives up gated's incidental near-duplicate wins.**
+   - Gated fixes 6 near-duplicates whose stored correction is about a neighbouring fact. One example: the stored Nottingham "Home of English Football" item helps answer the 2015 one, Sheffield.
+   - Self blocks 5 of the 6, so its near-duplicate accuracy (28.3%) is below gated's (34.8%), though above off's (26.1%), and it breaks none (gated: 2).
+   - These wins were never the gate's purpose, and they come with gated's copies.
+40. **The frozen cross-encoder replicates too, and the stricter cosine fails again.**
+   - The cross-encoder at phase 11's threshold keeps 96.4% and blocks 82.6%. It copies 5 against self's 6, but loses more two-hop accuracy (34.1% against 37.2%).
+   - minilm at 0.9173 again drops paraphrase accuracy by 14 points (90.5% → 76.1%) while blocking only 56.5%.
+   - So "the 0.7 gate plus a fit check" holds as the default memory. Self and ce are close, and they fail on different items: self on changed numbers, ce on two-hop.
+
+### Phase 13 caveats
+
+- **The near-duplicate set is small (46).** One item is 2.2 points, and the P2 miss is two copies. The set also leans toward sources that Nemotron answered before the gateway's 340 s cut: 56 of the 141 sources were rejected by timeouts.
+- **8-bit near-ties.** Greedy LLM.int8 decoding isn't perfectly reproducible on near-ties: the one two-hop mismatch above, and phase 11's note. Differences of one item between arms can be noise of this kind.
+- **The build was interrupted:**
+  - the near-duplicate build ran as two shards, each with its own reply cache;
+  - Claude Code's memory reaper stopped tracked jobs ten times;
+  - the laptop went to standby from 18:17 to 20:15.
+  The reaper and standby only cost time. Two possibly false timeouts were redone. One was accepted on the rerun (it had been a standby artefact), and the other timed out again. All runs and scores come from complete files, and the GPU step ran once, from 01:15 to 01:53 on 2026-11-23. Details are in NOTES.
+- **One model, one prompt, one more split.** The self-check prompt is phase 11's, unchanged. This is a second split, not a sample of many.
+
+## Phase 14 design — a fit check that notices changed details (pre-registered 2026-11-23, before any test scoring)
+
+Phase 13's self-check let through near-duplicates that differ from the stored question only in a year (finding 38). Phase 11's dev near-duplicates show the same blind spot for changed names:
+- Jimmy Reed against Jimmy Page;
+- Brownsville against Nutbush;
+- "which town" against "which county";
+- "first city" against "second city".
+
+Phase 14 tests checkers that look for changed details. No new questions and no new generation are needed:
+- every checker acts only on items where the 0.7 gate fired;
+- end-to-end answers are composed from the existing off and gated runs, which phase 13 showed equal live runs (P5).
+
+**Checkers** (on the top-1 correction, after the 0.7 gate):
+
+- **self:** phase 11's prompt, margin > 0. This is the baseline.
+- **self+num:** self, and also block if the two questions' numbers conflict. A conflict means each question contains a number the other lacks: a substitution, not an added or dropped number.
+  - Number words, ordinals and decade words count as numbers.
+  - A year 19xx or 20xx also counts as its last two digits, so "80s" matches "1980s".
+  - The rule is in `number_check.py` and has no parameters. Written on dev, it flags 0 of 122 dev paraphrases and 15 of 51 dev near-duplicates, one of which self keeps.
+- **self+ce:** self, and also the cross-encoder at phase 11's frozen 0.0993.
+- **detail:** the same Yes/No margin, but with a prompt that asks Gemma to compare every name, number, date, place and kind of thing asked for. Margin > 0, untuned. The prompt is `DETAIL_PROMPT` in `fit_check.py`, written before any margin was computed.
+- **detail+num:** detail, plus the number rule.
+
+**Data:**
+- **Dev, for selection:** phase 11's dev paraphrases and dev near-duplicates, phase 3 store.
+- **Test, primary:** phase 11's test sets, phase 4 store: train, paraphrase, held-out, two-hop, and phase 8's and phase 10's near-duplicates.
+- **Secondary:** phase 13's sets. They motivated this phase, so they are not an independent test and are reported for completeness only.
+
+**Selection (on dev only):** among self+num, self+ce, detail and detail+num, take the checker with the highest balanced accuracy (mean of keeps-paraphrases and blocks-near-duplicates, on own-top-1 fired items) that keeps ≥ 95% of dev paraphrases. Ties go to the earlier one in that list. The selected checker is the phase's answer; the others are reported.
+
+**Predictions** (primary test, phases 8 and 10 near-duplicates pooled, 104 items):
+
+1. **self+num costs nothing elsewhere:**
+   - paraphrase keep within 1 point of self (98.3%);
+   - train keep unchanged;
+   - at most 1 of self's 21 two-hop fixes lost;
+   - it blocks at least 2 of the 9 near-duplicates self keeps.
+2. **self+ce trades paraphrases and two-hop use for blocking:**
+   - it keeps ≥ 90% of paraphrases;
+   - it loses ≥ 3 of self's two-hop fixes;
+   - it blocks ≥ 95% of near-duplicates.
+3. **detail blocks more but gives up two-hop use:**
+   - it blocks more near-duplicates than self;
+   - it keeps fewer than 75% of gated's two-hop fixes (phase 11's self kept 21 / 23).
+   - This is a test of finding 33: if a prompt that asks for "exactly the same, detail by detail" still keeps two-hop use, the self-check's leniency there isn't just its prompt's looseness.
+4. **The selected checker beats self end to end:**
+   - near-duplicate copies of the stored answer at least 2 fewer than self's;
+   - broken answers no more than self's;
+   - paraphrase accuracy within 1 point of self's;
+   - two-hop accuracy within 2 points of self's;
+   - train ≥ 98%.
+5. **Secondary (phase 13, not independent):** the selected checker copies the stored answer on ≤ 4 of phase 13's 46 near-duplicates (self: 6), while paraphrase accuracy stays within 3 points of gated's (phase 13's P2 targets).
+
+## Phase 14 — results
+
+`phase14.py score` computed the detail prompt's margin on all 1,060 gate-fired items in 9 minutes. Before that, it re-checked the self-check against phase 11 (0.0000 difference). End-to-end answers are composed from the existing off and gated runs. Full tables: `runs/gemma3-4b-phase14/analysis.md`.
+
+**Dev (selection):**
+
+| Checker | Keeps dev paraphrases | Blocks dev near-dups | Balanced |
+|---|---|---|---|
+| self | 98.4% of 122 | 86.3% of 51 | 92.3% |
+| **self+num** | **98.4%** | **88.2%** | **93.3%** |
+| self+ce | 91.0% | 98.0% | 94.5% |
+| detail | 87.7% | 94.1% | 90.9% |
+| detail+num | 87.7% | 96.1% | 91.9% |
+
+Only self+num keeps ≥ 95% of dev paraphrases, so it is selected. self+ce has the best balance but fails that floor.
+
+**Primary test (phase 11 sets).** Separation is on own-top-1 fired items. The accuracy and copy columns are end to end, composed.
+
+| Checker | Keeps paraphrases | Keeps train | Blocks near-dups (104 pooled) | Two-hop fired kept | Two-hop fixes kept | Paraphrase acc. | Two-hop acc. | Near-dup copies (8 + 10) |
+|---|---|---|---|---|---|---|---|---|
+| gate | – | – | 0% | 100% | 23 / 23 | 89.4% | 46.5% | 24 |
+| self | 98.3% | 98.3% | 91.3% | 72.4% | 21 | 88.5% | 47.4% | 8 |
+| **self+num** | 97.4% | 98.3% | 93.3% | 72.4% | 21 | 88.5% | 47.4% | 8 |
+| self+ce | 91.3% | 98.3% | 95.2% | 57.1% | 12 | 86.0% | 39.5% | 7 |
+| detail | 90.4% | 95.8% | 93.3% | 48.6% | 14 | 86.4% | 42.1% | 8 |
+| detail+num | 89.6% | 95.8% | 95.2% | 48.6% | 14 | 86.4% | 42.1% | 6 |
+
+- With memory off, Gemma itself copies the source answer on 3 of these near-duplicates. That is the floor.
+- Every checker breaks 2 near-duplicate answers (gate: 23).
+- Train is 99.2% for self, self+num and self+ce, and 98.0% for detail.
+
+**Secondary (phase 13 sets):** on near-duplicates, self+num blocks 95.7% (self: 89.1%) and keeps paraphrases and train exactly as self does. Copies fall from 6 to 5, and detail+num gets to 4.
+
+### Predictions, checked
+
+1. **Holds.** self+num keeps paraphrases at 97.4% (self: 98.3%; one paraphrase lost) and train unchanged. All 21 two-hop fixes are kept. It blocks 2 more of the near-duplicates self keeps (9 → 7).
+   - *But* those 2 are the same near-duplicate built twice from one source: "Room 101 … opened in 1994" against "… reopened in 2012" (phase 8) and "… returned in 2012" (phase 10). *Corrected in phase 15: they are two distinct wordings, not one question counted twice.*
+2. **Holds.** self+ce keeps 91.3% of paraphrases, cuts self's two-hop fixes from 21 to 12, and blocks 95.2%.
+3. **Holds.** detail blocks 93.3% (self: 91.3%) and keeps 14 of gated's 23 two-hop fixes (61%).
+4. **Fails.** Against self, the selected self+num gives:
+   - near-duplicate copies 8 → 8, broke 2 → 2;
+   - paraphrase 88.5% → 88.5%, two-hop 47.4% → 47.4%, train 99.2%.
+   - The one near-duplicate it newly blocks wasn't copied.
+5. **Fails (secondary).** self+num copies on 5 of phase 13's 46 near-duplicates (≤ 4 predicted).
+   - It blocks all three year swaps the self-check let through.
+   - Tromp and Morecambe stop being copied.
+   - Pirandello (1926 against 1934) falls back to the memory-off answer, which is the same wrong "Pirandello".
+
+### Findings
+
+41. **The number rule is close to free, but changed numbers were a phase 13 quirk.**
+   - It falsely blocks 1 of 374 paraphrases across dev, phase 11 and phase 13: "the 18th century" against "the 1700s".
+   - It never touches train or two-hop use.
+   - On phase 13 it blocks every year swap the self-check let through.
+   - On phase 11's test sets it finds only one, Room 101's 1994 against 2012 (in two wordings), and neither was copied. So end to end it equals self (P4 fails).
+   - Changed numbers are not where most of the remaining near-duplicate harm lies.
+42. **What the self-check still lets through on phase 11's sets is changed roles and fields.** Examples:
+   - "who buys the car" against "who plays the character who buys the car";
+   - Lady Penelope's surname against her chauffeur;
+   - "who" against "where" is the Idiot Abroad;
+   - the traditional against the incorrect term for a granite block.
+   The cross-encoder and the detail prompt block some of these. A number rule can't.
+43. **Blocking those costs two-hop use, and copies barely move.**
+   - self+ce and detail each block 2–4 more near-duplicates than self.
+   - They keep only 12 and 14 of the 23 two-hop fixes (self: 21), and they lose paraphrases: paraphrase accuracy is 86.0% (self+ce) and 86.4% (detail) against 88.5%, and two-hop accuracy is 39.5% and 42.1% against 47.4%.
+   - Pooled near-duplicate copies go from 8 (self) to 7 (self+ce) or 6 (detail+num), against a memory-off floor of 3.
+   - On these sets there is a trade-off between blocking near-duplicates and keeping two-hop use, and self sits at the useful end of it.
+44. **The self-check's two-hop leniency is partly its prompt (finding 33 revisited).**
+   - Asking Gemma to compare "every name, number, date and place, and the kind of thing asked for" cuts the two-hop questions it keeps from 72% to 49% (phase 13: 74% to 54%).
+   - So the phase 11 prompt's looseness is what lets two-hop use through. A check strict enough to catch role swaps also rejects questions that need the stored fact as a step.
+   - "Gate 0.7 + self (+ number rule)" remains the best default here: the number rule is harmless insurance, and the residual harm is small. On phase 11's sets that is 8 copies, 3 of them made without memory too.
+
+### Phase 14 caveats
+
+- **The phase 8 and phase 10 test near-duplicates overlap.** 14 questions are in both, so the pooled 104 are 90 distinct. Phase 11's pooled numbers had the same overlap. The per-set end-to-end rows are unaffected.
+- **Small effects.** The differences between checkers are 1–4 near-duplicates. The paraphrase and two-hop costs of the stricter checkers are larger and consistent across both test groups.
+- **Composed, not live.** This rests on phase 13's P5 (live = composed on ≥ 99%).
+- **The dev design looked at dev items.** The number rule and the detail prompt were written after reading dev near-duplicates, which is what dev is for. Phase 11's test items weren't read before the design. Phase 13's had been, so phase 13 is secondary.
+- **One detail prompt.** Other wordings could sit elsewhere on the trade-off.
+
+## Phase 15 design — a fit check that keeps "needs the fact as a step" and blocks "a different role" (pre-registered 2026-11-23, before any scoring)
+
+Phase 14 found a trade-off (findings 43–44):
+- a check strict enough to block role and field swaps also rejects two-hop questions, which need the stored fact as a step;
+- the loose self-check keeps two-hop use but lets role swaps through.
+
+Phase 15 tries one prompt that names both cases. Every item already has its label by construction:
+- two-hop questions need the stored answer as a step;
+- near-duplicates have a different answer by construction;
+- paraphrases and training questions ask for the same thing.
+
+**Checker:**
+- **step:** the Yes/No margin > 0 (untuned) with `STEP_PROMPT` in `fit_check.py`, written before any margin was computed. The prompt says the stored answer is useful if the new question asks for the same thing, or needs the stored answer as a step. It says the answer is not useful if the new question asks about a different person, role, field, place, date or number connected to the same topic.
+- **step+num:** step plus phase 14's number rule. This is the phase's answer, fixed in advance because phase 14 found the rule close to free.
+- self and self+num are the baselines.
+
+**Data.** As in phase 14, nothing new is generated and answers are composed.
+- **Dev:** phase 11's dev sets and phase 13's sets. Phase 13 is the only seen set with two-hop items, and it was already read.
+- **Test:** phase 11's test sets. Phase 14 read 6 of their near-duplicates, the ones self+num still keeps. Near-duplicate results are therefore given on all 90 distinct items and again without those 6.
+- **No iteration:** one prompt. The dev result is reported, and the test is run whatever it shows.
+
+**Predictions** (primary test, phase 11 sets):
+
+1. **Two-hop use is kept:**
+   - step+num keeps ≥ 19 of gated's 23 two-hop fixes (self: 21);
+   - it keeps ≥ 65% of the two-hop questions the gate fires on (self: 72.4%; detail: 48.6%).
+2. **No loss where it should keep:**
+   - it keeps ≥ 95% of paraphrases (self: 98.3%);
+   - it keeps ≥ 97% of train.
+3. **More near-duplicates blocked:** of the 90 distinct near-duplicates (phase 8 and phase 10 test sets, overlap removed), step+num keeps ≤ 4. self+num keeps 6.
+4. **End to end:**
+   - near-duplicate copies, summed over the two sets as in phase 14, are ≤ 6 (self+num: 8);
+   - paraphrase accuracy within 1 point of self's (88.5%);
+   - two-hop accuracy within 2 points of self's (47.4%).
+
+## Phase 15 — results
+
+`phase15.py score` computed `STEP_PROMPT` margins on all 1,060 gate-fired items between 10:20 and 10:38. The self-check reproduced phase 11 exactly. Full tables: `runs/gemma3-4b-phase15/analysis.md`.
+
+**Dev** (reported before the test; one prompt, no iteration):
+
+| Checker | Keeps dev paraphrases | Blocks dev near-dups | Phase 13: keeps paraphrases | blocks near-dups | two-hop fired kept | two-hop fixes kept | near-dup copies |
+|---|---|---|---|---|---|---|---|
+| self | 98.4% | 86.3% | 95.6% | 89.1% | 74.1% | 13 / 17 | 6 |
+| self+num | 98.4% | 88.2% | 95.6% | 95.7% | 74.1% | 13 / 17 | 5 |
+| step | 100% | **2.0%** | 100% | **4.3%** | 100% | 17 / 17 | 9 |
+| step+num | 100% | 29.4% | 100% | 32.6% | 100% | 17 / 17 | 7 |
+
+**Test (phase 11 sets).** There are 90 distinct near-duplicates; 84 remain without the 6 that phase 14 read.
+
+| Checker | Keeps paraphrases | Keeps train | Near-dups kept (of 90) | Kept (of 84 unseen) | Two-hop fixes kept | Paraphrase acc. | Two-hop acc. | Near-dup copies | Near-dup broke |
+|---|---|---|---|---|---|---|---|---|---|
+| gate | 100% | 100% | 90 | 84 | 23 / 23 | 89.4% | 46.5% | 24 | 23 |
+| self | 98.3% | 98.3% | 8 | 2 | 21 / 23 | 88.5% | 47.4% | 8 | 2 |
+| self+num | 97.4% | 98.3% | 6 | 0 | 21 / 23 | 88.5% | 47.4% | 8 | 2 |
+| step | 100% | 100% | 85 | 79 | 23 / 23 | 89.4% | 46.5% | 24 | 23 |
+| **step+num** | 99.1% | 100% | **68** | 62 | 23 / 23 | 89.4% | 46.5% | 22 | 22 |
+
+### Predictions, checked
+
+1. **Holds, trivially.** step+num keeps 23 / 23 two-hop fixes and 100% of fired two-hop questions.
+2. **Holds, trivially.** It keeps 99.1% of paraphrases and 100% of train.
+3. **Fails badly.** It keeps 68 of 90 distinct near-duplicates (≤ 4 predicted; self+num: 6).
+4. **Fails.** Near-duplicate copies are 22 (≤ 6 predicted; self+num: 8). On every set step+num is almost exactly the bare gate.
+
+### Findings
+
+45. **Naming the "needed as a step" case turns the check into "is this on the same topic?", and Gemma says Yes to almost everything.**
+   - With the step clause, Gemma answers Yes on 98% of dev near-duplicates and 94% of test ones. That includes plain role swaps, such as "Who wore the Queen's wedding dress?" against the designer question.
+   - Only the number rule still blocks anything (85 → 68 kept).
+   - The dev result already showed this (2.0% blocked). It was run on test as pre-registered, without changing the prompt.
+46. **So the loose self-check isn't keeping two-hop use by recognising step-use.**
+   - Asked to make that judgement explicitly, the 4B model stops discriminating at all.
+   - The phase 11 prompt's usefulness comes from asking a narrow question ("exactly the same thing, so that its answer is also A?"). Two-hop questions happen to pass it about 72% of the time, and role swaps about 9%.
+   - The trade-off found in phase 14 (finding 43) stands. No single Yes/No prompt tested so far, out of three, both keeps two-hop use and blocks role swaps.
+   - A finer separation probably needs more than one forward pass on a 4B model, for example asking what the new question's answer type is and comparing.
+
+### Phase 15 caveats
+
+- **One prompt.** A differently worded two-case prompt might discriminate. This one doesn't, and it was run untuned as pre-registered.
+- **Composed, not live,** as in phase 14.
+- **Phase 14's Room 101 note was corrected here.** Its two items are distinct wordings from the same source ("reopened" and "returned"), not one question counted twice. Phase 14's P1 verdict is unchanged.
+
+## Phase 16 design — key position or clamp? (pre-registered 2026-11-23, before any run)
+
+Phase 12's subject-keyed edit changed two things at once against phase 5: the key position (the subject's last token instead of "?") and the clamp (2 ‖m‖ instead of 4). Finding 34 couldn't say which one raised transfer.
+
+Phase 16 fills in the other two cells of the 2 × 2 on dev, at L8 and λ 10⁴. It uses phase 12's subject spans, phase 5's covariance, and the same proxies and null floor (`subject_edit.py dev` logic):
+
+| | clamp 4 | clamp 2 |
+|---|---|---|
+| "?" key | phase 5: edit 47%, para 13.1%, drift 17.2% | **new** |
+| subject key | **new** | phase 12: edit 76%, para 29.5%, drift 11.2% |
+
+**Predictions** (dev only: phases 5, 9 and 12 all end in a lookup, so no test is planned):
+
+1. **Key position drives transfer:**
+   - the subject key at clamp 4 gets paraphrase transfer ≥ 25%;
+   - the "?" key at clamp 2 gets ≤ 18%.
+2. **The subject key also drives edit success:**
+   - the subject key at clamp 4 reaches edit ≥ 70%;
+   - the "?" key at clamp 2 reaches ≤ 60%.
+3. **The clamp drives drift:**
+   - for each key, held-out drift at clamp 2 is lower than at clamp 4;
+   - the "?" key at clamp 2 ≤ 17.2% − 2 points;
+   - the subject key at clamp 4 ≥ 11.2% + 2 points.
+
+## Phase 16 — results
+
+Dev only, as pre-registered (phase 3 store, 129 facts, L8, λ 10⁴; `phase16.py` → `runs/gemma3-4b-phase16/cells.csv`, log `runs/phase16.log`). The two known cells were re-evaluated from their cached deltas and reproduce phases 5 and 12 to the digit. Held-out drift is out of 250 items and train-right drift out of 121. The L8 null floor is 11.3% and its limit 16.3%.
+
+| key | clamp | edit | paraphrase (span / no span) | held-out drift | train-right drift |
+|---|---|---|---|---|---|
+| "?" | 4 (phase 5) | 47.3% | 13.1% (13.0 / 13.2) | 17.2% (43) | 8.3% (10) |
+| "?" | 2 (**new**) | 46.5% | 10.7% (10.1 / 11.3) | 15.6% (39) | 9.1% (11) |
+| subject | 4 (**new**) | 75.2% | 32.0% (42.0 / 18.9) | 13.6% (34) | 6.6% (8) |
+| subject | 2 (phase 12) | 76.0% | 29.5% (39.1 / 17.0) | 11.2% (28) | 9.9% (12) |
+
+### Predictions
+
+1. **Holds.** The subject key at clamp 4 transfers to 32.0% of paraphrases (≥ 25% predicted). The "?" key at clamp 2 transfers to 10.7% (≤ 18%).
+2. **Holds.** The subject key at clamp 4 edits 75.2% (≥ 70%). The "?" key at clamp 2 edits 46.5% (≤ 60%).
+3. **Fails, narrowly.**
+   - Held-out drift is lower at clamp 2 for both keys (15.6 < 17.2; 11.2 < 13.6).
+   - The subject key at clamp 4 reaches 13.6% (≥ 13.2% predicted).
+   - But the "?" key at clamp 2 reaches 15.6%, one item over its 15.2% bar.
+   - Train-right drift goes the other way for both keys (+1 and +4 items at clamp 2).
+
+### Findings
+
+47. **Key position, not the clamp, explains phase 12's gain.**
+   - Moving the key from "?" to the subject's last token raises:
+     - edit success from 47% to 75–76%;
+     - paraphrase transfer from 11–13% to 30–32%.
+   - Halving the clamp moves edit by under 1 point and paraphrase by 2.5 points, in opposite directions for the two keys.
+   - The transfer gain sits mostly on paraphrases that repeat the subject (39–42% against 10–13%). Wordings without the subject gain much less (17–19% against 11–13%).
+48. **At weight decay 0.5 the clamp rarely binds.**
+   - The deltas at clamps 2 and 4 are identical for 88 / 129 facts with the "?" key and 94 / 129 with the subject key: the optimizer never reached 2 ‖m‖ for them.
+   - Where they differ, the clamp-4 delta is a median 8% ("?") and 6% (subject) larger, at most 1.34×.
+   - So the clamp arm is a small intervention, and phase 12's clamp change was close to a no-op.
+49. **Drift follows the key at least as much as the clamp, and the differences are a few items.**
+   - The subject key lowers held-out drift at both clamps: 13.6 against 17.2 at clamp 4, and 11.2 against 15.6 at clamp 2 (9 and 11 of 250 items).
+   - The clamp moves it by 4–6 items, and train-right drift doesn't follow.
+   - Three of the four cells sit inside the 16.3% limit. Only phase 5's original cell is over it.
+   - None of this changes phase 12's verdict: the subject-keyed edit is a better lookup, not a fact the model can use (two-hop 4 / 43, finding 35).
+
+### Phase 16 caveats
+
+- **Dev only, no test,** as pre-registered. The 2.5-point paraphrase and 4–6-item drift differences between clamps are within what a different dev set could reverse.
+- **No paired significance test.** Per-item drift wasn't saved, so the drift comparisons are counts, not tests.
+- **The reproduction was exact.** The cached deltas and evaluation code are unchanged since phases 5 and 12, so the two new cells differ from them only in the key or the clamp.
+
 ## Where this goes next
 
 This experiment is one slice of a longer arc. Done so far:
@@ -684,13 +1313,28 @@ This experiment is one slice of a longer arc. Done so far:
 - the two-hop fact-use test ([Phase 6](#phase-6--results));
 - the chain prompt ([Phase 7](#phase-7--results));
 - the near-duplicate gate stress test ([Phase 8](#phase-8--results));
-- multi-layer editing, stopped at dev ([Phase 9](#phase-9--results-dev-sweep-only-neither-arm-reached-the-test)).
+- multi-layer editing, stopped at dev ([Phase 9](#phase-9--results-dev-sweep-only-neither-arm-reached-the-test));
+- the cleaner near-duplicate set ([Phase 10](#phase-10--results));
+- the fit-checking gate ([Phase 11](#phase-11--results));
+- the subject-keyed edit ([Phase 12](#phase-12--results));
+- the self-check gate replicated on a fresh split and run live ([Phase 13](#phase-13--results));
+- number-aware and stricter fit checks ([Phase 14](#phase-14--results));
+- the step-vs-role prompt ([Phase 15](#phase-15--results));
+- key position against clamp in the edit ([Phase 16](#phase-16--results));
+- a consolidated write-up of phases 1–16 ([SUMMARY.md](SUMMARY.md)).
 
 Candidates now (none started; each needs a go-ahead):
 
-- **A gate that checks fit, not just similarity.** Phase 8's near-duplicates are retrieval's one demonstrated harm. Options: a cross-encoder or the model itself judging "does this stored correction answer this question?", or an answer-type check. Score on phase 8's 63 gated items (should block) and phase 4's paraphrases (should keep).
-- **A cleaner near-duplicate set.** Keep only items with cos ≥ 0.8 to their source, and check B by a second model, so the gate question rests on more than 63 items.
-- **Weight editing, if it's worth one more try:** edit at the subject's last token instead of "?", with a smaller clamp and λ above 10⁵. That would be a new pre-registered sweep. Phases 5 and 9 both point to a wording-keyed lookup with ungateable collateral, so this has the lowest expected value of the three.
+*2026-11-23: the user approved all three ("can we do them all?"): Phase 15, Phase 16 (designs above), then a consolidated write-up.* *All three are done (Phase 17 is [SUMMARY.md](SUMMARY.md)).*
+
+Candidates after Phase 17 (none started; each needs a go-ahead):
+
+- **A multi-step fit check.** Ask Gemma what each of the two questions asks for (its answer type or role), then compare the answers, rather than asking one Yes/No. It can be composed on the existing phase 11 and 13 scores with no new answer generation. It targets the role and field swaps that a single prompt can't separate from two-hop use (findings 42, 46).
+- **A larger fresh near-duplicate set,** so that differences of a few items between checks become measurable. It needs the API builders, which had low yield before (phase 10).
+- **An edit trained for use, not recall.** Optimize the delta on the original question and a two-hop question together. Every edit so far is a lookup (findings 35, 47), so this has the lowest expected value.
+
+- **Why the self-check keeps two-hop use.** *Started as Phase 15. Partly answered by phase 14 (finding 44): a stricter prompt keeps less of it.* What's still open is whether a check can tell "this question needs the stored fact as a step" (keep) from "this question asks about a different role or field of the same item" (block). A probe would compare margins by item type, and one prompt naming both cases.
+- **Separate key position from clamp in the edit.** *Done as Phase 16: the key explains it (finding 47).* Phase 12 changed both. Two cheap dev arms (subject key at clamp 4; "?" key at clamp 2) would attribute the transfer gain. Phases 5, 9 and 12 all end in a lookup with ungateable collateral, so this has the lowest expected value.
 
 ### The immediate next experiment — two-track memory (correction + principle)
 
@@ -819,3 +1463,41 @@ Phase 9:
 - `memit.py` (`dev`, `select`, `test`; design in its docstring); `weight_edit.Editor(layers=...)`
 - `build_rewordings.py` → `rewordings_trivia.csv` (dev, 244) and `rewordings_trivia_v2.csv` (test, 229)
 - `runs/gemma3-4b-memit/dev_sweep.csv`; logs `runs/gemma3-4b-memit-dev.log`, `runs/memit_smoke{,2,3}.log`
+
+Phases 10 and 11:
+
+- `build_neardup2.py` → `questions_neardup2_dev.csv` (51), `questions_neardup2_test.csv` (41), `*_rejected.csv`; `--verify questions_neardup.csv` → `questions_neardup_verified.csv`
+- `llm_client.py`: `LLM_TIMEOUT`, `LLM_MAX_RETRIES`, `LLM_NO_TIMEOUT_RETRY`, `LLM_HANG_AFTER`, `LLM_LOG_CALLS` (all opt-in); suspended calls are retried
+- `fit_gate.py` (`run`, `score`, `analyze`) → `runs/gemma3-4b-fitgate/`: `neardup2_{off,gated}.csv`, `scores_*.csv`, `analysis.md`; `analyze_phase10.py` → `analysis_phase10.md`
+- logs `runs/build_neardup2_{dev,test,verify}.log`, `runs/gemma3-4b-fitgate-{score,run}.log`
+
+Phase 12:
+
+- `build_subjects.py` → `subjects_trivia.csv` (dev, 104 / 129 spans), `subjects_trivia_v2.csv` (test, 95 / 119)
+- `subject_edit.py` (`dev`, `select`, `test`); `weight_edit.Editor.BASE_DEVICE`; `analyze_phase12.py` → `runs/gemma3-4b-subject/analysis.md`
+- `runs/gemma3-4b-subject/`: `dev_sweep.csv`, `selection.txt`, `{train,paraphrase,holdout,twohop,direct}_{off,edited,placebo}.csv` and pairs, `placebo_targets.csv`; logs `runs/gemma3-4b-subject-{dev,test}.log`
+
+Phase 13:
+
+- `run_phase13.py` (`split`, `gpu [--wait]`, `analyze`); `analyze_phase13.py` → `runs/gemma3-4b-phase13/analysis.md`
+- `fit_check.py`: the self-check (`SELF_PROMPT`, `self_margin`), shared by `fit_gate.py` and `agent.answer(fit_check="self")`, which logs each decision to `agent.FIT_LOG`; `evaluate.evaluate(fit_check=...)`
+- `llm_client.py`: `LLM_CACHE` (opt-in JSONL reply cache, so API builders resume); `build_paraphrases.py` and `build_twohop.py` reject an item whose generator call hangs
+- `questions_trivia_v3.csv`, `questions_trivia_v3_holdout.csv` (250 / 250, seed 2), `questions_trivia_v3_paraphrase.csv` (243), `questions_twohop_v3.csv` / `_direct.csv` (129) / `_rejected.csv`, `questions_neardup3.csv` (46) / `_rejected.csv` (95), shard files `questions_neardup3{a,b}.csv`
+- `runs/gemma3-4b-phase13/`: `corrections.csv` (141), `{train,holdout,paraphrase,twohop,neardup}_{off,gated,self}.csv`, `*_self_fit.csv` (live decisions), `scores_*.csv`, `api_cache_*.jsonl`; logs `runs/phase13_*.log`
+
+Phase 14:
+
+- `number_check.py` (`numbers`, `numbers_conflict`); `fit_check.py`: `DETAIL_PROMPT`, `self_margin(prompt=...)`
+- `phase14.py` (`score`, `analyze`) → `runs/gemma3-4b-phase14/`: `detail_{set}.csv` (detail-prompt margins for the phase 11 and 13 sets), `analysis.md`; log `runs/phase14_score.log`
+
+Phase 15:
+
+- `fit_check.STEP_PROMPT`; `phase15.py` (`score`, `analyze`) → `runs/gemma3-4b-phase15/`: `step_{set}.csv`, `analysis.md`; log `runs/phase15_score.log`
+
+Phase 16:
+
+- `phase16.py` → `runs/gemma3-4b-phase16/cells.csv`; new deltas `runs/gemma3-4b-edit/cache/deltas_{subj_c4_dev,q_c2_dev}_wd0.5_L8.pt`; logs `runs/phase16.log`, `runs/phase16_chain.log`
+
+Phase 17:
+
+- `SUMMARY.md`: a consolidated write-up of phases 1–16

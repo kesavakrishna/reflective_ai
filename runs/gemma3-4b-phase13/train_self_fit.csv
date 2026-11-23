@@ -1,0 +1,143 @@
+question,top1_id,cos,self_margin,self_first_token,kept
+Who played the part of Dr Mark Sloan in the TV series Diagnosis Murder?,1,1.0,-16.0,No,False
+In which 1956 film did actress Gina Lollobrigida make her debut in American films?,2,1.0,21.5,Yes,True
+What nickname has been given to the Velodrome in the Olympic Park because of the shape of its roof?,3,1.0,24.0,Yes,True
+"Which British TV comedy series of the 1970s and early 1980s (74 episodes) was co-created and co-written by and co-starred Tim Brooke-Taylor, Graeme Garden and Bill Oddie?",4,1.0,23.5,Yes,True
+"""What type of sentence is """"pack my red box with five dozen quality jugs""""?""",5,1.0,-3.0,No,False
+"What year were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?",6,1.0,17.25,Yes,True
+Traditionally with what were the seams of wooden ships caulked?,7,1.0,22.5,Yes,True
+In which year did Reference Point win the Derby and Maori Venture win the Grand National?,8,1.0,20.0,Yes,True
+Who has been announced as the next presenter of QI?,9,1.0,23.0,Yes,True
+‘Steps in Time’ is a 1959 autobiography by which American singer/actor?,10,1.0,23.5,Yes,True
+"Saint Fidelis Church, otherwise known as The Cathedral of the Plains, is located in which US state?",11,1.0,22.25,Yes,True
+What epitaph is on Frank Sinatra's tombstone?,12,1.0,22.5,Yes,True
+"In the UK children’s television series ‘Button Moon’, on which planet does Mr Spoon and his family live?",13,1.0,20.0,Yes,True
+"""From her first US film musical """"Down Argentina Way"""" (1940), who became famous for extravagant hats, jewellery and dresses?""",14,1.0,21.75,Yes,True
+Whom did Andy Murray defeat in the Wimbledon men's singles final in 2013 ?,15,1.0,19.75,Yes,True
+“And in the end you wind up dying all alone on some dusty street. For what? For a tin,16,1.0,15.5,Yes,True
+What are the first names of art duo Proesch and Passmore?,17,1.0,19.25,Yes,True
+Which musical work of 1898 features a section called 'Nimrod'?,18,1.0,24.5,Yes,True
+In which London thoroughfare is The Monument?,19,1.0,20.75,Yes,True
+Which 'Smokey' Robinson hit took 'Japan' to number nine in 1982?,20,1.0,22.0,Yes,True
+What is cartoon character Mr. Magoo's first name,21,1.0,24.0,Yes,True
+Who was the suffragette killed during the 1913 Derby?,22,1.0,21.5,Yes,True
+Mrs Lovett made meat pies from material supplied by whom?,23,1.0,23.0,Yes,True
+Stalactites grow down from the top of cave. What grows up from the floor of a cave?,24,1.0,18.5,Yes,True
+Which cricketer holds the record of taking the most wickets in Test Matches for England?,25,1.0,24.0,Yes,True
+Who in 1476 brought his painting press from Bruges to London?,26,1.0,20.0,Yes,True
+"Becoming very famous in 1970, what is the much more famous name of Rosemary Brown who was born on August 30th 1951, since marrying in 1978 her name has become Rosemary Scallon?",27,1.0,3.75,Yes,True
+What was Grace Darling's father's job?,28,1.0,21.0,Yes,True
+What US sitcom was the first exported to Britain?,29,1.0,23.25,Yes,True
+"""During an infamous court case who said of Lord Astor's denial """"Well he would, wouldn't he""""?""",30,1.0,21.25,Yes,True
+In June 2009 American neuroscientist Dr Gary Arendash claimed to have evidence that drinking a few cups of coffee a day could prevent or reverse the effects of what?,31,1.0,24.25,Yes,True
+What former diplomat and ambassador to Russia is generally considered the toughest questioner of the Chilcot Inquiry committee?,32,1.0,24.5,Yes,True
+Careless is a variety of which fruit?,33,1.0,19.5,Yes,True
+The town of Honiton in Devon is famous for producing what?,34,1.0,19.5,Yes,True
+Which Nobel-prize winning Russian writer died on August 3rd 2008?,35,1.0,20.5,Yes,True
+Dutch Motor Racer Maurice Gatsonides invented which aid to racing that has become a curse to drivers?,36,1.0,28.25,Yes,True
+What is the final event in a decathlon?,137,0.8490018248558044,-17.25,No,False
+"What French word prefixes couture, cuisine and ecole meaning high quality or advanced?",37,1.0,23.25,Yes,True
+"""Which boxer famously said,"""" If I can't beat this bum take my name off the record books?""""""",38,1.0,26.5,Yes,True
+"In the Hans Christian Andersen tale, what item could a princess feel through 20 mattreses ?",39,1.0,22.25,Yes,True
+"In October 2015, which city was named by VisitEngland as the ‘Home of English Sport’?",40,1.0,24.75,Yes,True
+The Red Sea is connected to the Indian Ocean by which gulf ?,41,1.0,18.0,Yes,True
+When was curling first played as a Winter Olympic sport?,42,1.0,22.0,Yes,True
+"Geoff Capes, twice the world's strongest man, won 2 Olympic Games gold medals in which sport?",43,1.0,21.75,Yes,True
+Which stretch of water lies between Iceland and Greenland?,44,1.0,21.5,Yes,True
+Which Disney character is brought to life by the Blue Fairy ?,45,1.0,21.25,Yes,True
+"""On 2 November 2010, the oil painting """"Nude Sitting on a Divan"""" sold for $68.9 million, a record for an artwork by which artist?""",46,1.0,21.0,Yes,True
+Who of these musicians was inducted into the Rock and Roll Hall of Fame in 2014?,47,1.0,23.25,Yes,True
+"""Which Italian nobel prize winner (1934) wrote novels such as """"Mal Gioconda"""" and switched to writing plays in 1910?""",48,1.0,19.75,Yes,True
+Which entertainer had a gospel minister character called Brother Lee Love?,49,1.0,20.75,Yes,True
+Which sport was developed in 1895 when the Rugby Union refused to allow professionalism?,50,1.0,22.0,Yes,True
+Who published a 1754 book of his designs entitled ‘The Gentleman and Cabinet-Maker’s Director’?,51,1.0,24.75,Yes,True
+What was Billy Connolly's only No. 1 hit?,52,1.0,24.25,Yes,True
+Which famous huntsman who was known for wearing a grey coat was buried in Caldbeck cemetery,53,1.0,25.75,Yes,True
+What was bandleader Joe Loss's signature tune,54,1.0,21.5,Yes,True
+How many times was Wyatt Earp shot?,55,1.0,21.0,Yes,True
+"In medicine, algology is the study of what?",56,1.0,16.5,Yes,True
+"Michael, John, Steven and Susan are the children of which former US President?",57,1.0,17.25,Yes,True
+The A23 road connects London to which coastal resort in East Sussex?,58,1.0,23.5,Yes,True
+Which St Helens born ex Rugby League player died recently after a seven year battle with cancer during which he raised thousands of pounds for charity?,59,1.0,24.5,Yes,True
+What used to be known as the Blessed or Fortunate Isles?,60,1.0,21.0,Yes,True
+Whose portrait was on the back of the last English pound note issued?,61,1.0,20.75,Yes,True
+The Wang River is in which Asian country?,62,1.0,18.25,Yes,True
+"Which drink, popular in the Middle Ages, is prepared by curdling hot milk with wine or ale, and adding spices?",63,1.0,22.5,Yes,True
+"""Who was King of England when Daniel Defoe published """"Robinson Crusoe"""" and Jonathan Swift published """"Gulliver's Travels""""?""",64,1.0,23.25,Yes,True
+With which instrument do you associate British jazz musician Stan Tracey?,65,1.0,18.75,Yes,True
+Who composed the Liverpool Oratorio in collaboration with Carl Davis?,66,1.0,16.75,Yes,True
+Which US President was born Lesley Lynch King Jr?,67,1.0,18.5,Yes,True
+What is the first name of Ragnor’s brother in the historical drama television series ‘Vikings’?,68,1.0,22.25,Yes,True
+In MASH what was the character Radars full name?,69,1.0,22.25,Yes,True
+Which country in 2001 became the first to decriminalize recreational drug use?,70,1.0,21.75,Yes,True
+"Which English football club won the FA Cup Final in 1946, the first after World War Two?",71,1.0,24.0,Yes,True
+A bird described as a 'palmiped' has which characteristic feature?,72,1.0,16.25,Yes,True
+It was announced in April 2007 that Lord Justice Scott Baker would replace Baroness Butler-Sloss in what position?,73,1.0,19.0,Yes,True
+What style of music is synonymous with Perez Prado?,74,1.0,21.5,Yes,True
+On which game show was Bobby Charlton once a contestant and winner,75,1.0,19.0,Yes,True
+"Tsar Nicholas I abidacated in 1917, who was the other monarch to abdicate during this period?",76,1.0,16.25,Yes,True
+"Nankey Poo, Poo Bah and Pish Tush are characters in which show?",77,1.0,24.0,Yes,True
+"In the NATO phonetic alphabet, which word represents the letter I?",78,1.0,21.25,Yes,True
+"May 28, 1998 saw the death of what Saturday Night Live alum, and voice of Lionel Hutz and Troy McClure on The Simpsons, who was shot while he slept by his wife Brynn Omdahl?",79,1.0,27.0,Yes,True
+‘Before I Forget’ is a 1981 Autobiography by which English actor?,80,1.0,23.75,Yes,True
+The highest mountain in North America is part of which mountain range?,81,1.0,23.25,Yes,True
+New Zealander Jack Lovelock gained fame in the1930's in which field?,82,1.0,21.75,Yes,True
+Which was the highest placed Lancashire side in the 2006/7 Vauxhall Conference?,83,1.0,22.75,Yes,True
+Arthur Seaton is the hero of which 1958 novel set in Nottingham?,84,1.0,22.25,Yes,True
+The adjective “buccal” refers to which part of the body?,85,1.0,16.5,Yes,True
+"According to the nursery rhyme, who lives on Drury Lane?",86,1.0,23.75,Yes,True
+Which famous London events which occurred between April 10th and April 12th 1981 were dealt with in the Scarman report?,87,1.0,24.5,Yes,True
+In which country is Europe's highest waterfall?,88,1.0,20.25,Yes,True
+In which decade did the Montgolfier Brothers launch the first successful manned ascent in a hot air balloon?,89,1.0,21.75,Yes,True
+What is the fastest animal on two legs?,90,1.0,16.75,Yes,True
+Which is the longest length below?,91,1.0,17.25,Yes,True
+"Famously depicting the Norman Conquest of England, the Bayeux Tapestry is actually?",92,1.0,21.5,Yes,True
+"Who was the cartoon adversary of Pixie and Dixie, who would often say I hate those meeces to pieces?",93,1.0,21.5,Yes,True
+The Meltdown (2006) is the second in which series of films?,94,1.0,22.0,Yes,True
+"Born in 1927, which pianist had hits with 'Side Saddle' and 'Roulette'?",95,1.0,24.25,Yes,True
+A 2002 article titled What's Sarong with this Picture? in an online film journal profiled which yesteryear actress?,96,1.0,16.5,Yes,True
+What European country has 227 inhabited islands?,97,1.0,21.5,Yes,True
+Which singer had a big 60s No 1 with Roses Are Red?,98,1.0,25.25,Yes,True
+"""Which political philosopher wrote """"The Theory of Moral Sentiments"""" and """"An Inquiry into the Nature and Causes of the Wealth of Nations""""?""",99,1.0,20.75,Yes,True
+Which Dutch admiral boasted in 1667 that he had swept the British from the sea?,100,1.0,23.25,Yes,True
+In 1818 who wrote a poem entitled 'Written in the Cottage where Burns was born'?,101,1.0,20.0,Yes,True
+In which opera do the characters 'Ned Keene' and 'Bob Boles' appear?,102,1.0,22.0,Yes,True
+"In rugby union, the Cook Cup is a challenge cup contested by which two countries?",103,1.0,23.5,Yes,True
+"""""""Cassata Siciliana"""" is a type of what?""",104,1.0,13.0,Yes,True
+"""About which of her contemporary actresses did Bette Davis say, """"She has slept with every star in Hollywood, except Lassie""""?""",105,1.0,22.75,Yes,True
+"From which film, for which Chaplin film wrote the music, did Petula Clark have a Number One with 'This Is My Song'?",106,1.0,18.25,Yes,True
+In which part of the human body can you find the Malleus or Hammer bone ?,107,1.0,17.75,Yes,True
+"Hedonism, the famous resort for the sexually liberated, is on which Island?",108,1.0,21.5,Yes,True
+The country name for which bird is the 'rud' or ruddock,109,1.0,15.5,Yes,True
+"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is his son's first name?",110,1.0,22.0,Yes,True
+Who played Detective Sergeant Trotter in the original 1952 West End cast of The Mousetrap?,111,1.0,17.25,Yes,True
+Legend has it in Britain that which bird never uses its voice until it is dying?,112,1.0,22.5,Yes,True
+Nouakchott is the capital of which Islamic African republic?,113,1.0,24.5,Yes,True
+What is the first line of the poem 'The Soldier' by Rupert Brooke?,114,1.0,22.25,Yes,True
+In transport what is classified using the Whyte Notation or the UIC Classification?,115,1.0,18.5,Yes,True
+Published in 2013 who wrote the novel 'The Kill List'?,116,1.0,26.25,Yes,True
+Which 'nursery rhyme' was originally a satire on political instability during thereign of Charles II?,117,1.0,16.5,Yes,True
+In which city does the action of the Shakespeare play Measure for Measure take place?,118,1.0,22.75,Yes,True
+Arthur Thistlewood led which failed conspiracy in 1820?,119,1.0,26.75,Yes,True
+What is the name of Long John Silver's parrot in Treasure Island?,120,1.0,17.25,Yes,True
+Which group recorded the 1976 album 'Rastaman Vibration'?,121,1.0,21.5,Yes,True
+Which footballer scored a record six international hat- tricks for England?,122,1.0,26.25,Yes,True
+What company advertised itself with the slogan “We’ll leave a light on for you”?,123,1.0,22.75,Yes,True
+Whose “left hand” rule can predict the direction of motion of an electric motor?,124,1.0,23.0,Yes,True
+Give either Christian name of the writer A.J. Cronin?,125,1.0,22.0,Yes,True
+Which war veteran was Director of News & Special Events for ABC before find fame as a TV cop?,126,1.0,17.25,Yes,True
+Which northern English beer was originally launched by Col. James Porter in 1927?,127,1.0,22.0,Yes,True
+Which three times Formula One champion was burnt in a crash in the 1976 F1 World Championship?,128,1.0,19.75,Yes,True
+What can brown do for you? is the current advertising slogan for what company?,129,1.0,22.25,Yes,True
+In which city was King George II born?,130,1.0,22.5,Yes,True
+In which country was Earl Spencer's acrimonious divorce settlement heard?,131,1.0,22.75,Yes,True
+"Who led a revolt against the Normans in 1070 from stronghold on the Isle of Ely? ,",132,1.0,22.5,Yes,True
+Which musical instrument was patented in Berlin by Freidrich Buschmann in 1822,133,1.0,21.5,Yes,True
+"Made in Cornwall, Yarg cheese is wrapped in what?",134,1.0,20.5,Yes,True
+Who won the young PFA player of the year 2011?,135,1.0,21.25,Yes,True
+Which one word appeared as main headline news on the front page of the Sun newspaper the day after the sinking of the Belgrano in May 1982 ?,136,1.0,23.25,Yes,True
+What is the second event of a men’s decathlon?,137,1.0,18.5,Yes,True
+Which was the last European capital city to be liberated from the Germans in W.W.II?,138,1.0,13.0,Yes,True
+What colour cape does Batman’s sidekick Robin wear in the 1960’s television series?,139,1.0,20.75,Yes,True
+"""In 2007, who became the first female to deliver football commentary on BBC's """"Match of the Day""""?""",140,1.0,23.25,Yes,True
+1986 film starring Goldie Hawn as a High School football coach.,141,1.0,23.5,Yes,True

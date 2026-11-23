@@ -69,6 +69,11 @@ class FP32Linear(torch.nn.Module):
 
 
 class Editor:
+    # Where the unedited fp32 down_proj copies live. None = on the model's device (phases 5 / 9: their null
+    # perturbations draw on that device's generator). Phase 12 sets "cpu" to free 420 MB of VRAM; reset()
+    # copies them back exactly, so edits and evaluations are bit-identical.
+    BASE_DEVICE = None
+
     def __init__(self, layers=CANDIDATE_LAYERS):
         self.edit_layers = tuple(layers)  # down_projs dequantized to fp32 (phase 9 uses its own range)
         self.model, self.tok = load_local()
@@ -81,7 +86,8 @@ class Editor:
             w = q.weight
             W = w.CB.float() * w.SCB.float()[:, None] / 127.0  # LLM.int8 row-wise dequantization
             self.layers[l].mlp.down_proj = FP32Linear(W).to(self.dev)
-            self.base[l] = self.layers[l].mlp.down_proj.weight.data.clone()
+            w = self.layers[l].mlp.down_proj.weight.data
+            self.base[l] = w.clone() if self.BASE_DEVICE is None else w.to(self.BASE_DEVICE, copy=True)
         torch.cuda.empty_cache()
         self.end_of_turn = self.tok.convert_tokens_to_ids("<end_of_turn>")
 
@@ -206,7 +212,8 @@ class Editor:
                 d = u * scale
                 if d.norm() > CLAMP * m.norm():
                     u.mul_(CLAMP * m.norm() / d.norm())
-        return k, (u * scale).detach(), float(nll.detach()), step
+        # k is a view into the whole captured [seq, 10240] activation; clone it so a stored key costs 40 KB, not ~2.4 MB
+        return k.clone(), (u * scale).detach(), float(nll.detach()), step
 
     def deltas(self, corrections, layer, tag):
         """Optimized deltas for every correction, checkpointed every 10 so a killed run resumes."""
@@ -216,6 +223,7 @@ class Editor:
             return torch.load(path, map_location=self.dev)
         os.makedirs(CACHE, exist_ok=True)
         D = torch.load(part, map_location=self.dev) if os.path.exists(part) else {"K": [], "R": [], "info": []}
+        D["K"] = [k.clone() for k in D["K"]]  # older checkpoints hold keys as views of full activations
         t0 = time.time()
         rows = list(corrections.itertuples())
         for i in range(len(D["K"]), len(rows)):

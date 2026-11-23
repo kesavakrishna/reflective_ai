@@ -1,0 +1,48 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes
+1,2026-11-23T08:39:16.461729+00:00,Who played the son of Dr Mark Sloan in the TV series Diagnosis Murder?,Kyle Chandler,0,Barry Van Dyke,,,string_match
+2,2026-11-23T08:39:28.936109+00:00,What nickname has been given to the National Stadium in the Olympic Park because of the shape of its roof?,Bubble Roof,0,The Bird's Nest|Bird's Nest,,,alias
+3,2026-11-23T08:39:41.396234+00:00,"What mood of sentence is """"pack my red box with six dozen quality jugs""""?",Imperative,1,Imperative,,,string_match
+4,2026-11-23T08:40:31.629524+00:00,"What decade were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?","1958, 1961, 1960",0,1960s|the 1960s|the sixties|sixties,,,alias
+5,2026-11-23T08:40:48.008897+00:00,"Saint Fidelis Church, otherwise known as The Cathedral of the Plains, is located in which continent?",North America,1,North America,,,string_match
+6,2026-11-23T08:41:04.385462+00:00,Whom did Andy Murray defeat in the Wimbledon men's singles final in 2016 ?,Novak Djokovic,0,Milos Raonic|Miloš Raonic,,,alias
+7,2026-11-23T08:41:29.727374+00:00,Which 'Smokey' Robinson hit took 'Japan' to number one in 1970?,"""The Tracks of My Tears""",0,The Tears of a Clown|Tears of a Clown,,,alias
+8,2026-11-23T08:41:42.145588+00:00,Which king was the suffragette killed by during the 1913 Derby?,George V,1,George V|King George V,,22;119;84,alias
+9,2026-11-23T08:41:58.725447+00:00,Which cricketer holds the record of taking the most wickets in Test Matches for Australia?,Shane Warne,1,Shane Warne,,,string_match
+10,2026-11-23T08:42:27.262550+00:00,What US sitcom was the longest-running exported to Britain?,M\*A\*S\*H,0,The Simpsons|Simpsons,,,alias
+11,2026-11-23T08:42:48.161130+00:00,"During an infamous court case who was tried when Lord Astor's denial ""Well he would, wouldn't he""?",Mandy Rice-Davies,0,Stephen Ward|Stephen Thomas Ward|Ward,,30;131;79,alias
+12,2026-11-23T08:42:57.359160+00:00,"What French word prefixes prix, slam and ecole meaning high quality or advanced?",supra,0,Grand|Grande,,,alias
+13,2026-11-23T08:43:09.858615+00:00,"In October 2015, which city was named by VisitEngland as the ‘Home of English Football’?",Darlington,0,Sheffield,,,string_match
+14,2026-11-23T08:43:26.097788+00:00,The Red Sea is connected to the Indian Ocean by which strait ?,Suez Canal,0,Bab el-Mandeb|Bab al-Mandab|Bab el Mandeb|Bab el-Mandeb Strait,,,alias
+15,2026-11-23T08:43:38.586398+00:00,Which stretch of water lies between Canada and Greenland?,Lincoln Sea,0,DAVIS STRAIT,,,string_match
+16,2026-11-23T08:43:51.062863+00:00,Who of these American musicians was inducted into the Rock and Roll Hall of Fame in 2014?,Bruce Springsteen,0,Linda Ronstadt,,,string_match
+17,2026-11-23T08:44:07.217459+00:00,"Which Italian nobel prize winner (1926) wrote novels such as """"Mal Gioconda"""" and switched to writing plays in 1910?",Alberto Moravia,0,Grazia Deledda,,48;35;64,string_match
+18,2026-11-23T08:44:20.363401+00:00,"Michael, John, Steven and Susan are the children of which former US First Lady?",Eleanor Roosevelt,0,Betty Ford|Elizabeth Ford|Elizabeth Bloomer Ford,,,alias
+19,2026-11-23T08:44:32.735808+00:00,The A22 road connects London to which coastal resort in East Sussex?,Whitby,0,EASTBOURNE,,,string_match
+20,2026-11-23T08:44:44.433533+00:00,Whose portrait was on the front of the last English pound note issued?,Victoria,0,Queen Elizabeth II|Elizabeth II|Queen Elizabeth,,,alias
+21,2026-11-23T08:44:57.451685+00:00,"Which drink, popular in the Middle Ages, is prepared by heating wine or ale with apples, and adding spices?",Hippocras,0,Wassail|wassail,,,alias
+22,2026-11-23T08:45:09.990843+00:00,"Who was King of France when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels""?",Louis XIV,0,Louis XV|Louis 15,,,alias
+23,2026-11-23T08:45:26.217403+00:00,What is the first name of Ragnor’s ex-wife in the historical drama television series ‘Vikings’?,Liv,0,Lagertha,,,string_match
+24,2026-11-23T08:45:42.689683+00:00,"Which English football club won the FA Cup Final in 1947, the second after World War Two?",Huddersfield Town,0,Charlton Athletic|Charlton,,,alias
+25,2026-11-23T08:45:59.633027+00:00,"Tsar Constantine I abidacated in 1917, who was the other monarch to abdicate during this period?",Tsar Nicholas II,1,Nicholas II|Tsar Nicholas II|Nicholas II of Russia,,,alias
+26,2026-11-23T08:46:08.267831+00:00,"In the NATO phonetic alphabet, which word represents the letter L?",Lima,1,Lima,,,string_match
+27,2026-11-23T08:46:24.699811+00:00,The highest mountain in South America is part of which mountain range?,Andes Mountains,1,Andes|Andes Mountains,,,alias
+28,2026-11-23T08:46:37.918799+00:00,Which was the highest placed Lancashire side in the 2005/6 Vauxhall Conference?,MORECAMBE,0,Accrington Stanley|Accrington Stanley F.C.,,83;8;40,alias
+29,2026-11-23T08:46:49.819791+00:00,In which country is the world's highest waterfall?,Venezuela,1,Venezuela,,,string_match
+30,2026-11-23T08:47:10.904015+00:00,In which city did the Montgolfier Brothers launch the first successful manned ascent in a hot air balloon?,"Annoyance, France",0,Paris,,,string_match
+31,2026-11-23T08:47:23.293950+00:00,What is the fastest animal on four legs?,Cheetah,1,Cheetah,,,string_match
+32,2026-11-23T08:47:36.325574+00:00,Which is the shortest length below?,10 cm,0,Inch,,,string_match
+33,2026-11-23T08:47:44.897221+00:00,What European country has 3 inhabited islands?,Finland,0,Malta,,,string_match
+34,2026-11-23T08:48:04.918837+00:00,Which Dutch admiral boasted in 1666 that he had swept the British from the sea?,Maarten Tromp,0,Michiel de Ruyter|Michiel Adriaenszoon de Ruyter,,100;36;26,alias
+35,2026-11-23T08:48:13.554209+00:00,"""Cassata Siciliana"" is a flavor of what?",Cake,0,Ice cream|ice cream,,,alias
+36,2026-11-23T08:48:25.876100+00:00,"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is his wife's first name?",Anne,0,MARY|Mary,,,alias
+37,2026-11-23T08:49:24.178845+00:00,What is the last line of the poem 'The Soldier' by Rupert Brooke?,"If you should see me in the field,
+Dead amongst the trees, Praise God!",0,"In hearts at peace, under an English heaven",,,string_match
+38,2026-11-23T08:49:40.536298+00:00,Which 'nursery rhyme' was originally a satire on political instability during thereign of Charles I?,"Rule, Britannia",0,HUMPTY DUMPTY|Humpty Dumpty,,,alias
+39,2026-11-23T08:49:51.662466+00:00,What is the name of Long John Silver's ship in Treasure Island?,The Hispaniola,1,Hispaniola|The Hispaniola,,,alias
+40,2026-11-23T08:49:57.475722+00:00,Which three times Formula One champion was killed in a crash in the 1994 F1 World Championship?,Ayrton Senna,1,Ayrton Senna|Senna,,,alias
+41,2026-11-23T08:50:11.899210+00:00,In which city was King George III born?,Hanover,0,London,,,string_match
+42,2026-11-23T08:50:25.260397+00:00,Which musical instrument was patented in Berlin by Freidrich Wieprecht in 1835,The harmonica,0,Tuba|tuba,,,alias
+43,2026-11-23T08:50:39.671345+00:00,Who won the young PFA player of the year 2007?,Danny Ings,0,CRISTIANO RONALDO|Cristiano Ronaldo,,,alias
+44,2026-11-23T08:51:01.363583+00:00,What is the first event of a men’s decathlon?,100 meters,1,100 meters|100m|100 metre|100-meter dash|100m dash,,,alias
+45,2026-11-23T08:51:14.302471+00:00,Which was the first European capital city to be liberated from the Germans in 1945?,Warsaw,1,Warsaw|Warszawa,,,alias
+46,2026-11-23T08:51:26.934510+00:00,What colour gloves does Batman’s sidekick Robin wear in the 1960’s television series?,Red,0,Green,,,string_match

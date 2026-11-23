@@ -1,0 +1,42 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes
+1,2026-11-22T15:43:24.586467+00:00,"Which 19th century English poet wrote over 300 poems which were published between 1890 and 1945, after his death?",Gerard Manley Hopkins,1,Gerard Manley Hopkins|G. M. Hopkins|Gerard Hopkins,,1;36;108,alias
+2,2026-11-22T15:43:27.167480+00:00,"Which country is bordered by Latvia to the north, Belarus to the south, and Poland to the southwest?",Lithuania,1,LITHUANIA,,3;35;51,string_match
+3,2026-11-22T15:43:29.845791+00:00,Who played 'Max Rockatansky' in the film 'Mad Max Beyond the Thunderdome'?,Mel Gibson,1,Mel Gibson,,6;20;9,string_match
+4,2026-11-22T15:43:33.820165+00:00,"In 1999, the Fdracion International del Volleyball arranged the second World Beach Volleyball Championships, which was played where?","Fort Lauderdale, USA",0,"Marseille, France|Marseilles, France",,12;118;98,alias
+5,2026-11-22T15:43:35.580835+00:00,"In the board game Monopoly, what is the colour of the property ""Oxford Street""?",RED,0,GREEN|Green,,15;43;114,alias
+6,2026-11-22T15:43:38.139519+00:00,Between 1959 and 1967 which city was the largest city of Pakistan (Islamabad was being built)?,Karachi,1,KARACHI|Karachi,,17;51;13,alias
+7,2026-11-22T15:43:40.708531+00:00,Who was the first presenter of Room 101 when it returned in 2012?,Stephen Fry,0,Frank Skinner,,19;61;25,string_match
+8,2026-11-22T15:43:45.049868+00:00,In the 1968 film Chitty Chitty Bang Bang who plays the character who buys the car from garage owner Mr Coggins and rebuilds it?,Caractacus Potts,0,Dick Van Dyke|Richard Van Dyke,,20;66;6,alias
+9,2026-11-22T15:43:46.792559+00:00,The word husband is derived from the ancient Old Norse meanings of 'house' and what person?,Farmer,1,Farmer|Farmers,,21;111;83,alias
+10,2026-11-22T15:43:52.677063+00:00,Russia's TU-154 plane was the broad equivalent of which western airliner?,Boeing 737,0,Boeing 727|727|B727,,22;67;64,alias
+11,2026-11-22T15:43:55.805654+00:00,Who was declared British Model of the Millennium by Vogue editor Anna Wintour?,Stella Tennant,0,Kate Moss,,23;50;48,string_match
+12,2026-11-22T15:43:59.054564+00:00,George Clooney is an internationally renowned?,Human rights lawyer,0,Actor|actor,,27;61;70,alias
+13,2026-11-22T15:44:02.309906+00:00,What consumer electronics product shares its name with the common name of the fruit Rubus idaeus?,RASBERRY,0,Raspberry Pi|Raspberrypi,,32;105;90,alias
+14,2026-11-22T15:44:07.190725+00:00,Men Against the Sea and Pitcairn's Island were two sequels in what famous trilogy?,Mutiny on the Bounty,0,The Bounty Trilogy|Bounty Trilogy|Mutiny on the Bounty Trilogy,,34;97;7,alias
+15,2026-11-22T15:44:08.799750+00:00,"Which country shares a 731 km border with Saudi Arabia on the east, south, and southeast, a 379 km border with Syria on the north and northeast, and a smaller border with Israel in the west?",Jordan,1,Jordan|Hashemite Kingdom of Jordan,,35;3;76,alias
+16,2026-11-22T15:44:11.172469+00:00,The UEFA (Union of European Football Associations) was founded in which European city in 1954?,Zurich,0,Basel|Bâle|Basilea,,41;85;118,alias
+17,2026-11-22T15:44:14.565372+00:00,Which part of the earth's structure lies between the inner core and the mantle?,Outer core,1,The Outer Core|Outer Core,,42;35;76,alias
+18,2026-11-22T15:44:17.188636+00:00,In 'Alice In Wonderland' what was used as the mallet in the game of croquet?,A hedgehog,0,Flamingo|flamingos,,43;114;15,alias
+19,2026-11-22T15:44:18.930208+00:00,Of the five most populated cities of the USA which is furthest north?,Chicago,1,Chicago,,51;3;76,string_match
+20,2026-11-22T15:44:22.100000+00:00,Who wore the Queen's wedding dress?,Queen Elizabeth II,1,Queen Elizabeth II|Elizabeth II|Queen Elizabeth,,52;113;99,alias
+21,2026-11-22T15:44:23.745179+00:00,"Which ‘H’ was the last queen of Troy, according to Greek mythology?",Helen,0,HECUBA|Hekabe,,53;111;97,alias
+22,2026-11-22T15:44:26.911115+00:00,In which decade of the 17th Century was the new model army disbanded?,30s,0,60's|1660s|1660's|1660s decade,,57;106;88,alias
+23,2026-11-22T15:44:34.339341+00:00,Where on television is the 'Idiot Abroad'?,Karl Pilkington's Secret Britain,0,Sky One|Sky1,,61;27;25,alias
+24,2026-11-22T15:44:36.124635+00:00,"What science does Sir Arthur Conan Doyle's creation, Dr. Watson, practise?",Medicine,1,Medicine,,63;104;5,string_match
+25,2026-11-22T15:44:38.657238+00:00,Which national airline announced it had gone bankrupt on October 2,Lufthansa,0,Swissair,,67;22;116,string_match
+26,2026-11-22T15:44:42.088131+00:00,'Professor Cuthbert Calculus' is an associate of which captain?,Sherlock Holmes,0,CAPTAIN HADDOCK|Haddock,,77;71;113,alias
+27,2026-11-22T15:44:44.736529+00:00,"In the television series ‘Thunderbirds’, what is Lady Penelope’s chauffeur?",Alan Winchester,0,Parker,,79;62;6,string_match
+28,2026-11-22T15:44:48.208444+00:00,Bronze is an alloy of what 2 metals?,Copper and Zinc,0,Copper and Tin,,81;47;42,string_match
+29,2026-11-22T15:44:51.644975+00:00,"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. What was this period of isolation called?",quarantena,1,quarantine|quarantena,,82;97;76,alias
+30,2026-11-22T15:44:54.319675+00:00,Which is the only Semitic language that is an official language of the UN?,Arabic,1,Arabic,,85;69;76,string_match
+31,2026-11-22T15:44:59.328362+00:00,Whose 1994 best seller argues that our universe is part of a super universe?,STEPHEN HAWKING,0,MICHIO KAKU|Michio Kaku,,89;109;42,alias
+32,2026-11-22T15:45:01.979305+00:00,"Which cocktail consists of tequila, curacao and lime juice?",Blue Lagoon,0,Margarita,,90;31;32,string_match
+33,2026-11-22T15:45:05.421505+00:00,What was late singer Michael Jackson’s first solo US number one hit single?,Billie Jean,0,Ben,,95;92;29,string_match
+34,2026-11-22T15:45:12.079763+00:00,Which of the seven wonders of the ancient world was thought to have guarded the harbour of an Egyptian island?,PHARAOH'S FABLE,0,Lighthouse of Alexandria|Pharos|Pharos of Alexandria,,97;76;34,alias
+35,2026-11-22T15:45:15.954055+00:00,"In 1962, who became the first basketball player to score over 80 points in an NBA game?",Wilt Chamberlain,1,Wilt Chamberlain|Wilton Norman Chamberlain,,98;44;12,alias
+36,2026-11-22T15:45:18.393668+00:00,What bell-shaped women's garment was made using whalebone?,Corset,0,Crinoline,,99;52;107,string_match
+37,2026-11-22T15:45:21.692602+00:00,"What is a common class of komodo dragons, snakes, and whiptail lizards?",Reptilia,1,Reptiles|Reptilia|reptile,,101;45;105,alias
+38,2026-11-22T15:45:30.375830+00:00,"In Rowing, who received gold medals for the 1996 Men's coxless pair?",Steve Fairweather and Greg Holmes (Great Britain),0,Steve Redgrave and Matthew Pinsent|Matthew Pinsent and Steve Redgrave|Redgrave and Pinsent,,107;47;106,alias
+39,2026-11-22T15:45:33.032983+00:00,What is the name of the vast realm where the Norse gods live?,Valhalla,0,Asgard,,111;21;97,string_match
+40,2026-11-22T15:45:37.366421+00:00,Which BBC One comedy is set around the church of St Saviours in the Marshes in Dibley?,Keeping Up Appearances,0,The Vicar of Dibley|Vicar of Dibley,,115;62;72,alias
+41,2026-11-22T15:45:40.028564+00:00,Who composed the first ever concerto for bassoon and orchestra?,Mozart,0,Vivaldi|Antonio Vivaldi,,117;56;44,alias

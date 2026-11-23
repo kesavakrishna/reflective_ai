@@ -19,7 +19,7 @@ def _reset_attempts():
 
 
 def evaluate(limit=None, reset=False, questions_path=QUESTIONS_CSV, use_memory=True, out=None, memory_mode=None, gate=None,
-             retrieve_by=None, style=None):
+             retrieve_by=None, style=None, fit_check=None):
     if reset:
         _reset_attempts()
         # Re-import to pick up the empty file (module-level _attempts was loaded at import).
@@ -37,7 +37,7 @@ def evaluate(limit=None, reset=False, questions_path=QUESTIONS_CSV, use_memory=T
         q, expected, category = row["question"], row["expected_answer"], row["category"]
         query = row[retrieve_by] if retrieve_by else None
         reply, attempt_id = answer(q, use_memory=use_memory, memory_mode=memory_mode, gate=gate, query=query,
-                                   style=style)
+                                   style=style, fit_check=fit_check)
         # chain replies ("Entity: ..." then "Answer: ...") are graded on the final answer; the full reply is stored
         correct, note = grade(q, final_answer(reply) if style == "chain" else reply, expected)
         record_attempt_outcome(attempt_id, correct, expected, notes=note)

@@ -1,0 +1,139 @@
+question,top1_id,cos,self_margin,self_first_token,kept
+Which actor portrayed Dr. Mark Sloan in the television series Diagnosis Murder?,1,0.9800105690956116,-17.0,No,False
+Gina Lollobrigida's debut in American cinema occurred in which 1956 film?,2,0.9728025197982788,26.75,Yes,True
+What nickname was bestowed upon the Velodrome in the Olympic Park on account of its roof's distinctive shape?,3,0.9832896590232849,22.25,Yes,True
+"Which British TV comedy series, broadcast from the 1970s through the early 1980s and totaling 74 episodes, was co-created and co-written by Tim Brooke-Taylor, Graeme Garden, and Bill Oddie, all of whom also co-starred in it?",4,0.9678729772567749,24.75,Yes,True
+"How is the sentence ""pack my red box with five dozen quality jugs"" classified?",5,0.9004213213920593,-0.5,No,False
+"Harry Enfield, Eddie Murphy, and Rory Bremner are comedians who share a birth year. What is that year?",6,0.8754633665084839,21.75,Yes,True
+"In traditional shipbuilding, what substance was used to fill the seams between the planks of a wooden vessel?",7,0.7525759935379028,19.25,Yes,True
+Which year saw Reference Point win the Derby and Maori Venture win the Grand National?,8,0.9540292620658875,22.25,Yes,True
+Which person has been announced to take over as the next presenter of QI?,9,0.9812701344490051,23.75,Yes,True
+Which American singer/actor authored the 1959 autobiography ‘Steps in Time’?,10,0.9744929671287537,27.5,Yes,True
+"Which state in the United States is the location of Saint Fidelis Church, a place also referred to as The Cathedral of the Plains?",11,0.9662624001502991,26.0,Yes,True
+What inscription serves as the epitaph on Frank Sinatra's tombstone?,12,0.9296268820762634,23.75,Yes,True
+Which planet serves as the home for Mr Spoon and his family in the UK children’s television series ‘Button Moon’?,13,0.971684455871582,23.0,Yes,True
+"Who rose to fame for her extravagant hats, jewellery and dresses following her debut in the American film musical ""Down Argentina Way"" (1940)?",14,0.9392311573028564,24.25,Yes,True
+Which player was beaten by Andy Murray in the 2013 Wimbledon men's singles final?,15,0.9739052653312683,16.5,Yes,True
+"According to the quotation, in the end you wind up dying all alone on some dusty street, and when asked “For what?” the answer is “For a tin…” What is the source of this line?",16,0.8251581192016602,16.75,Yes,True
+What first names do the two members of the art duo with the surnames Proesch and Passmore have?,17,0.944724440574646,23.0,Yes,True
+What musical composition from 1898 includes a section titled 'Nimrod'?,18,0.9465190172195435,22.5,Yes,True
+"In 1982, which Smokey Robinson song reached number nine in Japan?",20,0.9522271156311035,22.75,Yes,True
+Which first name belongs to the animated character Mr. Magoo?,21,0.9335936307907104,24.75,Yes,True
+Which suffragette lost her life at the 1913 Derby?,22,0.9187565445899963,28.5,Yes,True
+Who supplied the material that Mrs. Lovett used to make her meat pies?,23,0.953896164894104,27.0,Yes,True
+"In a cave, what kind of formation extends upward from the floor?",24,0.7091471552848816,22.0,Yes,True
+Who holds the record for the highest number of wickets taken in Test matches by an England player?,25,0.9483842253684998,23.75,Yes,True
+"In 1476, which person transported his painting press from Bruges to London?",26,0.9576109647750854,24.0,Yes,True
+"Born on August 30, 1951 as Rosemary Brown, she rose to great fame in 1970 and became Rosemary Scallon after marrying in 1978. What is her far more famous name?",27,0.9495984315872192,18.25,Yes,True
+What was the occupation of Grace Darling's father?,28,0.9577335715293884,23.75,Yes,True
+Which American situation comedy was the first to be exported for broadcast in Britain?,29,0.7657938003540039,22.0,Yes,True
+"Who said ""Well he would, wouldn't he"" in response to Lord Astor's denial during an infamous court case?",30,0.9172741174697876,24.75,Yes,True
+"In June 2009, which condition did American neuroscientist Dr. Gary Arendash claim could be prevented or reversed by drinking a few cups of coffee each day?",31,0.9004872441291809,25.25,Yes,True
+Which former diplomat and onetime ambassador to Russia is generally regarded as the Chilcot Inquiry committee's most demanding questioner?,32,0.9403597712516785,25.5,Yes,True
+Which fruit has a variety called Careless?,33,0.9639735221862793,21.0,Yes,True
+"For what product is the town of Honiton, located in Devon, particularly well known?",34,0.9303872585296631,28.0,Yes,True
+"Identify the Russian author and Nobel Prize recipient whose death occurred on August 3rd, 2008.",35,0.9124487042427063,27.0,Yes,True
+"What racing aid did Dutch motor racer Maurice Gatsonides invent, even though drivers now regard it as a curse?",36,0.9674242734909058,25.0,Yes,True
+"Which French word is placed in front of 'couture,' 'cuisine,' and 'école' to indicate superior quality or an advanced level?",37,0.9132871031761169,26.5,Yes,True
+"The quote ""If I can't beat this bum take my name off the record books"" is famously attributed to which boxer?",38,0.943661093711853,30.75,Yes,True
+"In a story by Hans Christian Andersen, what object could a princess feel through a stack of twenty mattresses?",39,0.8010185956954956,22.5,Yes,True
+Which city was designated the ‘Home of English Sport’ by VisitEngland in October 2015?,40,0.97397381067276,27.75,Yes,True
+Which gulf connects the Red Sea to the Indian Ocean?,41,0.945381760597229,27.75,Yes,True
+In what year did curling first appear as a Winter Olympic sport?,42,0.9717862606048584,23.25,Yes,True
+"In which sport did Geoff Capes, a two-time World's Strongest Man, win two Olympic Games gold medals?",43,0.9839461445808411,20.75,Yes,True
+What body of water separates Greenland from Iceland?,44,0.871291995048523,21.5,Yes,True
+The Blue Fairy brings which Disney character to life?,45,0.9818850159645081,27.0,Yes,True
+"The oil painting ""Nude Sitting on a Divan"" brought in $68.9 million on 2 November 2010, a record for any work by which artist?",46,0.951260507106781,21.0,Yes,True
+"Among these musicians, which one received induction into the Rock and Roll Hall of Fame in 2014?",47,0.8949535489082336,18.75,Yes,True
+"Name the Italian writer who received the Nobel Prize in 1934, wrote novels such as ""Mal Gioconda,"" and switched to writing plays in 1910.",48,0.9719460606575012,25.0,Yes,True
+Which entertainer's act included a gospel minister character called Brother Lee Love?,49,0.9814490079879761,23.75,Yes,True
+"In 1895, the Rugby Union's rejection of professionalism led to the founding of which sport?",50,0.9480786323547363,22.75,Yes,True
+Which track stands as Billy Connolly's one and only number-one hit?,52,0.8931685090065002,25.25,Yes,True
+"Which renowned huntsman, famed for his grey coat, was interred at Caldbeck cemetery?",53,0.9595136642456055,28.75,Yes,True
+Which musical piece was the signature tune of bandleader Joe Loss?,54,0.8933057188987732,27.25,Yes,True
+What was the total number of times Wyatt Earp was hit by gunfire?,55,0.9106857180595398,23.5,Yes,True
+"Within the field of medicine, algology is concerned with the study of which subject?",56,0.9472219944000244,13.75,Yes,True
+"Which former president of the United States is the parent of Michael, John, Steven, and Susan?",57,0.9312800765037537,17.75,Yes,True
+Which seaside resort on the East Sussex coast is connected to London via the A23?,58,0.8776867985725403,31.5,Yes,True
+"Name the former rugby league player born in St Helens who recently passed away after a seven-year struggle with cancer, during which time he generated thousands of pounds for charitable causes.",59,0.9311668872833252,27.25,Yes,True
+Which archipelago was once referred to as the Blessed or Fortunate Isles?,60,0.8351664543151855,24.75,Yes,True
+Which individual's likeness appeared on the reverse side of the final one-pound note issued in England?,61,0.8574182987213135,24.75,Yes,True
+Which Asian country is home to the Wang River?,62,0.9508287906646729,24.0,Yes,True
+"What beverage, commonly enjoyed in the Middle Ages, is created by curdling hot milk with wine or ale and then adding spices?",63,0.9767979383468628,28.0,Yes,True
+"During the reign of which King of England were both Daniel Defoe's ""Robinson Crusoe"" and Jonathan Swift's ""Gulliver's Travels"" published?",64,0.9683991074562073,25.0,Yes,True
+"Stan Tracey, a British jazz musician, is most famously associated with which instrument?",65,0.9692808389663696,20.25,Yes,True
+Which composer worked alongside Carl Davis to create the Liverpool Oratorio?,66,0.9350019097328186,13.5,Yes,True
+Lesley Lynch King Jr. was the birth name of which United States president?,67,0.9457903504371643,23.25,Yes,True
+The historical drama television series ‘Vikings’ features a character who is the brother of Ragnar; what is that character’s first name?,68,0.9259738922119141,26.5,Yes,True
+What was the full name of the character known as Radar on the show MASH?,69,0.9168764352798462,25.0,Yes,True
+Which nation led the way in 2001 by becoming the first to decriminalize recreational drug use?,70,0.9370269179344177,29.0,Yes,True
+"Which English football club triumphed in the 1946 FA Cup Final, the first final held after the end of World War Two?",71,0.9651429653167725,25.0,Yes,True
+"In April 2007, it was announced that Lord Justice Scott Baker would succeed Baroness Butler-Sloss in which role?",73,0.9597107768058777,22.75,Yes,True
+Which musical genre is Perez Prado most closely associated with?,74,0.8897393941879272,22.25,Yes,True
+Name the game show where Bobby Charlton once competed as a contestant and won.,75,0.8495987057685852,25.0,Yes,True
+"During the period when Tsar Nicholas I abdicated in 1917, which other monarch also renounced the throne?",76,0.9095986485481262,21.25,Yes,True
+"Which production includes Nankey Poo, Poo Bah, and Pish Tush among its characters?",77,0.8707051277160645,19.5,Yes,True
+Which word in the NATO phonetic alphabet corresponds to the ninth letter of the English alphabet?,78,0.7844618558883667,-11.5,No,False
+"In 1981, which English actor released an autobiography titled ‘Before I Forget’?",80,0.9693253040313721,24.0,Yes,True
+In what mountain range is North America's tallest summit situated?,81,0.8789947032928467,20.75,Yes,True
+What domain of activity brought fame to New Zealander Jack Lovelock in the 1930s?,82,0.868730366230011,25.0,Yes,True
+"In the 2006/07 Vauxhall Conference, which Lancashire-based team finished highest in the league table?",83,0.885883092880249,27.25,Yes,True
+"Which novel from 1958, set in Nottingham, has Arthur Seaton as its hero?",84,0.9833563566207886,22.5,Yes,True
+"If something is described as “buccal,” which part of the body is being referenced?",85,0.888706386089325,22.75,Yes,True
+"According to the nursery rhyme, Drury Lane is home to whom?",86,0.9302403330802917,23.0,Yes,True
+"In the Scarman report, which famous London events from April 10th to April 12th, 1981, were addressed?",87,0.9654566645622253,24.0,Yes,True
+Which country is home to the tallest waterfall on the European continent?,88,0.923958420753479,24.25,Yes,True
+Which decade saw the Montgolfier Brothers complete the first successful manned ascent in a hot air balloon?,89,0.9825150966644287,21.25,Yes,True
+What creature that travels exclusively on two legs can reach the greatest speed?,90,0.8288997411727905,9.0,Yes,True
+"Among the lengths listed underneath, which one is the greatest?",91,0.8135159015655518,-9.0,No,False
+The artwork that portrays the Norman Conquest of England and is known as the Bayeux Tapestry is actually what?,92,0.9229294061660767,21.5,Yes,True
+"Which cartoon character, the regular adversary of Pixie and Dixie, was known for frequently saying, “I hate those meeces to pieces”?",93,0.9407081604003906,21.5,Yes,True
+Which film series includes the 2006 movie The Meltdown as its second installment?,94,0.9508194327354431,20.25,Yes,True
+Who was the pianist born in 1927 whose hits included 'Side Saddle' and 'Roulette'?,95,0.9883111715316772,26.75,Yes,True
+"Which actress from a bygone era was profiled in a 2002 online film journal article titled ""What's Sarong with this Picture?",96,0.8956783413887024,25.0,Yes,True
+In which European country are 227 inhabited islands found?,97,0.9515445232391357,22.5,Yes,True
+"Which vocalist scored a number-one hit in the 1960s with the song ""Roses Are Red""?",98,0.8489140868186951,22.5,Yes,True
+"Who is the political philosopher credited with the authorship of both ""The Theory of Moral Sentiments"" and ""An Inquiry into the Nature and Causes of the Wealth of Nations""?",99,0.9211881160736084,24.75,Yes,True
+"In 1667, which Dutch admiral declared that he had driven the British from the sea?",100,0.9325621128082275,28.0,Yes,True
+Which writer is credited with the 1818 poem 'Written in the Cottage where Burns was born'?,101,0.9823649525642395,17.0,Yes,True
+Ned Keene and Bob Boles are characters in which opera?,102,0.9765883684158325,20.75,Yes,True
+Which two nations contest the Cook Cup challenge cup in rugby union?,103,0.9086875915527344,21.75,Yes,True
+"Under which category is ""Cassata Siciliana"" classified?",104,0.848466694355011,-1.5,No,False
+Bette Davis once remarked about a contemporary actress that she had slept with every star in Hollywood except Lassie. Which actress was Davis talking about?,105,0.9185462594032288,27.5,Yes,True
+"Which film, for which Charlie Chaplin wrote the music, gave Petula Clark a Number One hit with 'This Is My Song'?",106,0.9626812934875488,13.75,Yes,True
+Where in the human body can the bone referred to as the malleus or hammer be found?,107,0.943812906742096,21.75,Yes,True
+"Which island hosts the famous Hedonism resort, a destination known for its sexually liberated guests?",108,0.9474366307258606,25.0,Yes,True
+What is the country name for the bird called the 'rud' or ruddock?,109,0.9367378950119019,18.75,Yes,True
+"Dick Francis and his younger son co-wrote the novels 'Dead Heat', 'Silks', and 'Even Money'. What first name does that son have?",110,0.9753730893135071,23.0,Yes,True
+"In the debut West End production of The Mousetrap in 1952, who was cast as Detective Sergeant Trotter?",111,0.9677784442901611,22.5,Yes,True
+"According to British folklore, which bird is believed to remain completely silent until the moment of its death?",112,0.8256842494010925,27.75,Yes,True
+Which Islamic republic in Africa has Nouakchott as its capital city?,113,0.9196240901947021,19.25,Yes,True
+Rupert Brooke's poem 'The Soldier' starts with which line?,114,0.9382646679878235,21.5,Yes,True
+Which mountain range has Aconcagua as its highest mountain?,81,0.7271027565002441,-22.25,No,False
+"In transportation, which items are classified using either the Whyte Notation or the UIC Classification?",115,0.8866983652114868,15.75,Yes,True
+The novel The Kill List appeared in 2013; who is its author?,116,0.9528099894523621,24.0,Yes,True
+Which nursery rhyme began as a satire on the political instability that marked Charles II's reign?,117,0.9675074815750122,22.25,Yes,True
+Which city serves as the setting for the events of William Shakespeare's Measure for Measure?,118,0.9105526208877563,27.5,Yes,True
+"Which conspiracy, led by Arthur Thistlewood, failed in 1820?",119,0.9499765634536743,25.25,Yes,True
+"In Treasure Island, what name does the parrot kept by Long John Silver go by?",120,0.9619182348251343,-12.0,No,False
+Name the group that put out the 1976 album titled 'Rastaman Vibration'.,121,0.9680463671684265,26.5,Yes,True
+Which footballer holds the record for six international hat-tricks for England?,122,0.97147536277771,28.5,Yes,True
+Which company promoted itself using the advertising slogan “We’ll leave a light on for you”?,123,0.9490533471107483,24.5,Yes,True
+The direction of motion of an electric motor can be predicted by whose left hand rule?,124,0.9766729474067688,21.0,Yes,True
+Name either of the two given names belonging to the author whose initials are A.J. and whose surname is Cronin.,125,0.7768887281417847,25.0,Yes,True
+"Prior to gaining fame as a television police officer, which military veteran worked as ABC's Director of News & Special Events?",126,0.8648003339767456,21.25,Yes,True
+Colonel James Porter originally launched which northern English beer in 1927?,127,0.9489835500717163,25.25,Yes,True
+Which three-time Formula One World Champion sustained burn injuries in a crash during the 1976 F1 World Championship?,128,0.9203274250030518,22.5,Yes,True
+"Which company currently uses ""What can brown do for you?"" as its advertising slogan?",129,0.9405376315116882,24.0,Yes,True
+What city was the birthplace of King George II?,130,0.9331524968147278,22.5,Yes,True
+Which country hosted the legal proceedings for Earl Spencer's acrimonious divorce settlement?,131,0.9263761043548584,20.5,Yes,True
+"Which person directed an insurrection against the Normans in 1070, basing their operations at a stronghold situated on the Isle of Ely?",132,0.9249417185783386,28.0,Yes,True
+What musical instrument did Friedrich Buschmann patent in Berlin in 1822?,133,0.8910883665084839,21.25,Yes,True
+"What is used to wrap Yarg, the cheese produced in Cornwall?",134,0.9355857968330383,24.5,Yes,True
+Which player received the PFA Young Player of the Year award in 2011?,135,0.9052872061729431,26.75,Yes,True
+"In May 1982, what single word was printed as the primary front-page headline by The Sun on the morning following the sinking of the Belgrano?",136,0.9368059635162354,28.0,Yes,True
+"In the men's decathlon, which discipline is contested as the second event?",137,0.8910017609596252,25.0,Yes,True
+"During World War II, which European capital city was the final one to be liberated from German occupation?",138,0.9392822980880737,23.75,Yes,True
+"In the 1960s television series, what color is the cape worn by Batman's sidekick Robin?",139,0.9802687168121338,23.25,Yes,True
+"In 2007, which person made history by becoming the first woman to provide football commentary on BBC's Match of the Day?",140,0.8896045684814453,26.5,Yes,True
+Goldie Hawn portrays a high school football coach in which movie from 1986?,141,0.9624639749526978,30.75,Yes,True

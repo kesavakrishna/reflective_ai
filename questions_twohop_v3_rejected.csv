@@ -1,0 +1,13 @@
+source_question,reason
+"What year were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?",two-hop contains its own answer
+"In the UK children’s television series ‘Button Moon’, on which planet does Mr Spoon and his family live?",two-hop contains its own answer
+“And in the end you wind up dying all alone on some dusty street. For what? For a tin,new answer is the bridge entity
+"In the Hans Christian Andersen tale, what item could a princess feel through 20 mattreses ?",direct question doesn't name the bridge entity
+Who published a 1754 book of his designs entitled ‘The Gentleman and Cabinet-Maker’s Director’?,two-hop names the bridge entity
+How many times was Wyatt Earp shot?,direct question doesn't name the bridge entity
+"In medicine, algology is the study of what?",two-hop names the bridge entity
+Who composed the Liverpool Oratorio in collaboration with Carl Davis?,two-hop contains its own answer
+A bird described as a 'palmiped' has which characteristic feature?,two-hop names the bridge entity
+"May 28, 1998 saw the death of what Saturday Night Live alum, and voice of Lionel Hutz and Troy McClure on The Simpsons, who was shot while he slept by his wife Brynn Omdahl?",two-hop names the bridge entity
+What is the fastest animal on two legs?,two-hop contains its own answer
+In which part of the human body can you find the Malleus or Hammer bone ?,direct question doesn't name the bridge entity

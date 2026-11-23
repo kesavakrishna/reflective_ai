@@ -21,6 +21,8 @@ import pandas as pd  # noqa: E402
 
 from grader import grade  # noqa: E402
 from llm_client import generate  # noqa: E402
+from openai import APITimeoutError, InternalServerError  # noqa: E402
+HUNG = (APITimeoutError, InternalServerError)  # phase 13: a hung call rejects the question instead of ending the build
 
 PARAPHRASE_PROMPT = (
     "Rewrite this trivia question so that it asks for exactly the same answer, but with clearly "
@@ -35,7 +37,10 @@ PARAPHRASE_MODEL = "nvidia/nemotron-3.5-super-vl-120b-a12b"
 
 def paraphrase(question, expected, model):
     for _ in range(MAX_TRIES):
-        text = generate(PARAPHRASE_PROMPT.format(question=question), model=model)
+        try:
+            text = generate(PARAPHRASE_PROMPT.format(question=question), model=model)
+        except HUNG:  # temperature 0: the same prompt would hang again
+            return None
         text = text.replace("*", "").strip().strip('"').strip()  # drop markdown emphasis
         leaked, _ = grade(question, text, expected)
         if text and text.lower() != question.lower() and not leaked:

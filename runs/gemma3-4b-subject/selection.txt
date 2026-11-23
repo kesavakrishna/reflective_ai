@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2373.30it/s]
+ layer          lam  edit  para  drift_holdout  floor  excess  drift_ok  qualifies
+     4    10000.000 0.667 0.320          0.192  0.109   0.083     False      False
+     4   100000.000 0.488 0.254          0.144  0.109   0.035      True      False
+     4  1000000.000 0.155 0.139          0.128  0.109   0.019      True      False
+     4 10000000.000 0.054 0.090          0.108  0.109  -0.001      True      False
+     8    10000.000 0.760 0.295          0.112  0.113  -0.001      True      False
+     8   100000.000 0.473 0.230          0.128  0.113   0.015      True      False
+     8  1000000.000 0.109 0.107          0.120  0.113   0.007      True      False
+     8 10000000.000 0.023 0.057          0.100  0.113  -0.013      True      False
+    12    10000.000 0.767 0.287          0.152  0.096   0.056     False      False
+    12   100000.000 0.473 0.213          0.140  0.096   0.044      True      False
+    12  1000000.000 0.078 0.107          0.112  0.096   0.016      True      False
+    12 10000000.000 0.031 0.107          0.104  0.096   0.008      True      False
+WARNING: layers missing from the sweep: [16]
+
+rule: FAILED (no config has edit >= 80% within the drift limit) -> fallback
+pick: layer 8, lam 10000  (edit 76.0%, para 29.5%, drift 11.2% vs floor 11.3%)
+8 10000

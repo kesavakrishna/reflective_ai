@@ -29,6 +29,8 @@ import pandas as pd  # noqa: E402
 from build_paraphrases import PARAPHRASE_MODEL  # noqa: E402
 from grader import grade  # noqa: E402
 from llm_client import generate  # noqa: E402
+from openai import APITimeoutError, InternalServerError  # noqa: E402
+HUNG = (APITimeoutError, InternalServerError)  # phase 13: a hung call rejects the source instead of ending the build
 
 PROMPT = """You are writing a test question for a language-model experiment.
 
@@ -90,7 +92,11 @@ def build(corrections, train, model):
         bridge = aliases[r.question]
         reason = "no valid JSON"
         for _ in range(MAX_TRIES):
-            item = parse(generate(PROMPT.format(question=r.question, answer=r.correct_answer), model=model))
+            try:
+                item = parse(generate(PROMPT.format(question=r.question, answer=r.correct_answer), model=model))
+            except HUNG:  # temperature 0: the same prompt would hang again
+                reason = "the generator timed out"
+                break
             if item is None:
                 continue
             reason = check(item, bridge)

@@ -1,0 +1,198 @@
+# SUMMARY — reflective_ai, phases 1–16
+
+A consolidated read of what this project has found, as of 2026-11-23. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
+
+## The question
+
+Can a frozen LLM get better by remembering its own mistakes, without fine-tuning? And if it does, is that **learning** (something that transfers to new questions) or **memorization** (a lookup keyed on the old question)? After phase 4, the project also asked whether the same correction can be **written into the weights** and still be used.
+
+## Setup in one paragraph
+
+- **Phase 1:** Llama 3.3 70B on 64 hand-written questions.
+- **Phases 2–16:** Gemma 3 4B instruct, run locally in 8-bit (LLM.int8) on an 8 GB laptop GPU with greedy decoding.
+  - **Questions:** three disjoint TriviaQA splits of 250 training and 250 held-out questions each (seeds 0, 1, 2).
+  - **API-built sets:**
+    - paraphrases of the training questions (Nemotron);
+    - two-hop questions that need a corrected fact as a step;
+    - near-duplicates that reuse a stored question's wording but have a different answer, checked by a second model (Mistral).
+  - **Grader:** deterministic, alias-based. There is no LLM judge; phase 1's judge rubber-stamped wrong answers.
+  - **Memory:** MiniLM embeddings with FAISS retrieval.
+- **Method:**
+  - every phase from 4 on was pre-registered in RESULTS.md before it ran;
+  - weight edits are judged against a placebo edit and a random-perturbation floor.
+
+## The short answer
+
+1. **Reflection-style lessons don't fix factual errors, and at scale they hurt.** They break about two correct answers for each one they fix (findings 3, 6–8, 11).
+2. **Storing the corrected fact works, as a lookup.** The model copies the stored answer for the same question or a rewording of it (12–13). Off-topic memory acts as noise, whatever it says (14, 17). A similarity gate fixed in advance at 0.7 removes that noise (15–16).
+3. **A retrieved fact can be used as a step about 40–50% of the time** in a two-hop question (22–26).
+4. **The gate's one real failure is near-duplicates:** same wording, different question (27–31). Gemma's own Yes/No "same question?" check on top of the gate removes most of that harm. It keeps paraphrases and two-hop use, and it replicated on a fresh split run live (32–33, 37–40). What's left is small and hard to remove without losing two-hop use (41–46).
+5. **Weight edits behave like a lookup too, but a worse one.**
+   - They mostly unlock answers the model half-knew.
+   - They transfer to some rewordings (13% at the "?" key, 31% at the subject key), but are almost never usable as a step.
+   - They have collateral damage on unrelated questions that no gate can remove (18–21, 23, 29–30, 34–36, 47–49).
+
+So the best "learning from mistakes" in this setting is **a gated, fit-checked cache of corrected facts**. It makes the model right on what it was corrected about and on rewordings of it, without changing what the model knows. Nothing tested here changes what the model knows in a way it can use.
+
+## What holds, with evidence
+
+### Lessons (phases 1–2)
+
+- **A well-formed lesson can't fix a wrong belief.** For example, "compare founding years" followed by a wrong recall stays wrong (finding 3). The same mechanism can turn a right answer into a wrong one, as with Hoover Dam against the Empire State Building (finding 5).
+- **At scale, lessons are net harmful:**
+  - 39 broken against 20 fixed over 500 TriviaQA questions (finding 6);
+  - even a lesson written from the exact question fixes 9 / 129 (finding 7);
+  - harm swaps a right answer for a related wrong one, not for text from the lesson (finding 8).
+- **Interpretability:**
+  - a probe on the memory-off residual stream predicts which answers a lesson will break (AUC 0.785), but no better than the model's own confidence (0.811);
+  - the lesson acts in the late layers (27+) where the answer forms (findings 9–10);
+  - no confidence gate rescues lessons (finding 11).
+
+### Corrections and the similarity gate (phases 3–4)
+
+- **Storing the fact fixes the fact.** 126 / 129 training failures are fixed, each by the stored answer (finding 12).
+- **Paraphrase "transfer" is the retriever, not the model.** 122 / 122 paraphrases retrieve their source correction at rank 1, and the fixes are copies of it (finding 13).
+- **Off-topic memory is noise on fragile answers.**
+  - Lorem-ipsum filler of the same length breaks as many correct answers as real off-topic corrections, and mostly the same ones (findings 14, 17).
+  - Most of phase 2's "harm" was a longer prompt.
+- **A similarity gate at 0.7 separates relevant from irrelevant corrections.** On 735 fresh answers it broke 0 and kept 96–100% of the fixes (findings 15–16).
+
+### Using a retrieved fact (phases 6–7)
+
+- **With the fact in the prompt, Gemma completes the second hop on 20–23 of 47 targets.** Gated retrieval nearly matches that (19 / 47) (findings 22, 24, 26).
+- **An "Entity: … / Answer: …" chain prompt gains 3 targets and breaks 18 of the 36 two-hop answers Gemma knew.** The plain prompt is the better trade (finding 25).
+
+### Near-duplicates and fit checks (phases 8, 10, 11, 13–15)
+
+- **When a near-duplicate clears the gate, Gemma often answers with the stored answer.**
+  - Phase 8: 15 / 63 fired items (finding 27).
+  - Phase 10, with items confirmed by a second model: 8 / 41 copies, and 10 of the 19 answers it knew are lost (finding 31).
+  - No cosine threshold separates paraphrases from near-duplicates; the best is about 75% / 75% (finding 28).
+- **Gemma's untuned Yes/No self-check repairs most of it** (finding 32):
+  - broken answers 23 → 2, copies 24 → 8;
+  - paraphrase accuracy 89.4% → 88.5%;
+  - two-hop use kept: 21 of 23 fixes.
+  - It is lenient on two-hop questions and strict on near-duplicates (finding 33).
+- **It replicates on a fresh split, run inside the agent** (findings 37–40):
+  - it keeps 95.6% of paraphrases and blocks 89.1% of near-duplicates;
+  - live answers equal answers composed from the memory-off and gated runs.
+  - Copies fell less than predicted, 9 → 6. Some copies are Gemma's own belief with memory off, and some near-duplicates differ only in a year.
+- **A number-substitution rule is close to free but rarely matters** (finding 41):
+  - it costs 1 of 374 paraphrases;
+  - it catches phase 13's year swaps;
+  - it changes nothing end to end on phase 11's sets.
+- **What remains is changed roles and fields.** For example, "who buys the car" against "who plays the character who buys it" (finding 42).
+- **Stricter checks trade blocking for two-hop use.**
+  - Adding the cross-encoder, or a detail-comparison prompt, blocks a few more near-duplicates but cuts two-hop fixes from 21 to 12–14 (finding 43).
+  - The self-check's two-hop leniency is partly its loose prompt (finding 44).
+- **A prompt that names both cases ("needed as a step" to keep, "a different role" to block) collapses.** Gemma says Yes to 94% of near-duplicates and all two-hop questions (finding 45). The 4B model can't make that two-sided judgement in one Yes/No. The loose self-check's two-hop leniency isn't step recognition, and the trade-off stands (finding 46).
+
+### Weight editing (phases 5, 9, 12, 16)
+
+- **A single-layer, MEMIT-style edit gets 93 / 119 corrected questions right** but transfers to 13 / 101 paraphrases (finding 18).
+  - A placebo edit toward shuffled answers installs 2 / 119 of them, so the edit amplifies what Gemma nearly knew rather than writing new facts (finding 19).
+  - It breaks 12 held-out answers that can't be gated, near what any change of that size does (finding 20).
+- **Edited facts can't be chained.** The edited model answers the original question and knows the second hop, and still fixes 1 / 43 two-hop targets (finding 23).
+- **Spreading the edit over 5 layers raised collateral** past the drift limit at every setting (finding 29). Reworded keys bought transfer only by nearly duplicating the paraphrases (finding 30).
+- **Keying at the subject more than doubles transfer (31 / 101)** on wordings that repeat the subject (finding 34). It is still a lookup: two-hop 4 / 43, held-out broken 12, placebo 16 (findings 35–36).
+- **The gain is the key position, not the clamp** (findings 47–48). On dev, the subject key reaches 75–76% edit and 30–32% paraphrase at either clamp; the "?" key reaches 47% and 11–13%. At weight decay 0.5 the clamp rarely binds: 88–94 of 129 deltas are identical at clamps 2 and 4, and drift moves by 4–6 of 250 held-out items (finding 49).
+
+## Predictions that failed
+
+These are where the arc changed direction. Each one is checked in RESULTS.md.
+
+- **Phase 3, prediction 2.** Paraphrase transfer "held" but measured the retriever (finding 13).
+- **Phase 5, prediction 2.** Transfer was expected at 25–60% and came in at 12.9%. Prediction 4: the placebo installed 1.7% of its shuffled answers, not ≥ 50%.
+- **Phase 7, predictions 1–5.** The chain prompt failed every prediction; it broke 18 right answers.
+- **Phase 9.** No multi-layer setting met the drift limit, so nothing was tested.
+- **Phase 10, predictions 1 and 3.** Builder yield was below 50% because of API hangs. Copy harm was one item short of 20%.
+- **Phase 11, prediction 4.** The self-check was expected to block two-hop use and didn't (finding 33).
+- **Phase 12, predictions 3–5.** Transfer didn't follow the span 2 : 1, two-hop was 3 items over its limit, and collateral wasn't lower.
+- **Phase 13, prediction 2.** Copies fell 33%, not ≥ 50%.
+- **Phase 14, predictions 4–5.** The number rule didn't beat self end to end.
+- **Phase 15, predictions 3–4.** The two-case prompt blocked almost nothing.
+- **Phase 16, prediction 3.** The "?" key at clamp 2 drifted 15.6%, one item over its 15.2% bar, and train-right drift didn't follow the clamp. Key position and edit success (predictions 1–2) held.
+
+## The recommended memory
+
+For a small model answering factual questions, after a failure:
+
+1. **Store** the question and its correct answer, not a lesson.
+2. **At answer time,** retrieve the nearest stored question by MiniLM cosine and **use it only if the cosine is ≥ 0.7**.
+3. **Ask the model itself,** with phase 11's prompt (`fit_check.SELF_PROMPT`), whether the new question asks for the same thing. Keep the correction only if logit(Yes) > logit(No).
+4. **Optionally block** when the two questions contain substituted numbers (`number_check.py`). It is harmless, and it catches year swaps.
+5. **Otherwise use the plain memory-off prompt,** byte for byte.
+
+On phase 4's split this gives:
+
+| Set | Accuracy |
+|---|---|
+| Training | 99.2% |
+| Paraphrase | 88.5% (memory off: 47.7%) |
+| Held-out | identical to memory off |
+| Two-hop | 47.4% (memory off: 31.6%) |
+
+2 answers are broken across phase 8's and phase 10's near-duplicates (gate alone: 23).
+
+On phase 13's fresh split it gives:
+
+| Set | Accuracy |
+|---|---|
+| Training | 98.0% |
+| Paraphrase | 88.9% |
+| Held-out | identical to memory off (44.4%) |
+| Two-hop | 37.2% (memory off: 28.7%) |
+
+No near-duplicates are broken.
+
+## Methodology that carried over
+
+- **Pre-registration with numeric predictions,** written into RESULTS.md before each run and checked as they stand. When the first predictions failed, the design changed in the next phase, not after the fact.
+- **Placebos and floors:**
+  - lorem filler and random corrections for retrieval;
+  - shuffled-answer edits and random weight perturbations for editing.
+  - Without them, phases 2 and 5 would have been misread.
+- **Deterministic grading,** with alias lists and number-word handling.
+- **Composed rather than re-generated answers** when a check only chooses between two existing prompts. Phase 13 checked that this equals live runs (≥ 99%).
+- **Separate dev and test,** with thresholds frozen on dev. When a set has been looked at, it is reported as secondary.
+- **Resumable everything:** checkpointed deltas, a cache for API replies, and detached jobs. On this laptop, Claude Code's memory reaper and standby stopped runs many times. None of that changed a result, but it cost days.
+
+## Limits
+
+- **One small model (Gemma 3 4B) in 8-bit.**
+  - The 8-bit model has a first-token drift floor of about 10–15% under any weight change.
+  - Greedy decoding isn't perfectly reproducible on near-ties.
+- **One task family:** TriviaQA-style single-fact questions. Phase 1's category-structured questions on a 70B model were too easy to show transfer either way.
+- **Small sets.** The near-duplicate sets are 41–63 items, and differences between fit checks are often 1–4 items. The two-hop sets are 114 and 129 items.
+- **API-built sets** inherit their builders' choices. Near-duplicate yield was cut by gateway timeouts, so the accepted items lean toward prompts the generator handled quickly.
+- **"Learning" is operationalised narrowly** here, as using a corrected fact on a new question.
+
+## Where it could go next
+
+- **For retrieval memory:** the residual harm (about 8 copies per 100 near-duplicates, 3 of them the model's own belief) is small. Ways to reduce it further:
+  - a multi-step check, for example comparing the answer types of the two questions;
+  - a larger fresh near-duplicate set, so differences of a few items become measurable.
+  A single Yes/No prompt (phases 11, 14 and 15) seems to have reached its limit.
+- **For editing:** every edit variant tried ends in a wording-keyed lookup with ungateable collateral. A further edit experiment would need a different objective, for example training the edit to support the two-hop use, not only the original question. It probably also needs a model without the 8-bit drift floor.
+- **The broader arc:** measuring harm, then interpretability, then "weight-space programming." Phases 2 and 5–16 suggest the first two are tractable at this scale, and the third isn't yet with these tools.
+
+## Phase map
+
+| Phase | What | Findings | Main files |
+|---|---|---|---|
+| 1 | Lessons, Llama 70B, 64 questions | 1–5 | `agent.py`, `reflect.py`, `lessons.csv` |
+| 2 | Lessons at scale, probes, logit lens | 6–11 | `run_cycle.py`, `interp_*.py`, `runs/gemma3-4b-trivia/` |
+| 3 | Corrections vs lessons | 12–15 | `run_twotrack.py`, `runs/gemma3-4b-twotrack/` |
+| 4 | Gate replication, placebo | 16–17 | `run_phase4.py`, `runs/gemma3-4b-phase4/`, `runs/gemma3-4b-placebo/` |
+| 5 | Single-layer edit | 18–21 | `weight_edit.py`, `runs/gemma3-4b-edit/` |
+| 6 | Two-hop use | 22–24 | `build_twohop.py`, `run_phase6.py`, `runs/gemma3-4b-twohop*/` |
+| 7 | Chain prompt | 25–26 | `run_phase78.py`, `runs/gemma3-4b-chain/` |
+| 8 | Near-duplicates | 27–28 | `build_neardup.py`, `runs/gemma3-4b-neardup/` |
+| 9 | Multi-layer edit | 29–30 | `memit.py`, `runs/gemma3-4b-memit/` |
+| 10 | Verified near-duplicates | 31 | `build_neardup2.py` |
+| 11 | Fit-checking gate | 32–33 | `fit_gate.py`, `fit_check.py`, `runs/gemma3-4b-fitgate/` |
+| 12 | Subject-keyed edit | 34–36 | `subject_edit.py`, `runs/gemma3-4b-subject/` |
+| 13 | Self-check on a fresh split, live | 37–40 | `run_phase13.py`, `analyze_phase13.py`, `runs/gemma3-4b-phase13/` |
+| 14 | Number-aware and stricter checks | 41–44 | `number_check.py`, `phase14.py`, `runs/gemma3-4b-phase14/` |
+| 15 | Step-vs-role check | 45–46 | `phase15.py`, `runs/gemma3-4b-phase15/` |
+| 16 | Key position vs clamp | 47–49 | `phase16.py`, `runs/gemma3-4b-phase16/` |
