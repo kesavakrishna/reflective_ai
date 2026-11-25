@@ -35,6 +35,49 @@ STEP_PROMPT = (
     "Is the stored answer useful for the new question? Reply with only Yes or No.")
 
 
+# Phase 18: step 1 of the two-step check sees only the new question (RESULTS.md, "Phase 18 design").
+DECOMPOSE_PROMPT_V1 = (  # dev pilot only: split 4 / 4 one-fact paraphrases into 2-4 filler steps
+    "Here is a quiz question:\n{q}\n\n"
+    "List the simpler questions you would have to answer, in order, to answer it. Write one question per line "
+    "and nothing else. If it is already a single simple question, write it once, unchanged.")
+
+# The one revision the design allows, made on dev before any test scoring (RESULTS.md, "Phase 18 design").
+DECOMPOSE_PROMPT = (
+    "Here is a quiz question:\n{q}\n\n"
+    "Most quiz questions can be answered directly. Some describe a person, place or thing without naming it, so "
+    "you must first work out who or what it is, and then answer the rest.\n"
+    "If the question can be answered directly, write it once, unchanged. Otherwise write two questions, one per "
+    "line: first the question that identifies the unnamed person, place or thing, then the question that gives "
+    "the final answer. Write only the questions, nothing else.\n\n"
+    "Example: Who wrote the novel Emma?\n"
+    "Who wrote the novel Emma?\n\n"
+    "Example: In which city was the author of the novel Emma born?\n"
+    "Who wrote the novel Emma?\n"
+    "In which city was that author born?")
+
+
+def parse_steps(text, limit=4):
+    """Lines of a decomposition, with list markers stripped; at most `limit` steps."""
+    import re
+    steps = []
+    for line in text.splitlines():
+        line = re.sub(r"^\s*((\d+\s*[.):]|[-*•]|step\s*\d+\s*[.:)]?)\s*)+", "", line, flags=re.I).strip().strip("*").strip()
+        if line:
+            steps.append(line)
+    return steps[:limit]
+
+
+def decompose(model, tok, q, max_new_tokens=64):
+    """Greedy decomposition of q; returns (raw text, steps)."""
+    import torch
+    enc = tok.apply_chat_template([{"role": "user", "content": DECOMPOSE_PROMPT.format(q=q)}],
+                                  add_generation_prompt=True, return_tensors="pt", return_dict=True).to(model.device)
+    with torch.no_grad():
+        out = model.generate(**enc, max_new_tokens=max_new_tokens, do_sample=False)
+    raw = tok.decode(out[0, enc["input_ids"].shape[1]:], skip_special_tokens=True)
+    return raw, parse_steps(raw)
+
+
 def self_margin(model, tok, stored_q, stored_a, q, prompt=SELF_PROMPT):
     """logit(Yes) - logit(No) for the first reply token, and the argmax token."""
     import torch

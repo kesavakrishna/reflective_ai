@@ -18,6 +18,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 14** (fit checks that notice changed details, scored on phase 11's and 13's sets): a number-substitution rule on top of the self-check is close to free (1 / 374 paraphrases lost) and blocks every phase 13 year swap. But it changes nothing end to end on phase 11's sets, because their residual near-duplicates are changed roles and fields, not numbers. Stricter checkers (with the cross-encoder, or a detail-comparison prompt) block a few more but cut two-hop fixes from 21 to 12–14. So the self-check's two-hop leniency is partly its loose prompt. See [Phase 14](#phase-14--results).
 - **Phase 15** (one Yes/No prompt that names both cases, "needed as a step" to keep and "a different role" to block): Gemma then says Yes to almost everything, keeping 94% of near-duplicates and all two-hop use. The two-case judgement is beyond a single Yes/No for the 4B model, so phase 14's trade-off stands. See [Phase 15](#phase-15--results).
 - **Phase 16** (the 2 × 2 of key position and clamp in the edit, on dev): the key explains phase 12's gain. The subject key lifts edit success from 47% to 75% and paraphrase transfer from 11–13% to 30–32% at either clamp. The clamp barely binds at this weight decay: 88–94 of 129 deltas are identical at clamps 2 and 4. It moves drift by only 4–6 held-out items. See [Phase 16](#phase-16--results). All phases are summarized in [SUMMARY.md](SUMMARY.md).
+- **Phase 18** (a two-step fit check: Gemma decomposes the new question, then the self-check runs on each intermediate step): it fails. Gemma splits 82–96% of every question type into steps, one-fact paraphrases included. A matching step is as common for paraphrases as for two-hop questions, so the check drops a quarter of paraphrases (accuracy 88.5% → 78.7%) and lets more near-duplicates through. Gemma's one-shot self-check with the number rule stays the best fit check. See [Phase 18](#phase-18--results).
 
 ## Question
 
@@ -1303,6 +1304,101 @@ Dev only, as pre-registered (phase 3 store, 129 facts, L8, λ 10⁴; `phase16.py
 - **No paired significance test.** Per-item drift wasn't saved, so the drift comparisons are counts, not tests.
 - **The reproduction was exact.** The cached deltas and evaluation code are unchanged since phases 5 and 12, so the two new cells differ from them only in the key or the clamp.
 
+## Phase 18 design — a two-step fit check: decompose, then match each step (pre-registered 2026-11-24, before any scoring)
+
+Phases 11, 14 and 15 asked one Yes/No question per item. The loose self-check keeps two-hop use but also lets a few role swaps through (finding 42). Stricter prompts block those but lose two-hop use (finding 43). A prompt that names both cases says Yes to everything (finding 45).
+
+Phase 18 splits the judgement into two steps, so no single answer has to carry both cases:
+
+1. **Decompose.** Gemma rewrites the new question as the simpler questions it would have to answer, in order, one per line (`fit_check.DECOMPOSE_PROMPT`, greedy, up to 64 tokens). A single simple question is written once. This step sees only the new question, never the stored correction.
+2. **Match.** If the question has one step, the check is phase 11's self-check on the question itself. If it has two or more, the correction is kept only when phase 11's self-check passes on a **non-final** step, meaning the stored answer is needed on the way. A match on the final step alone doesn't count.
+
+The number rule from phase 14 applies on top, so the checker is **decomp+num**. It is compared with self and self+num. Answers are composed from the existing off and gated runs, as in phases 14–15. Only decompositions and Yes/No margins are new.
+
+**Sets.**
+- **Dev:** phase 11's dev sets and the phase 13 sets, as in phase 15.
+- **Test:** phase 11's sets.
+- Dev is scored first. One revision of the prompt is allowed, on dev only, if more than 10% of decompositions are unparseable or plainly malformed. Any revision is recorded before test is scored.
+
+**Headroom.** On test, self+num already keeps only 6 of the 90 distinct near-duplicates, with 8 copies (3 of them Gemma's own belief with memory off). The phase 11 test sets have now been read in phases 11, 14 and 15, so they are no longer clean. A difference of a few items here is a lead for a fresh set, not a result.
+
+**Predictions** (decomp+num, test):
+
+1. **Paraphrases and train are kept:** ≥ 95% of paraphrases and ≥ 97% of train.
+2. **Two-hop use is kept:** ≥ 21 / 23 two-hop fixes and ≥ 72.4% of fired two-hop questions (self+num's level).
+3. **Fewer near-duplicates get through:** ≤ 4 of the 90 distinct ones (self+num: 6).
+4. **End to end:**
+   - near-duplicate copies ≤ 6 (self+num: 8);
+   - paraphrase accuracy within 1 point of self+num;
+   - two-hop accuracy no lower than self+num's 47.4%.
+
+**Diagnostic (reported, not scored):** the share of each item type that Gemma splits into two or more steps. If role-swap near-duplicates split into steps whose first step is the stored question, they are structurally two-hop, and blocking them is the wrong goal.
+
+## Phase 18 — results
+
+`phase18.py score dev`, `score test` and `analyze` write to `runs/gemma3-4b-phase18/` (dev-only analysis: `analysis_dev.md`).
+- **Model work:** 1046 distinct fired questions were decomposed, at about 23 s each with greedy 8-bit generation, plus Yes/No margins on every non-final step.
+- **Reproduction check:** the self-check reproduced phase 11's margins exactly.
+- **Prompt revision:** the one allowed revision was used on dev, after a 12-question pilot. The first prompt split every one-fact paraphrase into filler steps. It is kept as `DECOMPOSE_PROMPT_V1`.
+- **Parsing:** no decomposition was unparseable.
+
+**How Gemma splits** (fired items; "first step matches" is phase 11's self-check passing on a non-final step):
+
+| set | ≥ 2 steps | first step matches (of ≥ 2) |
+|---|---|---|
+| p11 train / p13 train | 89.1% / 91.5% | 78.3% / 73.8% |
+| p11 paraphrase / p13 / dev | 93.9% / 94.2% / 91.9% | 73.1% / 75.4% / 73.5% |
+| p11 two-hop / p13 two-hop | 90.5% / 95.7% | 72.6% / 70.3% |
+| p11 near-dups (phase 8 / 10) / p13 / dev | 82.5% / 85.4% / 89.1% / 96.1% | 13.5% / 17.1% / 31.7% / 20.4% |
+
+**Test (phase 11 sets):**
+
+| checker | keeps paraphrases | keeps train | near-dups kept (of 90) | two-hop fired kept | two-hop fixes kept | paraphrase acc. | two-hop acc. | train acc. | near-dup copies | near-dup broke |
+|---|---|---|---|---|---|---|---|---|---|---|
+| gate | 100% | 100% | 90 | 100% | 23 / 23 | 89.4% | 46.5% | 100% | 24 | 23 |
+| self | 98.3% | 98.3% | 8 | 72.4% | 21 / 23 | 88.5% | 47.4% | 99.2% | 8 | 2 |
+| self+num | 97.4% | 98.3% | 6 | 72.4% | 21 / 23 | 88.5% | 47.4% | 99.2% | 8 | 2 |
+| decomp+num | 73.0% | 79.8% | 9 | 73.3% | 21 / 23 | 78.7% | 45.6% | 90.4% | 8 | 5 |
+
+**Dev** (phase 11 dev sets and phase 13 sets) had already shown the same result. decomp+num was worse than self+num on every column:
+- it keeps 76% of paraphrases and train, against 96–98%;
+- it blocks 86% and 80% of near-duplicates, against 88% and 96%;
+- it keeps 12 of 17 two-hop fixes, against 13.
+
+### Predictions
+
+1. **Fails.** decomp+num keeps 73.0% of paraphrases and 79.8% of train (≥ 95% and ≥ 97% predicted). All 28 paraphrases it loses were split into two steps.
+2. **Holds.** It keeps 21 / 23 two-hop fixes and 73.3% of fired two-hop questions, self+num's level.
+3. **Fails.** 9 of 90 distinct near-duplicates get through (≤ 4 predicted; self+num: 6).
+4. **Fails.**
+   - Copies stay at 8.
+   - Paraphrase accuracy falls 9.8 points (88.5% → 78.7%).
+   - Two-hop accuracy falls 1.8 points.
+   - Broken near-duplicate answers rise from 2 to 5.
+
+### Findings
+
+50. **Gemma 4B doesn't decompose selectively.**
+   - It splits 82–96% of fired questions of every type into two or more steps. That includes 92–94% of one-fact paraphrases.
+   - This held even though the prompt says most questions are answered directly and shows a one-step example.
+   - Most splits are the question restated plus a filler step, for example "What iconic structure in the Olympic Park…?", or a wrong first step ("What TV series featured Dr Mark Sloan?" for an actor's birth year).
+51. **So a matching step isn't a sign of step use.**
+   - The stored question matches a non-final step about equally often for paraphrases and train (73–78%) and for two-hop questions (70–73%).
+   - The check therefore can't separate "needs the fact as a step" from "the same question reworded". It only adds noise. It drops a quarter of the paraphrases, all of them split ones where no non-final step matched. On near-duplicates it blocks 2 that self+num kept but lets 5 others through (net +3), mostly where the first step restates the new question itself.
+52. **The residual near-duplicates aren't two-hop questions in disguise.**
+   - None of the 6 that self+num keeps has the stored question as a step.
+   - The Chitty Chitty Bang Bang role swap ("who plays the character who buys the car") comes back as a single step.
+   - The ones decomp+num still keeps pass on the question restated.
+   - So the pre-registered worry, that blocking them would block legitimate step use, doesn't apply.
+   - It also means that what they need is a better same-or-different judgement, which a 4B model hasn't given in four prompt designs (phases 11, 14, 15 and 18).
+
+### Phase 18 caveats
+
+- **One decomposition prompt after one revision.** A model that decomposes selectively, or a parser that drops restatements of the question, might do better. The rule was frozen before test, so neither was tried.
+- **The test sets have now been read four times** (phases 11, 14, 15, 18). Here that changes nothing, because the new checker loses to self+num on dev and test alike.
+- **Composed, not live,** as in phases 14–15.
+- **The run chain stopped after dev.** `Start-Process -PassThru` returned a blank ExitCode and the loop broke on it, so test was started by hand. The scoring itself was unaffected.
+
 ## Where this goes next
 
 This experiment is one slice of a longer arc. Done so far:
@@ -1321,7 +1417,8 @@ This experiment is one slice of a longer arc. Done so far:
 - number-aware and stricter fit checks ([Phase 14](#phase-14--results));
 - the step-vs-role prompt ([Phase 15](#phase-15--results));
 - key position against clamp in the edit ([Phase 16](#phase-16--results));
-- a consolidated write-up of phases 1–16 ([SUMMARY.md](SUMMARY.md)).
+- a consolidated write-up of phases 1–16 ([SUMMARY.md](SUMMARY.md));
+- the decompose-then-match fit check ([Phase 18](#phase-18--results)).
 
 Candidates now (none started; each needs a go-ahead):
 
@@ -1329,9 +1426,15 @@ Candidates now (none started; each needs a go-ahead):
 
 Candidates after Phase 17 (none started; each needs a go-ahead):
 
-- **A multi-step fit check.** Ask Gemma what each of the two questions asks for (its answer type or role), then compare the answers, rather than asking one Yes/No. It can be composed on the existing phase 11 and 13 scores with no new answer generation. It targets the role and field swaps that a single prompt can't separate from two-hop use (findings 42, 46).
+- **A multi-step fit check.** *Done as Phase 18 (2026-11-24, approved: "okay now you can proceed"), as decompose-then-match: it fails (findings 50–52).* Ask Gemma what each of the two questions asks for (its answer type or role), then compare the answers, rather than asking one Yes/No. It can be composed on the existing phase 11 and 13 scores with no new answer generation. It targets the role and field swaps that a single prompt can't separate from two-hop use (findings 42, 46).
 - **A larger fresh near-duplicate set,** so that differences of a few items between checks become measurable. It needs the API builders, which had low yield before (phase 10).
 - **An edit trained for use, not recall.** Optimize the delta on the original question and a two-hop question together. Every edit so far is a lookup (findings 35, 47), so this has the lowest expected value.
+
+Candidates after Phase 18 (none started; each needs a go-ahead):
+
+- **A larger model as the fit checker.** Gemma still answers; one of the API models used to build the sets judges "same question?" on the fired items. That is about 1,000 Yes/No calls, composed as in phases 14–18. It tests whether the residual role swaps (finding 52) are a capacity limit of the 4B checker, or simply hard.
+- **A larger fresh near-duplicate set** (unchanged from above): the test sets have now been read four times.
+- **An edit trained for use, not recall** (unchanged; lowest expected value).
 
 - **Why the self-check keeps two-hop use.** *Started as Phase 15. Partly answered by phase 14 (finding 44): a stricter prompt keeps less of it.* What's still open is whether a check can tell "this question needs the stored fact as a step" (keep) from "this question asks about a different role or field of the same item" (block). A probe would compare margins by item type, and one prompt naming both cases.
 - **Separate key position from clamp in the edit.** *Done as Phase 16: the key explains it (finding 47).* Phase 12 changed both. Two cheap dev arms (subject key at clamp 4; "?" key at clamp 2) would attribute the transfer gain. Phases 5, 9 and 12 all end in a lookup with ungateable collateral, so this has the lowest expected value.
@@ -1501,3 +1604,7 @@ Phase 16:
 Phase 17:
 
 - `SUMMARY.md`: a consolidated write-up of phases 1–16
+
+Phase 18:
+
+- `fit_check.DECOMPOSE_PROMPT` (and `DECOMPOSE_PROMPT_V1`, pilot only), `parse_steps`, `decompose`; `phase18.py` (`score dev|test`, `analyze`) → `runs/gemma3-4b-phase18/`: `decomp.csv` (raw and parsed decompositions), `match_{set}.csv`, `analysis.md`, `analysis_dev.md`; logs `runs/phase18_pilot_v1.log`, `runs/phase18_pilot.log`, `runs/phase18_dev.log`, `runs/phase18_test.log`, `runs/phase18_chain.log`

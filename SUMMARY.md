@@ -1,6 +1,6 @@
-# SUMMARY — reflective_ai, phases 1–16
+# SUMMARY — reflective_ai, phases 1–18
 
-A consolidated read of what this project has found, as of 2026-11-23. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
+A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
 ## The question
 
@@ -9,7 +9,7 @@ Can a frozen LLM get better by remembering its own mistakes, without fine-tuning
 ## Setup in one paragraph
 
 - **Phase 1:** Llama 3.3 70B on 64 hand-written questions.
-- **Phases 2–16:** Gemma 3 4B instruct, run locally in 8-bit (LLM.int8) on an 8 GB laptop GPU with greedy decoding.
+- **Phases 2–18:** Gemma 3 4B instruct, run locally in 8-bit (LLM.int8) on an 8 GB laptop GPU with greedy decoding.
   - **Questions:** three disjoint TriviaQA splits of 250 training and 250 held-out questions each (seeds 0, 1, 2).
   - **API-built sets:**
     - paraphrases of the training questions (Nemotron);
@@ -26,7 +26,7 @@ Can a frozen LLM get better by remembering its own mistakes, without fine-tuning
 1. **Reflection-style lessons don't fix factual errors, and at scale they hurt.** They break about two correct answers for each one they fix (findings 3, 6–8, 11).
 2. **Storing the corrected fact works, as a lookup.** The model copies the stored answer for the same question or a rewording of it (12–13). Off-topic memory acts as noise, whatever it says (14, 17). A similarity gate fixed in advance at 0.7 removes that noise (15–16).
 3. **A retrieved fact can be used as a step about 40–50% of the time** in a two-hop question (22–26).
-4. **The gate's one real failure is near-duplicates:** same wording, different question (27–31). Gemma's own Yes/No "same question?" check on top of the gate removes most of that harm. It keeps paraphrases and two-hop use, and it replicated on a fresh split run live (32–33, 37–40). What's left is small and hard to remove without losing two-hop use (41–46).
+4. **The gate's one real failure is near-duplicates:** same wording, different question (27–31). Gemma's own Yes/No "same question?" check on top of the gate removes most of that harm. It keeps paraphrases and two-hop use, and it replicated on a fresh split run live (32–33, 37–40). What's left is small and hard to remove without losing two-hop use (41–46, 50–52).
 5. **Weight edits behave like a lookup too, but a worse one.**
    - They mostly unlock answers the model half-knew.
    - They transfer to some rewordings (13% at the "?" key, 31% at the subject key), but are almost never usable as a step.
@@ -62,7 +62,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **With the fact in the prompt, Gemma completes the second hop on 20–23 of 47 targets.** Gated retrieval nearly matches that (19 / 47) (findings 22, 24, 26).
 - **An "Entity: … / Answer: …" chain prompt gains 3 targets and breaks 18 of the 36 two-hop answers Gemma knew.** The plain prompt is the better trade (finding 25).
 
-### Near-duplicates and fit checks (phases 8, 10, 11, 13–15)
+### Near-duplicates and fit checks (phases 8, 10, 11, 13–15, 18)
 
 - **When a near-duplicate clears the gate, Gemma often answers with the stored answer.**
   - Phase 8: 15 / 63 fired items (finding 27).
@@ -86,6 +86,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
   - Adding the cross-encoder, or a detail-comparison prompt, blocks a few more near-duplicates but cuts two-hop fixes from 21 to 12–14 (finding 43).
   - The self-check's two-hop leniency is partly its loose prompt (finding 44).
 - **A prompt that names both cases ("needed as a step" to keep, "a different role" to block) collapses.** Gemma says Yes to 94% of near-duplicates and all two-hop questions (finding 45). The 4B model can't make that two-sided judgement in one Yes/No. The loose self-check's two-hop leniency isn't step recognition, and the trade-off stands (finding 46).
+- **Splitting the judgement into two steps doesn't help either** (findings 50–52). Gemma decomposes 82–96% of all questions into steps, one-fact paraphrases included. The stored question matches a step as often for paraphrases as for two-hop questions. So decompose-then-match drops a quarter of paraphrases (accuracy 88.5% → 78.7%) and lets 9 near-duplicates through, against 6. The residual near-duplicates aren't hidden two-hop questions: none has the stored question as a step.
 
 ### Weight editing (phases 5, 9, 12, 16)
 
@@ -111,6 +112,7 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 13, prediction 2.** Copies fell 33%, not ≥ 50%.
 - **Phase 14, predictions 4–5.** The number rule didn't beat self end to end.
 - **Phase 15, predictions 3–4.** The two-case prompt blocked almost nothing.
+- **Phase 18, predictions 1, 3, 4.** Decompose-then-match kept 73% of paraphrases and let 9 near-duplicates through, not ≤ 4.
 - **Phase 16, prediction 3.** The "?" key at clamp 2 drifted 15.6%, one item over its 15.2% bar, and train-right drift didn't follow the clamp. Key position and edit success (predictions 1–2) held.
 
 ## The recommended memory
@@ -172,7 +174,7 @@ No near-duplicates are broken.
 - **For retrieval memory:** the residual harm (about 8 copies per 100 near-duplicates, 3 of them the model's own belief) is small. Ways to reduce it further:
   - a multi-step check, for example comparing the answer types of the two questions;
   - a larger fresh near-duplicate set, so differences of a few items become measurable.
-  A single Yes/No prompt (phases 11, 14 and 15) seems to have reached its limit.
+  A single Yes/No prompt (phases 11, 14 and 15) seems to have reached its limit, and a decompose-then-match check (phase 18) is worse, because the 4B model splits nearly every question into steps. A larger model as the checker is the obvious next lever.
 - **For editing:** every edit variant tried ends in a wording-keyed lookup with ungateable collateral. A further edit experiment would need a different objective, for example training the edit to support the two-hop use, not only the original question. It probably also needs a model without the 8-bit drift floor.
 - **The broader arc:** measuring harm, then interpretability, then "weight-space programming." Phases 2 and 5–16 suggest the first two are tractable at this scale, and the third isn't yet with these tools.
 
@@ -196,3 +198,5 @@ No near-duplicates are broken.
 | 14 | Number-aware and stricter checks | 41–44 | `number_check.py`, `phase14.py`, `runs/gemma3-4b-phase14/` |
 | 15 | Step-vs-role check | 45–46 | `phase15.py`, `runs/gemma3-4b-phase15/` |
 | 16 | Key position vs clamp | 47–49 | `phase16.py`, `runs/gemma3-4b-phase16/` |
+| 17 | This summary | – | `SUMMARY.md` |
+| 18 | Decompose-then-match fit check | 50–52 | `phase18.py`, `runs/gemma3-4b-phase18/` |

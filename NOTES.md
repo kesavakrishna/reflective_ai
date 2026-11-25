@@ -900,3 +900,53 @@ The user approved candidate 1 ("go with the recommended one"). The design and pr
   - Written up in RESULTS as "Phase 16 — results" (findings 47–49), with an intro bullet, done-list entry and Files entry. Added a pointer to finding 34.
 - **Phase 17 (SUMMARY.md):** filled the Phase 16 placeholders (weight-editing bullet, failed predictions, phase map row). Linked SUMMARY.md from the RESULTS intro, the done list and Files.
 - **Phases 15–17 done (2026-11-23).** Proposed next candidates in RESULTS "Where this goes next" (multi-step fit check, larger near-dup set, edit trained for use); waiting for approval.
+
+## Phase 18
+
+- **2026-11-24, approval.** After the commit (8548500) the user said "okay now you can proceed". I took it as approval of the recommended candidate alone, the multi-step fit check, now Phase 18.
+- **Design refinement before writing it down.** An "answer type" comparison would also block two-hop questions, because they ask for a different thing than the stored one. The two-step version is therefore decompose-then-match: Gemma splits the new question into steps, and the correction is kept if a non-final step matches the stored question (phase 11's self-check). Pre-registered in RESULTS "Phase 18 design".
+- **Headroom noted up front:** self+num keeps 6 / 90 distinct test near-dups with 8 copies, and the p11 test sets have been read three times, so the test is a lead, not a clean result.
+- **Data reuse:** 1060 fired items over 13 sets. Decomposition depends only on the new question, so it is cached per distinct question.
+- **Pilot (dev only).** Ran 12 phase 13 fired questions (4 paraphrase, 4 two-hop, 4 near-dup) through DECOMPOSE_PROMPT to check parsing and timing before scoring; scratchpad phase18_pilot.py, log runs/phase18_pilot.log. Fixed parse_steps for stacked list markers ("* Step 1:") beforehand.
+- **Pilot result, V1 prompt** (log runs/phase18_pilot_v1.log):
+  - **Over-splitting.** Gemma split all 4 one-fact paraphrases into 2–4 steps, often filler ("What television series is this question about?", "What is the name of the National Stadium?"). Near-dups and two-hop items were split into 3–4 steps the same way.
+  - **Speed:** about 7–58 s per question, median about 25 s.
+  - Under the decision rule, every over-split paraphrase would need a non-final step to match, so the check would mostly fail on format, not judgement. That meets the design's "plainly malformed" condition.
+- **The one allowed revision** (fit_check.DECOMPOSE_PROMPT; the old prompt is kept as DECOMPOSE_PROMPT_V1). The prompt now says:
+  - most questions are answered directly;
+  - split only when the question describes a person, place or thing without naming it;
+  - write at most two lines.
+  - It adds two worked examples about the novel Emma, which appears in no fired set.
+  - Re-piloted on the same 12 questions as a format and timing sanity check only. No further prompt changes are allowed; parser fixes only.
+- **Revised-prompt pilot (log runs/phase18_pilot.log):** crashed after 7 of 12 questions at 10:46 with "CUDA error: unknown error". The System log shows Windows device management reinstalling the NVIDIA display driver (nvlddmkm, NVDisplay.ContainerLocalSystem) at 10:45:48–56, which resets the GPU. A torch matmul afterwards works.
+  - Format on the 7 done:
+    - One-fact questions often come back as two lines, with the question itself first. Under the rule that reduces to the plain self-check.
+    - The two-hop "born" item's first step names the series instead of the actor.
+    - The Velodrome paraphrase gets a filler first step.
+    - The Comedy-series item is a single step, as intended.
+    - Still 21–58 s per question.
+  - No further prompt changes, as the design allows only one. Scoring proceeds as pre-registered.
+  - Dev and then test run in one detached chain, to avoid idle GPU hours. Inspection before test can only fix the parser, and raw decompositions are saved, so a parser fix can be applied afterwards by re-running only the cheap match step.
+  - Expected time at about 25–30 s per question: dev about 600 questions (about 4–5 h), test about 430 (about 3–3.5 h).
+- **11:52:** Claude Code's memory reaper stopped the tracked waiter (b3jhxpihm). The detached scoring job (python 48468, chain 36332) is unaffected: 80 / 617 dev decomposed, about 24 s each. Not restarting the waiter without asking.
+- **Waiter restarted at the user's request** ("start it again"). Progress: decomposed 200/617  5290s.
+- **14:27:** the memory reaper stopped the restarted waiter (b8r5hliwp) too. Scoring is unaffected: decomposed 440/617  11215s. Not restarting without asking.
+- **Waiter restarted again at the user's request** ("yes restart it"). Progress: decomposed 500/617  12901s.
+- **Dev done 15:53** (617 questions, about 23 s each). The chain didn't start test: Start-Process -PassThru returned a blank ExitCode, and `-ne 0` broke the loop. Phase 16's chain log shows the same blank. Test was launched by hand. Dev analysis saved as runs/gemma3-4b-phase18/analysis_dev.md.
+  - **Parsing is fine:** 0% unparseable. **Splitting is not:** Gemma writes two or more steps for 89–96% of every type, including 92–94% of one-fact paraphrases and train.
+  - **The first step matches the stored question** for 73–75% of split paraphrases and train, 70% of two-hop and 20–32% of near-dups.
+  - **decomp+num:**
+    - keeps dev paraphrases 76.2% (self+num 98.4%), p13 paraphrases 75.9% (95.6%) and train 75.9% (98.6%);
+    - blocks near-dups 86.3% / 80.4% (88.2% / 95.7%);
+    - keeps two-hop fired 70.7% (74.1%) and two-hop fixes 12 / 17 (13);
+    - near-dup copies 5 (5).
+    - It is worse on every column.
+  - **Why near-dups get through:** the kept ones are mostly cases where the step that matches is the question itself repeated, or a restatement ("Which far eastern country hosted the wedding…").
+  - **Test is run anyway, as pre-registered,** matching phase 15's practice after its dev collapse.
+- **15:56:** the memory reaper stopped the test waiter (b7se0o7k1). Test scoring (pid 7396) is unaffected: . Not restarting without asking.
+- **Test waiter restarted at the user's request** ("yes restart it"). Progress: decomposed 20/429  467s.
+- **Test done 19:18** (429 new questions; 617 reused from the dev cache).
+  - decomp+num on test keeps 73.0% of paraphrases and 79.8% of train, and lets 9 / 90 near-dups through (self+num: 6). Copies stay at 8, broken near-dup answers go from 2 to 5, paraphrase accuracy falls from 88.5% to 78.7%, and two-hop fixes are 21 / 23.
+  - P2 holds; P1, P3 and P4 fail.
+  - **Diagnostic:** none of self+num's 6 kept near-dups has the stored question as a step. Chitty is a single step; Lady Penelope and Bono are blocked on filler first steps; Belgian block, Pitcairn and Idiot Abroad pass on restatements. All 28 paraphrases lost were two-step splits.
+  - Written up in RESULTS "Phase 18 — results" (findings 50–52), with an intro bullet, done-list entry, Files entry and candidate marked done. SUMMARY.md is updated to phases 1–18 (fit-check bullet, failed predictions, where next, phase map rows 17–18).

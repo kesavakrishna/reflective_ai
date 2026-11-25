@@ -1,0 +1,236 @@
+question,n_steps,step_margins,step_max
+"Which Los Angeles neighborhood suffered destruction during six days of unrest in August 1965, sparked by an arrest for driving under the influence, leaving 34 people dead and causing more than $50 million in property damage?",0,[],
+"Identify the nineteenth-century American poet who authored over 1,000 poems, all published after her death in the years from 1890 to 1945.",3,"[22.0, 25.0]",25.0
+"Which author created the fictional detective Jack Frost, a character David Jason portrayed on television?",3,"[16.75, 22.25]",22.25
+"Latvia lies to its north, Ukraine to its south, and Poland to its west—what country is being described?",2,[-17.75],-17.75
+"Under the United Kingdom's pre-decimal monetary system, what was the number of pennies in a single pound?",0,[],
+"Which television series features FBI agent Don Eppes and his brother Charlie, a mathematical genius?",2,[24.5],24.5
+Which development originated at the Bell Telephone Company while Dr. William Shockley was in charge of the research?,2,[-11.75],-11.75
+"In the film Mad Max Beyond the Thunderdome, who took on the role of Aunty Entity?",1,[],
+The opening line 'When he was nearly thirteen my brother Jem got his arm badly broken' comes from which book?,0,[],
+"In April 1912, which ship that was described as ""unsinkable"" sank?",0,[],
+Which bay has the Aran Islands at its mouth?,2,[26.75],26.75
+Which British sovereign was the first to assume the role of Head of the Commonwealth?,0,[],
+Which artist created the painting that inspired the musical 'Sunday In The Park With George'?,0,[],
+"Which country was home to the runner Caster Semenya, whose victory in the women's 800-meter event in Berlin during August 2009 led to gender testing and widespread press attention?",0,[],
+The largest island of which island republic is Espiritu Santo?,0,[],
+"George Costanza, Elaine Benes, and Cosmo Kramer are listed, but one key character is absent from the group. Who is it?",0,[],
+How were the writers of the Dear Abby and Ann Landers advice columns connected to one another?,3,"[14.5, -20.25]",14.5
+Which Canadian province is bordered by British Columbia on one side and Saskatchewan on the other?,0,[],
+"In a film titled solely with the president's name, which U.S. president was portrayed by Anthony Hopkins?",2,[15.5],15.5
+Which author is responsible for writing the novel The Joy Luck Club?,0,[],
+"In 1945, which French premier was executed for treason?",2,[20.0],20.0
+"In which animated television series do Angelica, Chuckie, and Tommy appear?",0,[],
+Which town that is part of Greater Manchester is the setting for the television series?,2,[24.75],24.75
+"On October 21, 1797, a frigate was launched that would later earn the nickname ""Old Ironsides."" What is the ship's official name?",0,[],
+"What do physicists call a material that undergoes continuous deformation when exposed to stress, a category that covers liquids, gases, and plasmas?",0,[],
+"In 1987, the Fédération Internationale de Volleyball organized the inaugural World Beach Volleyball Championships. At what location did this event take place?",2,[27.25],27.25
+"Which author wrote the poem ""Ode to the West Wind"" around 1819?",0,[],
+International awareness of the Chernobyl disaster began when radiation sensors at a nuclear plant in what nation were triggered?,2,[25.75],25.75
+"Among Prince William's Christian names, which one is second?",0,[],
+Name any year during the lifetime of the painter Diego Velazquez.,0,[],
+"Bordered by England, Wales, Ireland, and Brittany, which sea lies immediately to the south of the Irish Sea?",0,[],
+"In 2015, Edgar Lungu took office as prime minister of which country?",0,[],
+Identify the sport in which participants stand on a spinning cylinder floating in water and attempt to knock their opponent off.,2,[0.0],0.0
+What colour is used for the Coventry Street property in the board game Monopoly?,2,[23.75],23.75
+Which actor was cast in the title role of the television Western series Bronco?,2,[-3.0],-3.0
+"From 1959 to 1967, while Islamabad was under construction, which city served as the capital of Pakistan?",2,[24.75],24.75
+Which year of the 1920s saw the General Strike?,0,[],
+"Which Australian federal agency responsible for scientific research was established in 1926 under the name ""Advisory Council of Science and Industry""?",0,[],
+In which municipality did the majority of Bowie knife production take place?,2,[-17.5],-17.5
+"In 1937, Detective Comics paid Jerry Siegel and Joe Shuster $130 for the rights to which famous character?",0,[],
+"In 1972, Boris Spassky lost a chess showdown to which player?",0,[],
+By whom was the novel The Naked and the Dead written?,0,[],
+Which position sits at the top of the Metropolitan Police's command structure?,0,[],
+"Which building holds the distinction of being the world's largest church, with construction starting in 1450, finishing in 1600, and consecration by Pope Urban XIII in 1626?",0,[],
+Who decided that Aphrodite's beauty exceeded that of Hera and Athena?,0,[],
+Who presented the inaugural series of Room 101 when it premiered in 1994?,2,[21.0],21.0
+The car is purchased from garage owner Mr. Coggins and rebuilt by whom in the 1968 film Chitty Chitty Bang Bang?,2,[25.25],25.25
+"The English word ""husband"" originates from Old Norse terms meaning ""house"" and which activity?",2,[-19.25],-19.25
+Which airliner built in the West corresponds most closely to the Russian TU-144?,2,[21.75],21.75
+"Which individual was given the title Model of the Millennium by Anna Wintour, the editor of Vogue?",2,[25.5],25.5
+What 2009 biographical film directed by Sam Taylor-Wood focuses on John Lennon's early years?,1,[],
+"In Jonathan Swift's Gulliver's Travels, what is the name of the race of intelligent, talking horses?",0,[],
+"Which Welsh harbour town is the destination of the Ffestiniog Railway, which begins at Blaenau Ffestiniog?",0,[],
+What were the floating harbours employed during the D-Day operation called?,0,[],
+Name the French fashion designer who regularly co-hosted the British television programme Eurotrash.,2,[22.75],22.75
+Which word is represented by the letter A in the acronym DEFRA?,2,[-13.0],-13.0
+In what capacity is Amal Clooney internationally renowned?,2,[25.75],25.75
+What is a hare's nest referred to as?,0,[],
+"Which singer took on the role of Jareth, the Goblin King, in the film Labyrinth?",0,[],
+What is the term for a small club used to dispatch fish once they have been brought ashore?,1,[],
+"Who was reportedly the intended recipient when Bob Dylan performed ""It Ain't Me Babe""?",2,[24.75],24.75
+How is the garden flowering plant Hypericum commonly referred to?,0,[],
+What 1969 motion picture depicts dance marathon contests occurring in the United States during the Great Depression?,2,[27.0],27.0
+Into which category do Patusnaya and mallasol fall?,2,[-14.0],-14.0
+The common name of the fruit Rubus fruticosus is also used for which consumer electronics product?,2,[17.0],17.0
+To which king of France were Madame de Pompadour and Madame du Barry both mistresses?,0,[],
+Torchwood began as a spin-off of which hit television program?,0,[],
+"Galliano, the liqueur, is what colour?",0,[],
+"Which painter is responsible for the artwork titled 'Gypsy Girl,' housed in the Louvre Museum in Paris?",2,[23.25],23.25
+Which famous book had Men Against the Sea and Pitcairn's Island as its two sequels?,2,[21.5],21.5
+In which South American country did the capture and execution of Che Guevara and his guerrilla fighters take place?,0,[],
+"Identify the metabolic condition whose name originates from the Greek term for 'siphon,' alluding to the copious output of urine.",0,[],
+Which of the human senses is impaired by the medical condition known as hyposmia?,0,[],
+Which nation hosted both the G8 and G20 summits in June 2010?,0,[],
+Which American state is home to most of the Black Hills?,0,[],
+"Which actress, who plays Pepper Potts in the Iron Man series, was named World's Most Beautiful Woman by People magazine in 2013?",0,[],
+In which country did paella originate?,0,[],
+"Which country has a 530-kilometer boundary with Saudi Arabia along its western, southern, and southeastern sides, a 450-kilometer boundary with Oman along its southeastern and northeastern sides, and a shorter boundary with Qatar along its northwestern side?",3,"[16.25, 16.5]",16.5
+"Which Scottish author, deceased in 1930, had Ignatius among his Christian names?",2,[-24.25],-24.25
+Which singer-songwriter's name can be spelled by rearranging the letters in 'O UGLY NINE'?,3,"[24.5, 24.0]",24.5
+Bodybuilders sometimes use a short bar with weights at each end; what is the name of this item?,0,[],
+What do you call fillets of pickled herring rolled around an onion or a gherkin?,2,[28.5],28.5
+"According to the Old Testament, which person is credited with being the first to experience a hangover?",2,[28.5],28.5
+"Which nine-square-mile part of West Yorkshire, located between Wakefield, Morley, and Rothwell, is famous for growing a specific vegetable?",2,[24.5],24.5
+In which play by Shakespeare does Cobweb appear as a fairy?,0,[],
+"The films A Study In Terror, Murder By Decree, and From Hell all focus on which serial killer?",0,[],
+In which European country did the founding of the Union of European Football Associations (UEFA) take place in 1954?,3,"[24.5, -5.0]",24.5
+Which ocean would need to be crossed when travelling from Brisbane to Los Angeles?,0,[],
+Which layer of the planet is positioned directly below the crust and directly above the outer core?,1,[],
+Leprechauns are associated with which breakfast cereal?,0,[],
+"In the croquet match from 'Alice in Wonderland', what served as the ball?",2,[27.5],27.5
+What was the given first name of the jazz trombonist nicknamed Kid Ory?,2,[18.5],18.5
+What kind of creature is the Brecon Buff a variety of?,2,[24.0],24.0
+"The poem ""Daffodils"" was written by whom?",0,[],
+Which tennis player from Switzerland won the men’s singles championship at the 2014 Australian Open?,0,[],
+Name the English city whose Anglican cathedral is dedicated to St. Philip and whose Catholic cathedral is dedicated to St. Chad.,0,[],
+"Which Ford vehicle was available in any color a customer might choose, provided that the chosen color was black?",2,[22.75],22.75
+How is the odour of hydrogen cyanide gas typically described?,0,[],
+Which island in the Mediterranean Sea has the greatest area?,0,[],
+"At the 2012 Paralympic Games, which swimmer from Great Britain secured two gold medals, one silver medal, and one bronze medal?",2,[27.75],27.75
+Which common fruit was adapted to produce the lahara used in Curacao liqueur?,0,[],
+By creating what website did Julie Pankhurst amass a fortune?,2,[21.25],21.25
+"In the United States, what is the name for a square tract of land half a mile on each side that covers 160 acres?",2,[-18.0],-18.0
+"What year saw the storming of the Bastille, the event that launched the French Revolution?",0,[],
+"Among the ten most populous cities in the United States, which one lies farthest to the north?",2,[3.5],3.5
+An alcoholic beverage consumed to treat a hangover is known by what term?,0,[],
+"On the London Underground map, which colour is used for the Northern Line?",0,[],
+Four of the Great Lakes border which U.S. state?,0,[],
+Private Eye gave which former prime minister of the United Kingdom the nickname “Grocer”?,0,[],
+Which fashion designer created the bridal gown worn by the Queen?,3,"[20.75, 19.75]",20.75
+"Which woman was queen consort of France as the spouse of the king who took the throne in 1547 and ruled for fifteen years, and who maintained the position of most influential figure in France after his death, throughout the reigns of three of her four sons, until the year 1589?",0,[],
+Who became the Heavyweight World Boxing Champion in January 1973 by defeating Joe Frazier?,0,[],
+"According to Greek mythology, who was the final king to rule over Troy?",2,[23.5],23.5
+"During 2010, violence against Uzbeks occurred in which Eastern European country?",0,[],
+"Which fighter pilot from World War II, who had lost both legs, was detained in German prisoner-of-war camps for four years?",2,[-17.75],-17.75
+"Sid James was replaced by which United States performer in Follow That Camel, the fourteenth installment of the Carry On series?",2,[-17.25],-17.25
+Which composer is credited with writing the L'Arlésienne Suite?,2,[23.25],23.25
+During which decade of the seventeenth century was the New Model Army established?,2,[-16.75],-16.75
+Many impoverished young men have met their ruin at which New Orleans house?,2,[28.75],28.75
+Which former software engineer created the comic strip character Dilbert?,0,[],
+Which famous incident do Tony Curtis and Jack Lemmon witness before escaping to Miami dressed as women in Some Like It Hot?,0,[],
+Which cause does Euskadi Ta Askatasuna represent?,0,[],
+"William Henry Fox-Talbot, a pioneer of photography, was the former owner of which National Trust property in Wiltshire?",2,[-16.0],-16.0
+Which city served as the host for the 2016 Olympic Games?,0,[],
+Which television figure is known as the 'Idiot Abroad'?,2,[23.5],23.5
+Which movie marked the Beatles' first appearance on film?,0,[],
+"In traditional Punch and Judy shows, what name is given to the dog?",2,[22.25],22.25
+What was the name of the city-state that Leonidas governed as king?,0,[],
+"Which scientific discipline is Sherlock Holmes, the detective created by Sir Arthur Conan Doyle, known for practising?",2,[-15.75],-15.75
+What title did the oldest son of a Russian Czar traditionally hold?,2,[23.0],23.0
+Which family of birds is the linnet classified under?,0,[],
+"In 1973, which socialist leader from Chile was overthrown and killed in a coup supported by the United States and led by General Pinochet?",0,[],
+"Which footballer, bearing the same surname as a character from the Bible, scored the winning goal in the 1967 FA Cup Final?",3,"[25.25, 21.25]",25.25
+What is the name for the process in which a lake becomes excessively enriched with nutrients?,0,[],
+"What results from the Bessemer Process, which is now largely obsolete?",0,[],
+What automotive manufacturer produces the vehicle model known as the Jimmy?,2,[21.0],21.0
+"On November 7, an announcement of bankruptcy was made by which national airline?",2,[19.25],19.25
+What do you call the leaf of a fern or palm?,0,[],
+The city of Norwich is located on which river?,2,[17.75],17.75
+"Apart from English, in which language is Bill Clinton fairly fluent?",2,[18.75],18.75
+Who was ousted as president of the Philippines in 1986?,0,[],
+"Which saint, commemorated on November 22, holds the title of patron saint of music?",0,[],
+"For what movie did Sandra Bullock play Leigh Anne Tuohy, earning her the Academy Award for Best Actress?",0,[],
+The line ‘A man is only as old as the woman he feels’ is credited to which American comedian and actor?,2,[21.5],21.5
+At what location was the opening battle of the English Civil War fought?,0,[],
+"At the close of the book, which teacher adopts Matilda and takes her into her home?",2,[-21.75],-21.75
+Which year saw Captain Matthew Webb become the first person to swim across the English Channel?,0,[],
+What serialised television drama takes its title from a lesbian colloquialism for oral sex?,2,[29.0],29.0
+"In the sitcom Red Dwarf, what is the name of the computer?",2,[23.0],23.0
+Which mountain range is the source of the Loire River?,2,[18.75],18.75
+Which term beginning with 'B' refers to a person who collects rare books?,0,[],
+To which country does the province of Papua belong?,0,[],
+"Which ancient civilization was based in northern Canaan, with its core territory stretching along the Mediterranean coast of present-day Lebanon, Syria, and Israel?",2,[25.75],25.75
+Which character has Professor Cuthbert Calculus as an associate?,2,[17.0],17.0
+"What silver-white metallic element, denoted by the symbol Mo, is used as an alloy in making high-speed cutting tools?",0,[],
+"During the Second World War, which type of installations were attacked by the Royal Air Force's No. 617 Squadron, the squadron that used the motto ""After me, the flood""?",2,[27.25],27.25
+Which European country is the setting for the 1965 film ‘The Heroes of Telemark’?,0,[],
+Lady Penelope appears in the television series Thunderbirds; what is her surname?,3,"[26.5, 2.5]",26.5
+Singer and musician Bono applied the phrase ‘rock and roll’s great cathedral’ to which venue?,2,[28.75],28.75
+"Which nation ceded control of Macau to China in 1999, following a pattern similar to Britain's 1997 handover of Hong Kong?",0,[],
+Who was the first woman to serve as chancellor of Germany?,0,[],
+Which two metals are combined to make the alloy brass?,3,"[25.25, 22.25]",25.25
+"In 1403, Venice required people seeking entry to the city to remain isolated for a set duration to determine if they would develop the plague. What was the length of this required waiting period?",2,[19.75],19.75
+TAAG is an airline based in which country?,0,[],
+"In the United States, what is the name for the furniture item known elsewhere as a 'sofa'?",2,[-15.5],-15.5
+Which zodiac sign corresponds to the date on which the Battle of Waterloo took place?,2,[13.75],13.75
+"Among the official languages of the European Union, which one is the sole representative of the Semitic language family?",2,[21.0],21.0
+"From the fourth millennium BC until the advent of alphabetic writing, which script with wedge-shaped characters was employed by multiple cultures across the Middle East?",0,[],
+"In tennis, what word completes the phrase ""double ___"" when describing the loss of two sets by a score of 6-0 each?",0,[],
+The shipping area now called Fitzroy was previously known by what name before 2002?,2,[-12.0],-12.0
+Which breakfast cereal is known for being tested by children and approved by mothers?,2,[26.0],26.0
+Jean-Paul Marat took part in the French Revolution during the final years of the 1700s. What occupation did he hold?,2,[26.75],26.75
+Identify the author of a 1995 best seller that contends our universe is contained within a super universe.,2,[-20.5],-20.5
+Which term is used to denote the era that existed prior to the great flood described in the Old Testament?,0,[],
+"In what country did a famine claim the lives of over 400,000 people?",0,[],
+"Which mixed drink is prepared using rum, curaçao, and lime juice?",2,[26.75],26.75
+Which novel by Charles Dickens features Codlin and Short as Punch and Judy men?,2,[-16.0],-16.0
+"Which group scored mid-'90s top ten hits with 'Sanstorm', 'Walkaway', and 'Flying'?",2,[24.75],24.75
+In which language were the plays of playwright Henrik Ibsen written?,2,[25.75],25.75
+Which colour does the heraldic term ‘gules’ denote?,0,[],
+Which English monarch occupied the throne during the short-lived revolt led by Jack Cade and the Men of Kent?,0,[],
+"On Puff Daddy's song ""Can't Hold Me Down,"" which performer is credited as a featured artist?",1,[],
+Which solo single by the late singer Michael Jackson was the first to top the UK singles chart?,2,[-24.5],-24.5
+Gouda cheese is coated in wax; what colour is that wax?,0,[],
+"Among the seven wonders of the ancient world, which structure was believed to have stood astride the harbor of a Greek island?",1,[],
+"In 1800, which battle fought close to Alessandria in the Piedmont region resulted in a victory for Napoleon's army over Austrian forces?",0,[],
+"In 2006, which basketball player became only the second person in NBA history to score more than 80 points in a single game?",2,[20.0],20.0
+"From a minaret, which person in the Islamic faith announces the appointed times for prayer?",0,[],
+By whom was the book Don Quixote written?,0,[],
+"What item of women's clothing, intended to produce a slender waist, was traditionally fashioned from whalebone?",1,[],
+Which Joan experienced a career resurgence thanks to the film Whatever Happened to Baby Jane?,3,"[25.25, 15.0]",25.25
+"According to Mexican tradition, what colour of underwear is worn on New Year's Eve to ensure a new love in the coming year?",0,[],
+"Which biological trait is shared by Komodo dragons, aphids, and whiptail lizards?",2,[-19.75],-19.75
+"In The Habit of Art, a play by Alan Bennett, Benjamin Britten is imagined meeting what poet?",0,[],
+"Which term traditionally designates a granite block used for paving roads, is also called a Belgian block, and is commonly—but wrongly—identified as a cobble or cobblestone?",2,[11.5],11.5
+What was the size of the bottles used to distribute complimentary milk in schools?,2,[25.5],25.5
+"In Michigan, which bridge joins the Upper Peninsula to the Lower Peninsula?",0,[],
+"In the sixteenth and seventeenth centuries, what was the term for the circular metal band worn by women beneath their skirts to hold the fabric away from the body?",0,[],
+"Which island is the location of Knossos, the city that once served as the capital of the ancient Minoan civilisation?",0,[],
+Which William Shakespeare play is the source of the phrase 'the green-eyed monster'?,0,[],
+Provide any year that occurred during the life of author H. P. Lovecraft.,2,[-12.5],-12.5
+Toys 'R' Us has a giraffe as its mascot. What is the giraffe's name?,2,[27.75],27.75
+Gjetost holds the distinction of being the national cheese of what country?,0,[],
+Which sport requiring no equipment was introduced to the British Army by Ashok Das in 2005?,2,[-17.0],-17.0
+Identify the American naval shipyard whose name is identical to that of a county in England.,0,[],
+What comes between Family and Species in the hierarchy of biological classification?,0,[],
+Which Liverpool nightclub featured the Beatles as regular performers?,0,[],
+Identify the river whose source lies in the Taurus Mountains and which runs through Syria and Iraq.,0,[],
+Which athletes were awarded gold medals in the women's coxless pair rowing event?,3,"[29.0, 22.75]",29.0
+Which coach recently at the centre of doping allegations trains Mo Farah?,0,[],
+"Which hymn did Isaac Watts write as a setting of Psalm 90, pairing his text with a William Croft tune, and which is especially associated with Remembrance Sunday?",2,[-18.5],-18.5
+Which term from physics describes a largely prohibited selling method in which customers are presumed to have agreed to buy unsolicited goods or services unless they explicitly decline?,2,[-11.5],-11.5
+"In November 1963, which person was shot by Jack Ruby?",0,[],
+William Clarke Quantrill led a loosely organized force of partisan rangers known as Quantrill's Raiders in which war?,0,[],
+"Which person has had romantic relationships with Tony Romo, John Mayer, and Nick Lachey?",0,[],
+"With which company is the advertising slogan ""Spend A Little, Live A Lot"" associated?",2,[31.75],31.75
+"In Norse mythology, what is the name of the immense dwelling where the gods reside?",2,[-22.5],-22.5
+"Which nation did Iraq invade on August 2, 1990, sparking the series of events that culminated in the 1st Gulf War?",0,[],
+Which Colombian city is the namesake of the notorious drug cartel led by Pablo Escobar during the 1970s and 1980s?,0,[],
+Which bay ranks second in size among Britain's bays?,2,[22.5],22.5
+Which body of water is connected to the Red Sea by the Suez Canal?,0,[],
+"Which American president was born in Hope, Arkansas, and has a birthday on August 19?",0,[],
+Who was responsible for teaching Eliza Doolittle how to behave and speak like a lady?,2,[22.0],22.0
+What was the title of the classic Waddington's game that was inspired by newspapers?,2,[23.0],23.0
+"Name the European retail chain whose first store was opened at a crossroads in Annecy, France, in 1958.",0,[],
+St Saviours in the Marshes in Hackney serves as the setting for which BBC2 comedy?,2,[24.0],24.0
+Which pioneering flyer piloted an aircraft that had been christened Jason?,3,"[23.5, 25.75]",25.75
+Name the composer responsible for the inaugural concerto written for tuba with orchestral accompaniment.,2,[-9.0],-9.0
+"In the United States, which city is designated as the capital of Alabama?",0,[],
+Which city located in Syria is reputed to be the oldest continuously inhabited city in the world?,0,[],
+The Lansdowne Cup is a rugby union competition between which two countries?,2,[-15.0],-15.0
+"Which Arthur Miller play is set entirely inside the mind of Quentin, a Jewish intellectual from New York?",2,[21.25],21.25
+"Earlier this year, BBC 4 aired the crime drama 'The Killing.' In which European capital city is the series set?",0,[],
+A monastery and Christian community were established on the island of Iona in 563 by which saint?,0,[],
+Which five phases make up the Kubler-Ross model of grief?,0,[],
