@@ -980,3 +980,72 @@ The user approved candidate 1 ("go with the recommended one"). The design and pr
   - Three plain misses: komodo, school-milk "third" vs "half" (a word number the number rule doesn't catch), and marketing vs physics.
 - On test, 104 fired items get "step" Yes and "same" No, 95 of them two-hop. That is the size of the three-way candidate.
 - Wrote "## Phase 19 — results" (findings 53–56), the intro bullet, the done list, candidates after Phase 19, and Files. The dev table gets added when dev finishes.
+
+## Phases 20–23: setup
+
+- **2026-11-25, user: "commit and then can we go with them all??"** Committed Phase 19's test results as 136482b. Approved: all four candidates after Phase 19:
+  - the three-way fit check;
+  - a larger fresh near-duplicate set;
+  - Gemma 12B locally in 4-bit as the checker;
+  - an edit trained for use.
+- Order: GPU work runs one job at a time, while API work (near-dup building, Kimi dev) runs alongside it. Each phase gets a pre-registered design in RESULTS before it is scored.
+- **Phase 20 code:**
+  - `agent.STEP_HEADER` and `_correction_block(..., header)`: the step style changes only the header line. Checked that the step prompt is the plain prompt with the header swapped, and that with no corrections it is identical.
+  - `evaluate.py --style step`.
+  - `phase20.py` (`gen p11|p13`, `analyze`): labels from phase 19's Kimi replies; "step" = kimi-step Yes and kimi-self not Yes, with the number rule applied to both labels.
+- **Design note:** I didn't use phase 7's chain prompt, which the candidate named, because it broke 18 / 36 right answers by itself (finding 25). The step header replaces it, as recorded in the design.
+- **Phase 20 test** (gen 10:5x–11:3x; 104 step items: 95 two-hop, 8 near-dups, 1 paraphrase). P1 fails (8 copies, two-hop 46.5%), P2 fails (4 against 5), P3 holds (43 against 44 right).
+  - The step header leaves 7 / 8 near-dup answers and 71 / 95 two-hop answers identical. Chitty is still "Caractacus Potts".
+  - Findings 57–58 are written. The dev part waits for Kimi's dev replies.
+- **Phase 21 builder:**
+  - The first launch was sequential, with default API timeouts. It was silent for 10 min, so I stopped it.
+  - Rewrote `build_neardup4.py` with 6 sources in parallel (variant 2 runs after variant 1, so it sees variant 1's items). A rate limit after every retry now skips the source without recording it, so a re-run retries it.
+  - Relaunched via scratchpad phase21_build.ps1, which makes up to 3 passes until no source is skipped. It uses phase 13's API settings (LLM_TIMEOUT=600, LLM_MAX_RETRIES=0, LLM_NO_TIMEOUT_RETRY=1, LLM_HANG_AFTER=300). Logs: runs/phase21_build_passN.log and runs/phase21_chain.log.
+- **Phase 22 prep:**
+  - Gemma 3 12B (24.4 GB) is downloading detached (scratchpad dl12b.py, runs/dl12b.log).
+  - `phase22.py` loads it in NF4 with GPU memory capped (P22_GPU_MEM, default 6 GiB) and the rest offloaded to the CPU. It takes the same Yes/No margin as the 4B, computing logits only for the last token.
+  - The machine has 23.7 GB RAM and 8 GB VRAM.
+- Restarted the keep-awake helper with phases 20–23, build_neardup4 and dl12b in its job list.
+- **Designs written before any scoring:** Phase 21, Phase 22 (12B: P1 = phase 19's P1, plus step ≤ 30 / 90 and self two-hop keep ≥ 50%), and Phase 23 (use edit: P1 install ≥ 60%, P2 ≥ 10 / 43 two-hop targets, P3 train fixed ≥ 86, P4 held-out broken ≤ 16).
+- **Phase 23 code:**
+  - `build_twohop_use.py`: one training two-hop question per phase 4 correction, different from the test two-hop question (its answer can't match, and cos must be < 0.9). 4 workers, phase 13 API settings, and up to 3 passes via scratchpad phase23_build.ps1. Logs: runs/phase23_build_passN.log and runs/phase23_chain.log.
+  - `phase23.py`: UseEditor subclasses SubjectEditor. It trains on both contexts (NLL averaged), with a mean key over the contexts. The delta is added at the subject span's last token in each prompt (case-insensitive match in U). Its baselines are copied from phase 12, and the use set gets its own off run plus a phase 12 edit run for reference.
+- **10:56 GPU queue** (scratchpad gpu_queue.ps1, log runs/gpu_queue.log), one job at a time:
+  1. `phase20.py gen p13` once the Kimi dev fill finishes;
+  2. `phase22.py pilot`, then `score`, once the 12B download is done;
+  3. `phase23.py test` once the use-question build finishes with nothing skipped.
+
+  Phase 21's GPU stages get added once its build is complete.
+- **10:59 Phase 19 dev complete:** 4 passes (340, 57 and 8 failures, then 0); 1,046 items × 2 prompts. The full analysis log is runs/phase19_analyze_full.log. Dev replicates test: kimi-self+num blocks 98–100% of near-dups and keeps 0 / 17 two-hop fixes; kimi-step+num keeps 17 / 17 and blocks 86–91%. Added the dev table to the RESULTS Phase 19 results.
+- 11:00 the GPU queue started `phase20.py gen p13`.
+- **11:02 build_twohop_use crashed after 18 sources** with a UnicodeEncodeError: printing a question with '\x91' to the cp1252 console. The wrapper read the crash as "0 skipped" and stopped. build_neardup4 had the same exposure.
+- **11:05 recovery:**
+  - Stopped the phase 21 builder chain and the GPU queue. Rewrote both build wrappers to set PYTHONIOENCODING=utf-8, and to log "build complete" only when the run's final summary line is there and nothing was skipped. Relaunched both builders as pass 2 onward; they resume from their .partial files.
+  - The first relaunch of the GPU queue still had the old trigger. It started a duplicate `phase20.py gen p13` (pid 25012), which I killed within about a minute. It had no lasting effect: phase 20's original run (pid 35484) rewrites its full in-memory attempts table on every answer, so the duplicate's reset of attempts.csv is overwritten, and the duplicate wrote only identical `*_step_questions.csv` files. Only the shared log may have a gap.
+  - The GPU queue v3 (11:07) waits for pid 35484, then runs phase 22 pilot → score, then phase 23 test once the use build logs "build complete".
+- The memory reaper stopped my background log waiter (bw0pabihy) at about 11:04. The detached jobs weren't affected, and I haven't restarted the waiter.
+- **User: "yeah you can restart the wauter".** Restarted it as bbf21j58y. It wakes on the first of: phase 20 dev generation done, phase 22 pilot done, or either build complete.
+- **11:09 Phase 22 pilot crashed under the GPU queue:** bitsandbytes can't offload NF4 layers to the CPU ("Tensor.item() cannot be called on meta tensors"), and the queue's score step failed the same way.
+  - Fix: every decoder layer is pinned to the GPU in NF4 (5.74 GiB), and the vision tower, embeddings and LM head are mapped to the CPU, unquantized.
+  - The CPU-mapped modules still come back on meta, so `phase22.load` reads the embedding matrix from the checkpoint into CPU bf16. `margin` embeds on the CPU (× embed_scale), runs `model.model.language_model` on the GPU from inputs_embeds, and projects the last hidden state with the tied embedding matrix. Gemma 3 has no final softcap.
+  - Checked on the 4B: this manual path gives exactly the standard forward's margins on 4 items (+21.75, −14.00, +19.50, −6.75).
+- **Phase 22 pilot (11:5x):** loads in 81 s, about 0.5 s per item. The 12B says No to all 10 pilot items, including the 5 two-hop questions the 4B said Yes to. Launched `phase22.py score` detached (runs/phase22_score.log).
+- **Phase 20 dev** (gen p13 done 11:09): on the 109 step-labelled two-hop items the step header gets 35 right and the plain block 36. three-way ≈ kimi-step+num on dev too. Added to RESULTS.
+- **11:36 the use-question build completed:** 88 questions from 119 corrections; the rest were rejected, mostly as too close to the test two-hop question. The GPU queue then started `phase23.py test` while `phase22.py score` was running. It died at load with "The paging file is too small" (os error 1455).
+- **The 12B scorer then thrashed:** 30 GB private memory and 0.08 GB free RAM, with no progress after its first 50 items. Most of that memory is the CPU-side bf16 shards read during the 4-bit load, pushed to swap when phase 23 loaded at the same time. I killed it and added a `gc.collect()` after the load, plus a print of private memory.
+- **11:5x relaunch, alone:** private memory 17.4 GiB but a 3 GB working set, 0.65 s per item, resuming from the 50 done. Queue 2 (scratchpad gpu_queue2.ps1) starts `phase23.py test` only after the scorer (pid 6808) exits.
+- **12:07 phase 22 score done** (1,046 × 2, about 0.55 s per item). The memory reaper stopped my log waiter btlwqt5ov at about 12:08, during phase 23's model load. I haven't restarted it. Queue 2 started `phase23.py test` at 12:08.
+- **Phase 22 analysis** (runs/phase22_analyze.log):
+  - g12-self+num: 3 / 90 near-dups through, 94.8% of paraphrases kept, 2.9% of two-hop kept (P1 fails by one paraphrase, P3 fails).
+  - g12-step+num: 25 / 90 through and 23 / 23 fixes (P2 holds), but 12 copies and 10 broken.
+  - Findings 59–61 are written in RESULTS.
+- **About 12:5x–15:5x the laptop was suspended,** about 3 h by a client-side timeout that ran 10,881 s. Then at **15:59 Windows Update (TrustedInstaller, "Operating System: Upgrade (Planned)") restarted the machine.** Every detached job died with no traceback:
+  - `phase23.py test` stopped at delta 100 / 119 (checkpoint `deltas_use_c2_test_wd0.5_L8.pt.partial` holds 100);
+  - `build_neardup4.py` stopped at p3 source 95 of variant 1 (93 attempts, 37 ok, in its `.partial`).
+  - Both resume from their checkpoints. Not restarted yet: asking the user first.
+- **16:32 user: "yeah restart both".** Restarted keep_awake, `phase23.py test` (resumes from delta 100; log runs/phase23_test2.log), and the phase 21 builder chain as passes 3–8 (full build, all three stores).
+- **16:5x Phase 23 done** (resumed run). Analysis (runs/phase23_analyze.log and runs/gemma3-4b-phase23/analysis.md):
+  - 70 / 119 facts were trained on two contexts, and the training use questions go 13 → 60 / 70 right (P1 holds);
+  - the test two-hop targets get 2 / 43 (P2 fails; phase 12: 4);
+  - train fixes are 91 (P3 holds) and held-out broken is 14 (P4 holds).
+  - Findings 62–63 are written in RESULTS.

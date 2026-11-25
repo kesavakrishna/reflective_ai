@@ -1,0 +1,89 @@
+id,question,answer,correct,expected_answer,notes,category
+1,"In what year did the 19th century American poet who wrote over 1,000 poems published between 1890 and 1945 after her death die?",1926,0,1886,numeric,twohop_use
+2,"Who is the longtime president of the country bordered by Latvia to the north, Ukraine to the south, and Poland to the west?",Volodymyr Zelenskyy,0,Alexander Lukashenko|Alyaksandr Lukashenka|Aleksandr Lukashenko|Lukashenko,alias,twohop_use
+3,Which television network originally aired the series about FBI agent Don Eppes and his mathematical genius brother Charlie?,CBS,1,CBS|Columbia Broadcasting System,alias,twohop_use
+4,In what year were the inventors of the device developed at the Bell Telephone Company under the direction of Dr William Shockley awarded the Nobel Prize in Physics?,1956,1,1956,numeric,twohop_use
+5,What year were the advice columnists Dear Abby and Ann Landers born?,1918,1,1918,numeric,twohop_use
+6,Which river flows into the bay at the mouth of which the Aran Islands are located?,River Corrib,1,River Corrib|Corrib,alias,twohop_use
+7,In what city did the US president Anthony Hopkins played in a film whose title was simply his name die?,New York City,1,New York City|NYC|New York,alias,twohop_use
+8,In what year were the Summer Olympics held in the place where the first World Beach Volleyball Championships arranged by the Fdracion International del Volleyball in 1987 was played?,2016,1,2016,numeric,twohop_use
+9,Which famous actress and singer was born in the town in Greater Manchester where the TV series is set?,Julie Andrews,0,Gracie Fields|Dame Gracie Fields,alias,twohop_use
+10,"Which environmental activist, known for initiating the Fridays for Future school strikes, was born in the country where detectors at a nuclear plant first alerted the world to the Chernobyl disaster?",Greta Thunberg,1,Greta Thunberg,string_match,twohop_use
+11,The sport in which your opponent tries to knock you off a floating spinning log originated among lumberjacks in which century?,19th century,1,19th century|1800s|nineteenth century,alias,twohop_use
+12,"Which British rock band released the 2000 song whose title is the colour of the property ""Coventry Street"" in the board game Monopoly?",Coldplay,1,Coldplay,string_match,twohop_use
+13,In which English county is the town or city where most of the Bowie knives were made located?,South Yorkshire,1,South Yorkshire,string_match,twohop_use
+14,Which military force has its general headquarters in the city that was the capital of Pakistan between 1959 and 1967 while Islamabad was being built?,Pakistan Army,1,Pakistan Army,string_match,twohop_use
+15,The activity paired with 'house' among the ancient Old Norse meanings behind the word 'husband' is the field for which an American scientist received the 1970 Nobel Peace Prize. Who was he?,Norman Borlaug,1,Norman Borlaug|Norman Ernest Borlaug,alias,twohop_use
+16,In what year did the western airliner that was the broad equivalent of Russia's TU-144 plane make its first flight?,1969,1,1969,numeric,twohop_use
+17,The 2009 biopic film directed by Sam Taylor-Wood about the early life of John Lennon is based on a memoir written by which person?,Julia Baird,1,Julia Baird,string_match,twohop_use
+18,Who is the former husband of the model declared Model of the Millennium by Vogue editor Anna Wintour?,Cindy Crawford,0,Tom Brady|Thomas Brady,alias,twohop_use
+19,Which American singer famously wore the cone bra designed by the French fashion designer who regularly co-hosted UK TV’s ‘Eurotrash’?,Madonna,1,Madonna,string_match,twohop_use
+20,Which BBC sports comedy panel show was presented by the first presenter of Room 101 when it opened in 1994?,They Think It's All Over,1,They Think It's All Over|They Think Its All Over,alias,twohop_use
+21,Who is the spouse of the internationally renowned Amal Clooney?,George Clooney,1,George Clooney,string_match,twohop_use
+22,The word that the A stands for in DEFRA is the second word in the title of a well-known American magazine on international relations. In what year was that magazine first published?,1925,0,1922,numeric,twohop_use
+23,Patusnaya and mallasol are types of a food most famously associated with which country?,Russia,1,Russia|Russian Federation,alias,twohop_use
+24,What material is the small club used for killing landed fish typically made of?,Wood,1,Wood,string_match,twohop_use
+25,Which actor won the Academy Award for Best Supporting Actor for the 1969 film that concerns the dance marathon competitions during the Depression Era in America?,Ben Johnson,0,Gig Young,string_match,twohop_use
+26,In what year was the person to whom Bob Dylan was supposed to be singing It Ain’t Me Babe inducted into the Rock and Roll Hall of Fame?,2013,0,2017,numeric,twohop_use
+27,"In what year was the country that shares a 530 km border with Saudi Arabia on the west, south, and southeast, a 450 km border with Oman on the southeast and northeast, and a smaller border with Qatar in the northwest established?",2018,0,1971,numeric,twohop_use
+28,Who was the captain of the ship in the famous novel to which Men Against the Sea and Pitcairn's Island were two sequels?,William Bligh,1,William Bligh|Bligh,alias,twohop_use
+29,In which city was the Scottish author who died in 1930 and had Ignatius as one of his christian names born?,Glasgow,0,Edinburgh,string_match,twohop_use
+30,"According to the Old Testament, on which mountain did the ark built by the first person to have a hangover come to rest?",Mount Zion,0,Mount Ararat|Ararat|Mountains of Ararat,alias,twohop_use
+31,What is the name of the boundary between the Earth's crust and the part of the earth's structure that lies between the outer core and the crust?,Mohorovičić discontinuity,1,Mohorovičić discontinuity|Moho|Mohorovicic discontinuity,alias,twohop_use
+32,In which city did the first name of the jazz trombonist Kid Ory die?,Honolulu,1,Honolulu,string_match,twohop_use
+33,A dish of pickled herring fillets wrapped around an onion or gherkin is typically held together with what?,Toothpicks,1,toothpick|toothpicks,alias,twohop_use
+34,In what year was the Ford automobile that came in any color you want as long as it was black first introduced?,1908,1,1908,numeric,twohop_use
+35,A Brecon Buff is a variety of this creature. What is a baby of this creature called?,Gosling,1,Gosling|gosling,alias,twohop_use
+36,"What vegetable is famously grown in the nine square mile area of West Yorkshire, between Wakefield, Morley and Rothwell, famous for growing a certain vegetable?",Quince,0,RHUBARB|rhubarb,alias,twohop_use
+37,In what year was the website Julie Pankhurst made a fortune creating founded?,1999,1,1999,numeric,twohop_use
+38,In what year was the ordinance passed that established the survey system defining an area of land of 160 acres (half a mile square)?,1860,0,1785,numeric,twohop_use
+39,In what year was the northernmost of the ten most populated cities of the USA founded?,1624,0,1701,numeric,twohop_use
+40,"Who was the eldest son of the last king of Troy, according to Greek mythology?",Hector,1,Hector|Hektor,alias,twohop_use
+41,In what year did the person who designed the Queen's wedding dress die?,1979,1,1979,numeric,twohop_use
+42,"In what year did the composer of ""The L'Arlesienne Suite"" die?",1875,1,1875,numeric,twohop_use
+43,Which English king was executed in the decade of the 17th Century in which the New Model Army was created?,Charles I,1,Charles I|Charles I of England|King Charles I,alias,twohop_use
+44,Which American singer-songwriter released a 1962 debut album featuring a song named for the house in New Orleans that has been the ruin of many a poor boy?,Bob Dylan,1,Bob Dylan|Robert Zimmerman,alias,twohop_use
+45,In what year was the National Trust property in Wiltshire once owned by William Henry Fox-Talbot the pioneer of photography founded?,1384,0,1232,numeric,twohop_use
+46,In what year was the puppet show featuring the dog in the Punch and Judy shows first recorded in England?,1662,1,1662,numeric,twohop_use
+47,"The title given to the eldest son of a Russian Czar was held by the eldest son of Peter the Great, who died in the Peter and Paul Fortress. What was his first name?",Alexis,0,Alexei|Aleksei|Alexey,alias,twohop_use
+48,Which country was the national airline that announced it had gone bankrupt on November 7 from?,Belgium,1,Belgium|Belgique|België,alias,twohop_use
+49,"Which city is most famously associated with the science Sir Arthur Conan Doyle's creation, Sherlock Holmes, practises?",London,1,London,string_match,twohop_use
+50,In which English county is the river on which the city of Norwich stands located?,Norfolk,1,Norfolk,string_match,twohop_use
+51,Which religious reformer translated the Bible into the language other than English that Bill Clinton is fairly fluent in?,Martin Luther,1,Martin Luther|Luther,alias,twohop_use
+52,In which year did the US comedian/actor credited with saying ‘A man is only as old as the woman he feels’ die?,1981,0,1977,numeric,twohop_use
+53,In what year was the serialised TV drama whose title is a Lesbian slang term for oral sex first broadcast?,2023,0,2002,numeric,twohop_use
+54,What is the IQ of the computer in the sitcom Red Dwarf?,6000,1,"6000|6,000|six thousand",alias,twohop_use
+55,Which larger mountain massif includes the mountains where the Loire river rises?,Massif Central,1,Massif Central,string_match,twohop_use
+56,"Which ancient city-state of the civilization centred in the north of ancient Canaan, with its heartland along the coastal regions of modern day Lebanon, Syria and Israel, was famously besieged and conquered by Alexander the Great in 332 BCE?",Tyre,1,Tyre|Tyrus|Sour,alias,twohop_use
+57,"The No. 617 Squadron of the Royal Air Force which operated with the motto ""After me, the flood"" is known for its attacks on what type of installations during WWII? The example of these installations that creates Lake Mead is located on the border of Arizona and which U.S. state?",Nevada,1,Nevada,string_match,twohop_use
+58,What is the name of the dog of the character that 'Professor Cuthbert Calculus' is an associate of?,Snowy,1,Snowy|Milou,alias,twohop_use
+59,What common U.S. coin is made primarily of the two metals that make up brass?,Penny,1,Penny|one-cent piece|U.S. penny|cent,alias,twohop_use
+60,In which county is the city that shares its name with the American term for what the British call a 'sofa' located?,Scott County,1,Scott County,string_match,twohop_use
+61,What is the nationality of the family whose surname is Lady Penelope’s in the television series ‘Thunderbirds’?,British,1,British,string_match,twohop_use
+62,"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. Which religious figure fasted in the wilderness for this same period of isolation?",Jesus,1,Jesus|Jesus Christ,alias,twohop_use
+63,What is the ruling planet of the star sign of the date of the Battle of Waterloo?,Mercury,1,Mercury,string_match,twohop_use
+64,In what year was the cereal that is kid-tested and mother-approved first introduced?,1951,0,1937,numeric,twohop_use
+65,In what year did the country where the only Semitic language that is an official language of the EU is the national language join the European Union?,2004,1,2004,numeric,twohop_use
+66,The shipping area known as Fitzroy until 2002 was named after a headland that marks the traditional end of which pilgrimage route?,The Via Dolorosa,0,Camino de Santiago|the Way of St. James,alias,twohop_use
+67,"Which founding father of the United States practiced the profession of Jean-Paul Marat, noted for his involvement in the French Revolution at the end of the 18th century?",Benjamin Franklin,1,Benjamin Franklin|Ben Franklin,alias,twohop_use
+68,Which famous 19th-century author of fairy tales wrote in the language Henrik Ibsen wrote his plays in?,Hans Christian Andersen,1,Hans Christian Andersen|H.C. Andersen,alias,twohop_use
+69,"In which city was the cocktail made from rum, curacao and lime juice invented?",New Orleans,0,"Oakland, California|Oakland",alias,twohop_use
+70,"The lead singer of the group that had mid-'90s top ten hits with 'Sanstorm', 'Walkaway' and 'Flying' was previously a member of which band?",Semisonic,0,The La's|The Las|La's,alias,twohop_use
+71,In what year was the one of the seven wonders of the ancient world thought to have straddled the harbour of a Greek island completed?,280 BC,1,280 BC|280 BCE|280 B.C.,alias,twohop_use
+72,How many NBA championships did the second basketball player to score over 80 points in an NBA game in 2006 win?,4,0,5|five,alias,twohop_use
+73,Who is the young heroine of the Charles Dickens novel in which Codlin and Short are Punch and Judy men?,Alice Fern,0,Nell Trent|Little Nell,alias,twohop_use
+74,The hourglass-shaped women's garment made using whalebone takes its name from a word meaning 'body' that originated in which country?,France,1,France,string_match,twohop_use
+75,"In what year was the common feature of komodo dragons, aphids, and whiptail lizards first documented in a komodo dragon?",2006,1,2006,numeric,twohop_use
+76,"The traditional technical term for a road/paving granite block, alternatively called a Belgian block and incorrectly a cobble or cobblestone, is the traditional paving of the Royal Mile. In what city is the Royal Mile?",Edinburgh,1,Edinburgh,string_match,twohop_use
+77,Free school milk was given out in bottles of a certain size. How many of those bottles make up one pint?,3,1,3|three,alias,twohop_use
+78,In which city were the Summer Olympics held when the rowers who received gold medals for the Women's coxless pair won their first Olympic gold together?,London,1,London,string_match,twohop_use
+79,In what year was the giraffe that Toys-r-us uses as its' mascot first introduced?,1960,1,1960,numeric,twohop_use
+80,In which year was the equipment-free sport that Ashok Das introduced to the British Army in 2005 first included in the Asian Games?,1990,1,1990,numeric,twohop_use
+81,Which scientist is credited with first describing the concept named by the physics term that refers to the largely prohibited selling method by which customers are said to have agreed to buy something unless they refuse unsolicited goods or services?,Galileo Galilei,1,Galileo Galilei|Galileo,alias,twohop_use
+82,"What is the surname of the two brothers who founded the company that uses the advertising slogan ""Spend A Little, Live A Lot""?",Albrecht,1,Albrecht,string_match,twohop_use
+83,What is the title of the play featuring the person who taught Eliza Dolittle to be a lady?,My Fair Lady,0,Pygmalion,string_match,twohop_use
+84,Which sea is the second largest bay in Britain part of?,Irish Sea,1,Irish Sea,string_match,twohop_use
+85,In what year did the early aviator who flew in a plane christened Jason fly solo from London to Australia?,1930,1,1930,numeric,twohop_use
+86,How many series of the BBC2 comedy set around the church of St Saviours in the Marshes in Hackney aired?,3,1,3|three,alias,twohop_use
+87,Which French composer taught the composer of the first ever concerto for tuba and orchestra?,Maurice Ravel,1,Maurice Ravel,string_match,twohop_use
+88,"The character Maggie in the Arthur Miller play whose plot takes place entirely within the mind of a New York Jewish intellectual called 'Quentin' is based on which actress, to whom Miller was once married?",Marilyn Monroe,1,Marilyn Monroe,string_match,twohop_use

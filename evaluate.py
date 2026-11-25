@@ -74,8 +74,9 @@ if __name__ == "__main__":
                         help="use corrections only if top-1 cosine similarity >= this (phase 4)")
     parser.add_argument("--retrieve-by", default=None,
                         help="retrieve corrections with this column of the questions CSV instead of the question (phase 6)")
-    parser.add_argument("--style", choices=["chain"], default=None,
-                        help="chain: name the described entity, then answer (phase 7)")
+    parser.add_argument("--style", choices=["chain", "step"], default=None,
+                        help="chain: name the described entity, then answer (phase 7); "
+                             "step: corrections framed as a possible step, not the answer (phase 20)")
     parser.add_argument("--out", default=None, help="also save this run's graded attempts to this CSV")
     args = parser.parse_args()
     evaluate(limit=args.limit, reset=args.reset, questions_path=args.questions,

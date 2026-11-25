@@ -1,0 +1,2 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-25T17:42:29.214774+00:00,Provide any year that occurred during the life of author H. P. Lovecraft.,1903,0,1890-1937,,104;63;114,numeric,trivia

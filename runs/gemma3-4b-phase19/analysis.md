@@ -9,7 +9,16 @@ Frontier checker (pilot rule): moonshotai/kimi-k3.1-pro
 
 ## Coverage (every fired item has a reply from every arm)
 
-- dev_para: no; dev_neardup2: no; p11_train: yes; p11_paraphrase: yes; p11_holdout: yes; p11_twohop: yes; p11_neardup: yes; p11_neardup2: yes; p13_train: no; p13_holdout: no; p13_paraphrase: no; p13_twohop: no; p13_neardup: no
+- dev_para: yes; dev_neardup2: yes; p11_train: yes; p11_paraphrase: yes; p11_holdout: yes; p11_twohop: yes; p11_neardup: yes; p11_neardup2: yes; p13_train: yes; p13_holdout: yes; p13_paraphrase: yes; p13_twohop: yes; p13_neardup: yes
+
+## Dev (phase 11 dev sets + phase 13 sets; reported, no tuning)
+
+| checker | keeps dev paraphrases | blocks dev near-dups | p13: keeps paraphrases | keeps train | blocks near-dups | two-hop fired kept | two-hop fixes kept | near-dup copies |
+|---|---|---|---|---|---|---|---|---|
+| self | 98.4% | 86.3% | 95.6% | 98.6% | 89.1% | 74.1% | 13 / 17 | 6 |
+| self+num | 98.4% | 88.2% | 95.6% | 98.6% | 95.7% | 74.1% | 13 / 17 | 5 |
+| kimi-self+num | 100.0% | 98.0% | 98.5% | 100.0% | 100.0% | 0.0% | 0 / 17 | 4 |
+| kimi-step+num | 100.0% | 86.3% | 100.0% | 100.0% | 91.3% | 94.0% | 17 / 17 | 4 |
 
 ## Test (phase 11 sets)
 

@@ -1,0 +1,5 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes
+1,2026-11-25T18:07:58.251454+00:00,"What decade were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?",1960s,1,1960s|the 1960s|the sixties|sixties,,6;4;17,alias
+2,2026-11-25T18:08:01.107089+00:00,"Saint Fidelis Church, otherwise known as The Cathedral of the Plains, is located in which continent?",North America,1,North America,,11;88;134,string_match
+3,2026-11-25T18:08:03.981075+00:00,Which king was the suffragette killed by during the 1913 Derby?,Edward VII,0,George V|King George V,,22;119;84,alias
+4,2026-11-25T18:08:07.799489+00:00,"Michael, John, Steven and Susan are the children of which former US First Lady?",Eleanor Roosevelt,0,Betty Ford|Elizabeth Ford|Elizabeth Bloomer Ford,,57;67;73,alias

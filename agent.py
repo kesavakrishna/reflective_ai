@@ -29,11 +29,17 @@ LOREM = (
 )
 
 
-def _correction_block(corrections):
+CORRECTION_HEADER = "Corrections to questions you answered wrong before, which may apply:\n"
+# Phase 20: the same corrections, framed as a possible step rather than the answer (RESULTS.md, "Phase 20 design").
+STEP_HEADER = ("Corrections to questions you answered wrong before. They are not the answer to this question, "
+               "but one of them may be a step on the way to it:\n")
+
+
+def _correction_block(corrections, header=CORRECTION_HEADER):
     if not corrections:
         return ""
     return (
-        "Corrections to questions you answered wrong before, which may apply:\n"
+        header
         + "\n".join(
             f"- Q: {c['question']}\n  Your wrong answer: {c['wrong_answer']}. Correct answer: {c['correct_answer']}."
             for c in corrections
@@ -68,7 +74,7 @@ def build_prompt(question, lessons, corrections=None, correction_block=None, sty
     # With no corrections this is byte-identical to the phase 1/2 prompt, so those runs stay comparable.
     # correction_block overrides the formatted corrections (the lorem placebo uses this slot).
     if correction_block is None:
-        correction_block = _correction_block(corrections)
+        correction_block = _correction_block(corrections, STEP_HEADER if style == "step" else CORRECTION_HEADER)
     if lessons:
         lesson_block = (
             "Lessons from your past mistakes that may apply:\n"

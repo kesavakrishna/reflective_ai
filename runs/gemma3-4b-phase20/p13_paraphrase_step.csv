@@ -1,0 +1,3 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-25T18:01:57.777250+00:00,"In 1982, which Smokey Robinson song reached number nine in Japan?",I SECOND THAT EMOTION,1,'I SECOND THAT EMOTION'|El Chupa Nibre|I Second That Emotion|I second that emotion,,20;98;121,alias,trivia
+2,2026-11-25T18:02:00.073628+00:00,What is the country name for the bird called the 'rud' or ruddock?,Robin,1,Robin|Robin (bird)|Robin (disambiguation),,109;112;72,alias,trivia
