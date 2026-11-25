@@ -19,6 +19,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 15** (one Yes/No prompt that names both cases, "needed as a step" to keep and "a different role" to block): Gemma then says Yes to almost everything, keeping 94% of near-duplicates and all two-hop use. The two-case judgement is beyond a single Yes/No for the 4B model, so phase 14's trade-off stands. See [Phase 15](#phase-15--results).
 - **Phase 16** (the 2 × 2 of key position and clamp in the edit, on dev): the key explains phase 12's gain. The subject key lifts edit success from 47% to 75% and paraphrase transfer from 11–13% to 30–32% at either clamp. The clamp barely binds at this weight decay: 88–94 of 129 deltas are identical at clamps 2 and 4. It moves drift by only 4–6 held-out items. See [Phase 16](#phase-16--results). All phases are summarized in [SUMMARY.md](SUMMARY.md).
 - **Phase 18** (a two-step fit check: Gemma decomposes the new question, then the self-check runs on each intermediate step): it fails. Gemma splits 82–96% of every question type into steps, one-fact paraphrases included. A matching step is as common for paraphrases as for two-hop questions, so the check drops a quarter of paraphrases (accuracy 88.5% → 78.7%) and lets more near-duplicates through. Gemma's one-shot self-check with the number rule stays the best fit check. See [Phase 18](#phase-18--results).
+- **Phase 19** (a larger model, Kimi K3.1 Pro, as the fit checker; Gemma still answers): size moves the trade-off but doesn't beat it. With the plain prompt Kimi lets 1 of 90 near-duplicates through and leaves 4 copies, the best near-duplicate safety yet. But it blocks every two-hop question, so two-hop accuracy falls to the memory-off level. With the two-case prompt it keeps step use (22 / 23 fixes) and ends up tied with Gemma's own self+num (8 near-duplicates through, 9 copies). See [Phase 19](#phase-19--results).
 
 ## Question
 
@@ -1399,6 +1400,109 @@ The number rule from phase 14 applies on top, so the checker is **decomp+num**. 
 - **Composed, not live,** as in phases 14–15.
 - **The run chain stopped after dev.** `Start-Process -PassThru` returned a blank ExitCode and the loop broke on it, so test was started by hand. The scoring itself was unaffected.
 
+## Phase 19 design — a larger model as the fit checker (pre-registered 2026-11-24, before any scoring)
+
+Four prompt designs on Gemma 3 4B (phases 11, 14, 15 and 18) leave 6 of 90 test near-duplicates through. The two-case prompt that should keep step use and block role swaps collapsed to "Yes" (finding 45). Phase 19 asks whether that is a limit of the 4B checker. Gemma 3 4B still answers every question; only the keep/block judgement moves to a larger model over the API.
+
+**Checkers.**
+- **Gemma 3 12B** (`google/gemma-3-12b-it`): the same family at 3× the size, which isolates size.
+- **One frontier-class model,** chosen by a pilot on 20 dev items before any scoring: the first of `z-ai/glm-5.3-flash` and `moonshotai/kimi-k3.1-pro` with no errors and a median latency ≤ 10 s.
+- **Not used:** Nemotron, which wrote every near-duplicate, and Mistral Large, which verified them (an item was accepted when Mistral's answer differed from the stored one). Either would be circular.
+
+**Prompts and rule.**
+- Each checker gets phase 11's `SELF_PROMPT` and phase 15's two-case `STEP_PROMPT`, unchanged. Temperature is 0.
+- The decision is the first "yes" or "no" in the reply, after any reasoning block is removed. A reply with neither counts as No, and its rate is reported.
+- The number rule applies on top, giving four arms: `g12-self+num`, `g12-step+num`, `F-self+num`, `F-step+num`.
+- Answers are composed from the existing off and gated runs, as in phases 14–18. There is no tuning, so dev (phase 11 dev and phase 13 sets) is reported alongside test (phase 11 sets).
+
+**Headroom.** On test, self+num lets 6 of 90 distinct near-duplicates through, with 8 copies. 3 of those copies are Gemma's own memory-off answer, which no checker can remove. The test sets have been read four times.
+
+**Deviations after the pilot** (recorded before any scoring; the user chose the option, 2026-11-24):
+- **No 12B arm.** Gemma 3 12B returns 404 for this account (listed, not deployed), so prediction 1 isn't run.
+- **The latency rule is relaxed.** No candidate met it. GLM 5.3 Flash took about 155 s per call and Kimi K3.1 Pro about 53 s, mostly gateway queueing; both timed out at 60 s in the pilot. Kimi K3.1 Pro is used as the frontier checker, with 6 parallel calls and a 300 s timeout.
+- **Test first.** Phase 11's sets are scored before the dev sets.
+
+**Predictions** (test):
+
+1. **Size helps with the same prompt.** g12-self+num lets ≤ 4 of 90 near-duplicates through and keeps ≥ 95% of paraphrases.
+2. **A capable reader takes the plain prompt literally and blocks step use.** F-self+num keeps ≤ 40% of fired two-hop questions (Gemma 4B: 72.4%).
+3. **The two-case prompt works once the checker is capable.** F-step+num:
+   - keeps ≥ 95% of paraphrases;
+   - keeps ≥ 21 / 23 two-hop fixes;
+   - lets ≤ 4 of 90 near-duplicates through (Gemma 4B with the same prompt: 68).
+4. **End to end, the better frontier arm beats self+num:**
+   - near-duplicate copies ≤ 5 (self+num: 8);
+   - paraphrase accuracy within 1 point of self+num;
+   - two-hop accuracy ≥ 47.4%.
+
+## Phase 19 — results
+
+`phase19.py score test` and `analyze` write to `runs/gemma3-4b-phase19/`. Kimi's replies are in `replies_kimi_{self,step}.csv` and the report is in `analysis.md`.
+- **Calls:** 429 fired test items × 2 prompts = 858. The gateway's rate limit failed 239 calls after retries. Those were re-asked in two more passes until every item had a reply. No failure was ever counted as No.
+- **Replies:** none was unparseable. Throughput was about 20 s per item with 6 parallel calls.
+- **Dev:** still being scored (617 items × 2). Its table will be added here when it finishes. Nothing below depends on it, because no rule was tuned.
+
+**Test (phase 11 sets):**
+
+| checker | keeps paraphrases | keeps train | near-dups kept (of 90) | two-hop fired kept | two-hop fixes kept | paraphrase acc. | two-hop acc. | train acc. | near-dup copies | near-dup broke |
+|---|---|---|---|---|---|---|---|---|---|---|
+| gate | 100% | 100% | 90 | 100% | 23 / 23 | 89.4% | 46.5% | 100% | 24 | 23 |
+| self+num (Gemma 4B) | 97.4% | 98.3% | 6 | 72.4% | 21 / 23 | 88.5% | 47.4% | 99.2% | 8 | 2 |
+| kimi-self+num | 98.3% | 100% | 1 | 0.0% | 0 / 23 | 88.9% | 31.6% | 100% | 4 | 0 |
+| kimi-step+num | 99.1% | 100% | 8 | 90.5% | 22 / 23 | 89.4% | 47.4% | 100% | 9 | 3 |
+
+The memory-off two-hop accuracy is 31.6%, so kimi-self+num gives up the whole two-hop gain.
+
+### Predictions
+
+1. **Not run.** Gemma 3 12B isn't deployed for this account (see the deviations above).
+2. **Holds, fully.** kimi-self+num keeps 0 of the fired two-hop questions (≤ 40% predicted; Gemma 4B: 72.4%).
+3. **Fails on near-duplicates.** kimi-step+num keeps 99.1% of paraphrases and 22 / 23 two-hop fixes, both as predicted. But it lets 8 of 90 near-duplicates through (≤ 4 predicted). That is still far better than Gemma 4B with the same prompt (68).
+4. **Fails for both arms.**
+   - kimi-self+num: copies 4 (pass) and paraphrase accuracy 88.9% (pass), but two-hop accuracy is 31.6% (fail).
+   - kimi-step+num: paraphrase 89.4% (pass) and two-hop 47.4% (pass), but copies are 9 (fail).
+
+### Findings
+
+53. **A capable reader takes the plain prompt literally, and so gives up step use.**
+   - With phase 11's prompt, Kimi lets 1 of 90 near-duplicates through, breaks no answers, and leaves 4 copies. 3 of those copies are Gemma's own memory-off answer, so that is the floor plus one.
+   - The one it keeps (Bono's "hall" against the stored "venue") is an item whose Phase 10 verification timed out, and the two questions arguably ask the same thing.
+   - It also blocks every two-hop question. A two-hop question isn't "exactly the same thing", so this is the right reading of the prompt, and two-hop accuracy falls to the memory-off level (−15.8 points).
+   - So the 4B self-check's 72% two-hop keep rate, the source of its two-hop gain since phase 11, comes from leniency, not judgement.
+54. **The two-case prompt works once the checker is capable, but only reaches Gemma's self+num level.**
+   - Gemma 4B said Yes to almost everything with this prompt (finding 45). Kimi uses it as written:
+     - it keeps 90.5% of fired two-hop questions and 22 of 23 fixes, the best of any checker so far;
+     - it keeps 99% of paraphrases;
+     - it lets 8 near-duplicates through, against Gemma's 68.
+   - End to end it ties Gemma 4B's self+num:
+     - paraphrase accuracy is 0.9 points higher and two-hop accuracy is the same;
+     - copies are 9 against 8, and broken answers are 3 against 2.
+   - A much larger checker buys no net gain over the one-line local self-check.
+55. **The near-duplicates kimi-step keeps show that "needed as a step" is fuzzy, not that the checker is weak.** Of its 8 (7 questions, Chitty being in both sets):
+   - **A real step that the answerer misuses.** In Chitty Chitty Bang Bang, Caractacus Potts really is the step to "who plays the character…" (Dick Van Dyke). Kimi is right to keep it, but Gemma then answers with the step, which is a copy. Gemma's self+num keeps it too. Phase 18's decomposition missed this step (finding 52); Kimi sees it.
+   - **Related facts a reader could defend as steps:**
+     - Venice's 40-day wait against the word "quarantine", in two items, one of which breaks a correct answer;
+     - *Mutiny on the Bounty* against "the Bounty Trilogy", a copy.
+   - **The dubious Bono item.**
+   - **Three plain misses:**
+     - komodo dragons ("asexual" against "reptiles");
+     - school-milk "cartons" against "bottles". "Third" against "half" is a number written as a word, so the number rule doesn't catch it.
+     - "marketing" against "physics" term, where "inertia selling" makes the stored answer half-right.
+   - The plain prompt blocks all of these, and also all step use. The two-case prompt keeps step use and lets these through. That trade-off belongs to the task definition: whether a related fact counts as a step is itself a judgement call. It isn't a capacity limit of the checker.
+56. **Checker size moves the operating point along the trade-off, but doesn't beat it.**
+   - For near-duplicate safety, kimi-self+num (4 copies, 0 broken) is the best checker yet, at the price of two-hop use.
+   - For balance, Gemma 4B self+num, run locally on one forward pass, is as good as a frontier model with the two-case prompt.
+   - The one residual harm both share (Chitty) is on the answering side: a correct step that the 4B answerer copies instead of using.
+
+### Phase 19 caveats
+
+- **One frontier model, no 12B.** The size question within Gemma's family (P1) is still open.
+- **The test sets have now been read five times** (phases 11, 14, 15, 18, 19). The differences between arms are a few items out of 90, which is the margin the larger-fresh-set candidate is meant to fix.
+- **Composed, not live,** as in phases 14–18. Kimi judges the same retrieved pair that the live gate would see.
+- **Latency.** About 20 s per call through the gateway (6 in parallel), so this is a measurement of judgement, not a usable inline gate.
+- **The near-duplicate pool includes some items whose Phase 10 verification timed out** (Bono). Every arm is scored on the same pool, so comparisons are fair, but a single kept item can be the item's fault.
+- **API sampling.** Temperature 0, but the gateway doesn't promise determinism. The 239 re-asked calls are fresh samples.
+
 ## Where this goes next
 
 This experiment is one slice of a longer arc. Done so far:
@@ -1418,7 +1522,8 @@ This experiment is one slice of a longer arc. Done so far:
 - the step-vs-role prompt ([Phase 15](#phase-15--results));
 - key position against clamp in the edit ([Phase 16](#phase-16--results));
 - a consolidated write-up of phases 1–16 ([SUMMARY.md](SUMMARY.md));
-- the decompose-then-match fit check ([Phase 18](#phase-18--results)).
+- the decompose-then-match fit check ([Phase 18](#phase-18--results));
+- a larger model (Kimi K3.1 Pro) as the fit checker, on test ([Phase 19](#phase-19--results)).
 
 Candidates now (none started; each needs a go-ahead):
 
@@ -1432,8 +1537,20 @@ Candidates after Phase 17 (none started; each needs a go-ahead):
 
 Candidates after Phase 18 (none started; each needs a go-ahead):
 
-- **A larger model as the fit checker.** Gemma still answers; one of the API models used to build the sets judges "same question?" on the fired items. That is about 1,000 Yes/No calls, composed as in phases 14–18. It tests whether the residual role swaps (finding 52) are a capacity limit of the 4B checker, or simply hard.
+- **A larger model as the fit checker.** *Done as Phase 19 (2026-11-24, approved: "commit the changes and then proceed with 1"), with Kimi K3.1 Pro and no 12B: it trades two-hop use for near-duplicate safety but doesn't beat self+num (findings 53–56). Dev still scoring.* Gemma still answers; one of the API models used to build the sets judges "same question?" on the fired items. That is about 1,000 Yes/No calls, composed as in phases 14–18. It tests whether the residual role swaps (finding 52) are a capacity limit of the 4B checker, or simply hard.
 - **A larger fresh near-duplicate set** (unchanged from above): the test sets have now been read four times.
+- **An edit trained for use, not recall** (unchanged; lowest expected value).
+
+Candidates after Phase 19 (none started; each needs a go-ahead):
+
+- **A three-way fit check: same, step, or unrelated.** The checker labels each retrieved pair:
+  - "same": use the stored answer as now;
+  - "step": hand the stored fact to Gemma as context, with phase 7's chain prompt, rather than as the answer;
+  - "unrelated": block.
+
+  This targets the harm both good checkers share. In Chitty Chitty Bang Bang, a correct step gets copied as the answer (finding 56). It also targets kimi-self's lost two-hop gain (finding 53). It needs new Gemma generations on the items labelled "step": on test, 104 fired items get "step" Yes and "same" No, 95 of them two-hop.
+- **A larger fresh near-duplicate set.** The arms now differ by a few items out of 90, and the test sets have been read five times. This is now the main limit on telling checkers apart.
+- **Gemma 3 12B as the checker, locally in 4-bit** (prediction 1 is still open). It may not fit beside the 4B answerer in 8 GB, so it would run as a separate scoring pass.
 - **An edit trained for use, not recall** (unchanged; lowest expected value).
 
 - **Why the self-check keeps two-hop use.** *Started as Phase 15. Partly answered by phase 14 (finding 44): a stricter prompt keeps less of it.* What's still open is whether a check can tell "this question needs the stored fact as a step" (keep) from "this question asks about a different role or field of the same item" (block). A probe would compare margins by item type, and one prompt naming both cases.
@@ -1608,3 +1725,11 @@ Phase 17:
 Phase 18:
 
 - `fit_check.DECOMPOSE_PROMPT` (and `DECOMPOSE_PROMPT_V1`, pilot only), `parse_steps`, `decompose`; `phase18.py` (`score dev|test`, `analyze`) → `runs/gemma3-4b-phase18/`: `decomp.csv` (raw and parsed decompositions), `match_{set}.csv`, `analysis.md`, `analysis_dev.md`; logs `runs/phase18_pilot_v1.log`, `runs/phase18_pilot.log`, `runs/phase18_dev.log`, `runs/phase18_test.log`, `runs/phase18_chain.log`
+
+Phase 19:
+
+- `phase19.py` (`pilot`, `score test|dev`, `analyze`) → `runs/gemma3-4b-phase19/`:
+  - `pilot.csv`, `frontier.txt`, `models.txt`;
+  - `replies_kimi_self.csv` and `replies_kimi_step.csv` (raw replies, keyed by stored and new question);
+  - `analysis.md`.
+- Logs: `runs/phase19_pilot.log`, `runs/phase19_test.log`, `runs/phase19_{test,dev}_passN.log`, `runs/phase19_chain.log`, `runs/phase19_analyze_test.log`.

@@ -1,0 +1,4 @@
+model,type,question,reply,yes,sec,error
+google/gemma-3-12b-it,paraphrase,Which actor portrayed Dr. Mark Sloan in the television series Diagnosis Murder?,,,,"NotFoundError: Error code: 404 - {'status': 404, 'title': 'Not Found', 'detail': ""Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not "
+z-ai/glm-5.3-flash,paraphrase,Which actor portrayed Dr. Mark Sloan in the television series Diagnosis Murder?,,,,APITimeoutError: Request timed out.
+moonshotai/kimi-k3.1-pro,paraphrase,Which actor portrayed Dr. Mark Sloan in the television series Diagnosis Murder?,,,,APITimeoutError: Request timed out.

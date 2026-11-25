@@ -950,3 +950,33 @@ The user approved candidate 1 ("go with the recommended one"). The design and pr
   - P2 holds; P1, P3 and P4 fail.
   - **Diagnostic:** none of self+num's 6 kept near-dups has the stored question as a step. Chitty is a single step; Lady Penelope and Bono are blocked on filler first steps; Belgian block, Pitcairn and Idiot Abroad pass on restatements. All 28 paraphrases lost were two-step splits.
   - Written up in RESULTS "Phase 18 — results" (findings 50–52), with an intro bullet, done-list entry, Files entry and candidate marked done. SUMMARY.md is updated to phases 1–18 (fit-check bullet, failed predictions, where next, phase map rows 17–18).
+
+## Phase 19 (larger fit checker): setup
+
+- **2026-11-24, approval.** "commit the changes and then proceed with 1". Phase 18 was committed as 3d8fb8a. Candidate 1 is a larger API model as the fit checker.
+- **Checker choice.** Nemotron 3.5 Super wrote every near-dup and Mistral Large 4 verified them (accepted when Mistral's answer differed from the stored one), so either as checker would be circular. Non-builder chat models listed by the API: google/gemma-3-12b-it (same family, 3× size), z-ai/glm-5.3-flash, moonshotai/kimi-k3.1-pro.
+- **Blocked:** every chat call returns 403 "Authorization failed", for the old builder models too (Mistral, Nemotron) and for all three candidates. Listing models still works, which probably needs no key. The key in .env is no longer accepted. It last worked for the phase 13 builds on 2026-11-22. Waiting for the user.
+- **The user will renew the API key** (they chose "I'll renew the key"). Meanwhile I pre-registered Phase 19 in RESULTS: Gemma 3 12B plus one frontier model chosen by a 20-item latency pilot (GLM 5.3 Flash or Kimi K3.1 Pro), each with SELF_PROMPT and STEP_PROMPT plus the number rule, and four predictions.
+- **Key renewed by the user; it works.** Pilot outcomes (runs/phase19_pilot_try1.log, runs/phase19_pilot.log):
+  - google/gemma-3-12b-it: 404 "Function … Not found for account" on every call. It's listed but not deployed for this account, so the g12 arms (and P1) can't run over the API.
+  - z-ai/glm-5.3-flash: timed out at 60 s on all 9 items tried. One call with a 300 s timeout took 155 s (49 reasoning tokens, answered "Yes").
+  - moonshotai/kimi-k3.1-pro: timed out at 60 s in the pilot. One call with a 300 s timeout took 53 s for 72 tokens (61 of them reasoning), so the wait is queueing on the gateway, not long reasoning.
+  - Neither frontier candidate meets the pre-registered rule (0 errors, median ≤ 10 s). Asking the user before relaxing it.
+- Fixed phase19.py along the way: the models list comes from the pilot (models.txt); the pilot stops asking a model after its first error; P1 is reported as "not run" without g12.
+- **User chose "Kimi, test sets first".** Recorded the deviations in RESULTS (no g12 arm, the latency rule relaxed, test first). Launching detached with 6 workers and a 300 s timeout: test is 429 items × 2 prompts, then dev is 617 × 2.
+- **22:56 throughput:** 50 / 429 in 938 s, about 19 s per item with 6 workers. 97 rate-limit retries; 11 items failed and get re-asked on a re-run pass. Estimates: test done about 03:00, dev about 09:30.
+- **02:14 first test pass done:** self has 340 / 429 replies and step has 314 / 429. 204 calls failed after retries, nearly all RateLimitError, and are missing from the files. No traceback.
+- **02:15 fill pass:** stopped the chain's dev run (it had just started and written nothing) so test can be completed first, and backed up both reply files to runs/gemma3-4b-phase19/bak/. New detached chain (scratchpad phase19_fill.ps1; same 6 workers and 300 s timeout): re-run `score test` up to 6 passes until a pass has no failures, then the same for dev. Per-pass logs are runs/phase19_{test,dev}_passN.log, and the chain log is runs/phase19_chain.log. Failed calls are only re-asked, never counted as No, so the gaps don't bias the arms.
+- **03:09–03:14 fill passes:** test pass 1 re-asked 204 calls (35 failed again), and pass 2 re-asked those 35 with 0 failures. Both reply files now cover all 429 test items. 239 calls were re-asked in total. Dev pass 1 started at 03:14 (617 × 2).
+- **Test analysis** (`python phase19.py analyze`, log runs/phase19_analyze_test.log): 0 unparseable; full coverage on all p11 sets.
+  - kimi-self+num: 1 / 90 near-dups through (Bono, an item whose verification timed out), 4 copies, 0 broken, but 0% of two-hop kept, so two-hop accuracy is 31.6% (the off level).
+  - kimi-step+num: 8 / 90 through, 9 copies, 3 broken, 22 / 23 two-hop fixes, paraphrase 89.4%.
+  - Predictions: P2 holds, P3 fails (8 > 4), P4 fails for both arms.
+- **Item check** (scratchpad p19_items.py) on the near-dups kimi-step keeps:
+  - Chitty: Caractacus Potts really is a step; Gemma copies it.
+  - Venice 40 days, twice (one broken).
+  - The Bounty trilogy.
+  - Bono.
+  - Three plain misses: komodo, school-milk "third" vs "half" (a word number the number rule doesn't catch), and marketing vs physics.
+- On test, 104 fired items get "step" Yes and "same" No, 95 of them two-hop. That is the size of the three-way candidate.
+- Wrote "## Phase 19 — results" (findings 53–56), the intro bullet, the done list, candidates after Phase 19, and Files. The dev table gets added when dev finishes.
