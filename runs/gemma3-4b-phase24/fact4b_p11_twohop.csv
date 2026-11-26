@@ -1,0 +1,96 @@
+question,answer,correct,expected_answer,retrieved_correction_ids
+"In which Massachusetts town was the 19th century American poet who wrote over 1,000 poems published between 1890 and 1945 after her death born?",Amherst,1,Amherst,1;51;36
+"What is the nationality of the creator of the fictional detective Jack Frost, played on TV by David Jason?",British,1,British,2;4;91
+"What is the capital of the country bordered by Latvia to the north, Ukraine to the south, and Poland to the west?",Minsk,1,Minsk,3;35;51
+In what city is the series about FBI agent Don Eppes and his mathematical genius brother Charlie set?,Los Angeles,1,Los Angeles|LA|L.A.,4;2;61
+In what year was the device developed at the Bell Telephone Company under the direction of Dr William Shockley invented?,1947,1,1947,5;63;13
+Where was the actress who played 'Aunty Entity' in the film 'Mad Max Beyond the Thunderdome' born?,Nuttingham,0,"Nutbush, Tennessee|Nutbush",6;79;50
+In which country is the bay at the mouth of which the Aran Islands are located?,Ireland,1,Ireland|Éire,7;112;97
+In what year did the US president Anthony Hopkins played in a film whose title was simply his name resign from office?,1974,1,1974,9;30;119
+In which French town was the French prime minister executed for treason in 1945 born?,Paris,0,Châteldon|Chateldon,10;88;54
+In what year was the cooperative movement founded in the town in Greater Manchester where the TV series is set?,1829,0,1844,11;72;114
+Until what year was the place where the first World Beach Volleyball Championships arranged by the Fdracion International del Volleyball in 1987 was played the capital of Brazil?,1987,0,1960,12;118;43
+What is the capital of the country where detectors at a nuclear plant first alerted the world to the Chernobyl disaster?,Sweden,0,Stockholm,13;17;84
+"In which cycling race does the overall leader wear a jersey of the colour of the property ""Coventry Street"" in the board game Monopoly?",Tour de France,1,Tour de France|Le Tour de France,15;118;107
+In which city was the actor who played the title role in the TV western series Bronco born?,Los Angeles,0,New York City|New York|NYC,16;9;6
+The city that was the capital of Pakistan between 1959 and 1967 while Islamabad was being built is located in which province?,Punjab,1,Punjab,17;13;35
+In which country is the town or city where most of the Bowie knives were made?,England,1,England|United Kingdom,18;112;35
+What is the nationality of the first presenter of Room 101 when it opened in 1994?,British,1,British|English,19;61;25
+Who plays the character who buys the car from garage owner Mr Coggins and rebuilds it in the 1968 film Chitty Chitty Bang Bang?,Dick Van Dyke,1,Dick Van Dyke|Richard Van Dyke,20;66;6
+The activity paired with 'house' among the ancient Old Norse sources of the word 'husband' has its earliest known origins in which region?,Scandinavia,0,Fertile Crescent|Mesopotamia,21;111;39
+In what year did the western airliner that was the broad equivalent of Russia's TU-144 plane retire from service?,2003,1,2003,22;67;64
+In which country was the model declared Model of the Millennium by Vogue editor Anna Wintour born?,Brazil,1,Brazil|Brasil,23;50;25
+Which actor portrayed John Lennon in the 2009 biopic directed by Sam Taylor-Wood about the early life of John Lennon?,James Fox,0,Aaron Johnson|Aaron Taylor-Johnson,24;61;11
+In which year was the French fashion designer who regularly co-hosted UK TV’s ‘Eurotrash’ born?,1957,0,1952,25;61;52
+What is the nationality of the person to whom Bob Dylan was supposed to be singing It Ain’t Me Babe?,American,1,American|USA|United States|U.S.,29;61;44
+Who directed the 1969 film that concerns the dance marathon competitions during the Depression Era in America?,Sydney Pollack,1,Sydney Pollack,30;9;6
+Patusnaya and mallasol are types of a food traditionally harvested from which sea?,Black Sea,0,Caspian Sea|the Caspian Sea,31;38;28
+In which city was the company that manufactured the consumer electronics product sharing its name with the common name of the fruit Rubus Fructicosis headquartered?,Toronto,0,"Waterloo, Ontario|Waterloo",32;66;109
+"What is the nationality of the painter of 'Gypsy Girl' found in the Louvre, Paris?",Dutch,1,Dutch,33;25;27
+In what year was the famous novel to which Men Against the Sea and Pitcairn's Island were two sequels first published?,1792,0,1932,34;97;7
+"What is the capital of the country that shares a 530 km border with Saudi Arabia on the west, south, and southeast, a 450 km border with Oman on the southeast and northeast, and a smaller border with Qatar in the northwest?",Abu Dhabi,1,Abu Dhabi,35;3;76
+Which famous fictional detective was created by the Scottish author who died in 1930 and had Ignatius as one of his christian names?,Jack Frost,0,SHERLOCK HOLMES|Sherlock Holmes,36;2;4
+In which city was the singer songwriter whose name is an anagram of O UGLY NINE born?,Toronto,1,Toronto,37;29;95
+A dish of pickled herring fillets wrapped around an onion or gherkin is traditionally associated with which country?,Russia,0,Germany|Deutschland,38;31;102
+"According to the Old Testament, how old was the first person to have a hangover when the flood began?",The information provided does not state the age of Noah when he had a hangover or when the flood began.,0,600|600 years old|600 years,39;116;82
+What is the capital of the European country where UEFA was founded in 1954?,Switzerland,0,Bern|Berne,41;85;17
+"Approximately how thick, in kilometers, is the part of the earth's structure that lies between the outer core and the crust?",2900,1,"2900|2,900|2900 km|2,900 km",42;35;85
+In which U.S. state was the first name of the jazz trombonist Kid Ory born?,Louisiana,1,Louisiana|LA,44;98;117
+Who founded the company that produced the Ford automobile that came in any color you want as long as it was black?,Henry Ford,1,Henry Ford,46;66;20
+"In which English town was the British paralympian swimmer who won 2 gold, a silver and a bronze in the 2012 Para Olympics born?",Stafford,0,Walsall,47;107;27
+In what year was the website Julie Pankhurst made a fortune creating sold to ITV?,1997,0,2005,48;60;25
+In which U.S. state is the northernmost of the ten most populated cities located?,Michigan,1,Michigan,51;3;42
+In what year was the person who designed the Queen's wedding dress born?,1903,0,1901,52;99;113
+"Who was the wife of the last king of Troy, according to Greek mythology?",Hecuba,1,Hecuba|Hekabe|Hekuba,53;21;111
+In what year was the legless World War II fighter pilot who was detained in German prisoner of war camps for 4 years born?,1910,1,1910,54;116;10
+"In ‘Follow That Camel’, the fourteenth Carry On film, Sid James was replaced by a US actor. In which borough of New York City was that actor born?",Chicago,0,Brooklyn|Kings County,55;119;116
+"Where was the composer of """"The L'Arlesienne Suite"""" born?",Barcelona,0,Paris,56;117;44
+Which film series used the National Trust property in Wiltshire once owned by William Henry Fox-Talbot the pioneer of photography as a filming location for Hogwarts?,Harry Potter,1,Harry Potter|Harry Potter series|Harry Potter films,60;115;114
+In which city was the television personality known as the 'Idiot Abroad' born?,Preston,0,Manchester,61;27;25
+"Which American author is considered the creator of the literary genre devoted to the science Sir Arthur Conan Doyle's creation, Sherlock Holmes, practises?",Doris Lessing,0,Edgar Allan Poe|E. A. Poe,63;74;119
+"The title given to the eldest son of a Russian Czar was borne by the only son of which Russian emperor, whose family was executed by the Bolsheviks in 1918?",Nicholas II,1,Nicholas II|Nikolai II|Nikolay II|Tsar Nicholas II|Czar Nicholas II|Nicholas II of Russia,64;22;10
+What is the nationality of the footballer who shared his surname with a biblical character and scored the deciding goal in the 1967 FA Cup Final?,English,1,English,65;61;44
+In which country is the car manufacturer that produces the Jimmy model headquartered?,Japan,1,Japan,66;20;46
+Which city was the headquarters of the national airline that announced it had gone bankrupt on November 7?,Brussels,1,Brussels|Bruxelles|Brussel,67;22;78
+Into which river does the river on which the city of Norwich stands flow?,Wensum River,0,Yare|River Yare,68;40;75
+Which country has as its official language the language other than English that Bill Clinton is fairly fluent in?,Germany,1,Germany|Deutschland,69;85;61
+In which city was the US comedian/actor credited with saying 'A man is only as old as the woman he feels' born?,New York City,1,New York City|New York|NYC,70;61;27
+"Who wrote the book featuring Matilda’s teacher, who adopted her at the end of the book?",Roald Dahl,1,Roald Dahl,71;113;77
+Who wrote the novel that was adapted into the serialised TV drama whose title is a Lesbian slang term for oral sex?,Neil Gaiman,0,Sarah Waters,72;91;50
+Who originally played the computer in the sitcom Red Dwarf?,Holly,0,Norman Lovett,73;2;62
+In which country are the mountains where the Loire river rises located?,France,1,France,75;3;35
+"Which ancient city on the Gulf of Tunis was traditionally founded by settlers from the ancient civilization centred in the north of ancient Canaan, with its heartland along the coastal regions of modern day Lebanon, Syria and Israel?",Carthage,1,Carthage|Carthago,76;35;97
+Who created the character that Professor Cuthbert Calculus is an associate of?,Georges de Saint-Germain,0,Hergé|Georges Remi|Georges Prosper Remi,77;71;113
+"The No. 617 Squadron of the Royal Air Force which operated with the motto """"After me, the flood"""" is known for its attacks on what type of installations during WWII? The Three Gorges example of these installations is located in which country?",Dams,0,China|People's Republic of China,78;13;97
+What is the surname of the chauffeur who works for the character whose surname is Lady Penelope's in the television series 'Thunderbirds'?,Jeffries,0,Parker,79;62;6
+In which city is the venue that singer and musician Bono called ‘Rock and roll’s great cathedral’ located?,New York,1,New York City|New York|NYC,80;111;115
+On what scientific chart are both of the two metals that make up brass listed?,Periodic table,1,Periodic Table|Periodic Table of Elements|periodic table,81;42;117
+Which English word for isolating people to stop disease spread derives from the Italian phrase meaning the length of the waiting period Venice imposed in 1403 on those wishing to enter the city to see if they would develop the plague?,Quarantine,1,quarantine,82;96;109
+Which annual meteor shower takes its name from the constellation associated with the star sign of the date of the Battle of Waterloo?,Perseids,0,Geminids|Geminid|Geminids meteor shower,84;13;78
+What is the capital of the country where the only Semitic language that is an official language of the EU is the national language?,Valletta,1,Valletta,85;3;69
+The shipping area known as Fitzroy until 2002 was named after a headland on the Atlantic coast of which country?,Ireland,0,Spain,86;112;7
+What company makes the cereal that is kid-tested and mother-approved?,Kix,0,"General Mills|General Mills, Inc.",87;103;32
+In which English city was the author of the 1995 best seller that argues our universe is part of a super universe born?,Oxford,1,Oxford,89;23;104
+"Which bartender is credited with creating the cocktail made from rum, curacao and lime juice?",Trader Vic,1,Victor Bergeron|Trader Vic|Victor J. Bergeron,90;39;44
+In what year was the Charles Dickens novel in which Codlin and Short are Punch and Judy men first published in book form?,1841,1,1841,91;62;2
+"In which English city was the group that had mid-'90s top ten hits with 'Sanstorm', 'Walkaway' and 'Flying' formed?",Newcastle,0,Liverpool,92;95;37
+What is the capital of the country where the language Henrik Ibsen wrote his plays in is the official language?,Brussels,0,Copenhagen|København,93;85;69
+"In which U.S. state was the artist featured on Puff Daddy's ""Can't Hold Me Down"" born?",New York,0,Florida|FL,94;29;44
+Which Greek sculptor is said to have created the one of the seven wonders of the ancient world thought to have straddled the harbour of a Greek island?,Chares of Lindos,1,Chares of Lindos|Chares,97;53;111
+In what U.S. city was the second basketball player to score over 80 points in an NBA game in 2006 born?,Los Angeles,0,Philadelphia,98;44;51
+The hourglass-shaped women's garment made using whalebone became a defining fashion symbol during the reign of which British queen?,Elizabeth II,0,Victoria|Queen Victoria,99;52;25
+In which city was the Joan whose career revived in Whatever Happened to Baby Jane born?,Santa Barbara,0,San Antonio,100;33;71
+"What is the scientific term for the common feature of komodo dragons, aphids, and whiptail lizards?",Parthenogenesis,1,Parthenogenesis|parthenogenesis,101;45;32
+Which country recognizes the equipment-free sport that Ashok Das introduced to the British Army in 2005 as its national sport?,India,0,Bangladesh,106;118;57
+Which country did the rowers who received gold medals for the Women's coxless pair represent?,Great Britain,1,Great Britain|United Kingdom|UK|Britain,107;47;118
+"What is the name of the tune by William Croft for the hymn based on Psalm 90 by Isaac Watts, particularly associated with Remembrance Sunday?",Croft,0,St. Anne|St Anne|Saint Anne,108;115;111
+Which scientist's first law of motion is commonly known by the name of the physics term that refers to the largely prohibited selling method by which customers are said to have agreed to buy something unless they refuse unsolicited goods or services?,Inertia,0,Isaac Newton|Sir Isaac Newton|Newton,109;14;89
+"In which country was the company that uses the advertising slogan ""Spend A Little, Live A Lot"" founded?",Germany,1,Germany|Deutschland,110;27;61
+In which realm is the vast hall where the Norse gods live located?,Valhalla,0,Asgard|Ásgard,111;21;97
+In which English county is the second largest bay in Britain located?,Lancashire,1,Lancashire,112;40;59
+Who created the person who taught Eliza Dolittle to be a lady?,Professor Henry Higgins,0,George Bernard Shaw|Bernard Shaw|G. B. Shaw,113;71;63
+Who stars as the vicar in the BBC2 comedy set around the church of St Saviours in the Marshes in Hackney?,Mark Heap,0,Tom Hollander|Thomas Hollander,115;61;11
+In which English city was the early aviator who flew in a plane christened Jason born?,Muswell Hill,0,Kingston upon Hull|Hull,116;54;2
+Where was the composer of the first ever concerto for tuba and orchestra born?,England,0,"Down Ampney|Down Ampney, Gloucestershire",117;44;56
+What is the most widely spoken language in the two countries that compete for the Lansdowne Cup in rugby union?,English,1,English|English language,118;85;69
+In what year did the Arthur Miller play whose plot takes place entirely within the mind of a New York Jewish intellectual called Quentin premiere?,1963,0,1964,119;55;9

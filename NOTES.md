@@ -1070,3 +1070,24 @@ The user approved candidate 1 ("go with the recommended one"). The design and pr
     - P4 fails (three-way 5 copies = kimi-step 5).
   - Detail script: scratchpad p21_detail.py (copy floor 3; per-item kept lists).
   - Also updated: the RESULTS intro, done list, candidates, and Files entries for Phases 20–23; SUMMARY's title, bullets, failed predictions, "where next" and phase map.
+- **Committed 63c0af5** (user: "commit and go ahead with 1"): Phase 21 results plus Files entries for Phases 20–23.
+- **Phase 24 (option 1, the answering side)** is pre-registered in RESULTS ("Phase 24 design"), before any generation.
+  - Items: the 227 step-labelled items from phases 20 and 21.
+  - Arms: 4B-step (reference), 4B-fact (corrections rewritten as statements at store time by the 4B), 12B-step, and 12B-off.
+  - Code is in phase24.py. The detached chain (scratchpad phase24_chain.ps1, pid 24904, log runs/phase24_chain.log) runs facts → fact4b (it first checks that the 4B reproduces 5 phase 20 answers) → g12 (up to 3 resumable passes) → analyze.
+- **Phase 24 facts, first store (phase 13, 141):** 0 fallbacks and 1 retry, but slow at 2,280 s (about 16 s each with the 8-bit 4B).
+  - Spot check of 12: the statements are faithful. One adds detail from its own question (the Modigliani price).
+  - One stored correct answer is NaN (Wyatt Earp: the answer "None" was read as NaN by pandas), so it reads "shot nan times". The phase 20 step block has the same "nan", so the arms stay comparable.
+  - Expected finish: about 10:50 for facts, then fact4b and g12. The waiter (bk63os3mx) watches the chain.
+- **Phase 24 facts done at 10:52:** 389 statements, with 2 fallbacks (one each in phase 4 and twotrack) and 3 retries. fact4b started at 10:52.
+  - The memory reaper killed the Claude Code waiter bk63os3mx around 10:53, likely during the 4B load. The detached chain was not affected. The waiter was not restarted (standing rule).
+- **Windows restarted at 11:57** during g12 pass 1 (12B-step was done; 12B-off had 1 of 10 sets). The chain died with it.
+  - On the user's "pls continue", relaunched keep_awake and scratchpad phase24_resume.ps1: g12 passes 2–4 (resumable), then analyze.
+- **Phase 24 finished at 14:14** (g12 pass 2 resumed 12B-off from its files; analyze ran).
+  - Results in RESULTS "Phase 24 — results", findings 68–71:
+    - P1 fails the wrong way (4B-fact copies 12 against 6);
+    - P2 holds (two-hop 85 / broke 8);
+    - P3 fails (12B-step copies 5);
+    - P4 holds (12B-step 140 against 12B-off 69).
+  - End to end with the 12B on step items: two-hop 67.5% test, 67.4% dev (self+num 47.4% / 36.4%); phase 21 copies 3.
+  - Also updated: the RESULTS intro, done list, candidates after Phase 21, and the Files entry; SUMMARY's title, bullets, failed predictions, "where next" and phase map.

@@ -1,0 +1,4 @@
+question,answer,correct,expected_answer,retrieved_correction_ids
+In the 1968 film Chitty Chitty Bang Bang who plays the character who buys the car from garage owner Mr Coggins and rebuilds it?,Caractacus Potts,0,Dick Van Dyke|Richard Van Dyke,20;66;6
+Men Against the Sea and Pitcairn's Island were two sequels in what famous trilogy?,Mutiny on the Bounty,0,The Bounty Trilogy|Bounty Trilogy|Mutiny on the Bounty Trilogy,34;97;7
+"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. What was this period of isolation called?",40 days,0,quarantine|quarantena,82;97;76

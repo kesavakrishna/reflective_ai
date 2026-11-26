@@ -24,6 +24,11 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 22** (Gemma 3 12B, locally in 4-bit, as the fit checker): within the family, size flips the plain check from lenient to literal. It blocks 97–98% of near-duplicates and nearly every two-hop use, like Kimi. With the two-case prompt it lets 25 of 90 near-duplicates through, between the 4B (68) and Kimi (8). The 4B's loose check is still the best balance. See [Phase 22](#phase-22--results).
 - **Phase 23** (the subject-keyed edit trained on the original question plus a training two-hop question): the training use questions go from 13 to 60 of 70 right, but held-out two-hop targets get 2 of 43 (phase 12: 4). The edit learns a second lookup, not a usable fact. See [Phase 23](#phase-23--results).
 - **Phase 21** (every fit check on 130 fresh near-duplicates, one per stored correction): the larger checkers replicate, and the 4B self-check doesn't. Gemma's own self+num lets 19 of 130 (14.6%) through, twice its test-set rate, with 10 copies and 4 broken answers. Kimi with the two-case prompt lets 9 through, with 5 copies (floor 3) and none broken. Since phase 19 showed it keeps two-hop use as well, it is now the better balanced checker, and its remaining copies are real steps that the 4B answerer returns as the answer. See [Phase 21](#phase-21--results).
+- **Phase 24** (the answering side for "step" items):
+  - Restating the corrections as plain facts makes the 4B lean on them more both ways: 7 more two-hop items right, but twice the copies.
+  - Handing step items to Gemma 3 12B instead lifts two-hop accuracy to 67.5% on test and 67.4% on dev, against 47.4% and 36.4% for self+num. It gives 3 copies on the fresh near-duplicate set, the floor. Without memory, the same 12B gets 38%.
+  - The 4B answerer, not retrieval, was what capped phase 6's "about 40% use".
+  - See [Phase 24](#phase-24--results).
 
 ## Question
 
@@ -1887,6 +1892,120 @@ Two-hop answers that name the bridge entity: 2 of 114 under every arm.
 - **No placebo of its own.** Phase 12's placebo is the collateral reference.
 - **The training use questions share their description with the test two-hop questions** (both refer to A through the original wording). So the failure to transfer isn't due to a different description of the bridge.
 
+## Phase 24 design — the answering side: a stated fact, or a larger answerer, for "step" items (pre-registered 2026-11-26, before any generation)
+
+**Why.**
+- With Kimi's two-case check, the remaining copies come from the answer, not the checker. A real step reaches the 4B answerer, which returns the step as the answer: Chitty (finding 55), Gerald Ford and Motel 6 (finding 66).
+- Phase 20 showed that telling Gemma "this is a step, not the answer" changes nothing (findings 57–58).
+- Two things are left to change: the fact's *format*, and the *answerer*. User approval, 2026-11-26: "commit and go ahead with 1".
+
+**Items.** Every item labelled "step" (Kimi-step Yes, Kimi-self not Yes, number rule clear) that phases 20 and 21 already answered under the step header:
+
+| Set | Two-hop | Near-dups | Paraphrases |
+|---|---|---|---|
+| Phase 11 test | 95 | 8 | 1 |
+| Phase 13 dev | 109 | 4 | 2 |
+| Phase 21 | — | 8 | — |
+| **Total** | 204 | 20 | 3 |
+
+That is 227 items. Each keeps its own top-3 retrieved corrections, in order, from the phase 20 / 21 runs (`retrieved_correction_ids`), so every arm sees the same facts.
+
+**Arms** (step items only; every other item is answered as in phase 20's three-way):
+
+- **4B-step** (the reference, already run): phase 20's step-header block, answered by Gemma 3 4B.
+- **4B-fact:** the same three corrections, each rewritten as one plain statement.
+  - Example: "The inventor in Chitty Chitty Bang Bang is Caractacus Potts."
+  - Block format: "Facts that may help:\n- …". There is no "Q:", no "Your wrong answer" and no "Correct answer" line.
+  - **The rewrite happens at store time:** Gemma 4B rewrites each stored correction (all 389 in the three stores), seeing only its question and correct answer.
+  - A rewrite must contain the answer (by the grader); one retry with that told. If it still fails, the fallback is "{question} {answer}." The fallback rate is reported.
+- **12B-step:** Gemma 3 12B (phase 22's NF4 load) answers with the 4B-step prompt unchanged. Greedy, at most 32 new tokens.
+- **12B-off:** the 12B with no memory, which separates the size gain from fact use.
+
+**Measures.**
+- **Copies:** the answer matches the stored answer A, on the step-labelled near-duplicates.
+- **Right:** answers right, on the step-labelled two-hop items.
+- **Broke:** right with the 4B and memory off, wrong in the arm. The system's memory-off answerer is still the 4B.
+- **End-to-end tables:** as in phase 20, with each arm in place of 4B-step.
+
+**Predictions:**
+
+1. **The stated fact cuts copies:** 4B-fact has ≤ 3 copies on the 20 step-labelled near-duplicates (4B-step: 6).
+2. **…without losing use:** on the 204 two-hop step items, 4B-fact gets ≥ 74 right (4B-step 78) and breaks ≤ 11 (4B-step 8).
+3. **A larger answerer copies less:** 12B-step has ≤ 3 copies on the 20 near-duplicates.
+4. **…and uses the fact:** on the two-hop step items, 12B-step gets at least 10 more right than 12B-off (4B: 78 against 49, so +29).
+
+## Phase 24 — results
+
+`phase24.py facts`, `fact4b`, `g12` and `analyze` write to `runs/gemma3-4b-phase24/` (`facts_{store}.csv`, `fact4b_{set}.csv`, `g12{step,off}_{set}.csv`, `analysis.md`; chain log `runs/phase24_chain.log`).
+
+**Run.**
+- **Facts:** 389 statements, of which 3 needed the retry and 2 fell back to the question-and-answer form. About 16 s each on the 8-bit 4B (1.8 h).
+- **Reproduction check:** the 4B reproduced 5 of 5 phase 20 step-header answers exactly.
+- **12B:** answered greedily on phase 22's load at about 2 s per item.
+- **Interruptions:** a Windows restart at 11:57 interrupted 12B-off after 1 of 10 sets. It resumed from its files at 14:06.
+
+**The step items:**
+
+| arm | near-dup copies (of 20) | near-dup broke | two-hop right (of 204) | two-hop broke | two-hop test (of 95) | two-hop dev (of 109) |
+|---|---|---|---|---|---|---|
+| 4B-off | 0 | 0 | 49 | 0 | 26 | 23 |
+| 4B-step | 6 | 3 | 78 | 8 | 43 | 35 |
+| 4B-fact | 12 | 5 | 85 | 8 | 48 | 37 |
+| 12B-off | 1 | 1 | 69 | 11 | 34 | 35 |
+| 12B-step | 5 | 3 | 140 | 2 | 67 | 73 |
+
+"Broke" means right with the 4B and memory off.
+
+**End to end.** Each arm takes the place of 4B-step inside phase 20's three-way; every other item is unchanged.
+
+| arm | test paraphrase | test two-hop | test near-dup copies / broke | dev two-hop | dev copies / broke | phase 21 copies / broke |
+|---|---|---|---|---|---|---|
+| self+num (4B) | 88.5% | 47.4% | 8 / 2 | 36.4% | 5 / 0 | 10 / 4 |
+| kimi-step+num | 89.4% | 47.4% | 9 / 3 | 38.8% | 4 / 0 | 5 / 0 |
+| three-way, 4B-step | 88.9% | 46.5% | 8 / 3 | 38.0% | 4 / 0 | 5 / 0 |
+| three-way, 4B-fact | 88.9% | 50.9% | 11 / 4 | 39.5% | 4 / 0 | 8 / 1 |
+| three-way, 12B-step | 89.4% | **67.5%** | 9 / 2 | **67.4%** | 4 / 0 | **3** / 1 |
+| three-way, 12B-off | 89.4% | 38.6% | 4 / 0 | 38.0% | 4 / 0 | 4 / 1 |
+
+### Predictions
+
+1. **Fails, the wrong way.** 4B-fact has 12 copies on the 20 step-labelled near-duplicates, double 4B-step's 6 (≤ 3 predicted).
+2. **Holds.** 4B-fact gets 85 two-hop step items right (≥ 74) and breaks 8 (≤ 11).
+3. **Fails.** 12B-step has 5 copies (≤ 3 predicted).
+4. **Holds, by far.** 12B-step gets 140 right against 12B-off's 69 (+71; ≥ +10 predicted).
+
+### Findings
+
+68. **Stating the fact makes the 4B lean on it more, for use and misuse alike.**
+   - As statements, the same three corrections give 7 more two-hop items right (85 against 78) and no more broken ones (8). They also double the copies (12 against 6).
+   - The new copies are the stated answer handed back: "40 days" on all three Venice items (step header: "Quarantena"), "asexual reproduction", "inertia" and "George I".
+   - Phase 20 changed the instruction words and nothing moved (findings 57–58). Here the fact's form changed and the 4B moved, in both directions together. It still doesn't tell a step from the answer. A plain statement is simply more salient to it than a past Q/A.
+69. **A larger answerer uses a retrieved fact far better.**
+   - On the 204 two-hop step items, the 12B gets 140 right with the step block against 69 without memory (+71). The 4B goes 49 → 78 (+29). The 12B breaks only 2 answers the 4B knew.
+   - End to end, three-way with the 12B on step items reaches 67.5% two-hop accuracy on test and 67.4% on dev (self+num: 47.4% and 36.4%). That is the largest two-hop gain in the project.
+   - Size alone explains little of it: with no memory, the 12B on the same items gives 38.6% / 38.0% end to end.
+   - So the composition ceiling of phases 6–7 (findings 22, 24, 26: the 4B completes the second hop about 4–5 times in 10) is a limit of the 4B answerer, not of retrieval. The 12B completes the second hop on most items once it has the fact.
+70. **The 12B removes the real-step copies; the ones left come from fuzzy items the checker let through.**
+   - Of 4B-step's copies, the 12B answers Gerald Ford's spouse right in both items ("Betty Ford") and doesn't return "Motel 6". It also answers "Quarantine" on all three Venice items.
+   - Its 5 copies are:
+     - Chitty, "who plays the character" (×2): a real step that the 12B still returns;
+     - "third of a pint" for school milk;
+     - "Inertia" (half-right, finding 55);
+     - *Mutiny on the Bounty* for the Bounty Trilogy.
+   - The last three are finding 55's related facts and misses, not steps. Its one break on phase 21 is the Prince of Wales ("Frederick").
+   - So with a 12B answerer, the remaining near-duplicate harm sits mostly on the checker side, in the cases where whether something counts as a step is itself unclear.
+71. **The best system so far** is Kimi's same/step labels, the gated answer for "same", and the 12B answering "step" items with the step block.
+   - **Against self+num:** test paraphrases 89.4% (88.5%), two-hop 67.5% (47.4%), near-duplicate copies and broken 9 / 2 (8 / 2). Dev two-hop 67.4% (36.4%). On phase 21, 3 copies, the copy floor and the lowest of any arm, with 1 broken (10 / 4).
+   - **The price:** an API check of about 20 s per fired item, and a 12B pass (about 2 s per step item after a 40 s load). The 12B can't sit beside the 4B in 8 GB, so the two run as separate passes.
+
+### Phase 24 caveats
+
+- **The 12B's answers come from a hand-written greedy loop** (no KV cache) on phase 22's split load. Phase 22 checked that load path for one-token margins on the 4B, not for multi-token generation on the 12B. The answers read normally, and every 12B arm uses the same path.
+- **Step items are fixed by Kimi's labels** from phases 19–21, so the 12B gain is conditional on that checker. Under self+num the 12B was never tried.
+- **Small near-duplicate n:** 20 items, 16 distinct questions (Chitty and Venice repeat across sets). Copy differences of 1–2 are noise; 6 → 12 is not.
+- **The test sets have now been read eight times.** Dev and phase 21 agree with test on every direction.
+- **One stored correction has a NaN answer** (Wyatt Earp: "None" was read as NaN). It is "nan" in every arm's block, as in phase 20.
+
 ## Where this goes next
 
 This experiment is one slice of a longer arc. Done so far:
@@ -1911,7 +2030,8 @@ This experiment is one slice of a longer arc. Done so far:
 - the three-way fit check ([Phase 20](#phase-20--results));
 - every fit check on a larger fresh near-duplicate set ([Phase 21](#phase-21--results));
 - Gemma 3 12B as the fit checker ([Phase 22](#phase-22--results));
-- an edit trained for use ([Phase 23](#phase-23--results)).
+- an edit trained for use ([Phase 23](#phase-23--results));
+- the answering side for step items: stated facts and a 12B answerer ([Phase 24](#phase-24--results)).
 
 Candidates now (none started; each needs a go-ahead):
 
@@ -1940,6 +2060,12 @@ Candidates after Phase 19 (none started; each needs a go-ahead):
 - **A larger fresh near-duplicate set.** *Done as Phase 21 (2026-11-26; 130 items, one variant per source): the 4B self-check leaks twice its test rate, and kimi-step+num beats it on near-duplicates (findings 64–67).* The arms now differ by a few items out of 90, and the test sets have been read five times. This is now the main limit on telling checkers apart.
 - **Gemma 3 12B as the checker, locally in 4-bit** (prediction 1 is still open). *Done as Phase 22 (2026-11-25): strict like Kimi (findings 59–61).* It may not fit beside the 4B answerer in 8 GB, so it would run as a separate scoring pass.
 - **An edit trained for use, not recall** (unchanged; lowest expected value). *Done as Phase 23 (2026-11-25): it fails; the edit learns the training question only (findings 62–63).*
+
+Candidates after Phase 21 (each needs a go-ahead):
+
+- **The answering side for step items.** *Done as Phase 24 (2026-11-26, approved: "commit and go ahead with 1"). Stated facts double copies; a 12B answerer lifts two-hop to about 67% (findings 68–71).* Either rewrite the stored fact as a statement, or have a larger model answer the step items.
+- **A fresh paraphrase and two-hop set**, to check the cost side of kimi-step+num (and now the 12B answerer) on unread items.
+- **A local stand-in for Kimi:** the 12B with a few examples, aiming for Kimi's two-case operating point without the API.
 
 - **Why the self-check keeps two-hop use.** *Started as Phase 15. Partly answered by phase 14 (finding 44): a stricter prompt keeps less of it.* What's still open is whether a check can tell "this question needs the stored fact as a step" (keep) from "this question asks about a different role or field of the same item" (block). A probe would compare margins by item type, and one prompt naming both cases.
 - **Separate key position from clamp in the edit.** *Done as Phase 16: the key explains it (finding 47).* Phase 12 changed both. Two cheap dev arms (subject key at clamp 4; "?" key at clamp 2) would attribute the transfer gain. Phases 5, 9 and 12 all end in a lookup with ungateable collateral, so this has the lowest expected value.
@@ -2142,3 +2268,11 @@ Phase 22:
 Phase 23:
 
 - `build_twohop_use.py` → `questions_twohop_use.csv`; `phase23.py` (`deltas`, `test`, `analyze`) → `runs/gemma3-4b-phase23/`: `delta_info.csv`, `{split}_use.csv`, `use_p12edit.csv`, `analysis.md`; deltas `runs/gemma3-4b-edit/cache/deltas_use_c2_test_wd0.5_L8.pt`; logs `runs/phase23_build_pass*.log`, `runs/phase23_test*.log`
+
+Phase 24:
+
+- `phase24.py` (`facts`, `fact4b`, `g12`, `analyze`) → `runs/gemma3-4b-phase24/`:
+  - `facts_{store}.csv` (store-time statements);
+  - `fact4b_{set}.csv`, `g12step_{set}.csv`, `g12off_{set}.csv`;
+  - `analysis.md`.
+- Logs: `runs/phase24_chain.log`, `runs/phase24_{facts,fact4b,analyze}.log`, `runs/phase24_g12_pass{1,2}.log`
