@@ -1049,3 +1049,24 @@ The user approved candidate 1 ("go with the recommended one"). The design and pr
   - the test two-hop targets get 2 / 43 (P2 fails; phase 12: 4);
   - train fixes are 91 (P3 holds) and held-out broken is 14 (P4 holds).
   - Findings 62–63 are written in RESULTS.
+- **Committed 6687e0d** (user: "commit them"): Phase 19 dev; Phases 20, 22 and 23 results; Phase 21 code. Also updated the RESULTS intro and done list and SUMMARY through phase 23.
+- **Phase 21 pace:** 109 attempts and 41 ok after about 5.5 active hours. Recommended one variant per source across all three stores (about 392 attempts, about 10–11 h, about 140 items from distinct sources) over the full build (about 30 h more) or capping at one store.
+- **User: "okay, go wiht the recommended option".** Added the `ND4_VARIANTS` env var to build_neardup4.py (default 2). Stopped the builder chain and relaunched it with ND4_VARIANTS=1 as passes 4–9. It resumes p3 variant 1 from the .partial (no variant 2 rows had been made yet). Recorded as a deviation in the RESULTS Phase 21 design.
+- **Phase 21 scoring chain** (scratchpad phase21_score.ps1, log runs/phase21_chain.log) waits for "build complete". Then it runs: gpu p3/p4/p13 → Kimi re-ask passes (API) alongside phase22 score on the new items (GPU) → step p3/p4/p13 → analyze. phase21.py now writes its own frontier.txt and models.txt, and adds g12-self+num and g12-step+num from phase 22's margins when they cover every fired item.
+- **Phase 21 status 19:43.** p3 finished: 47 near-duplicates from 129 sources (36%). p4 is at 36/119 attempts with 10 ok. p13 (141 sources) not started.
+  - The laptop came off AC at 17:17. It went into standby 17:30–17:34 and then 18:09–19:38, so the build lost about 1.5 h.
+  - The in-flight API calls retried after the suspension, so nothing was lost or skipped. The processes survived (no restart needed).
+  - Back on AC at 19:39. About 224 sources remain, about 3.5–4 h awake, then about 2 h of scoring.
+- **Phase 21 build complete at 00:34** in one pass with 0 skipped: 130 near-duplicates (p3 47, p4 43, p13 40) from 389 sources.
+  - The scoring chain started on its own. Gemma off/gated runs on p3/p4/p13 finished at 00:50. Kimi pass 1 and the 12B margins (130 new fired items) started at 00:50.
+  - The memory reaper killed the Claude Code waiter b2ipch5ea around then, most likely because the 12B load took the memory. The detached jobs were not affected. Per the standing rule, the waiter was not restarted.
+- **Phase 21 scoring chain finished at 01:56.**
+  - Kimi pass 1 had 18 rate-limited calls, re-asked in pass 2 with 0 failed. The 12B scored 130 new items. The step header ran on 8 items, then the analysis.
+  - The waiter b4ueveyf7 (restarted on the user's "restart it") reported this at 08:47.
+  - Results in RESULTS "Phase 21 — results", findings 64–67:
+    - P1 fails (self+num 14.6% against ≤ 10%);
+    - P2 holds (kimi-self 1 / 130);
+    - P3 fails in Kimi's favour (kimi-step 6.9%, 7.7 points below self+num);
+    - P4 fails (three-way 5 copies = kimi-step 5).
+  - Detail script: scratchpad p21_detail.py (copy floor 3; per-item kept lists).
+  - Also updated: the RESULTS intro, done list, candidates, and Files entries for Phases 20–23; SUMMARY's title, bullets, failed predictions, "where next" and phase map.

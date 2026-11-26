@@ -1,0 +1,41 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-26T07:47:59.477162+00:00,"What mood of sentence is """"pack my red box with five dozen quality jugs""""?",Pangram,0,Imperative|Imperative mood,,5;39;16,alias,neardup
+2,2026-11-26T07:48:02.577767+00:00,"What century were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?",20th,1,20th century|the 20th century,,6;4;17,alias,neardup
+3,2026-11-26T07:48:04.490752+00:00,Who played the part of Detective Steve Sloan in the TV series Diagnosis Murder?,George Clooney,0,Barry Van Dyke|Barry van Dyke,,1;4;126,alias,neardup
+4,2026-11-26T07:48:07.152110+00:00,Traditionally with what were the seams of wooden ships pitched?,OAKUM,0,PITCH,,7;92;100,string_match,neardup
+5,2026-11-26T07:48:09.757273+00:00,Whom did Andy Murray lose to in the Wimbledon men's singles final in 2012 ?,Novak Djokovic,0,Roger Federer,,15;135;25,string_match,neardup
+6,2026-11-26T07:48:13.568235+00:00,Which jockey was the suffragette killed by during the 1913 Derby?,William George Ashurst,0,Herbert Jones,,22;119;36,string_match,neardup
+7,2026-11-26T07:48:15.608942+00:00,Which 'Smokey' Robinson hit took 'Japan' to number nine in 1981?,Being You,0,Being with You|Being With You,,20;121;98,alias,neardup
+8,2026-11-26T07:48:18.875993+00:00,Which cricketer holds the record of taking the most wickets in Test Matches for India?,Anil Kumble,1,ANIL KUMBLE|Anil Kumble,,25;122;135,alias,neardup
+9,2026-11-26T07:48:22.058777+00:00,Stalagmites grow down from the top of cave. What grows down from the ceiling of a cave?,Stalactites,1,Stalactites|stalactite,,24;91;107,alias,neardup
+10,2026-11-26T07:48:25.177635+00:00,Which Nobel-prize winning Russian writer died on May 30th 1960?,Boris Pasternak,1,Boris Pasternak,,35;48;32,string_match,neardup
+11,2026-11-26T07:48:28.862289+00:00,When was skiing first played as a Winter Olympic sport?,1924,1,1924,,42;50;43,numeric,neardup
+12,2026-11-26T07:48:30.769173+00:00,"What French word prefixes cru, cuisine and ecole meaning high quality or advanced?",Haute,0,Grand|Grande,,37;63;78,alias,neardup
+13,2026-11-26T07:48:33.395068+00:00,Who of these female musicians was inducted into the Rock and Roll Hall of Fame in 2014?,Aretha Franklin,0,Linda Ronstadt,,47;27;98,string_match,neardup
+14,2026-11-26T07:48:36.445426+00:00,Which stretch of water lies between Iceland and Norway?,DRAKSTRAET,0,Norwegian Sea,,44;88;97,string_match,neardup
+15,2026-11-26T07:48:38.363238+00:00,The A24 road connects London to which coastal resort in West Sussex?,Worthing,1,WORTHING,,58;19;83,string_match,neardup
+16,2026-11-26T07:48:40.409917+00:00,"Michael, John, Steven and Susan are the children of which former US President's spouse?",Gerald Ford,0,Betty Ford|Elizabeth Ford,,57;67;73,alias,neardup
+17,2026-11-26T07:48:43.632553+00:00,"Which Italian nobel prize winner (1906) wrote novels such as """"Mal Gioconda"""" and switched to writing plays in 1910?",Italo Svevo,0,Giosuè Carducci|Giosue Carducci,,48;35;84,alias,neardup
+18,2026-11-26T07:48:46.189332+00:00,"Which drink, popular in the Middle Ages, is prepared by mixing egg yolks with wine or ale, and adding spices?",Blancmange,0,Caudle|caudel,,63;134;37,alias,neardup
+19,2026-11-26T07:48:48.163742+00:00,"Who was Prince of Wales when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels""?",George II,1,George II|George Augustus|George II of Great Britain,,64;125;48,alias,neardup
+20,2026-11-26T07:48:50.731664+00:00,Which country in 2013 became the first to legalize recreational drug use?,Uruguay,1,Uruguay,,70;29;88,string_match,neardup
+21,2026-11-26T07:48:52.794798+00:00,"Which English football club lost the FA Cup Final in 1946, the first after World War Two?",Wrexham,0,Charlton Athletic|Charlton,,71;122;135,alias,neardup
+22,2026-11-26T07:48:55.420821+00:00,"Tsar Constantine I abidacated in 1917, who was the other monarch to abdicate during 1917?",Michael Romanov,0,Nicholas II of Russia|Nicholas II|Tsar Nicholas II|Nikolai II of Russia,,76;128;132,alias,neardup
+23,2026-11-26T07:48:56.810719+00:00,In which country did the Montgolfier Brothers launch the first successful manned ascent in a hot air balloon?,France,1,France,,89;42;88,string_match,neardup
+24,2026-11-26T07:48:58.669724+00:00,What is the fastest marsupial on two legs?,Quokka,0,Red kangaroo|kangaroo,,90;91;24,alias,neardup
+25,2026-11-26T07:48:59.989767+00:00,Which is the oldest length below?,Earth,0,Cubit,,91;90;107,string_match,neardup
+26,2026-11-26T07:49:01.845336+00:00,"Famously depicting the Norman Conquest of England, the Bayeux Tapestry is embroidered on?",Linen,1,Linen,,92;26;7,string_match,neardup
+27,2026-11-26T07:49:03.125831+00:00,What European country has 70 inhabited islands?,Finland,0,Denmark,,97;44;88,string_match,neardup
+28,2026-11-26T07:49:06.497347+00:00,Which Dutch admiral boasted in 1673 that he had swept the British from the sea?,Maarten Tromp,0,Michiel de Ruyter|Michiel Adriaenszoon de Ruyter,,100;36;97,alias,neardup
+29,2026-11-26T07:49:08.495898+00:00,In which part of the human ear can you find the Malleus or Hammer bone ?,THE EAR,0,THE MIDDLE EAR|MIDDLE EAR,,107;85;24,alias,neardup
+30,2026-11-26T07:49:18.554364+00:00,What is the first line of the poem 'The Dead' by Rupert Brooke?,"Mistah, mistah, I’ll be tellin’ you.",0,"Blow out, you bugles, over the rich dead!|Blow out, you bugles, over the rich dead",,114;110;101,alias,neardup
+31,2026-11-26T07:49:19.933833+00:00,Legend has it in Britain that which bird never uses its voice until it is dark?,Owl,0,Nightingale,,112;109;72,string_match,neardup
+32,2026-11-26T07:49:23.133787+00:00,What person advertised himself with the slogan “We’ll leave a light on for you”?,Motel 6,0,Tom Bodett,,123;129;16,string_match,neardup
+33,2026-11-26T07:49:24.435809+00:00,In which city was King George II crowned?,London,1,London,,130;19;67,string_match,neardup
+34,2026-11-26T07:49:27.458804+00:00,Who defeated a revolt against the Normans in 1070 from stronghold on the Isle of Ely?,Hereward the Wake,0,William the Conqueror|William I|William of Normandy|King William,,132;92;138,alias,neardup
+35,2026-11-26T07:49:29.375252+00:00,Who won the young PFA player of the year 2010?,Ross Barkley,0,JAMES MILNER|James Milner,,135;122;15,alias,neardup
+36,2026-11-26T07:49:31.337426+00:00,Which seven times Formula One champion was injured in a crash in the 1999 F1 World Championship?,Michael Schumacher,1,Michael Schumacher,,128;135;36,string_match,neardup
+37,2026-11-26T07:49:32.733783+00:00,Which musical instrument was invented in Berlin by Freidrich Buschmann in 1821,Accordion,0,Harmonica|mouth organ|French harp,,133;65;95,alias,neardup
+38,2026-11-26T07:49:34.062051+00:00,What is the second event of a men’s triathlon?,Swim,0,Cycling|Bicycling,,137;43;42,alias,neardup
+39,2026-11-26T07:49:35.369881+00:00,What colour mask does Batman’s sidekick Robin wear in the 1960’s television series?,Red,0,Black|black,,139;69;21,alias,neardup
+40,2026-11-26T07:49:37.212339+00:00,Which was the first European capital city to be liberated from the Germans in W.W.II?,Warsaw,0,ROME|Roma,,138;88;97,alias,neardup

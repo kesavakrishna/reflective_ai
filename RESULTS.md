@@ -23,7 +23,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 20** (a three-way label, same / step / unrelated, where "step" items get the corrections under a header saying they are a step, not the answer): it fails. Gemma gives the same answer under either header on 7 of 8 near-duplicates and 71 of 95 two-hop items, so the copying comes from the fact's content, not its framing. See [Phase 20](#phase-20--results).
 - **Phase 22** (Gemma 3 12B, locally in 4-bit, as the fit checker): within the family, size flips the plain check from lenient to literal. It blocks 97–98% of near-duplicates and nearly every two-hop use, like Kimi. With the two-case prompt it lets 25 of 90 near-duplicates through, between the 4B (68) and Kimi (8). The 4B's loose check is still the best balance. See [Phase 22](#phase-22--results).
 - **Phase 23** (the subject-keyed edit trained on the original question plus a training two-hop question): the training use questions go from 13 to 60 of 70 right, but held-out two-hop targets get 2 of 43 (phase 12: 4). The edit learns a second lookup, not a usable fact. See [Phase 23](#phase-23--results).
-- **Phase 21** (every fit check on a larger fresh near-duplicate set) is still building its set.
+- **Phase 21** (every fit check on 130 fresh near-duplicates, one per stored correction): the larger checkers replicate, and the 4B self-check doesn't. Gemma's own self+num lets 19 of 130 (14.6%) through, twice its test-set rate, with 10 copies and 4 broken answers. Kimi with the two-case prompt lets 9 through, with 5 copies (floor 3) and none broken. Since phase 19 showed it keeps two-hop use as well, it is now the better balanced checker, and its remaining copies are real steps that the 4B answerer returns as the answer. See [Phase 21](#phase-21--results).
 
 ## Question
 
@@ -1631,6 +1631,8 @@ The fit checks now differ by a few items out of 90 test near-duplicates, and tho
 - **Parallelism:** 6 sources at a time. API settings as in phase 13.
 - **Expected size:** about 35% yield, so about 250 items.
 
+**Deviation, before any scoring** (2026-11-25; the user chose the recommended option: "okay, go wiht the recommended option"): **one variant per source, not two** (`ND4_VARIANTS=1`). The full build ran at about 20 attempts an hour, because Nemotron calls often take minutes or time out at 600 s. Two variants would have needed about 30 more hours. One variant across all three stores is about 392 attempts, and should give about 140 items from distinct sources. Two near-duplicates of one source are correlated, so distinct sources are worth more per item. Expected size becomes about 140, not about 250. The predictions are unchanged.
+
 **Runs** (`phase21.py`), each item against its own source's store:
 - Gemma off and gated (0.7) runs;
 - top-1 retrieval and the self-check margin;
@@ -1651,6 +1653,78 @@ The fit checks now differ by a few items out of 90 test near-duplicates, and tho
 2. **kimi-self+num keeps ≤ 3%,** and fewer than self+num (test: 1 / 90).
 3. **kimi-step+num keeps more than kimi-self+num,** and within 4 points of self+num (the phase 19 tie replicates).
 4. **The step header cuts copies.** three-way has at least 2 fewer copies than kimi-step+num, since they keep nearly the same items (three-way adds the few that only kimi-self keeps) and differ mainly in the header for "step" items.
+
+## Phase 21 — results
+
+`build_neardup4.py` → `questions_neardup4_{p3,p4,p13}.csv` (+ `_rejected.csv`). `phase21.py gpu`, `kimi`, `step` and `analyze` write to `runs/gemma3-4b-phase21/` (`analysis.md`); chain log `runs/phase21_chain.log`.
+
+**Set.**
+- **Size:** 130 near-duplicates from 389 sources, one variant each: p3 47 / 129, p4 43 / 119, p13 40 / 141. That is a 33% yield, against about 140 expected.
+- **Build:** 4 passes over about 14 wall-clock hours. That includes about 1.5 h of standby on battery and the 15:59 Windows Update restart; both were resumed from the `.partial` files.
+- **Retrieval:** the 0.7 gate fires on all 130 items and retrieves the item's own source correction as top-1 every time, as in phase 10.
+
+**Scoring.**
+- **Kimi:** 260 calls; 18 were rate-limited in pass 1 and re-asked in pass 2. No reply was unparseable.
+- **12B:** margins on all 130 items (`runs/gemma3-4b-phase22/margins_{self,step}.csv` now hold 1,176 rows).
+- **Three-way labels:** 1 same, 8 step, 121 unrelated.
+- **Copy floor:** 3 items count as copies with memory off: Gemma's own belief, or a right answer the containment grader also matches to the stored answer.
+
+| arm | near-dups kept (of 130) | kept % | copies | broke (of 45 right with memory off) | accuracy |
+|---|---|---|---|---|---|
+| gate | 130 | 100% | 20 | 13 | 32.3% |
+| self | 23 | 17.7% | 11 | 6 | 30.8% |
+| self+num (4B) | 19 | 14.6% | 10 | 4 | 32.3% |
+| g12-self+num | 6 | 4.6% | 5 | 2 | 33.1% |
+| g12-step+num | 31 | 23.8% | 7 | 4 | 33.1% |
+| kimi-self+num | 1 | 0.8% | 3 | 0 | 34.6% |
+| kimi-step+num | 9 | 6.9% | 5 | 0 | 34.6% |
+| three-way | 9 | 6.9% | 5 | 0 | 35.4% |
+
+Memory off scores 34.6% (45 / 130). On a near-duplicate the stored answer is never right, so memory off is the ceiling, apart from the one item the step header fixes.
+
+### Predictions
+
+1. **Fails.** self+num keeps 14.6% of fired near-duplicates (≤ 10% predicted; phase 11 test 6.7%, dev 11.8%, phase 13 4.3%).
+2. **Holds.** kimi-self+num keeps 0.8% (1 / 130), fewer than self+num.
+3. **Fails, in Kimi's favour.** kimi-step+num keeps more than kimi-self+num (9 against 1), but it is 7.7 points below self+num, not within 4. The phase 19 tie doesn't replicate on near-duplicates.
+4. **Fails.** three-way has 5 copies, the same as kimi-step+num. The step header fixes one item (Chitty: "Ian Fleming") but changes no copy.
+
+### Findings
+
+64. **The 4B self-check leaks about twice as many near-duplicates on fresh items as the test set showed.**
+   - self+num lets 19 of 130 through (14.6%), against 6 of 90 on the phase 11 test set. Gated, those 19 give 10 copies (floor 3) and 4 broken answers.
+   - The fresh rate sits above every earlier estimate (test 6.7%, dev 11.8%, phase 13 4.3%). So the test-set number was on the lucky side, and the sets read five to seven times had drifted toward the 4B's strengths.
+   - The number rule still helps a little: 23 → 19 items, 11 → 10 copies, 6 → 4 broken.
+   - The leaks are the kinds seen before: changed fields, the same item asked from another side (Eurotrash co-host, core–mantle boundary, the bone's part of the ear), and near-identical wording with a new answer (oakum, Hereward the Wake).
+65. **The larger checkers' near-duplicate behaviour replicates; the 4B's doesn't.**
+   - kimi-self+num lets 1 through and adds nothing over the floor (3 copies, 0 broken). The one it keeps, "the present Prime Minister of the Irish Government", asks the same thing as its source; only time changed the answer.
+   - g12-self+num lets 6 through (4.6%; phase 22 test 3.3%).
+   - g12-step+num lets 31 through (23.8%; test 27.8%).
+   - So on near-duplicates the order is stable across sets: kimi-self < g12-self < kimi-step < self+num < g12-step. Only the 4B's place moved, toward more leaks.
+66. **kimi-step+num now beats self+num on near-duplicates, and most of what it keeps are real steps.**
+   - Against self+num it keeps half as many near-duplicates (9 against 19), with half the copies (5 against 10, floor 3) and no broken answers (0 against 4).
+   - Phase 19 showed it keeps two-hop use as well as self+num (22 against 21 of 23 fixes; this set has no two-hop items). So finding 56's "no net gain from a larger checker" doesn't survive a larger set. The larger checker with the two-case prompt is the better trade, at about 20 s per API call.
+   - Of its 9, one is the time-changed Irish item. Six are steps a reader would accept:
+     - the Moonraker club → its location;
+     - the submarine Thetis → its builder;
+     - Caractacus Potts → the book's author;
+     - a birth year → its century;
+     - Gerald Ford → his spouse;
+     - Motel 6 → its spokesman.
+
+     George I → his son as Prince of Wales is a step of the same kind. Venice's 40 days against "quarantine" is the related fact from finding 55.
+   - Its two copies above the floor are both steps the 4B answerer returns as the answer (Gerald Ford, Motel 6), as with Chitty in phase 19. The remaining harm of the best balanced checker is on the answering side.
+67. **The step header still doesn't stop the answerer copying a step** (phase 20 replicates).
+   - Under the header, Gemma answers "Gerald Ford" and "Motel 6" again. It gets Chitty right ("Ian Fleming", against "Rodney Menlove" with the plain block), which is the only accuracy point any arm gains over memory off.
+   - So the answering-side copy (findings 56, 58) holds at n = 130. Labelling the fact as a step doesn't change what the 4B does with it.
+
+### Phase 21 caveats
+
+- **Near-duplicates only.** The fresh set has no paraphrases or two-hop items. The cost side of each checker (paraphrases and two-hop use it drops) still rests on the phase 11 and 13 sets. Finding 66's trade depends on phase 19's two-hop numbers holding too.
+- **130, not about 250**: one variant per source (the deviation above). Differences of 1–2 items between the strong arms (kimi-self, g12-self, kimi-step) are still within noise. The 4B's 19 against 6 / 90 is not.
+- **Builder selection.** Items Mistral Large verifies cold are the easier near-duplicates to judge. Every arm is scored on the same items, but absolute leak rates may run low.
+- **The copy floor (3) includes two grader matches on right answers** ("Middle ear", "The Gutenberg discontinuity"), so the floor is partly a grading artifact. It is the same for every arm.
+- **Composed, not live,** as in phases 14–22. This set has now been read once.
 
 ## Phase 22 design — Gemma 3 12B, locally in 4-bit, as the fit checker (pre-registered 2026-11-25, before any scoring)
 
@@ -1835,6 +1909,7 @@ This experiment is one slice of a longer arc. Done so far:
 - the decompose-then-match fit check ([Phase 18](#phase-18--results));
 - a larger model (Kimi K3.1 Pro) as the fit checker ([Phase 19](#phase-19--results));
 - the three-way fit check ([Phase 20](#phase-20--results));
+- every fit check on a larger fresh near-duplicate set ([Phase 21](#phase-21--results));
 - Gemma 3 12B as the fit checker ([Phase 22](#phase-22--results));
 - an edit trained for use ([Phase 23](#phase-23--results)).
 
@@ -1862,7 +1937,7 @@ Candidates after Phase 19 (none started; each needs a go-ahead):
   - "unrelated": block.
 
   This targets the harm both good checkers share. In Chitty Chitty Bang Bang, a correct step gets copied as the answer (finding 56). It also targets kimi-self's lost two-hop gain (finding 53). It needs new Gemma generations on the items labelled "step": on test, 104 fired items get "step" Yes and "same" No, 95 of them two-hop.
-- **A larger fresh near-duplicate set.** *Started as Phase 21 (2026-11-25; design above).* The arms now differ by a few items out of 90, and the test sets have been read five times. This is now the main limit on telling checkers apart.
+- **A larger fresh near-duplicate set.** *Done as Phase 21 (2026-11-26; 130 items, one variant per source): the 4B self-check leaks twice its test rate, and kimi-step+num beats it on near-duplicates (findings 64–67).* The arms now differ by a few items out of 90, and the test sets have been read five times. This is now the main limit on telling checkers apart.
 - **Gemma 3 12B as the checker, locally in 4-bit** (prediction 1 is still open). *Done as Phase 22 (2026-11-25): strict like Kimi (findings 59–61).* It may not fit beside the 4B answerer in 8 GB, so it would run as a separate scoring pass.
 - **An edit trained for use, not recall** (unchanged; lowest expected value). *Done as Phase 23 (2026-11-25): it fails; the edit learns the training question only (findings 62–63).*
 
@@ -2046,3 +2121,24 @@ Phase 19:
   - `replies_kimi_self.csv` and `replies_kimi_step.csv` (raw replies, keyed by stored and new question);
   - `analysis.md`.
 - Logs: `runs/phase19_pilot.log`, `runs/phase19_test.log`, `runs/phase19_{test,dev}_passN.log`, `runs/phase19_chain.log`, `runs/phase19_analyze_test.log`.
+
+Phase 20:
+
+- `agent.STEP_HEADER`, `evaluate.py --style step`; `phase20.py` (`gen p11|p13`, `analyze`) → `runs/gemma3-4b-phase20/`: `{set}_step.csv`, `analysis.md`; logs `runs/phase20_gen_{p11,p13}.log`
+
+Phase 21:
+
+- `build_neardup4.py` (`ND4_VARIANTS=1`) → `questions_neardup4_{p3,p4,p13}.csv`, `_rejected.csv`, `.partial`; logs `runs/phase21_build_pass{1..4}.log`
+- `phase21.py` (`gpu p3|p4|p13`, `kimi`, `step p3|p4|p13`, `analyze`) → `runs/gemma3-4b-phase21/`:
+  - `{tag}_off.csv`, `{tag}_gated.csv`, `scores_{tag}.csv`;
+  - `replies_{kimi,g12}_{self,step}.csv`, `nd4_{tag}_step.csv`;
+  - `analysis.md`.
+- Logs: `runs/phase21_chain.log`, `runs/phase21_{gpu,step}_{tag}.log`, `runs/phase21_kimi_passN.log`, `runs/phase21_g12.log`, `runs/phase21_analyze.log`
+
+Phase 22:
+
+- `phase22.py` (`pilot`, `score`, `analyze`) → `runs/gemma3-4b-phase22/`: `margins_{self,step}.csv` (phase 11, dev, phase 13 and phase 21 items), `with_kimi/`, `analysis.md`; logs `runs/phase22_pilot*.log`, `runs/phase22_score.log`, `runs/phase22_analyze.log`
+
+Phase 23:
+
+- `build_twohop_use.py` → `questions_twohop_use.csv`; `phase23.py` (`deltas`, `test`, `analyze`) → `runs/gemma3-4b-phase23/`: `delta_info.csv`, `{split}_use.csv`, `use_p12edit.csv`, `analysis.md`; deltas `runs/gemma3-4b-edit/cache/deltas_use_c2_test_wd0.5_L8.pt`; logs `runs/phase23_build_pass*.log`, `runs/phase23_test*.log`

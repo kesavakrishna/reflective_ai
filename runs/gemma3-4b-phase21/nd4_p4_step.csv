@@ -1,0 +1,3 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-26T08:55:48.397411+00:00,In the 1968 film Chitty Chitty Bang Bang who wrote the book about the man who buys the car from garage owner Mr Coggins and rebuilds it?,Ian Fleming,1,Ian Fleming|Ian Lancaster Fleming,,20;66;62,alias,neardup
+2,2026-11-26T08:55:50.897618+00:00,"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. What is the name of this period of isolation?",Quarantena,0,quarantine|Quarantine,,82;97;76,alias,neardup

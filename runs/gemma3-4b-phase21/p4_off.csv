@@ -1,0 +1,44 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-26T07:41:28.307370+00:00,"Which country is bordered by Latvia to the north, Belarus to the south, and Poland to the west?",Lithuania,1,LITHUANIA|Lithuania,,,alias,neardup
+2,2026-11-26T07:41:30.190795+00:00,Who played 'Max' in the film 'Mad Max Beyond the Thunderdome'?,Mel Gibson,1,Mel Gibson,,,string_match,neardup
+3,2026-11-26T07:41:31.403200+00:00,"In 1949, the Fdracion International del Volleyball arranged the first World Indoor Volleyball Championships, which was played where?",Chicago,0,"Prague, Czechoslovakia|Prague|Praha",,,alias,neardup
+4,2026-11-26T07:41:32.664530+00:00,"In the board game Monopoly, what is the colour of the property ""Regent Street""?",Yellow,0,GREEN|Green,,,alias,neardup
+5,2026-11-26T07:41:34.602835+00:00,Between 1947 and 1959 which city was the capital of Pakistan (Islamabad was being built)?,Karachi,1,KARACHI|Karachi,,,alias,neardup
+6,2026-11-26T07:41:36.486479+00:00,In the 1968 film Chitty Chitty Bang Bang who wrote the book about the man who buys the car from garage owner Mr Coggins and rebuilds it?,Jeremy Gill,0,Ian Fleming|Ian Lancaster Fleming,,,alias,neardup
+7,2026-11-26T07:41:40.705802+00:00,Russia's TU-134 plane was the broad equivalent of which western airliner?,Boeing 737,0,Douglas DC-9|DC-9,,,alias,neardup
+8,2026-11-26T07:41:44.865837+00:00,Which French television presenter regularly co-hosted UK TV’s ‘Eurotrash’?,Benjamin Laurent-Dussaux,0,Antoine de Caunes,,,string_match,neardup
+9,2026-11-26T07:41:46.739552+00:00,Who was declared Model of the 1990s by Vogue editor Anna Wintour?,Cindy Crawford,0,Kate Moss|Katherine Moss,,,alias,neardup
+10,2026-11-26T07:41:48.672326+00:00,Amal Clooney is an internationally renowned lawyer married to?,George Clooney,1,George Clooney,,,string_match,neardup
+11,2026-11-26T07:41:51.249632+00:00,Which boundary of the earth's structure lies between the outer core and the mantle?,The Gutenberg discontinuity,1,The core-mantle boundary|Gutenberg discontinuity|core-mantle boundary,,,alias,neardup
+12,2026-11-26T07:41:53.184972+00:00,In 'Alice In Wonderland' what animal was used as the mallet in the game of croquet?,A hedgehog,0,Flamingo|The Flamingo|flamingos,,,alias,neardup
+13,2026-11-26T07:41:56.254156+00:00,"Which Spanish paralympian swimmer won 2 gold, a silver and a bronze in the 2012 Para Olympics?",Adrián Pérez,0,TERESA PERALES|Teresa Perales,,,alias,neardup
+14,2026-11-26T07:41:57.523777+00:00,Of the ten most populated cities of the USA which is furthest south?,Miami,0,"San Antonio|San Antonio, Texas",,,alias,neardup
+15,2026-11-26T07:41:59.397182+00:00,What is the US term for for an area of land of 320 acres(half a mile by a mile)?,Military reservation,0,HALF SECTION|half-section,,,alias,neardup
+16,2026-11-26T07:42:01.928292+00:00,Who was the top-scoring German World War II fighter pilot who was detained in Soviet prisoner of war camps for ten years?,Erich Hartmann,1,Erich Hartmann|Eric Hartmann,,,alias,neardup
+17,2026-11-26T07:42:03.803677+00:00,"What science does Sir Arthur Conan Doyle's creation, Professor Moriarty, practise?",Mathematics,1,Mathematics|Math|Maths,,,alias,neardup
+18,2026-11-26T07:42:05.788033+00:00,What title was given to the wife of a Russian Czar?,Tsarina,1,Czarina|Tsarina|Tsaritsa,,,alias,neardup
+19,2026-11-26T07:42:07.604401+00:00,"Sharing his surname with a biblical character, which footballer scored the opening goal in the 1992 FA Cup Final?",Paul Mariner,0,MICHAEL THOMAS|Mike Thomas,,,alias,neardup
+20,2026-11-26T07:42:09.464695+00:00,What was the name of the robot in the sitcom Red Dwarf?,Rimmer,0,Kryten,,,string_match,neardup
+21,2026-11-26T07:42:11.933356+00:00,"What ancient civilization was centred in the south of ancient Canaan, with its heartland along the inland regions of modern day Israel and Jordan?",Philistines,0,Edom|Idumea,,,alias,neardup
+22,2026-11-26T07:42:13.897652+00:00,"In the television series ‘Thunderbirds’, what is Lady Penelope’s butler’s surname?",Croft,0,Parker,,,string_match,neardup
+23,2026-11-26T07:42:15.898260+00:00,"The No. 617 Squadron of the Royal Air Force which operated with the motto """"After me, the flood"""" is known for its attacks on what battleship during WWII?",Bismarck,0,Tirpitz,,,string_match,neardup
+24,2026-11-26T07:42:19.506204+00:00,Singer and musician Bono called which amphitheatre ‘Rock and roll’s great cathedral’?,Red Rocks Amphitheatre,1,Red Rocks Amphitheatre|Red Rocks,,,alias,neardup
+25,2026-11-26T07:42:22.472488+00:00,'Professor Cuthbert Calculus' is an associate of which butler?,Hercule Poirot,0,Nestor,,,string_match,neardup
+26,2026-11-26T07:42:25.607042+00:00,"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. What is the name of this period of isolation?",Quarantena,0,quarantine|Quarantine,,,alias,neardup
+27,2026-11-26T07:42:27.504086+00:00,Which is the only Semitic language that is an official language of Israel?,Hebrew,1,Hebrew,,,string_match,neardup
+28,2026-11-26T07:42:29.320693+00:00,What do the Canadians call what we call a 'couch'?,Sofa,0,CHESTERFIELD|chesterfield,,,alias,neardup
+29,2026-11-26T07:42:31.230160+00:00,Which national airline announced it had gone bankrupt on January 19,Icelandair,0,Japan Airlines|JAL|Japan Air Lines,,,alias,neardup
+30,2026-11-26T07:42:33.589106+00:00,"Which cocktail consists of rum, sugar and lime juice?",Daiquiri,1,Daiquiri,,,string_match,neardup
+31,2026-11-26T07:42:38.439939+00:00,What was late singer Michael Jackson’s first duet UK number one hit single?,You're Gonna Remember My Name,0,Say Say Say,,,string_match,neardup
+32,2026-11-26T07:42:40.945496+00:00,"In 1960, who became the first basketball player to score over 70 points in an NBA game?",Wilt Chamberlain,0,Elgin Baylor,,,string_match,neardup
+33,2026-11-26T07:42:43.895969+00:00,Which of the seven wonders of the ancient world was thought to have marked the harbour of an Egyptian island?,The Lighthouse of Alexandria,1,Lighthouse of Alexandria|Pharos|Pharos of Alexandria|Lighthouse of Pharos,,,alias,neardup
+34,2026-11-26T07:42:46.353802+00:00,Whose 1980 best seller argues that our universe is part of a super universe?,Brad Paisley,0,CARL SAGAN|Carl Sagan,,,alias,neardup
+35,2026-11-26T07:42:48.817942+00:00,"What is a common kingdom of komodo dragons, aphids, and whiptail lizards?",Arthropoda,0,Animalia,,,string_match,neardup
+36,2026-11-26T07:42:50.660267+00:00,"What is the French term for a road/paving granite block, alternatively called a Belgian block, and incorrectly a cobble or cobblestone?",Claudefeu,0,Pavé|Pave,,,alias,neardup
+37,2026-11-26T07:42:53.201618+00:00,What cone-shaped women's garment was made using whalebone?,Bustle,0,Farthingale|farthingale,,,alias,neardup
+38,2026-11-26T07:42:57.368239+00:00,"In Rowing, who received gold medals for the 2020 Women's coxless pair?",Helen Morrison and Frances Gower,0,Grace Prendergast and Kerri Gowler|Kerri Gowler and Grace Prendergast,,,alias,neardup
+39,2026-11-26T07:42:59.756917+00:00,What is the name of the vast city where the Norse gods live?,Asgard,1,Asgard|Ásgard,,,alias,neardup
+40,2026-11-26T07:43:02.443650+00:00,Which is the largest bay in Britain?,Clyde,0,Cardigan Bay|Bae Ceredigion,,,alias,neardup
+41,2026-11-26T07:43:04.468397+00:00,What was the name of the old Waddington’s game based on property?,Monopoly,1,Monopoly,,,string_match,neardup
+42,2026-11-26T07:43:05.843003+00:00,"Which company uses the advertising slogan ""Just Do It"" rather than ""Spend A Little, Live A Lot""?",Nike,1,"Nike|Nike, Inc.",,,alias,neardup
+43,2026-11-26T07:43:09.952637+00:00,The plot of which Arthur Miller play takes place entirely within the mind of a new York Jewish salesman called 'Willy'?,Death of a Salesman,1,DEATH OF A SALESMAN|Death of a Salesman,,,alias,neardup

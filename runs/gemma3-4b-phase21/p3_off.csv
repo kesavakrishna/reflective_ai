@@ -1,0 +1,48 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-26T07:36:26.114933+00:00,Who was the Prosecuting Attorney in the Leopold and Loeb murder trial of 1924?,William J. Bates,0,ROBERT E. CROWE|Robert Crowe|Robert E. Crowe,,,alias,neardup
+2,2026-11-26T07:36:28.787966+00:00,"The Duke of Wellington's suggestion of ""Sparrowhawks"" to Queen Victoria was made in connection with the control of birds at which London residence?",Buckingham Palace,1,Buckingham Palace,,,string_match,neardup
+3,2026-11-26T07:36:31.812138+00:00,The World Bog Snorkelling Championships are held annually in which European town?,Lochmaddy,0,Llanwrtyd Wells,,,string_match,neardup
+4,2026-11-26T07:36:33.770506+00:00,"Which dynasty, lasting from 1115 to 1234 CE, ruled present-day Mongolia and portions of the Russian Far East, northern Korea, and northern China including all of Manchuria?",Yuan,0,Jin|Jin Dynasty|Great Jin,,,alias,neardup
+5,2026-11-26T07:36:35.776565+00:00,"As at November 2007, who is the Home Secretary?",John Reid,0,Jacqui Smith,,,string_match,neardup
+6,2026-11-26T07:36:37.870209+00:00,"In 1970, who was the first female DJ on Radio 1?",Annie Nightingale,1,Annie Nightingale|Anne Nightingale,,,alias,neardup
+7,2026-11-26T07:36:43.609977+00:00,"Which Shakespeare comedy is set in Padua, Italy?",A Midsummer Night’s Dream,0,THE TAMING OF THE SHREW|The Taming of the Shrew,,,alias,neardup
+8,2026-11-26T07:36:45.512011+00:00,Which horse won the 1974 English Grand National at Aintree?,Red Rum,1,Red Rum,,,string_match,neardup
+9,2026-11-26T07:36:48.723756+00:00,In the Christian calendar what is the sixth day of Holy Week,Maundy Thursday,0,Good Friday,,,string_match,neardup
+10,2026-11-26T07:36:51.319390+00:00,What writer was convicted of conspiracy and sentenced to hard labor?,Daniel Defoe,0,Fyodor Dostoevsky|Fyodor Dostoyevsky|Fyodor Dostoievski,,,alias,neardup
+11,2026-11-26T07:36:54.615198+00:00,To which class does the Gnu or Wildebeest belong?,Artiodactyla,0,MAMMALIA,,,string_match,neardup
+12,2026-11-26T07:36:56.568783+00:00,Who was the second presenter of 'Top of the Pops'?,Bob Harris,0,David Jacobs|Dave Jacobs,,,alias,neardup
+13,2026-11-26T07:36:59.704368+00:00,Richard Ramirez was a notorious figure in the 1980's. How was he better known?,The Green River Killer,0,THE NIGHT STALKER|The Night Stalker|Night Stalker,,,alias,neardup
+14,2026-11-26T07:37:01.162084+00:00,Which line on the London Undergound rail system is the yellow line which interconnects with every other line?,Circle,1,Circle Line|Circle,,,alias,neardup
+15,2026-11-26T07:37:03.033159+00:00,Oil from oil wells was first refined for what?,Lighting,0,kerosene,,,string_match,neardup
+16,2026-11-26T07:37:06.212044+00:00,What film was the first sequel to win a Best Animated Feature Oscar?,Toy Story 3,1,Toy Story 3|Toy Story III,,,alias,neardup
+17,2026-11-26T07:37:07.518692+00:00,"Which county shares borders with Northumberland, Cumbria, North Yorkshire and Tyne and Wear?",Durham,0,County Durham|Co. Durham,,,alias,neardup
+18,2026-11-26T07:37:08.859274+00:00,What is the location of the fictional club in the James Bond novel ‘Moonraker’?,Space,0,London,,,string_match,neardup
+19,2026-11-26T07:37:11.980717+00:00,Who plays Nellie Forbush in the 1958 version of the film ‘South Pacific’?,Roula Halabi,0,Mitzi Gaynor,,,string_match,neardup
+20,2026-11-26T07:37:13.390931+00:00,What colour is the star on the national flag of Morocco?,Red,0,GREEN|green,,,alias,neardup
+21,2026-11-26T07:37:15.398969+00:00,"Which American swimmer won Olympic Gold Medals in 2016 in the 200, 400 and 800 m freestyle?",Michael Phelps,0,Katie Ledecky,,,string_match,neardup
+22,2026-11-26T07:37:17.491850+00:00,Who scored the winning goal in the 2012 FA Cup final?,Adam Johnson,0,DIDIER DROGBA|Didier Drogba,,,alias,neardup
+23,2026-11-26T07:37:19.944366+00:00,Which Archbishop of Canterbury led the prayers for Queen Elizabeth II of Wales at her 2022 funeral service?,Justin Welby,1,Justin Welby,,,string_match,neardup
+24,2026-11-26T07:37:21.867685+00:00,Who is currently second in line to the Throne?,Prince William,0,Prince George|Prince George of Wales,,,alias,neardup
+25,2026-11-26T07:37:23.162116+00:00,"Written by Earl Derr Biggers in 1925, 'The House Without A Key' was the mystery novel to feature which American city?",Shanghai,0,Honolulu,,,string_match,neardup
+26,2026-11-26T07:37:25.679360+00:00,For which team did Babe Ruth blast his last American League home run?,Boston Red Sox,0,New York Yankees|Yankees,,,alias,neardup
+27,2026-11-26T07:37:29.533396+00:00,In which year was the David Lean film 'Lawrence Of Arabia' released?,1962,1,1962,,,numeric,neardup
+28,2026-11-26T07:37:31.474666+00:00,Which birds are used as croquet mallets in the novel ‘Alice’s Adventures in Wonderland’?,Dodo,0,Flamingos|Flamingo|Flamingoes,,,alias,neardup
+29,2026-11-26T07:37:34.156792+00:00,Who was the last Liberal Prime Minister to represent a Welsh constituency?,David Lloyd George,1,DAVID LLOYD GEORGE|David Lloyd George|Lloyd George,,,alias,neardup
+30,2026-11-26T07:37:36.504849+00:00,Which is the second lowest rank of the Peerage?,Baron,0,VISCOUNT|Viscount,,,alias,neardup
+31,2026-11-26T07:37:37.850209+00:00,Which British university was the one to throw open all degrees to women (in 1920)?,Oxford,1,OXFORD|University of Oxford|Oxford University,,,alias,neardup
+32,2026-11-26T07:37:40.520010+00:00,Whose portrait (apart from the Queen) appeared on the now defunct ten pound note?,Winston Churchill,0,CHARLES DARWIN|Charles Robert Darwin,,,alias,neardup
+33,2026-11-26T07:37:42.558816+00:00,In which state did it become compulsory to wear seat belts in front seats of cars in 1984?,New York,1,New York|New York State|NY,,,alias,neardup
+34,2026-11-26T07:37:45.013703+00:00,Which singer had a 1995 number one hit with the song 'Take A Bow'?,Linda Ronstadt,0,MADONNA,,,string_match,neardup
+35,2026-11-26T07:37:46.282007+00:00,"According to a traditional English proverb, what are better than one?",Two,1,TWO HEADS|2 HEADS,,,alias,neardup
+36,2026-11-26T07:37:47.764230+00:00,"Which city was the target of the third ""Thousand Bomber Raid"" on June 25th/26th 1942?",Hamburg,0,Bremen,,,string_match,neardup
+37,2026-11-26T07:37:51.682743+00:00,What was the builder of the submarine lost in Liverpool Bay in June 1939?,The *Bisley*,0,Cammell Laird|Cammell Laird & Company|Cammell Laird Shipbuilders,,,alias,neardup
+38,2026-11-26T07:37:53.718581+00:00,"Tina Turner Highway, Tennessee, links Nutbush and which city?",Brownsville,1,Brownsville,,,string_match,neardup
+39,2026-11-26T07:37:56.308466+00:00,"Two types of seal are indigenous to Britain, the grey seal is one, which is the other?",Harbour seal,1,Common Seal|Harbour Seal|Harbor Seal,,,alias,neardup
+40,2026-11-26T07:37:58.687843+00:00,What actor has played James Bond in the earliest movies?,Sean Connery,1,Sean Connery,,,string_match,neardup
+41,2026-11-26T07:37:59.952939+00:00,Which was the third city to host the Summer Olympics twice?,Berlin,0,LOS ANGELES|Los Angeles,,,alias,neardup
+42,2026-11-26T07:38:02.474203+00:00,"In 1725 Catherine the First preceded which Russian emperor, also her successor?",Peter the Great,0,Peter the Second|Peter II|Peter II of Russia,,,alias,neardup
+43,2026-11-26T07:38:04.399296+00:00,The religious order of Poor Friars of San Damiano has what more common name?,Dominicans,0,FRANCISCANS|Friars Minor|Order of Friars Minor|Minorites,,,alias,neardup
+44,2026-11-26T07:38:07.487757+00:00,"What is the Japanese martial art, similar to judo, which uses grappling, throws, and strikes, to debilitate opponents?",Krav Maga,0,Jujutsu|Jujitsu|Jiu-Jitsu|Jiu jitsu,,,alias,neardup
+45,2026-11-26T07:38:09.888347+00:00,"What is the name of the group of 36 islands in the North Indian Ocean, none bigger than five square miles?",Andamans,0,Lakshadweep,,,string_match,neardup
+46,2026-11-26T07:38:12.818988+00:00,Who is the present Prime Minister of the Irish Government?,Leo Varadkar,0,SIMON HARRIS|Simon Harris,,,alias,neardup
+47,2026-11-26T07:38:14.788246+00:00,"At the time of her construction in 1940, what was the longest, widest, tallest, largest passenger ship ever built?",Queen Mary,0,RMS Queen Elizabeth|Queen Elizabeth,,,alias,neardup

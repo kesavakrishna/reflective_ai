@@ -22,7 +22,7 @@ from build_paraphrases import PARAPHRASE_MODEL  # noqa: E402
 from build_twohop import parse_json  # noqa: E402
 from llm_client import generate  # noqa: E402
 
-VARIANTS = 2
+VARIANTS = int(os.getenv("ND4_VARIANTS", "2"))  # phase 21 ran with 1 (user choice, 2026-11-25)
 WORKERS = int(os.getenv("BUILD_WORKERS", "6"))  # sources in parallel; each source's tries stay sequential
 LOCK = threading.Lock()
 STORES = {  # tag -> (corrections, train questions with aliases)

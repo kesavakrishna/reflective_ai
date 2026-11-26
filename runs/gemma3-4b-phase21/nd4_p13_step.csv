@@ -1,0 +1,5 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-26T08:56:31.180835+00:00,"What century were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?",20th,1,20th century|the 20th century,,6;4;17,alias,neardup
+2,2026-11-26T08:56:33.145389+00:00,"Michael, John, Steven and Susan are the children of which former US President's spouse?",Gerald Ford,0,Betty Ford|Elizabeth Ford,,57;67;73,alias,neardup
+3,2026-11-26T08:56:35.062318+00:00,"Who was Prince of Wales when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels""?",George II,1,George II|George Augustus|George II of Great Britain,,64;125;48,alias,neardup
+4,2026-11-26T08:56:38.176757+00:00,What person advertised himself with the slogan “We’ll leave a light on for you”?,Motel 6,0,Tom Bodett,,123;129;16,string_match,neardup
