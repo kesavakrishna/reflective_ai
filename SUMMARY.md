@@ -61,6 +61,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 
 - **With the fact in the prompt, Gemma completes the second hop on 20–23 of 47 targets.** Gated retrieval nearly matches that (19 / 47) (findings 22, 24, 26).
 - **An "Entity: … / Answer: …" chain prompt gains 3 targets and breaks 18 of the 36 two-hop answers Gemma knew.** The plain prompt is the better trade (finding 25).
+- **Inside the 4B, copying the stored answer is usually an overridden composition** (findings 80–82, phase 29). A logit lens at the answer position on 499 step items shows the right answer in the top 10 at some layer in 60% of copies, before the stored answer wins in the last layers (from about layer 21). Composed answers form around layer 24 without the bridge ever being a top token there.
 
 ### Near-duplicates and fit checks (phases 8, 10, 11, 13–15, 18, 19)
 
@@ -102,6 +103,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
   - So the composition ceiling of phases 6–7 was the 4B's. The 12B's remaining copies are mostly fuzzy items the checker let through, not real steps.
 - **The system replicates on 302 fresh paraphrases and 355 fresh two-hop questions** (findings 72–75, phase 25). Two-hop accuracy is 55.2%, against 37.7% for self+num and 33.8% for the 12B without memory, and copies of the bridge answer halve (12, against 18–26). The costs that showed at this size: it breaks 11 of the 90 two-hop answers the 4B knew, mostly second hops the 4-bit 12B gets wrong (years, cities), and Kimi drops 4 of 301 paraphrases (96.7%, against the gate's 98.0%).
 - **The 12B can be the checker too, so the whole system runs locally** (findings 76–78, phase 26). With the 12B's own two-case margins as labels, two-hop accuracy is 66.7% / 65.1% / 54.9% on test, dev and phase 25, against 67.5% / 67.4% / 55.2% with Kimi. Paraphrases are within 1 point, and the check takes about 0.5 s per item instead of 20 s over the API. The price is near-duplicate breakage: 8 over three sets, against 6 for self+num and 3 with Kimi, though near-duplicate accuracy is highest on 4 of 6 sets.
+- **Falling back to the 4B's answer when it is confident doesn't help** (finding 79, phase 27). The 4B is as confident when wrong as when right, phase 2's finding 11 again.
 
 ### Weight editing (phases 5, 9, 12, 16)
 
@@ -134,6 +136,8 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 22, predictions 1, 3.** The 12B kept 94.8% of paraphrases (one short of 95%) and only 2.9% of two-hop questions (≥ 50% predicted).
 - **Phase 23, prediction 2.** The use-trained edit fixed 2 of 43 held-out two-hop targets, not ≥ 10.
 - **Phase 24, predictions 1, 3.** Stated facts doubled copies (12, ≤ 3 predicted). The 12B answerer had 5 copies (≤ 3 predicted).
+- **Phase 27.** The confidence fallback chose "no fallback".
+- **Phase 29, predictions 1–3.** The bridge rarely surfaces in composed items (22%), and copies usually had the right answer inside (60%).
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 25, predictions 1, 4.** Paraphrase accuracy was 1.3 points under the gate's (within 1 predicted). The system broke 12.2% of two-hop answers the 4B knew (≤ 5% predicted).
 - **Phase 16, prediction 3.** The "?" key at clamp 2 drifted 15.6%, one item over its 15.2% bar, and train-right drift didn't follow the clamp. Key position and edit success (predictions 1–2) held.
@@ -231,3 +235,6 @@ No near-duplicates are broken.
 | 24 | Answering side for step items: stated facts, 12B answerer | 68–71 | `phase24.py`, `runs/gemma3-4b-phase24/` |
 | 25 | The phase 24 system on fresh paraphrases and two-hop questions | 72–75 | `build_fresh25.py`, `phase25.py`, `run_phase25.ps1`, `runs/gemma3-4b-phase25/` |
 | 26 | A fully local system: the 12B as checker and answerer | 76–78 | `phase26.py`, `runs/gemma3-4b-phase26/` |
+| 27 | Confidence fallback for step items | 79 | `phase27.py`, `runs/gemma3-4b-phase27/` |
+| 28 | The local system live on a third fresh set (in progress) | – | `local_system.py`, `phase28.py`, `run_phase28.ps1` |
+| 29 | Logit lens on the 4B's step answers | 80–82 | `phase29.py`, `runs/gemma3-4b-phase29/` |

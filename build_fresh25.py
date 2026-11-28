@@ -27,6 +27,7 @@ from grader import grade  # noqa: E402
 from llm_client import generate  # noqa: E402
 
 PILOT = int(os.getenv("P25_PILOT", "0"))
+ROUND = os.getenv("FRESH_ROUND", "25")  # phase 28 builds round 28, avoiding round 25 too
 WORKERS = int(os.getenv("BUILD_WORKERS", "6"))
 MAX_TRIES = 3
 LOCK = threading.Lock()
@@ -37,6 +38,9 @@ STORES = {  # tag -> (corrections, train questions with aliases)
 }
 OLD_PARA = ["questions_trivia_paraphrase.csv", "questions_trivia_v2_paraphrase.csv", "questions_trivia_v3_paraphrase.csv"]
 OLD_TWOHOP = ["questions_twohop.csv", "questions_twohop_v3.csv", "questions_twohop_use.csv"]
+if ROUND != "25":
+    OLD_PARA += [f"questions_para25_{t}.csv" for t in STORES]
+    OLD_TWOHOP += [f"questions_twohop25_{t}.csv" for t in STORES]
 REPLY_PARA = "\n\nReply with ONLY the rewritten question."
 REPLY_TWO = "\n\nReply with ONLY a JSON object"
 PARA_AVOID = "\n\nIt must also be worded differently from these rewordings, which were already written:\n{prior}"
@@ -48,7 +52,7 @@ COLS = ["kind", "question", "expected_answer", "category", "source_question", "s
 
 
 def out_path(kind, tag, suffix=""):
-    return f"questions_{kind}25_{tag}{suffix}{'_pilot' if PILOT else ''}.csv"
+    return f"questions_{kind}{ROUND}_{tag}{suffix}{'_pilot' if PILOT else ''}.csv"
 
 
 def existing(files, with_answer=False):
@@ -135,7 +139,7 @@ def twohop_item(r, orig, prior):
 
 
 def build(tag, corr_p, train_p, old_para, old_two):
-    part = f"questions_fresh25_{tag}{'_pilot' if PILOT else ''}.csv.partial"  # one row per finished (source, kind)
+    part = f"questions_fresh{ROUND}_{tag}{'_pilot' if PILOT else ''}.csv.partial"  # one row per finished (source, kind)
     corr, tr = pd.read_csv(corr_p), pd.read_csv(train_p)
     if PILOT:
         corr = corr.head(PILOT)

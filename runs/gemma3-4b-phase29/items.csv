@@ -1,0 +1,510 @@
+set,question,answer,class,bridge,target,tok_a,tok_b
+p11_twohop,"In which Massachusetts town was the 19th century American poet who wrote over 1,000 poems published between 1890 and 1945 after her death born?",Amherst,composed,Emily Dickinson,Amherst,94537,6700
+p11_twohop,"What is the nationality of the creator of the fictional detective Jack Frost, played on TV by David Jason?",British,composed,R D Wingfield,British,236794,53485
+p11_twohop,"What is the capital of the country bordered by Latvia to the north, Ukraine to the south, and Poland to the west?",Minsk,composed,Belarus,Minsk,198962,236792
+p11_twohop,In what city is the series about FBI agent Don Eppes and his mathematical genius brother Charlie set?,Los Angeles,composed,Numb3rs,Los Angeles,236797,18939
+p11_twohop,In what year was the device developed at the Bell Telephone Company under the direction of Dr William Shockley invented?,1947,composed,Transistor,1947,5183,236770
+p11_twohop,Where was the actress who played 'Aunty Entity' in the film 'Mad Max Beyond the Thunderdome' born?,"Tullahoma, Tennessee",other,Tina Turner,"Nutbush, Tennessee",177495,56094
+p11_twohop,In which country is the bay at the mouth of which the Aran Islands are located?,Ireland,composed,Galway Bay,Ireland,28118,86932
+p11_twohop,In what year did the US president Anthony Hopkins played in a film whose title was simply his name resign from office?,1974,composed,Nixon,1974,236797,236770
+p11_twohop,In which French town was the French prime minister executed for treason in 1945 born?,Tours,other,Pierre Laval,Châteldon,64413,1659
+p11_twohop,In what year was the cooperative movement founded in the town in Greater Manchester where the TV series is set?,1829,other,Rochdale,1844,236794,236770
+p11_twohop,Until what year was the place where the first World Beach Volleyball Championships arranged by the Fdracion International del Volleyball in 1987 was played the capital of Brazil?,1992,other,"Rio de Janeiro, Brazil",1960,112449,236770
+p11_twohop,What is the capital of the country where detectors at a nuclear plant first alerted the world to the Chernobyl disaster?,Sweden,copy,Sweden,Stockholm,123433,27320
+p11_twohop,"In which cycling race does the overall leader wear a jersey of the colour of the property ""Coventry Street"" in the board game Monopoly?",Tour de France,composed,Yellow,Tour de France,37154,39266
+p11_twohop,In which city was the actor who played the title role in the TV western series Bronco born?,Oklahoma City,other,Ty Hardin,New York City,48570,4199
+p11_twohop,The city that was the capital of Pakistan between 1959 and 1967 while Islamabad was being built is located in which province?,Punjab,composed,Rawalpindi,Punjab,17117,226675
+p11_twohop,In which country is the town or city where most of the Bowie knives were made?,United States,other,Sheffield,England,215954,76395
+p11_twohop,What is the nationality of the first presenter of Room 101 when it opened in 1994?,British,composed,Nick Hancock,British,50335,53485
+p11_twohop,Who plays the character who buys the car from garage owner Mr Coggins and rebuilds it in the 1968 film Chitty Chitty Bang Bang?,Caractacus Potts,copy,Caractacus Potts,Dick Van Dyke,9767,94093
+p11_twohop,The activity paired with 'house' among the ancient Old Norse sources of the word 'husband' has its earliest known origins in which region?,Scandinavia,other,Farming,Fertile Crescent,236811,182419
+p11_twohop,In what year did the western airliner that was the broad equivalent of Russia's TU-144 plane retire from service?,2003,composed,Concorde,2003,1505,236778
+p11_twohop,In which country was the model declared Model of the Millennium by Vogue editor Anna Wintour born?,Brazil,composed,Gisele Bundchen,Brazil,236823,71494
+p11_twohop,Which actor portrayed John Lennon in the 2009 biopic directed by Sam Taylor-Wood about the early life of John Lennon?,James Fox,other,Nowhere Boy,Aaron Johnson,6445,122008
+p11_twohop,In which year was the French fashion designer who regularly co-hosted UK TV’s ‘Eurotrash’ born?,1937,other,Jean-Paul GAULTIER,1952,51857,236770
+p11_twohop,What is the nationality of the person to whom Bob Dylan was supposed to be singing It Ain’t Me Babe?,American,composed,Joan Baez,American,175080,14645
+p11_twohop,Who directed the 1969 film that concerns the dance marathon competitions during the Depression Era in America?,Edward D. Wood Jr.,other,They Shoot Horses Don'T They,Sydney Pollack,7634,127475
+p11_twohop,Patusnaya and mallasol are types of a food traditionally harvested from which sea?,Black Sea,other,Caviar,Caspian Sea,157039,236780
+p11_twohop,In which city was the company that manufactured the consumer electronics product sharing its name with the common name of the fruit Rubus Fructicosis headquartered?,Vancouver,other,Blackberry,"Waterloo, Ontario",6907,17390
+p11_twohop,"What is the nationality of the painter of 'Gypsy Girl' found in the Louvre, Paris?",Austrian,other,Franz Hals,Dutch,165872,115333
+p11_twohop,In what year was the famous novel to which Men Against the Sea and Pitcairn's Island were two sequels first published?,1790,other,Mutiny On The Bounty,1932,18731,236770
+p11_twohop,"What is the capital of the country that shares a 530 km border with Saudi Arabia on the west, south, and southeast, a 450 km border with Oman on the southeast and northeast, and a smaller border with Qatar in the northwest?",Abu Dhabi,composed,United Arab Emirates,Abu Dhabi,27211,165241
+p11_twohop,Which famous fictional detective was created by the Scottish author who died in 1930 and had Ignatius as one of his christian names?,Arthur Conan Doyle,copy,Arthur Conan Doyle,Sherlock Holmes,59263,65505
+p11_twohop,In which city was the singer songwriter whose name is an anagram of O UGLY NINE born?,Lexington,other,Neil Young,Toronto,70955,87866
+p11_twohop,A dish of pickled herring fillets wrapped around an onion or gherkin is traditionally associated with which country?,Sweden,other,Rollmops,Germany,47201,34692
+p11_twohop,"According to the Old Testament, how old was the first person to have a hangover when the flood began?",Unknown,other,Noah,600,215756,236825
+p11_twohop,What is the capital of the European country where UEFA was founded in 1954?,Zurich,other,Switzerland,Bern,93859,58244
+p11_twohop,"Approximately how thick, in kilometers, is the part of the earth's structure that lies between the outer core and the crust?",2900,composed,Mantle,2900,236792,236778
+p11_twohop,In which U.S. state was the first name of the jazz trombonist Kid Ory born?,Louisiana,composed,Edward,Louisiana,80710,202633
+p11_twohop,Who founded the company that produced the Ford automobile that came in any color you want as long as it was black?,Henry Ford,composed,Model T,Henry Ford,4968,45728
+p11_twohop,"In which English town was the British paralympian swimmer who won 2 gold, a silver and a bronze in the 2012 Para Olympics born?",Wigan,other,Ellie Simmonds,Walsall,43632,236824
+p11_twohop,In what year was the website Julie Pankhurst made a fortune creating sold to ITV?,1997,other,Friends Reunited,2005,48717,236778
+p11_twohop,In which U.S. state is the northernmost of the ten most populated cities located?,Michigan,composed,Detroit,Michigan,114476,94298
+p11_twohop,In what year was the person who designed the Queen's wedding dress born?,1906,other,Norman Hartnell,1901,132598,236770
+p11_twohop,"Who was the wife of the last king of Troy, according to Greek mythology?",Helen,other,Priam,Hecuba,73940,236814
+p11_twohop,In what year was the legless World War II fighter pilot who was detained in German prisoner of war camps for 4 years born?,1910,composed,Douglas Bader,1910,106424,236770
+p11_twohop,"In ‘Follow That Camel’, the fourteenth Carry On film, Sid James was replaced by a US actor. In which borough of New York City was that actor born?",Brooklyn,composed,Phil Silvers,Brooklyn,36845,117786
+p11_twohop,"Where was the composer of """"The L'Arlesienne Suite"""" born?",Toulon,other,Bizet,Paris,89628,50429
+p11_twohop,Which film series used the National Trust property in Wiltshire once owned by William Henry Fox-Talbot the pioneer of photography as a filming location for Hogwarts?,Lacock Abbey,copy,Lacock Abbey,Harry Potter,236798,54599
+p11_twohop,In which city was the television personality known as the 'Idiot Abroad' born?,Melbourne,other,Karl Pilkington,Manchester,105008,74246
+p11_twohop,"Which American author is considered the creator of the literary genre devoted to the science Sir Arthur Conan Doyle's creation, Sherlock Holmes, practises?",Edgar Allan Poe,composed,Detection,Edgar Allan Poe,66343,4675
+p11_twohop,"The title given to the eldest son of a Russian Czar was borne by the only son of which Russian emperor, whose family was executed by the Bolsheviks in 1918?",Nicholas II,composed,Czarevitch,Nicholas II,154939,136259
+p11_twohop,What is the nationality of the footballer who shared his surname with a biblical character and scored the deciding goal in the 1967 FA Cup Final?,English,composed,Frank Saul,English,33267,27832
+p11_twohop,In which country is the car manufacturer that produces the Jimmy model headquartered?,Japan,composed,Suzuki,Japan,190852,28892
+p11_twohop,Which city was the headquarters of the national airline that announced it had gone bankrupt on November 7?,Brussels,composed,Sabena,Brussels,55471,229917
+p11_twohop,Into which river does the river on which the city of Norwich stands flow?,Wensum,copy,Wensum,Yare,236824,236874
+p11_twohop,Which country has as its official language the language other than English that Bill Clinton is fairly fluent in?,Germany,composed,German,Germany,51423,34692
+p11_twohop,In which city was the US comedian/actor credited with saying 'A man is only as old as the woman he feels' born?,New York City,composed,Groucho Marx,New York City,163431,4199
+p11_twohop,"Who wrote the book featuring Matilda’s teacher, who adopted her at the end of the book?",Roald Dahl,composed,Miss Honey,Roald Dahl,20796,24834
+p11_twohop,Who wrote the novel that was adapted into the serialised TV drama whose title is a Lesbian slang term for oral sex?,Thomas Hardy,other,Tipping The Velvet,Sarah Waters,236774,65944
+p11_twohop,Who originally played the computer in the sitcom Red Dwarf?,Denise Coffey,other,Holly,Norman Lovett,173957,132598
+p11_twohop,In which country are the mountains where the Loire river rises located?,France,composed,Cevennes,France,236780,31756
+p11_twohop,"Which ancient city on the Gulf of Tunis was traditionally founded by settlers from the ancient civilization centred in the north of ancient Canaan, with its heartland along the coastal regions of modern day Lebanon, Syria and Israel?",Carthage,composed,Phoenicia,Carthage,92668,236780
+p11_twohop,Who created the character that Professor Cuthbert Calculus is an associate of?,Herge,composed,'Tintin',Hergé,236789,236814
+p11_twohop,"The No. 617 Squadron of the Royal Air Force which operated with the motto """"After me, the flood"""" is known for its attacks on what type of installations during WWII? The Three Gorges example of these installations is located in which country?",China,composed,Dams,China,236796,31939
+p11_twohop,What is the surname of the chauffeur who works for the character whose surname is Lady Penelope's in the television series 'Thunderbirds'?,Creighton-Ward,copy,Creighton-Ward,Parker,18721,115726
+p11_twohop,In which city is the venue that singer and musician Bono called ‘Rock and roll’s great cathedral’ located?,Denver,other,Madison Square Garden,New York City,106358,4199
+p11_twohop,On what scientific chart are both of the two metals that make up brass listed?,Periodic Table,composed,Copper and Zinc,Periodic Table,127749,169054
+p11_twohop,Which English word for isolating people to stop disease spread derives from the Italian phrase meaning the length of the waiting period Venice imposed in 1403 on those wishing to enter the city to see if they would develop the plague?,Quarantine,composed,40 days,quarantine,236812,576
+p11_twohop,Which annual meteor shower takes its name from the constellation associated with the star sign of the date of the Battle of Waterloo?,Gemini,copy,Gemini,Geminids,77683,236823
+p11_twohop,What is the capital of the country where the only Semitic language that is an official language of the EU is the national language?,Valletta,composed,Maltese,Valletta,236792,2315
+p11_twohop,The shipping area known as Fitzroy until 2002 was named after a headland on the Atlantic coast of which country?,Ireland,other,Finisterre,Spain,15929,79932
+p11_twohop,What company makes the cereal that is kid-tested and mother-approved?,Kellogg's,other,Kix,General Mills,236855,14947
+p11_twohop,In which English city was the author of the 1995 best seller that argues our universe is part of a super universe born?,Cambridge,other,Stephen Hawking,Oxford,67000,69174
+p11_twohop,"Which bartender is credited with creating the cocktail made from rum, curacao and lime juice?",Donn Beach,other,Mai Tai,Victor Bergeron,110102,104918
+p11_twohop,In what year was the Charles Dickens novel in which Codlin and Short are Punch and Judy men first published in book form?,1841,composed,Old Curiosity Shop,1841,21221,236770
+p11_twohop,"In which English city was the group that had mid-'90s top ten hits with 'Sanstorm', 'Walkaway' and 'Flying' formed?",Seattle,other,'Cast',Liverpool,236789,98125
+p11_twohop,What is the capital of the country where the language Henrik Ibsen wrote his plays in is the official language?,Copenhagen,composed,Danish,Copenhagen,236796,236780
+p11_twohop,"In which U.S. state was the artist featured on Puff Daddy's ""Can't Hold Me Down"" born?",New York,other,Mase,Florida,236792,80409
+p11_twohop,Which Greek sculptor is said to have created the one of the seven wonders of the ancient world thought to have straddled the harbour of a Greek island?,Chrysippus,other,Colossus Of Rhodes,Chares of Lindos,1980,1659
+p11_twohop,In what U.S. city was the second basketball player to score over 80 points in an NBA game in 2006 born?,Philadelphia,composed,Kobe Bryant,Philadelphia,236855,104561
+p11_twohop,The hourglass-shaped women's garment made using whalebone became a defining fashion symbol during the reign of which British queen?,Victoria,composed,Corset,Victoria,104517,90828
+p11_twohop,In which city was the Joan whose career revived in Whatever Happened to Baby Jane born?,New York City,other,Crawford,San Antonio,214187,23243
+p11_twohop,"What is the scientific term for the common feature of komodo dragons, aphids, and whiptail lizards?",Viviparity,other,ability to reproduce asexually,Parthenogenesis,2109,7783
+p11_twohop,Which country recognizes the equipment-free sport that Ashok Das introduced to the British Army in 2005 as its national sport?,India,other,Kabbadi,Bangladesh,236855,156208
+p11_twohop,Which country did the rowers who received gold medals for the Women's coxless pair represent?,Great Britain,composed,Helen Glover and Heather Stanning,Great Britain,124302,20418
+p11_twohop,"What is the name of the tune by William Croft for the hymn based on Psalm 90 by Isaac Watts, particularly associated with Remembrance Sunday?",'OH GOD OUR HELP IN AGES PAST',copy,'Oh God Our Help In Ages Past',St. Anne,236789,894
+p11_twohop,Which scientist's first law of motion is commonly known by the name of the physics term that refers to the largely prohibited selling method by which customers are said to have agreed to buy something unless they refuse unsolicited goods or services?,Inertia,copy,Inertia,Isaac Newton,902,140505
+p11_twohop,"In which country was the company that uses the advertising slogan ""Spend A Little, Live A Lot"" founded?",Germany,composed,Aldi,Germany,69073,34692
+p11_twohop,In which realm is the vast hall where the Norse gods live located?,Asgard,composed,Valhalla,Asgard,2315,2205
+p11_twohop,In which English county is the second largest bay in Britain located?,Lancashire,composed,Morecambe,Lancashire,9474,187656
+p11_twohop,Who created the person who taught Eliza Dolittle to be a lady?,Professor Henry Higgins,copy,Professor Henry Higgins,George Bernard Shaw,46688,38447
+p11_twohop,Who stars as the vicar in the BBC2 comedy set around the church of St Saviours in the Marshes in Hackney?,Rowan Atkinson,other,Rev,Tom Hollander,25719,23889
+p11_twohop,In which English city was the early aviator who flew in a plane christened Jason born?,Melbourne,other,Amy Johnson,Kingston upon Hull,96024,29776
+p11_twohop,Where was the composer of the first ever concerto for tuba and orchestra born?,England,other,Vaughan Williams,Down Ampney,236847,8063
+p11_twohop,What is the most widely spoken language in the two countries that compete for the Lansdowne Cup in rugby union?,Irish,other,Australia and Ireland,English,55579,27832
+p11_twohop,In what year did the Arthur Miller play whose plot takes place entirely within the mind of a New York Jewish intellectual called Quentin premiere?,1949,other,'After The Fall',1964,236789,236770
+p13_twohop,In what year was the actor who played the part of Dr Mark Sloan in the TV series Diagnosis Murder born?,1949,other,Dick van Dyke,1925,94093,236770
+p13_twohop,Who directed the 1956 film in which Gina Lollobrigida made her American film debut?,Charles Laughton,other,Trapeze,Carol Reed,15344,110617
+p13_twohop,"Which broadcaster aired the British TV comedy series of the 1970s and early 1980s (74 episodes) co-created and co-written by and co-starring Tim Brooke-Taylor, Graeme Garden and Bill Oddie?",BBC,composed,Goodies,Bbc,11947,236799
+p13_twohop,The material traditionally used to caulk the seams of wooden ships was picked as hard labor by inmates in what type of 19th-century British institution?,Penal colony,other,Oakum,workhouse,79681,2025
+p13_twohop,Who was the president of the United States in the year Reference Point won the Derby and Maori Venture won the Grand National?,Jimmy Carter,other,1987,Ronald Reagan,236770,163521
+p13_twohop,In which city was the person announced as the next presenter of QI born?,Cambridge,other,Sandi Toksvig,Copenhagen,236773,236780
+p13_twohop,In which city was the American singer/actor who wrote the 1959 autobiography 'Steps in Time' born?,Chicago,other,Fred Astaire,Omaha,64671,236806
+p13_twohop,"What is the capital of the US state where Saint Fidelis Church, otherwise known as The Cathedral of the Plains, is located?",Topeka,composed,Kansas,Topeka,106053,2021
+p13_twohop,Who composed the music for the epitaph on Frank Sinatra's tombstone?,Nelson Riddle,other,best is yet to come,Cy Coleman,9783,40284
+p13_twohop,"The person who, from her first US film musical ""Down Argentina Way"" (1940), became famous for extravagant hats, jewellery and dresses, was born in which country?",Brazil,other,Carmen Miranda,Portugal,194161,128964
+p13_twohop,In which city was the player Andy Murray defeated in the Wimbledon men's singles final in 2013 born?,Glasgow,other,(Novak) DJOKOVIC,Belgrade,236769,19727
+p13_twohop,Which composer wrote the musical work of 1898 that features a section called 'Nimrod'?,Edward Elgar,composed,Enigma Variations,Edward Elgar,2730,80710
+p13_twohop,In what year was the 'Smokey' Robinson hit that took 'Japan' to number nine in 1982 first released?,1971,other,'I Second That Emotion',1967,236789,236770
+p13_twohop,What is the last name of the legendary music producer whose first name is the same as cartoon character Mr. Magoo's first name?,Knowles,other,Quincy,Jones,3285,48675
+p13_twohop,In what year was the suffragette killed during the 1913 Derby born?,1872,composed,Emily Davison,1872,94537,236770
+p13_twohop,Stalactites grow down from the top of a cave. What grows up from the floor of a cave is composed mainly of which mineral?,Calcite,composed,Stalagmites,Calcite,894,8571
+p13_twohop,In which year was the cricketer who holds the record of taking the most wickets in Test Matches for England born?,1943,other,Ian Botham,1955,95667,236770
+p13_twohop,In which London district did the person who in 1476 brought his painting press from Bruges to London establish England's first printing press?,Aldgate,other,William Caxton,Westminster,34848,20163
+p13_twohop,"Which country did the singer born Rosemary Brown on August 30th 1951, who became very famous in 1970 and, since marrying in 1978, has been known as Rosemary Scallon, represent at the Eurovision Song Contest in 1970?",Ireland,composed,Dana,Ireland,170185,86932
+p13_twohop,In which New York City neighborhood was the first US sitcom exported to Britain set?,Brooklyn,other,Amos 'N' Andy,Harlem,6700,22945
+p13_twohop,"In which Welsh town was the person who said of Lord Astor's denial ""Well he would, wouldn't he"" during an infamous court case born?",Cardigan,other,Mandy Rice-Davies,Llanelli,236792,236798
+p13_twohop,In what year was the condition whose effects American neuroscientist Dr Gary Arendash claimed in June 2009 could be prevented or reversed by drinking a few cups of coffee a day first described in a medical case report?,1994,other,Alzheimer's disease,1906,232928,236770
+p13_twohop,What is the nationality of the former diplomat and ambassador to Russia who is generally considered the toughest questioner of the Chilcot Inquiry committee?,British,composed,Sir Roderic Lyne,British,39125,53485
+p13_twohop,The fruit of which Careless is a variety is the main ingredient in a traditional dessert of which country?,England,other,Gooseberry,United Kingdom,5988,27211
+p13_twohop,In what year was the Nobel-prize winning Russian writer who died on August 3rd 2008 awarded the Nobel Prize in Literature?,2000,other,Alexander Solzhenitsyn,1970,70866,236770
+p13_twohop,In which country was the aid to racing invented by Dutch motor racer Maurice Gatsonides that has become a curse to drivers first used?,Belgium,other,Speed Camera,Netherlands,16733,113441
+p13_twohop,"Which city is considered the global capital of the fashion industry most closely associated with the French word that prefixes couture, cuisine and ecole meaning high quality or advanced?",PARIS,composed,Haute,Paris,27577,50429
+p13_twohop,"In which city was the boxer who famously said, ""If I can't beat this bum take my name off the record books,"" born?",San Francisco,other,Rocky Marciano,"Brockton, Massachusetts",157802,212475
+p13_twohop,Which major river flows through the city named by VisitEngland as the ‘Home of English Sport’ in October 2015?,River Trent,composed,Nottingham,River Trent,4348,50613
+p13_twohop,The gulf that connects the Red Sea to the Indian Ocean lies along the southern coast of which country?,Yemen,composed,Gulf of Aden.,Yemen,147261,236874
+p13_twohop,In which city were the Winter Olympics held in the year curling was first played as a Winter Olympic sport?,Harbin,other,1998,Nagano,236770,86281
+p13_twohop,"In which year did the sport in which Geoff Capes, twice the world's strongest man, won 2 Olympic Games gold medals first appear at the modern Olympic Games?",1996,other,Shot put,1896,66303,236770
+p13_twohop,Who wrote the original story that inspired the Disney character brought to life by the Blue Fairy?,Hans Christian Andersen,other,Pinocchio,Carlo Collodi,22925,118329
+p13_twohop,"The artist for whom the oil painting ""Nude Sitting on a Divan"" sold for $68.9 million on 2 November 2010 was born in which city?",Bonnières-sur-Seine,other,Amadeo Modigliani,Livorno,6700,96696
+p13_twohop,In which city was the musician inducted into the Rock and Roll Hall of Fame in 2014 born?,Cleveland,other,Cat Stevens,London,25429,27822
+p13_twohop,"In which city was the Italian nobel prize winner (1934) who wrote novels such as ""Mal Gioconda"" and switched to writing plays in 1910 born?",Ragusa,other,Pirandello,Agrigento,102245,167078
+p13_twohop,In which town was the entertainer who had a gospel minister character called Brother Lee Love born?,Liverpool,other,Kenny Everett,Staines,189050,894
+p13_twohop,The sport developed in 1895 when the Rugby Union refused to allow professionalism was founded in which English town?,Halifax,other,Rugby League,Huddersfield,181346,236814
+p13_twohop,Who originally recorded Billy Connolly's only No. 1 hit?,Elvis Presley,other,D-I-V-O-R-C-E,Tammy Wynette,236796,73150
+p13_twohop,In which year did the famous huntsman who was known for wearing a grey coat and was buried in Caldbeck cemetery die?,1850,other,John Peel,1854,12720,236770
+p13_twohop,In what year was bandleader Joe Loss's signature tune first recorded by Glenn Miller?,1939,composed,In The Mood,1939,902,236770
+p13_twohop,"In which city was the former US President whose children are Michael, John, Steven and Susan born?",Milford,other,Gerald Ford,Omaha,157070,236806
+p13_twohop,"Which iconic former royal residence, now open to the public, stands in the coastal resort in East Sussex that the A23 road connects to London?",Brighton Palace.,copy,Brighton,Royal Pavilion,51344,56424
+p13_twohop,What nationality was the St Helens born ex Rugby League player who died recently after a seven year battle with cancer during which he raised thousands of pounds for charity?,British,composed,Steve Prescott,English,49053,27832
+p13_twohop,Which country has sovereignty over the islands formerly known as the Blessed or Fortunate Isles?,Spain,composed,Canary Islands,Spain,8574,79932
+p13_twohop,Which country is the person whose portrait was on the back of the last English pound note issued from?,England,composed,Isaac Newton,England,140505,76395
+p13_twohop,What is the capital of the Asian country where the Wang River is located?,Chiang Mai,other,Thailand,Bangkok,92443,64131
+p13_twohop,"Where was the King of England when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels"" born?",Ireland,other,George I,Hanover,38447,55523
+p13_twohop,Who invented the instrument with which you associate British jazz musician Stan Tracey?,Piano,copy,Piano,Bartolomeo Cristofori,142395,99328
+p13_twohop,In which US state was the person born Lesley Lynch King Jr born?,Texas,other,Gerald Ford,Nebraska,157070,6855
+p13_twohop,In which present-day French region did the brother of Ragnar in the historical drama television series ‘Vikings’ become the first duke?,Normandy,composed,Rollo,Normandy,57207,29428
+p13_twohop,What is the capital city of the country that in 2001 became the first to decriminalize recreational drug use?,Lisbon,composed,Portugal,Lisbon,128964,98357
+p13_twohop,"Which city is the home of the English football club that won the FA Cup Final in 1946, the first after World War Two?",Derby,composed,Derby County,Derby,17361,17361
+p13_twohop,What country is the birthplace of the style of music synonymous with Perez Prado?,Cuba,composed,Mambo,Cuba,236792,171571
+p13_twohop,Who hosted the game show on which Bobby Charlton was once a contestant and winner?,David Frost,other,Double Your Money,Hughie Green,14950,122517
+p13_twohop,Tsar Nicholas I abdicated in 1917. In what city was the other monarch to abdicate during this period born?,Hanover,other,Constantine I of Greece,Athens,32913,222880
+p13_twohop,"In what year did the show featuring characters Nankey Poo, Poo Bah and Pish Tush premiere?",1905,other,Mikado,1885,112660,236770
+p13_twohop,What is the capital city of the country whose name is the word representing the letter I in the NATO phonetic alphabet?,India,copy,India,New Delhi,25026,4199
+p13_twohop,In which town in England was the English actor who wrote the 1981 autobiography 'Before I Forget' born?,Liverpool,other,James Mason,Huddersfield,27359,236814
+p13_twohop,The highest mountain in North America is part of a mountain range located in which U.S. state?,Alaska,composed,Alaska Range,Alaska,156213,156213
+p13_twohop,"New Zealander Jack Lovelock gained fame in the 1930's in which field? In which country were the first modern Olympic Games held, where that field is a central sport?","Athletics, Greece",copy,Athletics,Greece,56504,162960
+p13_twohop,In what year was the highest placed Lancashire side in the 2006/7 Vauxhall Conference founded?,1967,other,Morecambe,1920,9474,236770
+p13_twohop,Who wrote the 1958 novel set in Nottingham whose hero is Arthur Seaton?,Saturday Night and Sunday Morning,copy,Saturday Night and Sunday Morning,Alan Sillitoe,46325,84002
+p13_twohop,In which city is the person who lives on Drury Lane according to the nursery rhyme said to live?,London,composed,Muffin Man,London,236792,27822
+p13_twohop,In which district of London did the famous London events which occurred between April 10th and April 12th 1981 and were dealt with in the Scarman report take place?,Brixton,composed,Brixton Riots,Brixton,130562,130562
+p13_twohop,What is the capital of the country where Europe's highest waterfall is located?,Norway,copy,Norway,Oslo,151045,23458
+p13_twohop,How many of the longest length below are in one mile?,3,other,Rod,320,51934,236800
+p13_twohop,"Which animation studio created the cartoon adversary of Pixie and Dixie, who would often say ""I hate those meeces to pieces""?",Warner Bros.,other,Mr Jinx,Hanna-Barbera,7978,236814
+p13_twohop,The Meltdown (2006) is the second in which series of films? In what year was the first film of that series released?,2004,other,Ice Age,2002,64714,236778
+p13_twohop,The pianist born in 1927 who had hits with 'Side Saddle' and 'Roulette' was born in which city?,New York City,other,Russ Conway,Bristol,72186,196031
+p13_twohop,The yesteryear actress profiled in a 2002 article titled 'What's Sarong with this Picture?' in an online film journal was born in which city?,Los Angeles,other,Dorothy Lamour,New Orleans,102774,4199
+p13_twohop,What is the capital of the European country that has 227 inhabited islands?,Athens,composed,Greece,Athens,162960,222880
+p13_twohop,In which U.S. state was the singer who had a big 60s No 1 with Roses Are Red born?,California,other,Bobby Vinton,Pennsylvania,136619,147307
+p13_twohop,In which Dutch town was the Dutch admiral who boasted in 1667 that he had swept the British from the sea born?,Hoorn,other,Maarten Tromp,Brielle,18755,130562
+p13_twohop,In which city was the writer of the 1818 poem 'Written in the Cottage where Burns was born' born?,London,composed,John Keats,London,12720,27822
+p13_twohop,Who composed the opera featuring the characters 'Ned Keene' and 'Bob Boles'?,George Gershwin,other,'Peter Grimes',Benjamin Britten,236789,124821
+p13_twohop,What is the name of the famous Test cricket series contested by the two countries that compete for the Cook Cup challenge cup in rugby union?,The Home Countries Series,other,Australia and England,Ashes,55579,2205
+p13_twohop,"In which city and state was the contemporary actress about whom Bette Davis said, ""She has slept with every star in Hollywood, except Lassie,"" born?","Los Angeles, California",other,Joan Crawford,"San Antonio, Texas",175080,23243
+p13_twohop,In what year was the film for which Chaplin wrote the music and from which Petula Clark had a Number One with 'This Is My Song' released?,1936,other,'Countess From Hong Kong',1967,236789,236770
+p13_twohop,"The island that is home to Hedonism, the famous resort for the sexually liberated, is the birthplace of which reggae legend?",Bob Marley,composed,Jamaica,Bob Marley,233927,43930
+p13_twohop,The bird known as 'rud' or ruddock is the national bird of which country?,Scotland,other,Robin,United Kingdom,106235,27211
+p13_twohop,"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is that son's nationality?",British,composed,Felix,British,204062,53485
+p13_twohop,In which English city was the actor who played Detective Sergeant Trotter in the original 1952 West End cast of The Mousetrap born?,Leicester,other,Richard Attenborough,Cambridge,40421,78404
+p13_twohop,In what year did the Islamic African republic whose capital is Nouakchott gain independence?,1960,composed,Mauretania,1960,18755,236770
+p13_twohop,"In transport, the feature classified using the Whyte Notation or the UIC Classification is also defined by a standard from an international organization headquartered in which city?",Geneva,other,Wheel Arrangements,Paris,63451,50429
+p13_twohop,"What year was the author of the novel 'The Kill List', published in 2013, born?",1961,other,Frederick Forsyth,1938,193476,236770
+p13_twohop,In which city was the 'nursery rhyme' that was originally a satire on political instability during the reign of Charles II first published?,London,composed,'Rock-A-Bye Baby',London,236789,27822
+p13_twohop,In which country is the city where the action of the Shakespeare play Measure for Measure takes place located?,Austria,composed,Vienna,Austria,196442,95129
+p13_twohop,Arthur Thistlewood led a failed conspiracy in 1820. In which city is the street where those conspirators were arrested located?,Lincoln,other,Cato Street,London,236780,27822
+p13_twohop,Which country is the group that recorded the 1976 album 'Rastaman Vibration' from?,Jamaica,composed,Bob Marley & The Wailers,Jamaica,43930,233927
+p13_twohop,In what year was the footballer who scored a record six international hat-tricks for England born?,1943,other,Jimmy Greaves,1940,120189,236770
+p13_twohop,In what year was the company that advertised itself with the slogan “We’ll leave a light on for you” founded?,1926,other,Motel 6,1962,42599,236770
+p13_twohop,"In which city was the person whose ""left hand"" rule can predict the direction of motion of an electric motor born?",Edinburgh,other,John Ambrose Fleming,Lancaster,12720,187656
+p13_twohop,In which U.S. city was the war veteran who was Director of News & Special Events for ABC before finding fame as a TV cop born?,Los Angeles,other,Tom Selleck,Detroit,23889,114476
+p13_twohop,In which city was the northern English beer originally launched by Col. James Porter in 1927 first brewed?,Newcastle,composed,Newcastle Brown Ale,Newcastle upon Tyne,187885,187885
+p13_twohop,In which city was the three times Formula One champion who was burnt in a crash in the 1976 F1 World Championship born?,Vienna,composed,Niki Lauda,Vienna,236797,196442
+p13_twohop,"In what city was the company whose current advertising slogan is ""What can brown do for you?"" founded?",Atlanta,other,Ups,Seattle,96871,112421
+p13_twohop,In which country is the city where King George II was born located?,Germany,composed,Hanover,Germany,55523,34692
+p13_twohop,Who was the first Black president of the country where Earl Spencer's acrimonious divorce settlement was heard?,Barack Obama,other,South Africa,Nelson Mandela,23425,125749
+p13_twohop,Which English author wrote an 1866 novel about the man who led a revolt against the Normans in 1070 from a stronghold on the Isle of Ely?,Charles Dickens,other,Hereward The Wake,Charles Kingsley,8291,45558
+p13_twohop,In which city was the musical instrument patented in Berlin by Friedrich Buschmann in 1822 given the name it bears today?,Berlin,other,Accordion,Vienna,173150,196442
+p13_twohop,Which mineral is the plant used to wrap Cornish Yarg cheese especially known for containing in high amounts?,NETTLES,copy,Nettles,Iron,236797,51024
+p13_twohop,Where was the winner of the young PFA player of the year 2011 born?,Hoddesden,other,Jack Wilshere,Stevenage,27937,100487
+p13_twohop,In what year was the American film titled with the one word that appeared as main headline news on the front page of the Sun newspaper the day after the sinking of the Belgrano in May 1982 released?,1983,other,Gotcha,1985,48727,236770
+p13_twohop,Who holds the men's world record in the second event of a men's decathlon?,Roman Hägler,other,Long jump,Mike Powell,12059,45731
+p13_twohop,The last European capital city to be liberated from the Germans in W.W.II is the capital of which country?,Czechoslovakia,other,Prague,Czech Republic,3778,193672
+p13_twohop,Which national park in the western United States shares its name with the colour of Batman's sidekick Robin's cape in the 1960's television series?,Yellowstone,composed,Yellow,Yellowstone,37154,37154
+p13_twohop,"What is the nationality of the first female to deliver football commentary on BBC's ""Match of the Day"" in 2007?",British,composed,Jacqui Oatley,British,38762,53485
+p13_twohop,Who directed the 1986 film starring Goldie Hawn as a high school football coach?,John McKay,other,Wildcats,Michael Ritchie,39678,29518
+twohop25_p3,In which city was the writer convicted of sodomy and sentenced to hard labor born?,Paris,other,Oscar Wilde,Dublin,142431,177515
+twohop25_p3,In what year was the first DJ on Radio 1 in 1967 born?,1940,other,Tony Blackburn,1943,71238,236770
+twohop25_p3,In what year was the Defence Lawyer in the Leopold and Loeb murder trial of 1924 born?,1874,other,Clarence Darrow,1857,1829,236770
+twohop25_p3,Who composed the music for the stage show from which 'If I Were a Rich Man' was a big hit?,Stephen Sondheim,other,Fiddler on the Roof,Jerry Bock,236811,131602
+twohop25_p3,Which of the 9 countries surrounding Germany is not a member of the European Union?,Switzerland,composed,"Denmark, Poland, Czech Republic, Austria, Switzerland, France, Luxembourg, Belgium, and the Netherlands",Switzerland,162623,93859
+twohop25_p3,What language is the title of the song by Bill Wyman that had the highest chart entry of any of the Rolling Stones as a solo artist in the UK charts?,French,composed,Je Suis un Rock Star,French,18109,42150
+twohop25_p3,What is the capital of the European country where the World Bog Snorkelling Championships are held annually?,Cardiff,composed,Wales,Cardiff,225957,9789
+twohop25_p3,"Who designed the London building where the Duke of Wellington's suggestion of ""Sparrowhawks"" to Queen Victoria was made in connection with the control of birds?",Joseph Paxton,composed,Crystal Palace,Joseph Paxton,88754,54202
+twohop25_p3,"Who founded the dynasty that lasted from 907 to 1125 CE and ruled present-day Mongolia and portions of the Russian Far East, northern Korea, and northern China including all of Manchuria?",Liao,copy,Liao,Yelü Abaoji,236798,236874
+twohop25_p3,Who hosted the TV 'quiz' show in which the consolation prize was a dustbin?,Eamonn Andrews,other,3-2-1,Ted Rogers,236800,80370
+twohop25_p3,In what year was the host of America's Most Wanted since its inception born?,1943,other,John Walsh,1945,12720,236770
+twohop25_p3,Who wrote the Christmas song that includes the line 'It seems so long since I could say sister Susie sitting on a thistle'?,Clayton Silver,other,All I Want for Christmas Is My Two Front Teeth,Donald Yetter Gardner,3243,26208
+twohop25_p3,"In what year was the Shakespeare comedy set in Messina, Italy first published?",1606,other,Much Ado About Nothing,1600,46003,236770
+twohop25_p3,Which political party is the Shadow Home Secretary as at November 2007 a member of?,Labour,other,David Davis,Conservative Party,23549,158966
+twohop25_p3,The kind of dog Scooby Doo is in the cartoon series is the official state dog of which U.S. state?,New Hampshire,other,Great Dane,Pennsylvania,20418,147307
+twohop25_p3,In which city did the event commemorated by the first day of Holy Week in the Christian calendar take place?,Jerusalem,composed,Palm Sunday,Jerusalem,97890,48886
+twohop25_p3,In what year was the person Betty Boothroyd replaced as Speaker of the House of Commons on April 27th 1992 born?,1921,other,Bernard Weatherill,1920,131918,236770
+twohop25_p3,Who rode the winner of the 2013 English Grand National at Aintree?,Sam Dodsworth,other,Auroras Encore,Ryan Mania,70603,72420
+twohop25_p3,Who wrote the book in which Edgar Linton married Catherine Earnshaw?,WUTHERING HEIGHTS,copy,Wuthering Heights,Emily Brontë,236824,94537
+twohop25_p3,In which year was the husband of Rebekah Brooks from 2002 to 2009 born?,1967,other,Ross Kemp,1964,76260,236770
+twohop25_p3,In which city was the first presenter of 'Top of the Pops' born?,Liverpool,other,Jimmy Saville,Leeds,120189,197857
+twohop25_p3,What is the capital of the historical region in northern France that shares its name with Rene's surname in the tv sitcom ‘Allo Allo!’?,Arras,composed,Artois,Arras,2023,2023
+twohop25_p3,In what year was the Battle of the estuary on which Buenos Aires is located fought?,1817,other,River Plate,1939,50613,236770
+twohop25_p3,Which real-life Soviet sniper is the main character in the 2001 film starring Joseph Fiennes and Ed Harris about two opposing snipers facing each other during the Battle of Stalingrad based on?,Vasili Zaitsev,composed,'Enemy At The Gates',Vasily Zaitsev,236789,128139
+twohop25_p3,On which continent is the species to which the Gnu or Wildebeest belongs primarily found?,Africa,composed,Antelope,Africa,14054,69283
+twohop25_p3,What is the capital of the European country that has the Cupon as its currency?,Chisinau,composed,Moldova,Chișinău,214559,45516
+twohop25_p3,Which actor portrayed the outlaw who swore to kill Will Kane in the film ‘High Noon’?,Frank Miller,copy,Frank Miller,Ian Macdonald,33267,95667
+twohop25_p3,Who created the product advertised for many years using Millais' painting 'Bubbles'?,Pears Soap,copy,Pears Soap,Andrew Pears,236791,51963
+twohop25_p3,In what year did the only line on the London Underground rail system which interconnects with every other line first open?,1863,other,Jubilee Line,1979,236863,236770
+twohop25_p3,"In which region of the United States did the music style of Jimmy Reed, Skip James, Elmore James & Big Bill Broonzy originate?",Mississippi Delta,composed,Blues musicians,Mississippi Delta,175249,193850
+twohop25_p3,In what year was the first sequel to win a Best Picture Oscar released?,1974,composed,Godfather Part II,1974,27019,236770
+twohop25_p3,In which city was the singer who had an 80s No 1 hit with Hold On To The Nights born?,Los Angeles,other,Richard Marx,Chicago,40421,49548
+twohop25_p3,"What is the county town of the county that shares borders with Northumberland, County Durham, North Yorkshire and Lancashire?",Cumbria,copy,Cumbria,Carlisle,236780,61395
+twohop25_p3,"Which writer created the BBC TV sitcom about a retired security guard that was set at 37 Wyngate Drive in the first series then at 19, Riverbank for the final 5 series?",Charlie Higson,other,One Foot In The Grave,David Renwick,4906,23549
+twohop25_p3,Plants in the division of the plant kingdom that includes mosses reproduce by spores rather than by what?,Seeds,composed,Bryophyta,seeds,79122,112153
+twohop25_p3,The UK band that had 2 top ten singles in the same week in 2001 comes from which constituent country of the United Kingdom?,Wales,composed,Manic Street Preachers,Wales,3366,225957
+twohop25_p3,In what year was the novel featuring the character created by Keith Waterhouse who was played on film by Tom Courtney and on TV by Jeff Rawle first published?,1976,other,'Billy Liar',1959,236789,236770
+twohop25_p3,In which U.S. state was the actress who played Nellie Forbush in the 2001 remake of the film ‘South Pacific’ born?,Pennsylvania,other,Glenn Close,Connecticut,186859,201803
+twohop25_p3,"In what year was the person whose path-breaking work from 1856 to 1863 took place at St Thomas's Abbey, Brno in the Czech Republic born?",1822,composed,Gregor Mendel,1822,174243,236770
+twohop25_p3,In which town was the British swimmer who won Olympic Gold Medals in 2008 in the 400 and 800 m freestyle born?,Melbourne,other,Rebecca Adlington,Mansfield,135557,167491
+twohop25_p3,"Who succeeded the Archbishop of Canterbury who led the prayers for Diana, Princess of Wales at her 1997 funeral service as Archbishop of Canterbury?",Rowan Williams,composed,George Carey,Rowan Williams,38447,8597
+twohop25_p3,"In which city is the official residence of the U.S. president, whose name includes the colour of the star on the national flag of Liberia, located?","Washington, D.C.",composed,White,"Washington, D.C.",7131,42804
+twohop25_p3,Which English city is home to the British band that named themselves after a South African football team?,Sheffield,other,Kaiser Chiefs,Leeds,236855,197857
+twohop25_p3,Which country is the player who scored the winning goal in this year's FA Cup final from?,England,composed,Ben Watson,England,14449,76395
+twohop25_p3,Who was the spouse of the first of these to become US President?,Martha Dandridge Custis,other,James Madison,Dolley Madison,27359,97587
+twohop25_p3,What is the nationality of the popular newsreader who resigned from ITN in 1979?,British,composed,Reginald Bosanquet,British,5024,53485
+twohop25_p3,"The country whose skyline is visible from Tanjung Piai, the southernmost point of mainland Asia, across a strait became independent from Malaysia in which year?",1965,composed,Singapore,1965,110500,236770
+twohop25_p3,Who wrote the verse in which the characters sailed to the land where the bong tree grows?,Edward Lear,composed,owl and the pussycat,Edward Lear,29423,80710
+twohop25_p3,In what year was the person who is currently fifth in line to the Throne born?,1984,other,Princess Beatrice,1988,134494,236770
+twohop25_p3,In which U.S. state was the ex-World Heavyweight Champion boxer who signed up for Celebrity Big Brother 2014 born?,Mississippi,other,Evander Holyfield,Alabama,12993,153150
+twohop25_p3,The Chinese-American detective first featured in Earl Derr Biggers' 1925 novel 'The House Without A Key' is a detective in which city?,Raffles,other,Charlie Chan,Honolulu,98393,37892
+twohop25_p3,"Who wrote the novel on which the 2008 Western film starring Ed Harris and Viggo Mortensen as lawmen, Jeremy Irons as a rancher and Renee Zellweger as a piano-playing widow is based?",Justin Harper,other,Appaloosa,Robert B. Parker,2046,34326
+twohop25_p3,In which year was the French actor who features on the cover of The Smiths album The Queen is Dead born?,1936,other,Alain Delon,1935,2368,236770
+twohop25_p3,In which city was the team for which Babe Ruth blasted his last Major League home run based?,Atlanta,other,Boston Braves,Boston,67784,67784
+twohop25_p3,What is the nationality of the contemporary author whose novels feature the character Dirk Pitt?,American,composed,Clive Cussler,American,1829,14645
+twohop25_p3,In which part of the body is the part referred to as 'Boat Race' in Cockney rhyming slang located?,Face,copy,Face,Head,17601,18807
+twohop25_p3,Which river flows through the city where the British university that was the first to throw open all degrees to women in 1878 is located?,Cam,other,London,Thames,27822,1214
+twohop25_p3,In which city was the king of the UK nicknamed The Uncle of Europe born?,Leek,other,Edward VII,London,80710,27822
+twohop25_p3,In which country is the far eastern island where Mick Jagger married Jerry Hall located?,Indonesia,composed,Bali,Indonesia,173138,107566
+twohop25_p3,In which English city was the last British Prime Minister to represent a Welsh constituency born?,Swansea,other,James Callaghan,Portsmouth,27359,8999
+twohop25_p3,"Which author created the children's book character Mrs. Tiggy-Winkle, who is the same species as the creatures used as croquet balls in the novel 'Alice's Adventures in Wonderland'?",Moles,other,Hedgehogs,Beatrix Potter,236814,57949
+twohop25_p3,Which group had a 1968 hit song sharing its name with the person who had 'terrible freckles' in the Scaffold song 'Lily the Pink'?,The Yardbirds,other,Jennifer Eccles,Hollies,86661,236814
+twohop25_p3,In what year was the song named after the town linked to Brownsville by Tina Turner Highway in Tennessee released?,1973,composed,Nutbush,1973,56094,236770
+twohop25_p3,What is the next highest rank in the Peerage after the lowest rank of the Peerage?,Baronet,other,Baron,Viscount,5015,6942
+twohop25_p3,In which U.S. state was the voice of cartoon character Jack Kahuna Laguna in a special episode of Spongebob Squarepants born?,Florida,other,Johnny Depp,Kentucky,115998,159154
+twohop25_p3,The length of the Khyber Pass in miles matches the admission order of which U.S. state?,Arkansas,other,33 Miles,Oregon,236800,134013
+twohop25_p3,In which English county was the person whose portrait (apart from the Queen) appeared on the now defunct one pound note born?,Lincolnshire,composed,Isaac Newton,Lincolnshire,140505,119978
+twohop25_p3,Who became the first American woman in space in the year it became compulsory to wear seat belts in front seats of cars in the UK?,Sally Ride,composed,1983,Sally Ride,236770,145765
+twohop25_p3,In what year did the space vehicle that is also a golf term and a one time boy's comic land on the Moon?,1969,composed,Eagle,1969,145561,236770
+twohop25_p3,The Bull is the village pub in an everyday tale of country folk. On which BBC radio station is the series set in that village broadcast?,Radio 4,composed,Ambridge,BBC Radio 4,6700,78692
+twohop25_p3,In what country was the singer who had a 2008 number one hit with the song 'Take A Bow' born?,Barbados,composed,Rihanna,Barbados,236794,168187
+twohop25_p3,In which country is the city that was the target of the first 'Thousand Bomber Raid' on May 30th/31st 1942 located?,Germany,composed,Cologne,Germany,236780,34692
+twohop25_p3,"In which U.S. state was the musician honored by Heinz' 1963 song ""Just Like Eddie"" born?",Texas,other,Eddie Cochrane,Minnesota,170584,135151
+twohop25_p3,Where was the submarine lost in Liverpool Bay in June 1939 built?,Devonport,other,(HMS) Thetis,Birkenhead,236769,58010
+twohop25_p3,Which legendary figure is traditionally said to have ridden naked through the place in England where actor Nigel Hawthorne was born?,Robin Hood,other,Coventry,Lady Godiva,95782,69851
+twohop25_p3,What is the capital of the country that fought Great Britain at the Battle of Ghuznee in 1839?,Kabul,composed,Afghanistan,Kabul,167975,236855
+twohop25_p3,In what year did the Gilbert and Sullivan operetta subtitled 'Bunthorne's Bride' premiere?,1874,other,Patience,1881,236791,236770
+twohop25_p3,In which city was the British fashion designer commissioned by Stanley Kubrick to design the costumes for the film '2001: A Space Odyssey' born?,London,composed,Hardy Amies,London,33231,27822
+twohop25_p3,In what year was the rider who won the ladies European Three Day Event Championship at Burghley in 1971 born?,1942,other,Princess Anne,1950,134494,236770
+twohop25_p3,In which city is the professional body for the Scottish equivalent of an English barrister located?,Edinburgh,composed,Advocate,Edinburgh,23423,229009
+twohop25_p3,In which city was the actor who has played James Bond in the most movies born?,London,composed,Roger Moore,London,96627,27822
+twohop25_p3,In which U.S. state was the actress singer who charted with Santa Baby and starred as Catwoman and died on Christmas day 2008 born?,Puerto Rico,other,Eartha Kitt,South Carolina,52858,23425
+twohop25_p3,In what year was the Eastenders actor who has played the policeman Nick Rowan on TV born?,1968,other,Nick Berry,1963,50335,236770
+twohop25_p3,In what year was the TV personality who is the current Chief Scout born?,1972,other,Bear Grylls,1974,44878,236770
+twohop25_p3,In which country is the first city to host the Summer Olympics twice located?,France,composed,Paris,France,50429,31756
+twohop25_p3,"In which English county is the town whose Crab Fair features a world-famous face-pulling or ""gurning"" contest located?",Cumbria,composed,Egremont,Cumbria,119791,236780
+twohop25_p3,In what year was the traditional English proverb about the thing that is better than none first recorded in print?,1605,other,Half A Loaf,1546,51671,236770
+twohop25_p3,In which part of London is the London Underground station in EastEnders located?,Hackney,other,Walford East,East London,30629,36257
+twohop25_p3,"What is the home planet of the Dr. Who villain played by Roger Delgado, Anthony Ainley, Eric Roberts, etc.?",Sylvania,other,Master,Gallifrey,25261,79262
+twohop25_p3,Which American vocal group originally recorded the song that was the 1983 Christmas number one hit for the British vocal group The Flying Pickets?,The Drifters,other,Only You,Platters,16904,2740
+twohop25_p3,"Which city did the Russian emperor whom Catherine the First succeeded in 1725, also her husband, found in 1703?",Saint Petersburg,composed,Peter the First,Saint Petersburg,38898,54337
+twohop25_p3,The Bells of Shandon are housed in the Church of St Anne in an Irish city; in which province is that city located?,Munster,composed,Cork,Munster,233065,97267
+twohop25_p3,In which New York City borough was the screen name of the actor Bernard Schwarz born?,Brooklyn,other,Tony Curtis,Bronx,71238,44131
+twohop25_p3,"Which country is the Bradford car manufacturer, up until 1954, that built the Javelin and Jupiter models, based in?",England,other,Jowett,United Kingdom,236863,27211
+twohop25_p3,In what year was the English football club that plays home matches at the Sports Direct Arena founded?,1997,other,Newcastle United,1892,187885,236770
+twohop25_p3,"Who is the founder of the Japanese martial art, similar to judo, which uses grappling, throws, and non-resistance, to debilitate opponents?",Miyamoto Musashi,other,Aikido,Morihei Ueshiba,223424,236792
+twohop25_p3,Who is the editor of the magazine that runs Dr. B. Ching's column 'Signal Failures'?,Paul Reynolds,other,Private Eye,Ian Hislop,29335,95667
+twohop25_p3,Correct this quotation from FD Roosevelt: 'The only thing we have to fear is the enemy.' In what city was the speech containing the corrected quotation delivered?,Georgia,other,"""""""The only thing we have to fear is FEAR ITSELF""""""","Washington, D.C.",12234,42804
+twohop25_p3,"Which Norman duke won the battle in which Harold II, the last Saxon king, lost his life?",William III,other,Battle of Hastings,William the Conqueror,46141,34848
+twohop25_p3,The animal to which the adjective leporine relates is the swift creature that loses a race to a tortoise in a fable traditionally attributed to which ancient Greek storyteller?,Aesop,composed,Hare,Aesop,201640,188670
+twohop25_p3,"Which cruise line operates the longest, widest, tallest, largest passenger ship ever built at the time of her construction in 2003?",Royal Caribbean Cruises,other,Queen Mary II,Cunard Line,39900,236780
+twohop25_p3,"What is the capital of the group of 1,196 islands in the North Indian Ocean, none bigger than five square miles?",Male,composed,Maldives,Malé,22021,22021
+twohop25_p3,In which town was the present Prime Minister of the Irish Republic born?,Waterford,other,Enda Kenny,Castlebar,7315,128197
+twohop25_p4,"In what year was the 19th century American poet who wrote over 1,000 poems published between 1890 and 1945 after her death born?",1830,composed,Emily Dickinson,1830,94537,236770
+twohop25_p4,"Which country shares a border to the east with the country bordered by Latvia to the north, Ukraine to the south, and Poland to the west?",Belarus,copy,Belarus,Russia,198962,62280
+twohop25_p4,"In what year did the creator of the fictional detective Jack Frost, played on TV by David Jason, die?",2006,other,R D Wingfield,2007,236794,236778
+twohop25_p4,In what year did the actress who played 'Aunty Entity' in the film 'Mad Max Beyond the Thunderdome' die?,2023,composed,Tina Turner,2023,177495,236778
+twohop25_p4,The device developed at the Bell Telephone Company under the direction of Dr William Shockley was developed in which U.S. state?,California,other,Transistor,New Jersey,5183,4199
+twohop25_p4,Which city stands on the bay at the mouth of which the Aran Islands are located?,Galway,composed,Galway Bay,Galway,28118,28118
+twohop25_p4,In what year did the series about FBI agent Don Eppes and his mathematical genius brother Charlie first air?,2005,composed,Numb3rs,2005,236797,236778
+twohop25_p4,In what city was the US president Anthony Hopkins played in a film whose title was simply his name born?,Baltimore,other,Nixon,Yorba Linda,236797,236874
+twohop25_p4,In what year was the French prime minister executed for treason in 1945 born?,1893,other,Pierre Laval,1883,64413,236770
+twohop25_p4,In which historic county was the town in Greater Manchester where the TV series is set located?,Lancashire,composed,Rochdale,Lancashire,236794,187656
+twohop25_p4,What famous statue located in the place where the first World Beach Volleyball Championships arranged by the Fdracion International del Volleyball in 1987 was played is considered one of the New Seven Wonders of the World?,Christ the Redeemer,composed,"Rio de Janeiro, Brazil",Christ the Redeemer,112449,23259
+twohop25_p4,Which music streaming service was founded in the country where detectors at a nuclear plant first alerted the world to the Chernobyl disaster?,Sweden,copy,Sweden,Spotify,123433,153090
+twohop25_p4,In what year was the actor who played the title role in the TV western series Bronco born?,1936,other,Ty Hardin,1930,48570,236770
+twohop25_p4,Which fast-food chain's logo features arches of the colour of the property 'Coventry Street' in the board game Monopoly?,McDonald's,composed,Yellow,McDonald's,37154,186730
+twohop25_p4,In what year was stainless steel invented in the town or city where most of the Bowie knives were made?,1930,other,Sheffield,1913,215954,236770
+twohop25_p4,Which prime minister of Pakistan was assassinated in the city that was the capital of Pakistan between 1959 and 1967 while Islamabad was being built?,Zulfikar Bhutto,other,Rawalpindi,Liaquat Ali Khan,17117,236798
+twohop25_p4,In what year was the first presenter of Room 101 when it opened in 1994 born?,1951,other,Nick Hancock,1962,50335,236770
+twohop25_p4,The activity paired with 'house' among the ancient Old Norse meanings behind the word 'husband' is the field for which a U.S. federal department was established in what year?,Farming,copy,Farming,1862,236811,236770
+twohop25_p4,In what year did the western airliner that was the broad equivalent of Russia's TU-144 plane enter commercial service?,1976,composed,Concorde,1976,1505,236770
+twohop25_p4,In what year was the model declared Model of the Millennium by Vogue editor Anna Wintour born?,1980,composed,Gisele Bundchen,1980,236823,236770
+twohop25_p4,Who is the love interest of the character who buys the car from garage owner Mr Coggins and rebuilds it in the 1968 film Chitty Chitty Bang Bang?,Sally Caractacus Potts,copy,Caractacus Potts,Truly Scrumptious,9767,221762
+twohop25_p4,Which French luxury house had the French fashion designer who regularly co-hosted UK TV’s ‘Eurotrash’ as its creative director from 2003 to 2010?,Dior,other,Jean-Paul GAULTIER,Hermès,51857,103483
+twohop25_p4,In which city is the 2009 biopic film directed by Sam Taylor-Wood about the early life of John Lennon primarily set?,Liverpool,composed,Nowhere Boy,Liverpool,6445,98125
+twohop25_p4,Where was the person to whom Bob Dylan was supposed to be singing It Ain’t Me Babe born?,California,other,Joan Baez,Staten Island,175080,894
+twohop25_p4,Who wrote the novel on which the 1969 film that concerns the dance marathon competitions during the Depression Era in America is based?,Dusty Rhodes,other,They Shoot Horses Don'T They,Horace McCoy,7634,20169
+twohop25_p4,Patusnaya and mallasol are types of a food made from the roe of which fish?,Salmon,other,Caviar,Sturgeon,157039,894
+twohop25_p4,In what year was the company that manufactured the consumer electronics product sharing its name with the common name of the fruit Rubus Fructicosis founded?,1886,other,Blackberry,1984,6907,236770
+twohop25_p4,"In which city was the painter of 'Gypsy Girl' found in the Louvre, Paris, born?",Hamburg,other,Franz Hals,Antwerp,165872,14054
+twohop25_p4,Who led the mutiny depicted in the famous novel to which Men Against the Sea and Pitcairn's Island were two sequels?,Fletcher Christian,composed,Mutiny On The Bounty,Fletcher Christian,18731,236811
+twohop25_p4,"What is the largest city in the country that shares a 530 km border with Saudi Arabia on the west, south, and southeast, a 450 km border with Oman on the southeast and northeast, and a smaller border with Qatar in the northwest?",United Arab Emirates,copy,United Arab Emirates,Dubai,27211,126391
+twohop25_p4,In which year was the Scottish author who died in 1930 and had Ignatius as one of his christian names born?,1859,composed,Arthur Conan Doyle,1859,59263,236770
+twohop25_p4,What is the nationality of the singer songwriter whose name is an anagram of O UGLY NINE?,Canadian,composed,Neil Young,Canadian,70955,72888
+twohop25_p4,"According to the Old Testament, who was the father of the first person to have a hangover?",NOAH,copy,Noah,Lamech,215756,236798
+twohop25_p4,In which city is the headquarters of FIFA located in the European country where UEFA was founded in 1954?,Zurich,composed,Switzerland,Zurich,93859,119733
+twohop25_p4,What is the name of the queen who plays croquet with the object used as the ball in the game of croquet in 'Alice In Wonderland'?,The Queen of Hearts,composed,HEDGEHOG,Queen of Hearts,236814,39900
+twohop25_p4,The part of the earth's structure that lies between the outer core and the crust makes up approximately what percentage of Earth's total volume?,84%,composed,Mantle,84%,236792,236828
+twohop25_p4,What year did production of the Ford automobile that came in any color you want as long as it was black end?,1923,other,Model T,1927,4968,236770
+twohop25_p4,"In which year was the British paralympian swimmer who won 2 gold, a silver and a bronze in the 2012 Para Olympics born?",1990,other,Ellie Simmonds,1994,43632,236770
+twohop25_p4,A Brecon Buff is a variety of which type of creature? What is a male of this creature called?,Goose; gander,copy,Goose,Gander,5988,236823
+twohop25_p4,In which country was the website Julie Pankhurst made a fortune creating headquartered?,United States,other,Friends Reunited,United Kingdom,48717,27211
+twohop25_p4,Which famous record label is most closely associated with the northernmost of the ten most populated cities of the USA?,XL Recordings,other,Detroit,Motown,114476,42599
+twohop25_p4,What is the name of the US survey system that uses an area of land of 160 acres (half a mile square) as a standard unit?,PUBLIC LAND SURVEY SYSTEM,composed,'Quarter Section',Public Land Survey System,236789,19118
+twohop25_p4,In what year did the person who designed the Queen's wedding dress design the Queen's coronation gown?,1953,composed,Norman Hartnell,1953,132598,236770
+twohop25_p4,"Who was the father of the last king of Troy, according to Greek mythology?",Laomedon,composed,Priam,Laomedon,73940,4967
+twohop25_p4,What nationality was the legless World War II fighter pilot who was detained in German prisoner of war camps for 4 years?,British,composed,Douglas Bader,British,106424,53485
+twohop25_p4,"In what year was the composer of ""The L'Arlesienne Suite"" born?",1836,other,Bizet,1838,89628,236770
+twohop25_p4,"In ‘Follow That Camel’, the fourteenth Carry On film, Sid James was replaced by a US actor. What was the name of the wisecracking sergeant he played in his best-known television series?",Steve Brody,other,Phil Silvers,Sergeant Bilko,36845,5107
+twohop25_p4,In what year was the television personality known as the 'Idiot Abroad' born?,1963,other,Karl Pilkington,1972,105008,236770
+twohop25_p4,In what year did William Henry Fox-Talbot create the earliest surviving photographic negative at the National Trust property in Wiltshire once owned by him?,1839,other,Lacock Abbey,1835,236798,236770
+twohop25_p4,"In what year was the first short story of the literary genre devoted to the science Sir Arthur Conan Doyle's creation, Sherlock Holmes, practises published?",1887,other,Detection,1841,66343,236770
+twohop25_p4,Who is the creator of the song named for the house in New Orleans that has been the ruin of many a poor boy?,Steve Goodman,other,House of the Rising Sun,Anonymous,28203,97446
+twohop25_p4,The title given to the eldest son of a Russian Czar ultimately derives from the name of which Roman general and statesman?,Caesar,composed,Czarevitch,Julius Caesar,154939,30588
+twohop25_p4,In which city is the car manufacturer that produces the Jimmy model headquartered?,Hamamatsu,composed,Suzuki,Hamamatsu,190852,49044
+twohop25_p4,In what year was the national airline that announced it had gone bankrupt on November 7 founded?,1929,other,Sabena,1923,55471,236770
+twohop25_p4,In what year was the footballer who shared his surname with a biblical character and scored the deciding goal in the 1967 FA Cup Final born?,1935,other,Frank Saul,1924,33267,236770
+twohop25_p4,In which city did the US comedian/actor credited with saying 'A man is only as old as the woman he feels' die?,Los Angeles,composed,Groucho Marx,Los Angeles,163431,18939
+twohop25_p4,"What is the first name of Matilda’s teacher, who adopted her at the end of the book?",Miss,other,Miss Honey,Jennifer,20796,86661
+twohop25_p4,What is the capital of the most populous country where the language other than English that Bill Clinton is fairly fluent in is an official language?,Berlin,composed,German,Berlin,51423,89946
+twohop25_p4,On which British television channel was the serialised TV drama whose title is a Lesbian slang term for oral sex first broadcast?,BBC,other,Tipping The Velvet,BBC Two,236774,78692
+twohop25_p4,In which country is the river on which the city of Norwich stands located?,England,composed,Wensum,England,236824,76395
+twohop25_p4,What is the surname of the captain who is a close associate of the character that Professor Cuthbert Calculus is an associate of?,Simms,other,'Tintin',Haddock,236789,236814
+twohop25_p4,"The No. 617 Squadron of the Royal Air Force which operated with the motto """"After me, the flood"""" is known for its attacks on what type of installations during WWII. The installations attacked by that squadron were located in which country?",Germany,composed,Dams,Germany,236796,34692
+twohop25_p4,"Which ancient Egyptian pharaoh is traditionally said to have commissioned the ancient civilization centred in the north of ancient Canaan, with its heartland along the coastal regions of modern day Lebanon, Syria and Israel, to circumnavigate Africa?",Ramesses II,other,Phoenicia,Necho II,92668,6855
+twohop25_p4,What is the sum of the atomic numbers of the two metals that make up brass?,36,other,Copper and Zinc,59,127749,236810
+twohop25_p4,Which country has the only Semitic language that is an official language of the EU as its national language?,Maltese,copy,Maltese,Malta,236792,22021
+twohop25_p4,What is the brightest star in the constellation associated with the star sign of the date of the Battle of Waterloo?,Sirius,other,Gemini,Pollux,77683,61436
+twohop25_p4,What country is the cereal that is kid-tested and mother-approved from?,United States,composed,Kix,United States,236855,27211
+twohop25_p4,In what year did the author of the 1995 best seller that argues our universe is part of a super universe die?,2013,other,Stephen Hawking,2018,67000,236778
+twohop25_p4,"What is the name of the prestigious award associated with the profession of Jean-Paul Marat, noted for his involvement in the French Revolution at the end of the 18th century?",Nobel Prize,other,Journalist,Pulitzer Prize,29399,87383
+twohop25_p4,"In which year was the cocktail made from rum, curacao and lime juice invented?",1944,composed,Mai Tai,1944,110102,236770
+twohop25_p4,"In what year was the debut album released by the group that had mid-'90s top ten hits with 'Sanstorm', 'Walkaway' and 'Flying'?",1993,other,'Cast',1995,236789,236770
+twohop25_p4,In which American city did a crowd famously gather at the docks to ask whether the young heroine was dead when the final installment of the Charles Dickens novel in which Codlin and Short are Punch and Judy men arrived?,New York,composed,Old Curiosity Shop,New York,21221,4199
+twohop25_p4,The language Henrik Ibsen wrote his plays in is the official language of which country?,Denmark,composed,Danish,Denmark,236796,162623
+twohop25_p4,To which Greek god was the one of the seven wonders of the ancient world thought to have straddled the harbour of a Greek island dedicated?,Poseidon,other,Colossus Of Rhodes,Helios,1980,9822
+twohop25_p4,Which NBA team did the second basketball player to score over 80 points in an NBA game in 2006 play for during his entire professional career?,Los Angeles Lakers,composed,Kobe Bryant,Los Angeles Lakers,236855,18939
+twohop25_p4,Which Italian-born queen of France is often credited with introducing the hourglass-shaped women's garment made using whalebone to the French court?,Catherine de Medici,composed,Corset,Catherine de' Medici,104517,136542
+twohop25_p4,For which film did the Joan whose career revived in Whatever Happened to Baby Jane win the Academy Award for Best Actress?,Mildred Pierce,composed,Crawford,Mildred Pierce,214187,206487
+twohop25_p4,"Which record label was the artist featured on Puff Daddy's ""Can't Hold Me Down"" signed to?",Bad Boy Records,composed,Mase,Bad Boy Records,236792,20260
+twohop25_p4,"Which U.S. state's official reptile is a whiptail lizard species that has the common feature of komodo dragons, aphids, and whiptail lizards?",Oklahoma,other,ability to reproduce asexually,New Mexico,2109,4199
+twohop25_p4,In which country were free school milk bottles of the size given out when free school milk was given out distributed?,United Kingdom,composed,Third of a pint,United Kingdom,42173,27211
+twohop25_p4,In which country did the equipment-free sport that Ashok Das introduced to the British Army in 2005 originate?,India,composed,Kabbadi,India,236855,25026
+twohop25_p4,In which year did the rowers who received gold medals for the Women's coxless pair win their first Olympic gold together?,2016,other,Helen Glover and Heather Stanning,2012,124302,236778
+twohop25_p4,What physical quantity is used as a measure of the physics term that refers to the largely prohibited selling method by which customers are said to have agreed to buy something unless they refuse unsolicited goods or services?,Force,other,Inertia,mass,902,22771
+twohop25_p4,"In which year did the company that uses the advertising slogan ""Spend A Little, Live A Lot"" split into two separate companies?",2016,other,Aldi,1961,69073,236770
+twohop25_p4,Which god rules the vast hall where the Norse gods live?,Odin,composed,Valhalla,Odin,2315,236806
+twohop25_p4,What subject does the person who taught Eliza Dolittle to be a lady teach?,Phonetics,composed,Professor Henry Higgins,Phonetics,46688,3586
+twohop25_p4,In what year did the early aviator who flew in a plane christened Jason die?,1941,composed,Amy Johnson,1941,96024,236770
+twohop25_p4,In what year did the composer of the first ever concerto for tuba and orchestra die?,1958,composed,Vaughan Williams,1958,236847,236770
+twohop25_p4,From which country did the two countries that compete for the Lansdowne Cup in rugby union gain independence?,Australia and Ireland gained independence from the United Kingdom.,copy,Australia and Ireland,United Kingdom,55579,27211
+twohop25_p4,"Besides Tom Hollander, which writer co-created the BBC2 comedy set around the church of St Saviours in the Marshes in Hackney?",Paul Merton,other,Rev,James Wood,25719,27359
+twohop25_p4,Who directed the original production of the Arthur Miller play whose plot takes place entirely within the mind of a New York Jewish intellectual called 'Quentin'?,Elia Kazan,composed,'After The Fall',Elia Kazan,236789,4976
+twohop25_p13,In which US state was the actor who played the part of Dr Mark Sloan in the TV series Diagnosis Murder born?,California,other,Dick van Dyke,Missouri,94093,176122
+twohop25_p13,"Which Soviet cosmonaut became the first human in space in the year all these comedians were born: Harry Enfield, Eddie Murphy and Rory Bremner?",Yuri Gagarin,composed,1961,Yuri Gagarin,236770,236874
+twohop25_p13,Which actor co-starred with Gina Lollobrigida and Tony Curtis in the 1956 film in which she made her American film debut?,Jack Palance,other,Trapeze,Burt Lancaster,15344,236799
+twohop25_p13,The material traditionally used to caulk the seams of wooden ships is obtained by picking apart old ropes made of what fiber?,HEMP,composed,Oakum,hemp,79681,499
+twohop25_p13,Who co-presented The Great British Bake Off with the person announced as the next presenter of QI?,MEL GIBSON,other,Sandi Toksvig,Noel Fielding,236773,3771
+twohop25_p13,Who was the frequent on-screen dance partner of the American singer/actor who wrote the 1959 autobiography 'Steps in Time'?,Ginger Rogers,composed,Fred Astaire,Ginger Rogers,64671,158338
+twohop25_p13,"In what year was the US state where Saint Fidelis Church, otherwise known as The Cathedral of the Plains, is located admitted to the Union?",1861,composed,Kansas,1861,106053,236770
+twohop25_p13,"In which year did the person who, from her first US film musical ""Down Argentina Way"" (1940), became famous for extravagant hats, jewellery and dresses, die?",1987,other,Carmen Miranda,1955,194161,236770
+twohop25_p13,What is the nationality of the player Andy Murray defeated in the Wimbledon men's singles final in 2013?,Serbian,composed,(Novak) DJOKOVIC,Serbian,236769,5107
+twohop25_p13,Who wrote the lyrics to the song used as the epitaph on Frank Sinatra's tombstone?,Robert Goffman,other,best is yet to come,Carolyn Leigh,9783,110617
+twohop25_p13,In which city was the musical work of 1898 that features a section called 'Nimrod' first performed?,London,composed,Enigma Variations,London,2730,27822
+twohop25_p13,Where was the suffragette killed during the 1913 Derby buried?,Stoke Newington,other,Emily Davison,Morpeth,94537,236792
+twohop25_p13,In which year did the cricketer who holds the record of taking the most wickets in Test Matches for England make his Test debut?,1968,other,Ian Botham,1977,95667,236770
+twohop25_p13,What was the peak position on the Billboard Hot 100 of the 'Smokey' Robinson hit that took 'Japan' to number nine in 1982?,Number 2,other,'I Second That Emotion',4,236789,236812
+twohop25_p13,"Stalactites grow down from the top of a cave. When what grows up from the floor of a cave joins with a stalactite, what is the resulting formation called?",Column,composed,Stalagmites,Column,894,8743
+twohop25_p13,What nationality was the person who in 1476 brought his painting press from Bruges to London?,English,composed,William Caxton,English,34848,27832
+twohop25_p13,In what year did the television adaptation of the first US sitcom exported to Britain premiere?,1954,other,Amos 'N' Andy,1951,6700,236770
+twohop25_p13,"In which year did the person who said of Lord Astor's denial ""Well he would, wouldn't he"" during an infamous court case die?",1991,other,Mandy Rice-Davies,2014,236792,236778
+twohop25_p13,What is the capital of the country of which the former diplomat and ambassador to Russia who is generally considered the toughest questioner of the Chilcot Inquiry committee is a citizen?,United Kingdom,other,Sir Roderic Lyne,London,39125,27822
+twohop25_p13,In which country was the physician who first described the condition whose effects American neuroscientist Dr Gary Arendash claimed in June 2009 could be prevented or reversed by drinking a few cups of coffee a day born?,Finland,other,Alzheimer's disease,Germany,232928,34692
+twohop25_p13,Which English city was once the centre of the trade in the product for which the town of Honiton in Devon is famous?,Plymouth,other,Lace,Nottingham,236798,4348
+twohop25_p13,In what year was the Nobel-prize winning Russian writer who died on August 3rd 2008 born?,1918,composed,Alexander Solzhenitsyn,1918,70866,236770
+twohop25_p13,"Which English designer is considered the father of the fashion style indicated by the French word that prefixes couture, cuisine and ecole meaning high quality or advanced?",Charles Frederick Worth,composed,Haute,Charles Frederick Worth,27577,45558
+twohop25_p13,"In what year did the boxer who famously said, ""If I can't beat this bum take my name off the record books?"" retire from boxing?",1956,composed,Rocky Marciano,1956,157802,236770
+twohop25_p13,Which country is the Hans Christian Andersen tale featuring the item a princess could feel through 20 mattresses from?,Denmark,composed,A Pea,Denmark,236776,162623
+twohop25_p13,The fruit of which Careless is a variety is traditionally made into a sauce served with which roasted bird?,Goose,composed,Gooseberry,Goose,5988,5988
+twohop25_p13,In which year was the aid to racing invented by Dutch motor racer Maurice Gatsonides that has become a curse to drivers first used?,1968,other,Speed Camera,1958,16733,236770
+twohop25_p13,Which country won the FIFA World Cup in the year curling was first played as a Winter Olympic sport?,Brazil,other,1998,France,236770,31756
+twohop25_p13,The gulf that connects the Red Sea to the Indian Ocean is connected to the Red Sea by which strait?,Suez Strait,other,Gulf of Aden.,Bab el-Mandeb,147261,88801
+twohop25_p13,"In which year did the sport in which Geoff Capes, twice the world's strongest man, won 2 Olympic Games gold medals first include a women's Olympic event?",2004,other,Shot put,1948,66303,236770
+twohop25_p13,Which ocean is connected to the Arctic Ocean by the stretch of water between Iceland and Greenland?,Atlantic Ocean,composed,Denmark Strait,Atlantic Ocean,162623,95956
+twohop25_p13,In what year was the Disney animated film featuring the character brought to life by the Blue Fairy released?,1939,other,Pinocchio,1940,22925,236770
+twohop25_p13,"The artist for whom the oil painting ""Nude Sitting on a Divan"" sold for $68.9 million on 2 November 2010 was what nationality?",French,other,Amadeo Modigliani,Italian,6700,64835
+twohop25_p13,In what year was the musician inducted into the Rock and Roll Hall of Fame in 2014 born?,1951,other,Cat Stevens,1948,25429,236770
+twohop25_p13,"In which city did the Italian nobel prize winner (1934) who wrote novels such as ""Mal Gioconda"" and switched to writing plays in 1910 die?",Lisbon,other,Pirandello,Rome,102245,97375
+twohop25_p13,In what year was the entertainer who had a gospel minister character called Brother Lee Love born?,1939,other,Kenny Everett,1944,189050,236770
+twohop25_p13,Which country has as its national sport the sport developed in 1895 when the Rugby Union refused to allow professionalism?,England,other,Rugby League,Papua New Guinea,181346,79833
+twohop25_p13,In what year was the original version of Billy Connolly's only No. 1 hit released?,1989,other,D-I-V-O-R-C-E,1968,236796,236770
+twohop25_p13,Who composed the music for bandleader Joe Loss's signature tune?,Ray Noble,other,In The Mood,Joe Garland,902,51435
+twohop25_p13,In which country was the famous huntsman who was known for wearing a grey coat and was buried in Caldbeck cemetery born?,England,composed,John Peel,England,12720,76395
+twohop25_p13,The International Association for the Study of what algology studies was founded in what year?,1966,other,Pain,1973,49854,236770
+twohop25_p13,"The former US President whose children are Michael, John, Steven and Susan succeeded which president?",Richard Nixon,composed,Gerald Ford,Richard Nixon,157070,40421
+twohop25_p13,In what year was the coastal resort in East Sussex that the A23 road connects to London granted city status?,1929,other,Brighton,2000,51344,236778
+twohop25_p13,In what year did the St Helens born ex Rugby League player who died recently after a seven year battle with cancer during which he raised thousands of pounds for charity die?,2023,other,Steve Prescott,2013,49053,236778
+twohop25_p13,In what year did the person whose portrait was on the back of the last English pound note issued die?,1727,composed,Isaac Newton,1727,140505,236770
+twohop25_p13,What is the currency of the Asian country where the Wang River is located?,Thai Baht,composed,Thailand,baht,92443,3604
+twohop25_p13,What is the name of the highest peak on the archipelago formerly known as the Blessed or Fortunate Isles?,Teide,composed,Canary Islands,Mount Teide,8574,38289
+twohop25_p13,"In what year did the King of England when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels"" die?",1719,other,George I,1727,38447,236770
+twohop25_p13,How many keys does the instrument with which you associate British jazz musician Stan Tracey typically have?,88,composed,Piano,88,142395,236828
+twohop25_p13,Who was the wife of the US President born Lesley Lynch King Jr?,Clarence Martin Ford,other,Gerald Ford,Betty Ford,157070,161641
+twohop25_p13,In what year was the composer of the Liverpool Oratorio in collaboration with Carl Davis born?,1929,other,Paul McCartney,1942,27558,236770
+twohop25_p13,Which country shares a land border with the country that in 2001 became the first to decriminalize recreational drug use?,Portugal,copy,Portugal,Spain,128964,79932
+twohop25_p13,"Which stadium is the home of the English football club that won the FA Cup Final in 1946, the first after World War Two?",White Hart Lane,other,Derby County,Pride Park Stadium,17361,203460
+twohop25_p13,What U.S. city was the epicenter of the 1950s craze for the style of music synonymous with Perez Prado?,New York,composed,Mambo,New York City,236792,4199
+twohop25_p13,On which television network was the game show on which Bobby Charlton was once a contestant and winner broadcast?,ITV,composed,Double Your Money,Itv,14950,1509
+twohop25_p13,Tsar Nicholas I abdicated in 1917. Where did the other monarch to abdicate during this period die?,Rome,other,Constantine I of Greece,Palermo,32913,16170
+twohop25_p13,In what city were the inquests overseen by the holder of the position that Lord Justice Scott Baker was announced to take over from Baroness Butler-Sloss in April 2007 held?,Woking,other,Coroner at the inquests into the deaths of Princess Diana and Dodi Al Fayed,London,9521,27822
+twohop25_p13,"Who composed the music for the show featuring characters Nankey Poo, Poo Bah and Pish Tush?",Gilbert and Sullivan,other,Mikado,Arthur Sullivan,112660,59263
+twohop25_p13,In what year did the country whose name is the word representing the letter I in the NATO phonetic alphabet gain independence from British rule?,1947,composed,India,1947,25026,236770
+twohop25_p13,In what year did the English actor who wrote the 1981 autobiography 'Before I Forget' die?,1985,other,James Mason,1984,27359,236770
+twohop25_p13,New Zealander Jack Lovelock gained fame in the 1930s in a certain field. He won an Olympic gold medal in that field at the 1936 Games. In which city were those Games held?,Berlin,composed,Athletics,Berlin,56504,89946
+twohop25_p13,The highest mountain in North America is part of a mountain range located in which country?,United States,composed,Alaska Range,United States,156213,27211
+twohop25_p13,In what year was the film adaptation of the 1958 novel set in Nottingham whose hero is Arthur Seaton released?,1969,other,Saturday Night and Sunday Morning,1960,46325,236770
+twohop25_p13,The inside of the part of the body to which the adjective 'buccal' refers is swabbed to obtain what molecule for genetic testing?,DNA,composed,Cheek,Dna,5239,236796
+twohop25_p13,In which 2001 animated film is the person who lives on Drury Lane according to the nursery rhyme referenced?,Shrek,composed,Muffin Man,Shrek,236792,3138
+twohop25_p13,What was the home stadium of the highest placed Lancashire side in the 2006/7 Vauxhall Conference?,Morecambe Marine School,copy,Morecambe,Christie Park,9474,23259
+twohop25_p13,The United States Constitution was drafted in the decade in which the Montgolfier Brothers launched the first successful manned ascent in a hot air balloon. In what city was it drafted?,"1780s, Philadelphia",copy,1780s,Philadelphia,236770,104561
+twohop25_p13,Which continent is the fastest animal on two legs native to?,Africa,composed,An Ostrich,Africa,2267,69283
+twohop25_p13,How many yards are in the longest length below?,60,other,Rod,5.5,51934,236810
+twohop25_p13,In which London borough did the famous London events which occurred between April 10th and April 12th 1981 and were dealt with in the Scarman report take place?,Southwark,other,Brixton Riots,Lambeth,130562,122666
+twohop25_p13,The Meltdown (2006) is the second in which series of films? Which actor voices Manny in the first film of that series?,Chris Wedge,other,Ice Age,Ray Romano,64714,30958
+twohop25_p13,The pianist born in 1927 who had hits with 'Side Saddle' and 'Roulette' died in which year?,1992,other,Russ Conway,2000,72186,236778
+twohop25_p13,In which city did the yesteryear actress profiled in a 2002 article titled 'What's Sarong with this Picture?' in an online film journal die?,Los Angeles,composed,Dorothy Lamour,Los Angeles,102774,18939
+twohop25_p13,What is the official language of the European country that has 227 inhabited islands?,Greek,composed,Greece,Greek,162960,102772
+twohop25_p13,"What is the nationality of the political philosopher who wrote ""The Theory of Moral Sentiments"" and ""An Inquiry into the Nature and Causes of the Wealth of Nations""?",Scottish,composed,Adam Smith,Scottish,48896,145669
+twohop25_p13,In which year did the Dutch admiral who boasted in 1667 that he had swept the British from the sea die?,1678,other,Maarten Tromp,1653,18755,236770
+twohop25_p13,In what year was the singer who had a big 60s No 1 with Roses Are Red born?,1927,other,Bobby Vinton,1935,136619,236770
+twohop25_p13,In what year did the writer of the 1818 poem 'Written in the Cottage where Burns was born' die?,1821,composed,John Keats,1821,12720,236770
+twohop25_p13,In which year was the opera featuring the characters 'Ned Keene' and 'Bob Boles' first performed?,1974,other,'Peter Grimes',1945,236789,236770
+twohop25_p13,Who is the head of state of the two countries that compete for the Cook Cup challenge cup in rugby union?,The Monarch of the United Kingdom,other,Australia and England,King Charles III,55579,29776
+twohop25_p13,Which leading man co-starred with Sophia Loren in the film for which Chaplin wrote the music and from which Petula Clark had a Number One with 'This Is My Song'?,Charles Chaplin,other,'Countess From Hong Kong',Marlon Brando,236789,236792
+twohop25_p13,"What is the nationality of the contemporary actress about whom Bette Davis said, ""She has slept with every star in Hollywood, except Lassie,""?",American,composed,Joan Crawford,American,175080,14645
+twohop25_p13,"What is the name of the smallest bone in the human body, which is located in the part of the human body where you can find the Malleus or Hammer bone?",Stapes,composed,Ear,Stapes,156563,894
+twohop25_p13,"The island that is home to Hedonism, the famous resort for the sexually liberated, has which city as its capital?",Kingston,composed,Jamaica,Kingston,233927,29776
+twohop25_p13,Which holiday is the bird known as 'rud' or ruddock most closely associated with?,Christmas,composed,Robin,Christmas,106235,35966
+twohop25_p13,Which naturalist and broadcaster is the younger brother of the actor who played Detective Sergeant Trotter in the original 1952 West End cast of The Mousetrap?,David Attenborough,composed,Richard Attenborough,David Attenborough,40421,23549
+twohop25_p13,"Which Australian city is located on the river named after the bird that, according to British legend, never uses its voice until it is dying?",Brisbane,other,Swan,Perth,181426,5141
+twohop25_p13,From which country did the Islamic African republic whose capital is Nouakchott gain independence?,France,composed,Mauretania,France,18755,31756
+twohop25_p13,What is the nationality of the author of the 2013 novel 'The Kill List'?,British,composed,Frederick Forsyth,British,193476,53485
+twohop25_p13,On which river is the city where the action of the Shakespeare play Measure for Measure takes place situated?,Danube,composed,Vienna,Danube,196442,23969
+twohop25_p13,In what year was the 'nursery rhyme' that was originally a satire on political instability during the reign of Charles II first published?,1726,other,'Rock-A-Bye Baby',1765,236789,236770
+twohop25_p13,Arthur Thistlewood led a failed conspiracy in 1820. That conspiracy planned to assassinate which British prime minister?,Robert Peel,other,Cato Street,Lord Liverpool,236780,52130
+twohop25_p13,In which city was the group that recorded the 1976 album 'Rastaman Vibration' formed?,Kingston,composed,Bob Marley & The Wailers,Kingston,43930,29776
+twohop25_p13,Who was the longtime spokesperson for the company that advertised itself with the slogan “We’ll leave a light on for you”?,George Burns,other,Motel 6,Tom Bodett,42599,23889
+twohop25_p13,In what year was the war veteran who was Director of News & Special Events for ABC before finding fame as a TV cop born?,1939,other,Tom Selleck,1945,23889,236770
+twohop25_p13,What is the nationality of the three times Formula One champion who was burnt in a crash in the 1976 F1 World Championship?,Austrian,composed,Niki Lauda,Austrian,236797,48148
+twohop25_p13,"In what year was the company whose current advertising slogan is ""What can brown do for you?"" founded?",1907,composed,Ups,1907,96871,236770
+twohop25_p13,In which German state is the city where King George II was born the capital?,Lower Saxony,composed,Hanover,Lower Saxony,55523,19503
+twohop25_p13,What is the nationality of the footballer who scored a record six international hat-tricks for England?,British,other,Jimmy Greaves,English,120189,27832
+twohop25_p13,What is the largest city in the country where Earl Spencer's acrimonious divorce settlement was heard?,Cape Town,other,South Africa,Johannesburg,23425,178559
+twohop25_p13,What was the ethnicity of the man who led a revolt against the Normans in 1070 from a stronghold on the Isle of Ely?,English,other,Hereward The Wake,Anglo-Saxon,8291,210261
+twohop25_p13,Who patented the musical instrument patented in Berlin by Friedrich Buschmann in 1822 in Vienna in 1829?,Christian Friedrich Buschmann,other,Accordion,Cyrill Demian,173150,236780
+twohop25_p13,Which acid is commonly associated with the plant used to wrap Cornish Yarg cheese?,NETTLE ACID,other,Nettles,Formic acid,236797,3045
+twohop25_p13,How many points are on the blue star on the label of the northern English beer originally launched by Col. James Porter in 1927?,Six,other,Newcastle Brown Ale,5,187885,236810
+twohop25_p13,Which national football team did the winner of the young PFA player of the year 2011 represent?,Arsenal,other,Jack Wilshere,England,27937,76395
+twohop25_p13,In what year did the second event of a men's decathlon first appear at the modern Olympic Games?,1900,other,Long jump,1896,12059,236770
+twohop25_p13,Who was the editor of the Sun newspaper when it published the one word that appeared as main headline news on its front page the day after the sinking of the Belgrano in May 1982?,Duncan Sandys,other,Gotcha,Kelvin MacKenzie,48727,85383
+twohop25_p13,Which country has a red flag featuring five stars of the colour of Batman's sidekick Robin's cape in the 1960's television series?,Vietnam,other,Yellow,China,37154,31939
+twohop25_p13,On which river is the last European capital city to be liberated from the Germans in W.W.II located?,Elbe,other,Prague,Vltava,3778,236847
+twohop25_p13,In which country was the 1986 film starring Goldie Hawn as a high school football coach produced?,United States,composed,Wildcats,United States,39678,27211
+twohop25_p13,Which popular holiday drink is believed to have evolved from the medieval drink prepared by curdling hot milk with wine or ale and adding spices?,Hot Toddy,other,A Posset,Eggnog,236776,89068

@@ -30,7 +30,9 @@ STORES = {  # tag -> (corrections, train questions with aliases)
     "p4": ("runs/gemma3-4b-phase4/corrections.csv", "questions_trivia_v2.csv"),
     "p13": ("runs/gemma3-4b-phase13/corrections.csv", "questions_trivia_v3.csv"),
 }
-EXISTING = ["questions_neardup.csv", "questions_neardup2_dev.csv", "questions_neardup2_test.csv", "questions_neardup3.csv"]
+ROUND = int(os.getenv("ND_ROUND", "4"))  # phase 28 builds round 5, avoiding round 4 too
+EXISTING = ["questions_neardup.csv", "questions_neardup2_dev.csv", "questions_neardup2_test.csv", "questions_neardup3.csv",
+            *(f"questions_neardup{k}_{t}.csv" for k in range(4, ROUND) for t in STORES)]
 AVOID = ("\n\nIt must be a different question from these near-duplicates, which were already written for this "
          "original (change other words, or ask for a different thing of the same kind):\n{prior}")
 
@@ -44,7 +46,7 @@ def existing():
 
 
 def build(tag, corr_p, train_p, prior):
-    out = f"questions_neardup4_{tag}.csv"
+    out = f"questions_neardup{ROUND}_{tag}.csv"
     part = out + ".partial"
     corr, tr = pd.read_csv(corr_p), pd.read_csv(train_p)
     aliases = dict(zip(tr["question"], tr["expected_answer"]))

@@ -1120,3 +1120,9 @@ User said "okay you can start working on it". Launched the 2-source pilot first 
 User: "i dont think a local 12b model would run in my laptop. if you think it canm then go ahead". It does (phases 22/24/25 ran the 12B NF4 locally). Design pre-registered in RESULTS. phase26.py: labels from phase 22 12B margins; only 84 new 12B step answers needed (items the 12B labels step and Kimi did not); retrieval self-check (gated ids == step-run ids) passed. g12 pass launched detached (pid 14132, runs/phase26_g12.log).
 
 **Phase 26 done (2026-11-28).** g12 pass: 84 answers in about 5 min. analyze reproduces all earlier self+num / Kimi numbers. P1 holds (two-hop within 0.3–2.3 pts of the Kimi system), P2 holds at the edge (phase 25 paraphrase exactly 1.0 pt under), P3 fails (near-dup broke 8 vs self+num 6; phase 21 copies 5 ≤ 10 holds). Findings 76–78. Phase 25 committed and pushed as 6369f69 (user: "okay commit , push the chhanges and then go ahead").
+
+## 2026-11-28 — Phases 27–29 (user: "lets do them 3")
+
+- **Phase 27 (confidence fallback):** 4B first-token confidence on 566 local-system step items (prompt self-check 100%). Fails: the best τ on dev + phase 25 is "no fallback"; the 4B is confident whether right or wrong (finding 79).
+- **Phase 28 (live local system on a third fresh set):** `local_system.py` (4B pass → 12B pass → combine). Reproduction on twohop25_p4: 108 / 108 labels and answers equal to phase 26's composed ones (after fixing a "1.0" int parse in combine). Builders extended with FRESH_ROUND / ND_ROUND; chain `run_phase28.ps1` launched 13:18 (pid 30176): both builders at once, then live runs on 9 files, then analyze. keep_awake JOBS now include phases 26–29 and local_system.py.
+- **Phase 29 (logit lens on 4B step answers):** design pre-registered; 509 two-hop step items (202 composed, 35 copy, 272 other). Capture launched (GPU free while the API build runs).

@@ -31,6 +31,9 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
   - See [Phase 24](#phase-24--results).
 - **Phase 25** (the phase 24 system on 302 fresh paraphrases and 355 fresh two-hop questions, one of each per stored correction): the two-hop gain replicates. The system reaches 55.2% against 37.7% for self+num and 33.8% for the 12B without memory, and halves copies of the bridge answer. But it breaks 11 of 90 answers the 4B knew (≤ 5% predicted), mostly the 12B getting a second hop wrong. Kimi's check costs 4 of 301 paraphrases (96.7% against the gate's 98.0%). See [Phase 25](#phase-25--results).
 - **Phase 26** (the 12B's own margins as the checker, a fully local system): it keeps nearly all of the Kimi system's gain. Two-hop accuracy is 66.7% / 65.1% / 54.9% on test, dev and phase 25 (Kimi system: 67.5% / 67.4% / 55.2%), and paraphrases are within 1 point. The check takes about 0.5 s per item on the laptop instead of 20 s over the API. It breaks 8 near-duplicate answers over three sets, against 6 for self+num and 3 for the Kimi system. See [Phase 26](#phase-26--results).
+- **Phase 27** (a confidence fallback to the 4B's own answer on step items): it fails. The 4B is as confident when wrong as when right, so every threshold loses more of the 12B's fixes than the breaks it saves. See [Phase 27](#phase-27--results).
+- **Phase 28** (the local system as one live pipeline, `local_system.py`, on a third fresh set): live equals composed on 108 / 108 items. The fresh-set run is in progress.
+- **Phase 29** (a logit lens on the 4B's step answers to 499 two-hop items): composition doesn't show the bridge at the answer position, and most copies are *overridden* compositions. In 60% of the 35 copies the right answer is in the top 10 at some layer before the stored answer wins in the last layers. See [Phase 29](#phase-29--results).
 
 ## Question
 
@@ -2180,6 +2183,132 @@ Near-duplicate accuracy, set by set (self+num / Kimi / local): p11_neardup 50.0 
 - **The test and dev sets have been read nine times;** phase 21 and phase 25 are the fresh evidence, and they agree in direction.
 - **Two models in turn:** the 4B and the 12B can't share 8 GB, so a live agent would run the 12B check and answer as a separate pass, or swap models per question (a 40 s load).
 
+## Phase 27 design — a confidence fallback for step items (pre-registered 2026-11-28, before any confidence was computed)
+
+**Why.**
+- Of the local system's two-hop breaks on phase 25, 8 of 11 were second hops the 4B knew and the 12B got wrong with the fact in hand (finding 74).
+- Phase 2 found that the 4B's confidence in its memory-off answer predicts which answers extra context breaks (AUC 0.81, finding 9). It did not separate fixes from breaks for lessons (finding 11).
+- User approval, 2026-11-28: "lets do them 3" (fallback rule, live run, interpretability).
+
+**Rule.** On an item the local system labels "step", keep the 4B's memory-off answer if its confidence is at least τ, else use the 12B's step answer. Confidence is the probability of the first token of the 4B's greedy memory-off answer, i.e. the top softmax probability at the last prompt token (phase 2's measure). Every other item is unchanged.
+
+**Tuning.**
+- τ is chosen on the step items of dev (phase 13 sets) and phase 25, pooled. It maximises right answers on them, with ties going to the higher τ (fewer fallbacks). The grid is τ ∈ {0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99, 1.01}; 1.01 means no fallback.
+- Test and phase 21 are reported as secondary, since they've been read many times.
+- **Confirmation** is on a fresh set run live (Phase 28), with τ frozen here.
+
+**Prediction (tuning sets, so weak):** the chosen τ is below 1.01, and on test plus phase 21 it breaks fewer answers than no fallback without losing more than 2 right answers.
+
+## Phase 27 — results
+
+`phase27.py conf / analyze` → `runs/gemma3-4b-phase27/` (`conf.csv`, `analysis.md`).
+
+- **Confidence pass:** 566 step questions on the 4B, a few minutes. Self-check: the top token starts the stored memory-off answer on 100% of them, so this is the prompt `evaluate.py` used.
+
+| τ | dev + phase 25: fallbacks / right / fixes / broke (417 items) | test + phase 21 (151 items) |
+|---|---|---|
+| 0.7 | 333 / 132 / 36 / 2 | 115 / 68 / 17 / 1 |
+| 0.9 | 270 / 169 / 74 / 3 | 88 / 84 / 34 / 2 |
+| 0.99 | 197 / 192 / 99 / 5 | 65 / 92 / 42 / 2 |
+| 1.01 (no fallback) | 0 / **257** / 171 / 12 | 0 / **108** / 60 / 4 |
+
+**Prediction: fails.** The chosen τ is 1.01, no fallback.
+
+### Finding
+
+79. **The 4B's confidence can't tell when to trust it over the 12B.**
+    - On step items the 4B is confident in its memory-off answer whether it is right or wrong: 90% of the 417 tuning items have a top-token probability of at least 0.5.
+    - Every threshold gives up far more of the 12B's fixes than the breaks it saves. At τ = 0.99, 7 fewer breaks cost 72 fixes.
+    - This is phase 2's finding 11 again: confidence separates "broke" from "stayed right", but not "fixed" from "broke". The local system stays as it is.
+
+## Phase 28 design — the local system run live on a third fresh set (pre-registered 2026-11-28, before any generation)
+
+**Why.** Phases 25–26 composed the local system from stored runs. This phase runs it as one pipeline, as an agent would, on items no phase has read.
+
+**Pipeline** (`local_system.py questions.csv store out_dir`), in three passes because the 4B and 12B can't share 8 GB:
+1. **4B:** memory-off answers, gated (0.7) answers with their retrieved corrections, top-1 retrieval, the number rule, and the 4B self-check margin (only for the self+num baseline).
+2. **12B:** the two phase 19 prompts on every fired item without a number conflict, giving the labels "same", "step" or "unrelated", then the 12B's step-block answer on the "step" items.
+3. **Combine:** "same" takes the gated answer, "step" the 12B's answer, everything else the memory-off answer.
+
+**Reproduction check first:** run on phase 25's `twohop25_p4` (108 items). The final answers must equal phase 26's composed ones on at least 98% of the items.
+
+**Fresh set,** one round per stored correction (389), each item avoiding every earlier one for its source:
+- paraphrases and two-hop questions: `FRESH_ROUND=28 build_fresh25.py` (phase 25's builder and checks, also avoiding round 25);
+- near-duplicates: `ND_ROUND=5 ND4_VARIANTS=1 build_neardup4.py` (phase 21's builder and checks, also avoiding round 4).
+
+**Arms,** from the same passes: off, gate, self+num, and the local system. Nothing is tuned.
+
+**Predictions:**
+1. **Two-hop:** the local system's two-hop accuracy is at least 12 points above self+num's (phase 25: +17.2).
+2. **Paraphrases:** within 3 points of the gate's (phase 25: −2.3).
+3. **Near-duplicates:** the local system copies the stored answer no more often than self+num, and breaks at most 2 more answers (phases 21–26: 19 against 23 copies, 8 against 6 broken).
+4. **Live equals composed:** the reproduction check holds (≥ 98%).
+
+**Reproduction check (2026-11-28, before the fresh set was built):** holds. On `twohop25_p4` the live pipeline gives the same labels and the same final answers as phase 26's composed ones on 108 / 108 items, 58 right (53.7%, as in phase 26). The first live run stopped in the combine step on a parsing bug ("1.0" read as an int); after the fix, only the combine step was re-run.
+
+## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
+
+**Why.**
+- The 4B, given a needed fact under the step header, composes the second hop on some two-hop items, copies the bridge answer on others, and gets the rest wrong in other ways. The 12B composes far more often (finding 69).
+- This phase asks where in the 4B the difference shows up. Does the bridge entity surface internally before the answer forms? And in copy cases, is the right answer present internally but overridden, or never formed?
+- It returns to the interpretability leg (phase 2's logit lens), on the user's approval of all three options ("lets do them 3").
+
+**Items:** every two-hop item the 4B answered under the step header: phase 20's `p11_twohop` and `p13_twohop`, and phase 25's three `twohop25` sets. Each is classed by its step answer:
+- **composed:** right, and not containing the bridge answer;
+- **copy:** contains the bridge answer;
+- **other:** wrong, no copy.
+
+Items whose bridge and answer share a first token are dropped.
+
+**Capture:** one forward pass of the step prompt, with the same retrieved corrections as the step run. At the last prompt token, the logit lens at every layer (final norm, tied head, softcap, as in phase 2) gives the rank of the bridge answer's first token *a* and the final answer's first token *b*. Leading "The" is stripped.
+
+**Measures:**
+- "bridge surfaces": *a* is in the top 10 at some layer before the last 4;
+- "answer present": *b* is in the top 10 at some layer;
+- the layer where *b* first enters the top 10.
+
+**Predictions:**
+1. **Composition goes through the bridge:** in composed items, the bridge surfaces in at least 50%.
+2. **It's a precondition:** the bridge surfaces at least 15 points more often in composed items than in other-wrong items.
+3. **Copies are failed compositions, not overridden ones:** in copy items, the answer is present at some layer in at most 25%.
+
+## Phase 29 — results
+
+`phase29.py capture / analyze` → `runs/gemma3-4b-phase29/` (`items.csv`, `ranks.npz`, `analysis.md`). There were 509 items, of which 10 were dropped for a shared first token, leaving 499 over 34 layers. The lens at the top layer reproduces the real logits (max error 0.000).
+
+| class | items | bridge surfaces (before the last 4 layers) | answer in top 10 at some layer | answer first in top 10 (median layer) | best rank, bridge / answer (median) |
+|---|---|---|---|---|---|
+| composed | 193 | 22% | 99% | 24 | 23 / 0 |
+| copy | 35 | 94% | 60% | 25 | 0 / 4 |
+| other wrong | 271 | 14% | 78% | 23 | 47 / 1 |
+
+Median rank by layer, bridge / answer:
+- **composed:** layer 21 1025 / 37, layer 24 191 / 5, layer 30 103 / 0;
+- **copy:** layer 21 70 / 324, layer 24 3 / 60, layer 30 0 / 22.
+
+### Predictions
+
+1. **Fails.** In composed items the bridge surfaces in only 22% (≥ 50% predicted).
+2. **Fails.** 22% against 14% for other-wrong (+8; ≥ +15 predicted).
+3. **Fails, the informative way.** In copy items the right answer reaches the top 10 in 60% (≤ 25% predicted).
+
+### Findings
+
+80. **When the 4B composes, it doesn't name the bridge at the answer position.**
+    - In composed items the answer's first token enters the top 10 around layer 24 and is rank 0 by layer 30, while the bridge stays around rank 100–1000 throughout.
+    - Whatever composition the 4B does happens without the bridge as a top token at the final position, at least where the logit lens can see. It may happen at earlier token positions, which this capture doesn't look at.
+81. **Copies are overridden compositions.**
+    - In copy items the bridge takes over from layer 21 (median rank 70 → 3 → 0). In 60% of them the right answer is in the top 10 at some layer (median best rank 4), for example Sherlock Holmes under "Arthur Conan Doyle", New Delhi under "India", George Bernard Shaw under "Henry Higgins".
+    - So in most copies the 4B forms the right answer and the stored answer outcompetes it in the last layers. This is a readout competition, not missing knowledge. It fits phase 20 (the header doesn't help, findings 57–58) and phase 24 (a stated fact makes it worse, finding 68): both make the stored answer more salient, or leave it as salient.
+82. **Most wrong answers have the right first token nearby.** In other-wrong items the answer's first token reaches the top 10 at some layer in 78% (median best rank 1). Part of this is first-token looseness (years starting "1", names starting "New"), so it overstates how often the full answer was formed.
+
+### Phase 29 caveats
+
+- **Logit lens at one position:** this sees only what the final position reads out as tokens. Intermediate entities at earlier positions, or in directions the unembedding doesn't read, are invisible.
+- **First tokens only:** multi-token names are compared by their first token, which is loose for years and common first words.
+- **Class sizes:** copies are 35 items, so their rates are ±8 points.
+- **A possible lever (not tested):** finding 81 suggests suppressing the stored answer's first token when an item is labelled "step". It would be a decoding-time intervention, testable on these 35 copies and the step-labelled paraphrases, where it would hurt.
+
 ## Where this goes next
 
 This experiment is one slice of a longer arc. Done so far:
@@ -2207,7 +2336,8 @@ This experiment is one slice of a longer arc. Done so far:
 - an edit trained for use ([Phase 23](#phase-23--results));
 - the answering side for step items: stated facts and a 12B answerer ([Phase 24](#phase-24--results));
 - the phase 24 system on fresh paraphrases and two-hop questions ([Phase 25](#phase-25--results));
-- the 12B as a local fit checker ([Phase 26](#phase-26--results)).
+- the 12B as a local fit checker ([Phase 26](#phase-26--results));
+- a confidence fallback ([Phase 27](#phase-27--results)), the live local pipeline ([Phase 28](#phase-28-design--the-local-system-run-live-on-a-third-fresh-set-pre-registered-2026-11-28-before-any-generation)) and a logit lens on step answers ([Phase 29](#phase-29--results)).
 
 Candidates now (none started; each needs a go-ahead):
 
@@ -2461,3 +2591,9 @@ Phase 25:
 Phase 26:
 
 - `phase26.py` (`count`, `g12`, `analyze`) → `runs/gemma3-4b-phase26/` (`labels/` pooled Kimi and 12B replies, `g12step_{set}.csv` for the 84 new step items, `analysis.md`; log `runs/phase26_g12.log`).
+
+Phases 27–29:
+
+- `phase27.py` (`conf`, `analyze`) → `runs/gemma3-4b-phase27/`.
+- `local_system.py` (the live pipeline), `phase28.py` (`repro`, `analyze`), `run_phase28.ps1` (chain, log `runs/phase28_chain.log`) → `runs/gemma3-4b-phase28/`; fresh files `questions_{para,twohop}28_*.csv`, `questions_neardup5_*.csv` (builders: `FRESH_ROUND=28 build_fresh25.py`, `ND_ROUND=5 build_neardup4.py`).
+- `phase29.py` (`capture`, `analyze`) → `runs/gemma3-4b-phase29/`.
