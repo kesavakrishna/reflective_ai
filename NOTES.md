@@ -1091,3 +1091,30 @@ The user approved candidate 1 ("go with the recommended one"). The design and pr
     - P4 holds (12B-step 140 against 12B-off 69).
   - End to end with the 12B on step items: two-hop 67.5% test, 67.4% dev (self+num 47.4% / 36.4%); phase 21 copies 3.
   - Also updated: the RESULTS intro, done list, candidates after Phase 21, and the Files entry; SUMMARY's title, bullets, failed predictions, "where next" and phase map.
+- **Committed 46d72a2** (user: "commit it"): Phase 24.
+- **Phase 25 designed** (user: "yeah write the design for this. ill run it in the night"). It is pre-registered in RESULTS ("Phase 25 design"): the Kimi + 12B system on fresh paraphrases and two-hop questions, with 5 predictions.
+  - Code:
+    - build_fresh25.py (API builder: one paraphrase and one two-hop question per stored correction, each verified cold by Mistral Large);
+    - phase25.py (gpu / kimi / step / g12 / analyze);
+    - phase22.items() now includes the phase 25 sets;
+    - keep_awake.py, copied into the repo with phase24, phase25 and build_fresh25 added to its job list. The phase 24 run wasn't on the old list, so the helper didn't hold the laptop awake for it.
+  - **Chain:** run_phase25.ps1, one command, which resumes on re-run. Its log is runs/phase25_chain.log. Set `P25_PILOT=2` for a pilot on 2 sources per store, into *_pilot files and runs/gemma3-4b-phase25_pilot/; the pilot skips the 12B margins.
+  - **Pilot not run:** the permission check blocked my launch, and the user plans to start the run themselves.
+  - **Offline checks only:** the scripts compile, the ps1 parses, and all 389 build prompts assemble. Fixed one bug: the prompt was filled after pasting in earlier questions, so a brace in one would have crashed it.
+  - Coverage: p3 has old paraphrases for 122/129 sources and no old two-hop questions; p4 115/119 and 114; p13 138/141 and 129.
+
+## 2026-11-26 — Phase 25 started
+
+User said "okay you can start working on it". Launched the 2-source pilot first (P25_PILOT=2, chain pid 13796, log runs/phase25_pilot_chain.log); the full run follows if the pilot finishes clean.
+
+**Pilot (15:58–16:23, 25 min): clean.** Build 12 / 12 items OK on the first try, no rejections (9 min: about 6–7 h projected for the full 778). GPU, Kimi (0 failed), step, g12 and analyze all ran; the g12-checker arms are absent in the pilot by design (phase22 score is skipped there). The pilot numbers (6 items per kind) mean nothing; they only show the plumbing works: e.g. the 12B with the step block answers Ireland / French / Mount Holyoke where the 12B with no memory says Wales / Spanish / Vassar.
+
+**Full run launched 16:25** (chain pid 31536, log runs/phase25_chain.log).
+
+**2026-11-26 17:36 – 11-27 09:30: the laptop slept, so the run stalled.** The Windows event log shows the power was unplugged and the lid closed at 17:36 (Modern Standby), then the machine hibernated at 20:43 when the standby battery budget ran out (keep_awake released its hold "on battery"). Lid opened and AC back at 09:30. The detached chain (pid 19696) survived and resumed by itself (the API client saw the suspension and retried); the build was at 123 / 778 items at the stall and is moving again. My waiter shell was killed by the memory reaper overnight; not restarted (the chain itself is unaffected).
+
+**2026-11-28 00:02: Phase 25 chain finished.** Build done 11-27 14:47 (302 paraphrases, 355 two-hop; 5 rate-limited sources retried in pass 2). Gemma 14:47–16:31, Kimi 16:31–23:28 (4 passes, rate limits), step + g12 + analyze by 00:02. Results: P2, P3, P5 hold; P1 fails narrowly (96.7% vs 98.0%: Kimi labels 4 paraphrases unrelated, all right when gated); P4 fails (11 / 90 broken; 8 of them the 12B getting a second hop wrong that the 4B knew). Findings 72–75 in RESULTS. Detail script: scratchpad p25_detail.py.
+
+## 2026-11-28 — Phase 26 (fully local system)
+
+User: "i dont think a local 12b model would run in my laptop. if you think it canm then go ahead". It does (phases 22/24/25 ran the 12B NF4 locally). Design pre-registered in RESULTS. phase26.py: labels from phase 22 12B margins; only 84 new 12B step answers needed (items the 12B labels step and Kimi did not); retrieval self-check (gated ids == step-run ids) passed. g12 pass launched detached (pid 14132, runs/phase26_g12.log).

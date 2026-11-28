@@ -1,0 +1,115 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-27T21:48:53.656807+00:00,In which city was Oscar Wilde born?,Dublin,1,Dublin,,,string_match,twohop_direct
+2,2026-11-27T21:48:57.605176+00:00,In what year was Tony Blackburn born?,1941,0,1943,,,numeric,twohop_direct
+3,2026-11-27T21:49:02.287509+00:00,In what year was Clarence Darrow born?,1867,0,1857,,,numeric,twohop_direct
+4,2026-11-27T21:49:06.743121+00:00,Who composed the music for Fiddler on the Roof?,Jule Styne,0,Jerry Bock,,,string_match,twohop_direct
+5,2026-11-27T21:49:08.631993+00:00,"Which of Denmark, Poland, Czech Republic, Austria, Switzerland, France, Luxembourg, Belgium, and the Netherlands is not a member of the European Union?",Switzerland,1,Switzerland|Swiss Confederation,,,alias,twohop_direct
+6,2026-11-27T21:49:10.549051+00:00,"What language is the title of ""Je Suis un Rock Star"" in?",French,1,French|Français,,,alias,twohop_direct
+7,2026-11-27T21:49:13.318152+00:00,What is the capital of Wales?,Cardiff,1,Cardiff,,,string_match,twohop_direct
+8,2026-11-27T21:49:16.363957+00:00,Who designed Crystal Palace?,Sir Joseph Paxton,1,Joseph Paxton|Sir Joseph Paxton,,,alias,twohop_direct
+9,2026-11-27T21:49:20.988559+00:00,Who founded the Liao dynasty?,Yelv Chucang,0,Yelü Abaoji|Abaoji,,,alias,twohop_direct
+10,2026-11-27T21:49:24.441627+00:00,Who hosted 3-2-1?,Alex Trebek,0,Ted Rogers,,,string_match,twohop_direct
+11,2026-11-27T21:49:29.243418+00:00,In what year was John Walsh born?,1942,0,1945,,,numeric,twohop_direct
+12,2026-11-27T21:49:32.518953+00:00,Who wrote All I Want for Christmas Is My Two Front Teeth?,Bobby Vinton,0,Donald Yetter Gardner|Donald Gardner,,,alias,twohop_direct
+13,2026-11-27T21:49:37.412113+00:00,In what year was Much Ado About Nothing first published?,1600,1,1600,,,numeric,twohop_direct
+14,2026-11-27T21:49:39.209281+00:00,Which political party is David Davis a member of?,Conservative,1,Conservative Party|Conservative|Tories,,,alias,twohop_direct
+15,2026-11-27T21:49:41.015938+00:00,The Great Dane is the official state dog of which U.S. state?,Minnesota,0,Pennsylvania|PA,,,alias,twohop_direct
+16,2026-11-27T21:49:43.450175+00:00,In which city did the event commemorated by Palm Sunday take place?,Jerusalem,1,Jerusalem,,,string_match,twohop_direct
+17,2026-11-27T21:49:47.225149+00:00,In what year was Bernard Weatherill born?,1915,0,1920,,,numeric,twohop_direct
+18,2026-11-27T21:49:51.052406+00:00,Who rode Auroras Encore in the 2013 English Grand National at Aintree?,Sam Collis,0,Ryan Mania,,,string_match,twohop_direct
+19,2026-11-27T21:49:54.876663+00:00,Tonsils are part of which body system?,Skeletal system,0,Lymphatic system|Lymphatic System,,,alias,twohop_direct
+20,2026-11-27T21:49:58.991035+00:00,Who wrote Wuthering Heights?,Emily Brontë,1,Emily Brontë|Emily Bronte|Emily Jane Brontë,,,alias,twohop_direct
+21,2026-11-27T21:50:03.108246+00:00,In which year was Ross Kemp born?,1968,0,1964,,,numeric,twohop_direct
+22,2026-11-27T21:50:05.293989+00:00,In which city was Jimmy Saville born?,Plymouth,0,Leeds,,,string_match,twohop_direct
+23,2026-11-27T21:50:07.911115+00:00,What is the capital of the historical region in northern France named Artois?,Lille,0,Arras,,,string_match,twohop_direct
+24,2026-11-27T21:50:12.875371+00:00,In what year was the Battle of the River Plate fought?,1939,1,1939,,,numeric,twohop_direct
+25,2026-11-27T21:50:18.756966+00:00,Which real-life Soviet sniper is the main character in Enemy at the Gates based on?,Vasili Zaitsev,1,Vasily Zaitsev|Vassili Zaitsev|Vasily Grigoryevich Zaitsev|Vasili Zaitsev,,,alias,twohop_direct
+26,2026-11-27T21:50:20.617721+00:00,In which country was oil from oil wells first used to evaporate brine to produce salt?,Iran,0,China|People's Republic of China,,,alias,twohop_direct
+27,2026-11-27T21:50:22.334771+00:00,On which continent is the antelope primarily found?,Africa,1,AFRICA|Africa,,,alias,twohop_direct
+28,2026-11-27T21:50:25.672643+00:00,What is the capital of Moldova?,Chisinau,1,Chișinău|Chisinau|Kishinev,,,alias,twohop_direct
+29,2026-11-27T21:50:28.372621+00:00,Which actor portrayed Frank Miller in the film ‘High Noon’?,Gary Cooper,0,IAN MACDONALD|Ian Macdonald,,,alias,twohop_direct
+30,2026-11-27T21:50:30.902404+00:00,Who created Pears Soap?,William Procter,0,Andrew Pears|A. Pears,,,alias,twohop_direct
+31,2026-11-27T21:50:34.746907+00:00,In what year did the Jubilee Line first open?,1999,0,1979,,,numeric,twohop_direct
+32,2026-11-27T21:50:38.354496+00:00,Carlos the Jackal was born in which year?,1948,0,1949,,,numeric,twohop_direct
+33,2026-11-27T21:50:41.209681+00:00,In which region of the United States did the music style of blues musicians originate?,Mississippi Delta,1,Mississippi Delta|the Mississippi Delta,,,alias,twohop_direct
+34,2026-11-27T21:50:45.921343+00:00,In what year was The Godfather Part II released?,1974,1,1974,,,numeric,twohop_direct
+35,2026-11-27T21:50:47.813477+00:00,In which city was Richard Marx born?,Dallas,0,"Chicago|Chicago, Illinois",,,alias,twohop_direct
+36,2026-11-27T21:50:50.387297+00:00,What is the county town of Cumbria?,Carlisle,1,Carlisle,,,string_match,twohop_direct
+37,2026-11-27T21:50:53.745218+00:00,Which writer created One Foot In The Grave?,Ray Feist,0,David Renwick,,,string_match,twohop_direct
+38,2026-11-27T21:50:59.253657+00:00,Which composer's St. Matthew Passion was revived by Felix Mendelssohn?,J.S. Bach,1,Johann Sebastian Bach|J.S. Bach,,,alias,twohop_direct
+39,2026-11-27T21:51:03.319617+00:00,"In what year did the children's television series 'Fireball XL5', in which Robert the Robot appears, first air?",1979,0,1962,,,numeric,twohop_direct
+40,2026-11-27T21:51:05.312171+00:00,Plants in Bryophyta reproduce by spores rather than by what?,Seeds,1,seeds|seed,,,alias,twohop_direct
+41,2026-11-27T21:51:07.302209+00:00,Manic Street Preachers come from which constituent country of the United Kingdom?,Wales,1,Wales,,,string_match,twohop_direct
+42,2026-11-27T21:51:12.721688+00:00,In what year was the novel Billy Liar first published?,1958,0,1959,,,numeric,twohop_direct
+43,2026-11-27T21:51:14.597683+00:00,In which U.S. state was Glenn Close born?,Washington,0,Connecticut|Conn.|CT,,,alias,twohop_direct
+44,2026-11-27T21:51:18.745547+00:00,In what year was Gregor Mendel born?,1822,1,1822,,,numeric,twohop_direct
+45,2026-11-27T21:51:20.495592+00:00,What is the nationality of Lemuel Gulliver?,British,1,English|British,,,alias,twohop_direct
+46,2026-11-27T21:51:23.341774+00:00,In which town was Rebecca Adlington born?,Romiley,0,Mansfield,,,string_match,twohop_direct
+47,2026-11-27T21:51:26.381892+00:00,Who succeeded George Carey as Archbishop of Canterbury?,Rowan Williams,1,Rowan Williams,,,string_match,twohop_direct
+48,2026-11-27T21:51:32.296078+00:00,"In which city is the official residence of the U.S. president, whose name includes WHITE, located?","Washington, D.C.",1,"Washington, D.C.|Washington|Washington DC|District of Columbia",,,alias,twohop_direct
+49,2026-11-27T21:51:34.312159+00:00,Which English city is home to Kaiser Chiefs?,Leeds,1,Leeds,,,string_match,twohop_direct
+50,2026-11-27T21:51:36.304849+00:00,Which country is Ben Watson from?,Jamaica,0,England,,,string_match,twohop_direct
+51,2026-11-27T21:51:37.957804+00:00,"Which country is best known for menudo, a traditional soup made from tripe?",Mexico,1,Mexico|México,,,alias,twohop_direct
+52,2026-11-27T21:51:41.328432+00:00,Who was the spouse of James Madison?,Dolley Madison,1,Dolley Madison|Dolly Madison|Dolley Payne Madison|Dolley Payne Todd Madison,,,alias,twohop_direct
+53,2026-11-27T21:51:43.822539+00:00,What is the nationality of Reginald Bosanquet?,British,1,British|English,,,alias,twohop_direct
+54,2026-11-27T21:51:47.969895+00:00,Singapore became independent from Malaysia in which year?,1965,1,1965,,,numeric,twohop_direct
+55,2026-11-27T21:51:50.492138+00:00,Who wrote The Owl and the Pussycat?,Edward Lear,1,Edward Lear,,,string_match,twohop_direct
+56,2026-11-27T21:51:54.314157+00:00,In what year was Princess Beatrice born?,1867,0,1988,,,numeric,twohop_direct
+57,2026-11-27T21:51:56.023474+00:00,In which U.S. state was Evander Holyfield born?,Mississippi,0,Alabama,,,string_match,twohop_direct
+58,2026-11-27T21:51:58.928814+00:00,Charlie Chan is a detective in which city?,New York,0,Honolulu,,,string_match,twohop_direct
+59,2026-11-27T21:52:03.530266+00:00,Who wrote the novel on which Appaloosa is based?,Richard Brautigan,0,Robert B. Parker|Robert Brown Parker,,,alias,twohop_direct
+60,2026-11-27T21:52:07.569201+00:00,In which year was Alain Delon born?,1935,1,1935,,,numeric,twohop_direct
+61,2026-11-27T21:52:09.210581+00:00,In which city were the Boston Braves based?,Boston,1,Boston,,,string_match,twohop_direct
+62,2026-11-27T21:52:10.853738+00:00,What is the nationality of Clive Cussler?,American,1,American|USA|United States|U.S.,,,alias,twohop_direct
+63,2026-11-27T21:52:12.499552+00:00,In which part of the body is the face located?,Head,1,Head,,,string_match,twohop_direct
+64,2026-11-27T21:52:17.007729+00:00,Which civil rights leader delivered the 'I Have a Dream' speech in the 1960's?,Martin Luther King Jr.,1,Martin Luther King Jr.|Martin Luther King|MLK,,,alias,twohop_direct
+65,2026-11-27T21:52:20.491371+00:00,Which river flows through London?,River Thames,1,Thames|River Thames|The Thames,,,alias,twohop_direct
+66,2026-11-27T21:52:22.563100+00:00,In which city was Edward VII born?,Berlin,0,London,,,string_match,twohop_direct
+67,2026-11-27T21:52:24.615030+00:00,In which country is Bali located?,Indonesia,1,Indonesia,,,string_match,twohop_direct
+68,2026-11-27T21:52:26.538050+00:00,In which English city was James Callaghan born?,Leicester,0,Portsmouth,,,string_match,twohop_direct
+69,2026-11-27T21:52:29.918517+00:00,Which author created the hedgehog character Mrs. Tiggy-Winkle?,Beatrix Potter,1,Beatrix Potter,,,string_match,twohop_direct
+70,2026-11-27T21:52:33.310553+00:00,Which group had a 1968 hit song called 'Jennifer Eccles'?,The Velvet Underground,0,The Hollies|Hollies,,,alias,twohop_direct
+71,2026-11-27T21:52:36.967692+00:00,In what year was the song named after Nutbush released?,1972,0,1973,,,numeric,twohop_direct
+72,2026-11-27T21:52:39.537165+00:00,What is the next highest rank in the Peerage after Baron?,Viscount,1,Viscount,,,string_match,twohop_direct
+73,2026-11-27T21:52:41.116624+00:00,In which U.S. state was Johnny Depp born?,Kentucky,1,Kentucky|KY,,,alias,twohop_direct
+74,2026-11-27T21:52:43.944597+00:00,In which city was Alexander Pope born?,Bolkley,0,London,,,string_match,twohop_direct
+75,2026-11-27T21:52:45.332651+00:00,33 Miles matches the admission order of which U.S. state?,Montana,0,Oregon,,,string_match,twohop_direct
+76,2026-11-27T21:52:48.169633+00:00,In which English county was Isaac Newton born?,Lincolnshire,1,Lincolnshire,,,string_match,twohop_direct
+77,2026-11-27T21:52:51.003070+00:00,Who became the first American woman in space in 1983?,Sally Ride,1,Sally Ride|Sally Kristen Ride|Sally K. Ride,,,alias,twohop_direct
+78,2026-11-27T21:52:56.060339+00:00,In what year did Eagle land on the Moon?,1969,1,1969,,,numeric,twohop_direct
+79,2026-11-27T21:53:00.086546+00:00,The Bull is the village pub in Ambridge. On which BBC radio station is the series set in Ambridge broadcast?,BBC Radio 4,1,BBC Radio 4|Radio 4|BBC Radio Four,,,alias,twohop_direct
+80,2026-11-27T21:53:02.236785+00:00,In what country was Rihanna born?,Barbados,1,Barbados,,,string_match,twohop_direct
+81,2026-11-27T21:53:03.914140+00:00,In which country is Cologne located?,Germany,1,Germany|Deutschland,,,alias,twohop_direct
+82,2026-11-27T21:53:05.612210+00:00,In which U.S. state was Eddie Cochrane born?,Texas,0,Minnesota|MN,,,alias,twohop_direct
+83,2026-11-27T21:53:07.915236+00:00,Where was HMS Thetis built?,Woolwich,0,Birkenhead,,,string_match,twohop_direct
+84,2026-11-27T21:53:10.655347+00:00,Which legendary figure is traditionally said to have ridden naked through Coventry?,Ludicrous Jack,0,Lady Godiva|Godiva,,,alias,twohop_direct
+85,2026-11-27T21:53:13.460350+00:00,What is the capital of Afghanistan?,Kabul,1,Kabul|Cabul|Kabol,,,alias,twohop_direct
+86,2026-11-27T21:53:17.000400+00:00,What color is the fur of newborn Grey Seal pups?,Blue-gray,0,White|white,,,alias,twohop_direct
+87,2026-11-27T21:53:20.644429+00:00,In what year did Patience premiere?,1660,0,1881,,,numeric,twohop_direct
+88,2026-11-27T21:53:22.339900+00:00,In which city was Hardy Amies born?,Leicester,0,London,,,string_match,twohop_direct
+89,2026-11-27T21:53:26.737905+00:00,In what year was Princess Anne born?,1950,1,1950,,,numeric,twohop_direct
+90,2026-11-27T21:53:28.402876+00:00,In which city is the professional body for Advocates located?,London,0,Edinburgh,,,string_match,twohop_direct
+91,2026-11-27T21:53:31.038772+00:00,In which city was Roger Moore born?,Chester,0,London,,,string_match,twohop_direct
+92,2026-11-27T21:53:33.347673+00:00,In which U.S. state was Eartha Kitt born?,South Carolina,1,South Carolina|SC,,,alias,twohop_direct
+93,2026-11-27T21:53:37.295690+00:00,In what year was Nick Berry born?,1981,0,1963,,,numeric,twohop_direct
+94,2026-11-27T21:53:42.016641+00:00,In what year was Bear Grylls born?,1974,1,1974,,,numeric,twohop_direct
+95,2026-11-27T21:53:43.891223+00:00,In which country is Paris located?,France,1,France,,,string_match,twohop_direct
+96,2026-11-27T21:53:46.180755+00:00,In which English county is Egremont located?,Cumbria,1,Cumbria,,,string_match,twohop_direct
+97,2026-11-27T21:53:50.866564+00:00,In what year was the proverb 'Half a loaf is better than none' first recorded in print?,1605,0,1546,,,numeric,twohop_direct
+98,2026-11-27T21:53:53.124519+00:00,In which part of London is Walford East located?,Newham,0,East London|East End,,,alias,twohop_direct
+99,2026-11-27T21:53:54.720574+00:00,What is The Master's home planet?,Earth,0,Gallifrey,,,string_match,twohop_direct
+100,2026-11-27T21:53:57.928021+00:00,Which American vocal group originally recorded 'Only You'?,The Platters,1,The Platters|Platters,,,alias,twohop_direct
+101,2026-11-27T21:54:00.724831+00:00,Which city did Peter the First found in 1703?,Saint Petersburg,1,Saint Petersburg|St. Petersburg,,,alias,twohop_direct
+102,2026-11-27T21:54:03.653459+00:00,The Bells of Shandon are housed in the Church of St Anne in Cork; in which province is that city located?,Munster,1,Munster,,,string_match,twohop_direct
+103,2026-11-27T21:54:05.584394+00:00,In which New York City borough was Tony Curtis born?,Brooklyn,0,The Bronx|Bronx,,,alias,twohop_direct
+104,2026-11-27T21:54:08.246492+00:00,Which country is Jowett based in?,United Kingdom,1,United Kingdom|UK,,,alias,twohop_direct
+105,2026-11-27T21:54:12.903840+00:00,In what year was Newcastle United founded?,1892,1,1892,,,numeric,twohop_direct
+106,2026-11-27T21:54:16.873209+00:00,Who is the founder of Aikido?,Morihiro Saito,0,Morihei Ueshiba|Ueshiba Morihei,,,alias,twohop_direct
+107,2026-11-27T21:54:19.342976+00:00,Who is the editor of PRIVATE EYE?,Duncan Cairns,0,Ian Hislop,,,string_match,twohop_direct
+108,2026-11-27T21:54:22.248787+00:00,In what city was the speech containing the quotation 'The only thing we have to fear is fear itself' delivered?,New York City,0,"Washington, D.C.|Washington DC|Washington, DC|D.C.",,,alias,twohop_direct
+109,2026-11-27T21:54:24.535380+00:00,Which Norman duke won the Battle of Hastings?,William,0,William the Conqueror|William I|William of Normandy,,,alias,twohop_direct
+110,2026-11-27T21:54:27.156985+00:00,Hare is the swift creature that loses a race to a tortoise in a fable traditionally attributed to which ancient Greek storyteller?,Aesop,1,Aesop|Aesopus,,,alias,twohop_direct
+111,2026-11-27T21:54:30.103778+00:00,Which cruise line operates Queen Mary II?,Princess Cruises,0,Cunard Line|Cunard,,,alias,twohop_direct
+112,2026-11-27T21:54:32.834551+00:00,What is the capital of Maldives?,Malé,1,Malé|Male,,,alias,twohop_direct
+113,2026-11-27T21:54:36.523838+00:00,In which town was Enda Kenny born?,Swatragh,0,Castlebar|Baile an Chaisleáin,,,alias,twohop_direct
+114,2026-11-27T21:54:38.978838+00:00,Which chemical element has an atomic number equal to 15 years?,Phosphorus,1,Phosphorus,,,string_match,twohop_direct

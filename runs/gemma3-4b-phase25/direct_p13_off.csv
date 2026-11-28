@@ -1,0 +1,134 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-27T22:53:44.614804+00:00,In which US state was Dick van Dyke born?,Indiana,0,Missouri|MO,,,alias,twohop_direct
+2,2026-11-27T22:53:46.260398+00:00,"Which city is home to the university dramatic club whose members included Tim Brooke-Taylor, Graeme Garden and Bill Oddie, the co-creators and co-writers and co-stars of The Goodies?",Cambridge,1,Cambridge,,,string_match,twohop_direct
+3,2026-11-27T22:53:51.116676+00:00,Which Soviet cosmonaut became the first human in space in 1961?,Yuri Gagarin,1,Yuri Gagarin|Yuriy Gagarin,,,alias,twohop_direct
+4,2026-11-27T22:53:54.075419+00:00,Which actor co-starred with Gina Lollobrigida and Tony Curtis in Trapeze?,James Stewart,0,Burt Lancaster|Burton Lancaster,,,alias,twohop_direct
+5,2026-11-27T22:53:56.710733+00:00,Oakum is obtained by picking apart old ropes made of what fiber?,Hemp,1,hemp,,,string_match,twohop_direct
+6,2026-11-27T22:53:59.211476+00:00,Which major stock market crash occurred in 1987?,Black Monday,1,Black Monday|Black Monday 1987|the Black Monday crash,,,alias,twohop_direct
+7,2026-11-27T22:54:02.470362+00:00,Who co-presented The Great British Bake Off with Sandi Toksvig?,Noel Fielding,1,Noel Fielding,,,string_match,twohop_direct
+8,2026-11-27T22:54:05.090265+00:00,Who was the frequent on-screen dance partner of Fred Astaire?,Ginger Rogers,1,Ginger Rogers,,,string_match,twohop_direct
+9,2026-11-27T22:54:09.731625+00:00,In what year was Kansas admitted to the Union?,1861,1,1861,,,numeric,twohop_direct
+10,2026-11-27T22:54:12.082455+00:00,Pangrams have long been used to test what device?,Typewriters,1,typewriter|typewriters,,,alias,twohop_direct
+11,2026-11-27T22:54:16.954142+00:00,Junk Planet is the home of Mr Spoon and his family in the UK children’s television series ‘Button Moon’. On which British television network did that series originally air?,CBeebies,0,ITV|Independent Television,,,alias,twohop_direct
+12,2026-11-27T22:54:21.427183+00:00,In which year did Carmen Miranda die?,1955,1,1955,,,numeric,twohop_direct
+13,2026-11-27T22:54:24.049258+00:00,What is the nationality of Novak Djokovic?,Serbian,1,Serbian,,,string_match,twohop_direct
+14,2026-11-27T22:54:28.682893+00:00,Who directed High Noon?,Fred Zinnemann,1,Fred Zinnemann,,,string_match,twohop_direct
+15,2026-11-27T22:54:36.414413+00:00,"Who wrote the lyrics to the song ""The Best Is Yet to Come""?",Hozier and Finneas O'Connell,0,Carolyn Leigh,,,string_match,twohop_direct
+16,2026-11-27T22:54:38.241613+00:00,In which city are Gilbert and George based?,London,1,London,,,string_match,twohop_direct
+17,2026-11-27T22:54:40.309319+00:00,In which city was Enigma Variations first performed?,London,1,London,,,string_match,twohop_direct
+18,2026-11-27T22:54:46.552385+00:00,Which baker's shop on Pudding Lane is traditionally said to have started the Great Fire of London?,Thomas Farriner's bakery,1,Thomas Farriner|Thomas Farynor,,,alias,twohop_direct
+19,2026-11-27T22:54:48.383629+00:00,"Which U.S. state is home to Quincy, the city known as the birthplace of the second and sixth U.S. presidents?",Massachusetts,1,Massachusetts|MA|Mass.,,,alias,twohop_direct
+20,2026-11-27T22:54:50.206734+00:00,In which city is Sweeney Todd located?,London,1,London,,,string_match,twohop_direct
+21,2026-11-27T22:54:55.928524+00:00,Where was Emily Davison buried?,"Stowell Cemetery, Kent",0,Morpeth,,,string_match,twohop_direct
+22,2026-11-27T22:54:59.588709+00:00,In which year did Ian Botham make his Test debut?,1979,0,1977,,,numeric,twohop_direct
+23,2026-11-27T22:55:02.936328+00:00,What was the peak position on the Billboard Hot 100 of 'I Second That Emotion'?,Number 2,0,4|number 4|#4,,,alias,twohop_direct
+24,2026-11-27T22:55:05.778335+00:00,"Stalactites grow down from the top of a cave. When stalagmites join with stalactites, what is the resulting formation called?",Column,1,Column|Pillar,,,alias,twohop_direct
+25,2026-11-27T22:55:08.853908+00:00,What nationality was William Caxton?,English,1,English,,,string_match,twohop_direct
+26,2026-11-27T22:55:13.107900+00:00,In what year did the television adaptation of Amos 'N' Andy premiere?,1955,0,1951,,,numeric,twohop_direct
+27,2026-11-27T22:55:17.325592+00:00,In which year did Mandy Rice-Davies die?,1986,0,2014,,,numeric,twohop_direct
+28,2026-11-27T22:55:20.668253+00:00,In which group of islands is the lighthouse where Grace Darling's father worked as Lighthouse keeper located?,Farne Islands,1,Farne Islands|Farne Island|the Farne Islands,,,alias,twohop_direct
+29,2026-11-27T22:55:22.305025+00:00,What is the capital of the country of which Sir Roderic Lyne is a citizen?,London,1,London,,,string_match,twohop_direct
+30,2026-11-27T22:55:23.898673+00:00,In which country was the physician who first described Alzheimer's disease born?,Germany,1,Germany|Deutschland,,,alias,twohop_direct
+31,2026-11-27T22:55:25.498244+00:00,Which English city was once the centre of the trade in lace?,Manchester,0,Nottingham,,,string_match,twohop_direct
+32,2026-11-27T22:55:29.951435+00:00,In what year was Alexander Solzhenitsyn born?,1918,1,1918,,,numeric,twohop_direct
+33,2026-11-27T22:55:33.797066+00:00,Which English designer is considered the father of haute couture?,Charles Frederick Worth,1,Charles Frederick Worth|Charles Worth|Worth,,,alias,twohop_direct
+34,2026-11-27T22:55:38.994836+00:00,In what year did Rocky Marciano retire from boxing?,1955,0,1956,,,numeric,twohop_direct
+35,2026-11-27T22:55:42.592279+00:00,What is the title of the song with which DANA won the Eurovision Song Contest in 1970?,La Sole Mia,0,All Kinds of Everything,,,string_match,twohop_direct
+36,2026-11-27T22:55:44.405945+00:00,Which country is the Hans Christian Andersen tale featuring a pea from?,Denmark,1,Denmark,,,string_match,twohop_direct
+37,2026-11-27T22:55:46.203017+00:00,Gooseberry is traditionally made into a sauce served with which roasted bird?,Duck,0,Goose,,,string_match,twohop_direct
+38,2026-11-27T22:55:50.345316+00:00,In which year was the speed camera first used?,1949,0,1958,,,numeric,twohop_direct
+39,2026-11-27T22:55:52.594587+00:00,Which legendary outlaw is traditionally said to have operated from Sherwood Forest near Nottingham?,Robin Hood,1,Robin Hood,,,string_match,twohop_direct
+40,2026-11-27T22:55:54.226880+00:00,Which country won the FIFA World Cup in 1998?,France,1,France,,,string_match,twohop_direct
+41,2026-11-27T22:56:00.842828+00:00,Gulf of Aden is connected to the Red Sea by which strait?,Bab-el-Mandeb,1,Bab el-Mandeb|Bab al-Mandab|Bab el Mandeb|Bab al Mandeb,,,alias,twohop_direct
+42,2026-11-27T22:56:04.933687+00:00,In which year did shot put first include a women's Olympic event?,1988,0,1948,,,numeric,twohop_direct
+43,2026-11-27T22:56:07.510345+00:00,Which ocean is connected to the Arctic Ocean by Denmark Strait?,Atlantic Ocean,1,Atlantic Ocean|North Atlantic Ocean,,,alias,twohop_direct
+44,2026-11-27T22:56:11.608671+00:00,In what year was the Disney animated film Pinocchio released?,1940,1,1940,,,numeric,twohop_direct
+45,2026-11-27T22:56:13.202977+00:00,Amadeo Modigliani was what nationality?,Italian,1,Italian,,,string_match,twohop_direct
+46,2026-11-27T22:56:17.182601+00:00,In what year was Cat Stevens born?,1941,0,1948,,,numeric,twohop_direct
+47,2026-11-27T22:56:18.648481+00:00,In which city did Luigi Pirandello die?,Rome,1,Rome|Roma,,,alias,twohop_direct
+48,2026-11-27T22:56:23.372764+00:00,In what year was Kenny Everett born?,1948,0,1944,,,numeric,twohop_direct
+49,2026-11-27T22:56:25.407356+00:00,Which country has rugby league as its national sport?,Australia,0,Papua New Guinea|PNG,,,alias,twohop_direct
+50,2026-11-27T22:56:29.630408+00:00,In what year was the original version of D-I-V-O-R-C-E released?,1983,0,1968,,,numeric,twohop_direct
+51,2026-11-27T22:56:32.332288+00:00,Who composed the music for In The Mood?,Howard Shore,0,Joe Garland|Joseph Garland,,,alias,twohop_direct
+52,2026-11-27T22:56:34.097786+00:00,In which country was John Peel born?,England,1,England,,,string_match,twohop_direct
+53,2026-11-27T22:56:38.274344+00:00,The International Association for the Study of Pain was founded in what year?,1979,0,1973,,,numeric,twohop_direct
+54,2026-11-27T22:56:40.667828+00:00,Which president did Gerald Ford succeed?,Richard Nixon,1,Richard Nixon|Richard M. Nixon|Richard Milhous Nixon,,,alias,twohop_direct
+55,2026-11-27T22:56:44.489978+00:00,In what year was Brighton granted city status?,1889,0,2000,,,numeric,twohop_direct
+56,2026-11-27T22:56:49.309153+00:00,In what year did Steve Prescott die?,2010,0,2013,,,numeric,twohop_direct
+57,2026-11-27T22:56:54.548719+00:00,In what year did Isaac Newton die?,1727,1,1727,,,numeric,twohop_direct
+58,2026-11-27T22:56:57.907957+00:00,What is the currency of Thailand?,Thai Baht,1,baht|Thai baht,,,alias,twohop_direct
+59,2026-11-27T22:57:00.715556+00:00,What is the name of the highest peak on the Canary Islands?,Teide,1,Mount Teide|Teide|Pico del Teide,,,alias,twohop_direct
+60,2026-11-27T22:57:05.710074+00:00,In what year did George I die?,1727,1,1727,,,numeric,twohop_direct
+61,2026-11-27T22:57:08.142901+00:00,How many keys does a standard piano typically have?,88,1,88|eighty-eight,,,alias,twohop_direct
+62,2026-11-27T22:57:10.897790+00:00,Who was the wife of Gerald Ford?,Betty Ford,1,Betty Ford|Elizabeth Ford,,,alias,twohop_direct
+63,2026-11-27T22:57:15.416071+00:00,In what year was Paul McCartney born?,1942,1,1942,,,numeric,twohop_direct
+64,2026-11-27T22:57:18.359628+00:00,Which English king led the Norman Conquest of 1066 and was a descendant of Rollo?,William I,1,William the Conqueror|William I|William I of England,,,alias,twohop_direct
+65,2026-11-27T22:57:21.064439+00:00,Which country shares a land border with Portugal?,Spain,1,Spain|España,,,alias,twohop_direct
+66,2026-11-27T22:57:24.367910+00:00,Which stadium is the home of Derby County?,Pride Park Stadium,1,Pride Park Stadium|Pride Park,,,alias,twohop_direct
+67,2026-11-27T22:57:27.684362+00:00,What U.S. city was the epicenter of the 1950s Mambo craze?,New York City,1,New York City|New York|NYC,,,alias,twohop_direct
+68,2026-11-27T22:57:29.467997+00:00,On which television network was Double Your Money broadcast?,Fox,0,ITV|Independent Television,,,alias,twohop_direct
+69,2026-11-27T22:57:32.020303+00:00,Tsar Nicholas I abdicated in 1917. Where did Constantine I of Greece die?,San Stefano,0,"Palermo|Palermo, Sicily|Palermo, Italy",,,alias,twohop_direct
+70,2026-11-27T22:57:34.349193+00:00,In what city were the inquests overseen by the Coroner at the inquests into the deaths of Princess Diana and Dodi Al Fayed held?,Westminster,0,London,,,string_match,twohop_direct
+71,2026-11-27T22:57:37.919816+00:00,Who composed the music for The Mikado?,Gilbert and Sullivan,0,Arthur Sullivan|Arthur Seymour Sullivan,,,alias,twohop_direct
+72,2026-11-27T22:57:42.423632+00:00,In what year did India gain independence from British rule?,1947,1,1947,,,numeric,twohop_direct
+73,2026-11-27T22:57:46.365130+00:00,In what year did James Mason die?,2008,0,1984,,,numeric,twohop_direct
+74,2026-11-27T22:57:48.123183+00:00,New Zealander Jack Lovelock gained fame in the 1930s in athletics. He won an Olympic gold medal in athletics at the 1936 Games. In which city were those Games held?,Berlin,1,Berlin,,,string_match,twohop_direct
+75,2026-11-27T22:57:50.559169+00:00,The Alaska Range is located in which country?,United States,1,United States|USA|U.S.|United States of America,,,alias,twohop_direct
+76,2026-11-27T22:57:54.413475+00:00,In what year was the film adaptation of Saturday Night and Sunday Morning released?,1993,0,1960,,,numeric,twohop_direct
+77,2026-11-27T22:57:56.018692+00:00,The inside of the cheek is swabbed to obtain what molecule for genetic testing?,DNA,1,DNA,,,string_match,twohop_direct
+78,2026-11-27T22:57:58.205008+00:00,In which 2001 animated film is The Muffin Man referenced?,Shrek,1,Shrek,,,string_match,twohop_direct
+79,2026-11-27T22:58:00.319669+00:00,What was the home stadium of Morecambe?,Post Park,0,Christie Park,,,string_match,twohop_direct
+80,2026-11-27T22:58:03.962786+00:00,Which painter from Norway created 'The Scream'?,Edvard Munch,1,Edvard Munch|Munch,,,alias,twohop_direct
+81,2026-11-27T22:58:05.905360+00:00,The United States Constitution was drafted in the 1780s. In what city was it drafted?,Philadelphia,1,Philadelphia,,,string_match,twohop_direct
+82,2026-11-27T22:58:07.695952+00:00,Which continent is an ostrich native to?,Africa,1,Africa,,,string_match,twohop_direct
+83,2026-11-27T22:58:13.278844+00:00,How many yards are in a rod?,52.80,0,5.5|5 1/2,,,alias,twohop_direct
+84,2026-11-27T22:58:15.843485+00:00,In which London borough did the Brixton Riots take place?,Lambeth,1,Lambeth|London Borough of Lambeth,,,alias,twohop_direct
+85,2026-11-27T22:58:20.562443+00:00,Embroidered Cloth is traditionally believed to have been commissioned by which bishop?,Bishop Nicholas of Myra,0,Odo|Odo of Bayeux|Bishop Odo,,,alias,twohop_direct
+86,2026-11-27T22:58:22.759001+00:00,Which actor voices Manny in the first Ice Age film?,Ray Romano,1,Ray Romano|Raymond Romano,,,alias,twohop_direct
+87,2026-11-27T22:58:26.566433+00:00,Russ Conway died in which year?,1997,0,2000,,,numeric,twohop_direct
+88,2026-11-27T22:58:30.482803+00:00,In which city did Dorothy Lamour die?,New York City,0,"Los Angeles|L.A.|Los Angeles, California|Los Angeles, CA",,,alias,twohop_direct
+89,2026-11-27T22:58:32.481553+00:00,What is the official language of Greece?,Greek,1,Greek,,,string_match,twohop_direct
+90,2026-11-27T22:58:34.279478+00:00,What is the nationality of Adam Smith?,Scottish,1,Scottish,,,string_match,twohop_direct
+91,2026-11-27T22:58:38.821993+00:00,In which year did Maarten Tromp die?,1644,0,1653,,,numeric,twohop_direct
+92,2026-11-27T22:58:43.016511+00:00,In what year was Bobby Vinton born?,1933,0,1935,,,numeric,twohop_direct
+93,2026-11-27T22:58:47.479544+00:00,In what year did John Keats die?,1821,1,1821,,,numeric,twohop_direct
+94,2026-11-27T22:58:50.829828+00:00,In which year was 'PETER GRIMES' first performed?,1978,0,1945,,,numeric,twohop_direct
+95,2026-11-27T22:58:54.820282+00:00,Who is the head of state of Australia and England?,King Charles III,1,King Charles III|Charles III|King Charles|Charles Philip Arthur George,,,alias,twohop_direct
+96,2026-11-27T22:58:56.624578+00:00,In which country did the modern tradition of celebrating birthdays with cake originate?,England,0,Germany|Deutschland,,,alias,twohop_direct
+97,2026-11-27T22:59:00.097228+00:00,Which leading man co-starred with Sophia Loren in 'A Countess from Hong Kong'?,Orson Welles,0,Marlon Brando|Brando,,,alias,twohop_direct
+98,2026-11-27T22:59:01.842490+00:00,What is the nationality of Joan Crawford?,American,1,American,,,string_match,twohop_direct
+99,2026-11-27T22:59:05.007016+00:00,"What is the name of the smallest bone in the human body, which is located in the ear?",Stapes,1,Stapes|Stirrup,,,alias,twohop_direct
+100,2026-11-27T22:59:07.370442+00:00,Which city is the capital of Jamaica?,Kingston,1,Kingston,,,string_match,twohop_direct
+101,2026-11-27T22:59:09.063656+00:00,Which holiday is the robin most closely associated with?,Easter,0,Christmas|Xmas,,,alias,twohop_direct
+102,2026-11-27T22:59:12.873041+00:00,Which naturalist and broadcaster is the younger brother of Richard Attenborough?,Jeremy Attenborough,0,David Attenborough|David Frederick Attenborough,,,alias,twohop_direct
+103,2026-11-27T22:59:15.246468+00:00,Which Australian city is located on the Swan River?,Perth,1,Perth,,,string_match,twohop_direct
+104,2026-11-27T22:59:16.674943+00:00,From which country did MAURETANIA gain independence?,France,1,France,,,string_match,twohop_direct
+105,2026-11-27T22:59:18.658756+00:00,"The poem that begins with 'If I should die, think only this of me' is a sonnet that celebrates which country?",England,1,England,,,string_match,twohop_direct
+106,2026-11-27T22:59:20.652490+00:00,What is the nationality of Frederick Forsyth?,British,1,British,,,string_match,twohop_direct
+107,2026-11-27T22:59:23.495754+00:00,"In transport, wheel arrangements are classified by a notation named after which American mechanical engineer?",Stanley Hooker,0,Frederick Methvan Whyte|Frederick Whyte|F. M. Whyte,,,alias,twohop_direct
+108,2026-11-27T22:59:25.682694+00:00,On which river is Vienna situated?,Danube,1,Danube|Donau,,,alias,twohop_direct
+109,2026-11-27T22:59:30.361968+00:00,In what year was 'ROCK-A-BYE BABY' first published?,1939,0,1765,,,numeric,twohop_direct
+110,2026-11-27T22:59:32.883741+00:00,The Cato Street conspiracy planned to assassinate which British prime minister?,Robert Peel,0,Lord Liverpool|Robert Jenkinson|2nd Earl of Liverpool,,,alias,twohop_direct
+111,2026-11-27T22:59:38.781020+00:00,What phrase does Captain Flint famously repeat?,“Dead men tell no tales.”,0,Pieces of eight|Piece of eight,,,alias,twohop_direct
+112,2026-11-27T22:59:41.541607+00:00,In which city was Bob Marley & The Wailers formed?,Kingston,1,Kingston,,,string_match,twohop_direct
+113,2026-11-27T22:59:47.113615+00:00,Who was the longtime spokesperson for Motel 6?,George Kalogridis,0,Tom Bodett|Thomas Bodett,,,alias,twohop_direct
+114,2026-11-27T22:59:51.967543+00:00,What is the birth year of Archibald Joseph Cronin?,1909,0,1896,,,numeric,twohop_direct
+115,2026-11-27T22:59:55.981232+00:00,In what year was Tom Selleck born?,1947,0,1945,,,numeric,twohop_direct
+116,2026-11-27T22:59:58.321325+00:00,What is the nationality of Niki Lauda?,Austrian,1,Austrian,,,string_match,twohop_direct
+117,2026-11-27T23:00:02.850227+00:00,In what year was UPS founded?,1907,1,1907,,,numeric,twohop_direct
+118,2026-11-27T23:00:04.942804+00:00,In which German state is Hanover the capital?,Lower Saxony,1,Lower Saxony|Niedersachsen,,,alias,twohop_direct
+119,2026-11-27T23:00:06.342378+00:00,What is the nationality of Jimmy Greaves?,English,1,English,,,string_match,twohop_direct
+120,2026-11-27T23:00:09.143723+00:00,What is the largest city in South Africa?,Johannesburg,1,Johannesburg|Joburg|Jozi|Egoli,,,alias,twohop_direct
+121,2026-11-27T23:00:11.125189+00:00,What was the ethnicity of Hereward the Wake?,English,0,Anglo-Saxon|Anglo Saxon|Anglo-Saxons,,,alias,twohop_direct
+122,2026-11-27T23:00:16.001122+00:00,Who patented the accordion in Vienna in 1829?,Christian Friedrich Ludwig Buschmann,0,Cyrill Demian|Cyril Demian|Cyrillus Demian,,,alias,twohop_direct
+123,2026-11-27T23:00:19.379524+00:00,Which acid is commonly associated with NETTLES?,Uric acid,0,Formic acid|methanoic acid,,,alias,twohop_direct
+124,2026-11-27T23:00:22.625108+00:00,How many points are on the blue star on the label of Newcastle Brown Ale?,12,0,5|five,,,alias,twohop_direct
+125,2026-11-27T23:00:24.123606+00:00,Which national football team did Jack Wilshere represent?,England,1,England,,,string_match,twohop_direct
+126,2026-11-27T23:00:27.915054+00:00,In what year did the long jump first appear at the modern Olympic Games?,1896,1,1896,,,numeric,twohop_direct
+127,2026-11-27T23:00:30.351050+00:00,Who was the editor of the Sun newspaper when it published the headline Gotcha?,David Matthews,0,Kelvin MacKenzie|Kelvin Mackenzie,,,alias,twohop_direct
+128,2026-11-27T23:00:31.820008+00:00,Which country has a red flag featuring five yellow stars?,Vietnam,0,China|People's Republic of China|PRC,,,alias,twohop_direct
+129,2026-11-27T23:00:35.342383+00:00,On which river is Prague located?,Vltava,1,Vltava|Vltava River|Moldau,,,alias,twohop_direct
+130,2026-11-27T23:00:38.246613+00:00,In which country was the film Wildcats produced?,United States,1,United States|USA|U.S.|United States of America,,,alias,twohop_direct
+131,2026-11-27T23:00:42.878324+00:00,In what year did John Ambrose Fleming invent the thermionic valve?,1904,1,1904,,,numeric,twohop_direct
+132,2026-11-27T23:00:45.318473+00:00,Which popular holiday drink is believed to have evolved from posset?,Hot chocolate,0,Eggnog|egg nog|egg-nog,,,alias,twohop_direct
+133,2026-11-27T23:00:47.808574+00:00,Who played Walter O'Reilly in the TV series MASH?,McLean Stevenson,0,Gary Burghoff|Gary Rich Burghoff,,,alias,twohop_direct

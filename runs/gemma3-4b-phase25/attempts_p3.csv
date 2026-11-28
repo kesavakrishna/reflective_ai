@@ -1,0 +1,104 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes
+1,2026-11-28T06:29:28.723567+00:00,In which city was the writer convicted of sodomy and sentenced to hard labor born?,Paris,0,Dublin,,1;4;99,string_match
+2,2026-11-28T06:29:32.046012+00:00,In what year was the first DJ on Radio 1 in 1967 born?,1940,0,1943,,3;25;117,numeric
+3,2026-11-28T06:29:35.341816+00:00,In what year was the Defence Lawyer in the Leopold and Loeb murder trial of 1924 born?,1874,0,1857,,4;1;33,numeric
+4,2026-11-28T06:29:37.962708+00:00,Who composed the music for the stage show from which 'If I Were a Rich Man' was a big hit?,Stephen Sondheim,0,Jerry Bock,,5;39;3,string_match
+5,2026-11-28T06:29:39.414664+00:00,Which of the 9 countries surrounding Germany is not a member of the European Union?,Switzerland,1,Switzerland|Swiss Confederation,,7;30;121,alias
+6,2026-11-28T06:29:40.714386+00:00,What language is the title of the song by Bill Wyman that had the highest chart entry of any of the Rolling Stones as a solo artist in the UK charts?,French,1,French|Français,,2;48;39,alias
+7,2026-11-28T06:29:42.630351+00:00,What is the capital of the European country where the World Bog Snorkelling Championships are held annually?,Cardiff,1,Cardiff,,8;30;109,string_match
+8,2026-11-28T06:29:44.747756+00:00,"Who designed the London building where the Duke of Wellington's suggestion of ""Sparrowhawks"" to Queen Victoria was made in connection with the control of birds?",Joseph Paxton,1,Joseph Paxton|Sir Joseph Paxton,,9;101;36,alias
+9,2026-11-28T06:29:46.776366+00:00,"Who founded the dynasty that lasted from 907 to 1125 CE and ruled present-day Mongolia and portions of the Russian Far East, northern Korea, and northern China including all of Manchuria?",Liao,0,Yelü Abaoji|Abaoji,,10;64;86,alias
+10,2026-11-28T06:29:50.192087+00:00,Who hosted the TV 'quiz' show in which the consolation prize was a dustbin?,Eamonn Andrews,0,Ted Rogers,,12;5;110,string_match
+11,2026-11-28T06:29:53.528512+00:00,In what year was the host of America's Most Wanted since its inception born?,1943,0,1945,,11;61;33,numeric
+12,2026-11-28T06:29:56.855617+00:00,Who wrote the Christmas song that includes the line 'It seems so long since I could say sister Susie sitting on a thistle'?,Clayton Silver,0,Donald Yetter Gardner|Donald Gardner,,14;112;106,alias
+13,2026-11-28T06:30:00.815684+00:00,"In what year was the Shakespeare comedy set in Messina, Italy first published?",1606,0,1600,,15;98;75,numeric
+14,2026-11-28T06:30:02.243429+00:00,Which political party is the Shadow Home Secretary as at November 2007 a member of?,Labour,0,Conservative Party|Conservative|Tories,,13;129;19,alias
+15,2026-11-28T06:30:04.185298+00:00,The kind of dog Scooby Doo is in the cartoon series is the official state dog of which U.S. state?,New Hampshire,0,Pennsylvania|PA,,16;84;52,alias
+16,2026-11-28T06:30:06.236747+00:00,In which city did the event commemorated by the first day of Holy Week in the Christian calendar take place?,Jerusalem,1,Jerusalem,,17;116;85,string_match
+17,2026-11-28T06:30:09.495404+00:00,In what year was the person Betty Boothroyd replaced as Speaker of the House of Commons on April 27th 1992 born?,1921,0,1920,,19;33;13,numeric
+18,2026-11-28T06:30:12.139625+00:00,Who rode the winner of the 2013 English Grand National at Aintree?,Sam Dodsworth,0,Ryan Mania,,18;103;58,string_match
+19,2026-11-28T06:30:16.004615+00:00,Who wrote the book in which Edgar Linton married Catherine Earnshaw?,WUTHERING HEIGHTS,0,Emily Brontë|Emily Bronte|Emily Jane Brontë,,20;73;98,alias
+20,2026-11-28T06:30:19.198187+00:00,In which year was the husband of Rebekah Brooks from 2002 to 2009 born?,1967,0,1964,,24;66;69,numeric
+21,2026-11-28T06:30:20.603970+00:00,In which city was the first presenter of 'Top of the Pops' born?,Liverpool,0,Leeds,,25;3;5,string_match
+22,2026-11-28T06:30:22.648065+00:00,What is the capital of the historical region in northern France that shares its name with Rene's surname in the tv sitcom ‘Allo Allo!’?,Arras,1,Arras,,22;115;30,string_match
+23,2026-11-28T06:30:26.008738+00:00,In what year was the Battle of the estuary on which Buenos Aires is located fought?,1817,0,1939,,26;96;4,numeric
+24,2026-11-28T06:30:29.824789+00:00,Which real-life Soviet sniper is the main character in the 2001 film starring Joseph Fiennes and Ed Harris about two opposing snipers facing each other during the Battle of Stalingrad based on?,Vasili Zaitsev,1,Vasily Zaitsev|Vassili Zaitsev|Vasily Grigoryevich Zaitsev|Vasili Zaitsev,,27;69;115,alias
+25,2026-11-28T06:30:31.213847+00:00,On which continent is the species to which the Gnu or Wildebeest belongs primarily found?,Africa,1,AFRICA|Africa,,29;91;126,alias
+26,2026-11-28T06:30:33.871206+00:00,What is the capital of the European country that has the Cupon as its currency?,Chisinau,1,Chișinău|Chisinau|Kishinev,,30;7;55,alias
+27,2026-11-28T06:30:35.934639+00:00,Which actor portrayed the outlaw who swore to kill Will Kane in the film ‘High Noon’?,Frank Miller,0,IAN MACDONALD|Ian Macdonald,,31;105;118,alias
+28,2026-11-28T06:30:38.491475+00:00,Who created the product advertised for many years using Millais' painting 'Bubbles'?,Pears Soap,0,Andrew Pears|A. Pears,,32;28;40,alias
+29,2026-11-28T06:30:41.973766+00:00,In what year did the only line on the London Underground rail system which interconnects with every other line first open?,1863,0,1979,,36;108;74,numeric
+30,2026-11-28T06:30:44.084083+00:00,"In which region of the United States did the music style of Jimmy Reed, Skip James, Elmore James & Big Bill Broonzy originate?",Mississippi Delta,1,Mississippi Delta|the Mississippi Delta,,37;3;39,alias
+31,2026-11-28T06:30:47.411123+00:00,In what year was the first sequel to win a Best Picture Oscar released?,1974,1,1974,,38;105;115,numeric
+32,2026-11-28T06:30:49.474147+00:00,In which city was the singer who had an 80s No 1 hit with Hold On To The Nights born?,Los Angeles,0,"Chicago|Chicago, Illinois",,39;112;117,alias
+33,2026-11-28T06:30:51.418295+00:00,"What is the county town of the county that shares borders with Northumberland, County Durham, North Yorkshire and Lancashire?",Cumbria,0,Carlisle,,43;79;101,string_match
+34,2026-11-28T06:30:54.030957+00:00,"Which writer created the BBC TV sitcom about a retired security guard that was set at 37 Wyngate Drive in the first series then at 19, Riverbank for the final 5 series?",Charlie Higson,0,David Renwick,,44;107;104,string_match
+35,2026-11-28T06:30:55.383198+00:00,Plants in the division of the plant kingdom that includes mosses reproduce by spores rather than by what?,Seeds,1,seeds|seed,,47;82;29,alias
+36,2026-11-28T06:30:56.694816+00:00,The UK band that had 2 top ten singles in the same week in 2001 comes from which constituent country of the United Kingdom?,Wales,1,Wales,,48;59;2,string_match
+37,2026-11-28T06:31:00.119401+00:00,In what year was the novel featuring the character created by Keith Waterhouse who was played on film by Tom Courtney and on TV by Jeff Rawle first published?,1976,0,1959,,49;73;69,numeric
+38,2026-11-28T06:31:01.620612+00:00,In which U.S. state was the actress who played Nellie Forbush in the 2001 remake of the film ‘South Pacific’ born?,Pennsylvania,0,Connecticut|Conn.|CT,,52;84;106,alias
+39,2026-11-28T06:31:04.839742+00:00,"In what year was the person whose path-breaking work from 1856 to 1863 took place at St Thomas's Abbey, Brno in the Czech Republic born?",1822,1,1822,,53;85;99,numeric
+40,2026-11-28T06:31:06.261090+00:00,In which town was the British swimmer who won Olympic Gold Medals in 2008 in the 400 and 800 m freestyle born?,Melbourne,0,Mansfield,,54;109;117,string_match
+41,2026-11-28T06:31:08.962872+00:00,"Who succeeded the Archbishop of Canterbury who led the prayers for Diana, Princess of Wales at her 1997 funeral service as Archbishop of Canterbury?",Rowan Williams,1,Rowan Williams,,56;79;15,string_match
+42,2026-11-28T06:31:13.476428+00:00,"In which city is the official residence of the U.S. president, whose name includes the colour of the star on the national flag of Liberia, located?","Washington, D.C.",1,"Washington, D.C.|Washington|Washington DC|District of Columbia",,55;30;61,alias
+43,2026-11-28T06:31:14.969489+00:00,Which English city is home to the British band that named themselves after a South African football team?,Sheffield,0,Leeds,,59;48;121,string_match
+44,2026-11-28T06:31:16.425115+00:00,Which country is the player who scored the winning goal in this year's FA Cup final from?,England,1,England,,58;30;121,string_match
+45,2026-11-28T06:31:20.867166+00:00,Who was the spouse of the first of these to become US President?,Martha Dandridge Custis,0,Dolley Madison|Dolly Madison|Dolley Payne Madison|Dolley Payne Todd Madison,,61;33;24,alias
+46,2026-11-28T06:31:22.308603+00:00,What is the nationality of the popular newsreader who resigned from ITN in 1979?,British,1,British|English,,62;13;11,alias
+47,2026-11-28T06:31:25.655144+00:00,"The country whose skyline is visible from Tanjung Piai, the southernmost point of mainland Asia, across a strait became independent from Malaysia in which year?",1965,1,1965,,64;67;86,numeric
+48,2026-11-28T06:31:27.754620+00:00,Who wrote the verse in which the characters sailed to the land where the bong tree grows?,Edward Lear,1,Edward Lear,,63;14;72,string_match
+49,2026-11-28T06:31:31.527818+00:00,In what year was the person who is currently fifth in line to the Throne born?,1984,0,1988,,65;83;99,numeric
+50,2026-11-28T06:31:32.962674+00:00,In which U.S. state was the ex-World Heavyweight Champion boxer who signed up for Celebrity Big Brother 2014 born?,Mississippi,0,Alabama,,66;24;37,string_match
+51,2026-11-28T06:31:35.519059+00:00,The Chinese-American detective first featured in Earl Derr Biggers' 1925 novel 'The House Without A Key' is a detective in which city?,Raffles,0,Honolulu,,68;20;73,string_match
+52,2026-11-28T06:31:37.587580+00:00,"Who wrote the novel on which the 2008 Western film starring Ed Harris and Viggo Mortensen as lawmen, Jeremy Irons as a rancher and Renee Zellweger as a piano-playing widow is based?",Justin Harper,0,Robert B. Parker|Robert Brown Parker,,69;73;27,alias
+53,2026-11-28T06:31:40.793869+00:00,In which year was the French actor who features on the cover of The Smiths album The Queen is Dead born?,1936,0,1935,,70;106;115,numeric
+54,2026-11-28T06:31:42.352926+00:00,In which city was the team for which Babe Ruth blasted his last Major League home run based?,Atlanta,0,Boston,,71;121;35,string_match
+55,2026-11-28T06:31:43.662749+00:00,What is the nationality of the contemporary author whose novels feature the character Dirk Pitt?,American,1,American|USA|United States|U.S.,,73;99;118,alias
+56,2026-11-28T06:31:45.072321+00:00,In which part of the body is the part referred to as 'Boat Race' in Cockney rhyming slang located?,Face,0,Head,,72;90;21,string_match
+57,2026-11-28T06:31:47.152652+00:00,Which river flows through the city where the British university that was the first to throw open all degrees to women in 1878 is located?,Cam,0,Thames|River Thames|The Thames,,74;54;36,alias
+58,2026-11-28T06:31:49.917295+00:00,In which city was the king of the UK nicknamed The Uncle of Europe born?,Leek,0,London,,76;99;101,string_match
+59,2026-11-28T06:31:51.396612+00:00,In which country is the far eastern island where Mick Jagger married Jerry Hall located?,Indonesia,1,Indonesia,,77;99;2,string_match
+60,2026-11-28T06:31:53.431371+00:00,In which English city was the last British Prime Minister to represent a Welsh constituency born?,Swansea,0,Portsmouth,,79;99;129,string_match
+61,2026-11-28T06:31:55.455219+00:00,"Which author created the children's book character Mrs. Tiggy-Winkle, who is the same species as the creatures used as croquet balls in the novel 'Alice's Adventures in Wonderland'?",Moles,0,Beatrix Potter,,78;29;50,string_match
+62,2026-11-28T06:31:58.082686+00:00,Which group had a 1968 hit song sharing its name with the person who had 'terrible freckles' in the Scaffold song 'Lily the Pink'?,The Yardbirds,0,The Hollies|Hollies,,81;48;112,alias
+63,2026-11-28T06:32:01.532600+00:00,In what year was the song named after the town linked to Brownsville by Tina Turner Highway in Tennessee released?,1973,1,1973,,80;39;92,numeric
+64,2026-11-28T06:32:04.794780+00:00,What is the next highest rank in the Peerage after the lowest rank of the Peerage?,Baronet,0,Viscount,,83;65;101,string_match
+65,2026-11-28T06:32:06.176437+00:00,In which U.S. state was the voice of cartoon character Jack Kahuna Laguna in a special episode of Spongebob Squarepants born?,Florida,0,Kentucky|KY,,84;52;16,alias
+66,2026-11-28T06:32:07.552244+00:00,The length of the Khyber Pass in miles matches the admission order of which U.S. state?,Arkansas,0,Oregon,,86;64;10,string_match
+67,2026-11-28T06:32:09.530944+00:00,In which English county was the person whose portrait (apart from the Queen) appeared on the now defunct one pound note born?,Lincolnshire,1,Lincolnshire,,87;99;117,string_match
+68,2026-11-28T06:32:11.658372+00:00,Who became the first American woman in space in the year it became compulsory to wear seat belts in front seats of cars in the UK?,Sally Ride,1,Sally Ride|Sally Kristen Ride|Sally K. Ride,,89;125;61,alias
+69,2026-11-28T06:32:15.026865+00:00,In what year did the space vehicle that is also a golf term and a one time boy's comic land on the Moon?,1969,1,1969,,90;119;41,numeric
+70,2026-11-28T06:32:17.880535+00:00,The Bull is the village pub in an everyday tale of country folk. On which BBC radio station is the series set in that village broadcast?,Radio 4,1,BBC Radio 4|Radio 4|BBC Radio Four,,91;108;121,alias
+71,2026-11-28T06:32:20.151567+00:00,In what country was the singer who had a 2008 number one hit with the song 'Take A Bow' born?,Barbados,1,Barbados,,92;39;2,string_match
+72,2026-11-28T06:32:21.642992+00:00,In which country is the city that was the target of the first 'Thousand Bomber Raid' on May 30th/31st 1942 located?,Germany,1,Germany|Deutschland,,95;96;100,alias
+73,2026-11-28T06:32:23.041021+00:00,"In which U.S. state was the musician honored by Heinz' 1963 song ""Just Like Eddie"" born?",Texas,0,Minnesota|MN,,97;3;117,alias
+74,2026-11-28T06:32:25.811348+00:00,Where was the submarine lost in Liverpool Bay in June 1939 built?,Devonport,0,Birkenhead,,96;125;108,string_match
+75,2026-11-28T06:32:27.875568+00:00,Which legendary figure is traditionally said to have ridden naked through the place in England where actor Nigel Hawthorne was born?,Robin Hood,0,Lady Godiva|Godiva,,99;101;77,alias
+76,2026-11-28T06:32:30.024912+00:00,What is the capital of the country that fought Great Britain at the Battle of Ghuznee in 1839?,Kabul,1,Kabul|Cabul|Kabol,,100;18;7,alias
+77,2026-11-28T06:32:33.270272+00:00,In what year did the Gilbert and Sullivan operetta subtitled 'Bunthorne's Bride' premiere?,1874,0,1881,,98;15;20,numeric
+78,2026-11-28T06:32:34.714483+00:00,In which city was the British fashion designer commissioned by Stanley Kubrick to design the costumes for the film '2001: A Space Odyssey' born?,London,1,London,,102;38;115,string_match
+79,2026-11-28T06:32:38.062280+00:00,In what year was the rider who won the ladies European Three Day Event Championship at Burghley in 1971 born?,1942,0,1950,,103;8;18,numeric
+80,2026-11-28T06:32:39.552935+00:00,In which city is the professional body for the Scottish equivalent of an English barrister located?,Edinburgh,1,Edinburgh,,101;99;83,string_match
+81,2026-11-28T06:32:41.003215+00:00,In which city was the actor who has played James Bond in the most movies born?,London,1,London,,105;115;41,string_match
+82,2026-11-28T06:32:43.045778+00:00,In which U.S. state was the actress singer who charted with Santa Baby and starred as Catwoman and died on Christmas day 2008 born?,Puerto Rico,0,South Carolina|SC,,106;14;52,alias
+83,2026-11-28T06:32:46.186536+00:00,In what year was the Eastenders actor who has played the policeman Nick Rowan on TV born?,1968,0,1963,,107;108;99,numeric
+84,2026-11-28T06:32:49.670697+00:00,In what year was the TV personality who is the current Chief Scout born?,1972,0,1974,,104;33;99,numeric
+85,2026-11-28T06:32:51.184728+00:00,In which country is the first city to host the Summer Olympics twice located?,France,1,France,,109;30;8,string_match
+86,2026-11-28T06:32:53.260257+00:00,"In which English county is the town whose Crab Fair features a world-famous face-pulling or ""gurning"" contest located?",Cumbria,1,Cumbria,,110;8;43,string_match
+87,2026-11-28T06:32:56.396082+00:00,In what year was the traditional English proverb about the thing that is better than none first recorded in print?,1605,0,1546,,93;14;123,numeric
+88,2026-11-28T06:32:58.695466+00:00,In which part of London is the London Underground station in EastEnders located?,Hackney,0,East London|East End,,108;107;36,alias
+89,2026-11-28T06:33:01.209915+00:00,"What is the home planet of the Dr. Who villain played by Roger Delgado, Anthony Ainley, Eric Roberts, etc.?",Sylvania,0,Gallifrey,,111;115;105,string_match
+90,2026-11-28T06:33:04.353081+00:00,Which American vocal group originally recorded the song that was the 1983 Christmas number one hit for the British vocal group The Flying Pickets?,The Drifters,0,The Platters|Platters,,112;39;48,alias
+91,2026-11-28T06:33:06.253866+00:00,"Which city did the Russian emperor whom Catherine the First succeeded in 1725, also her husband, found in 1703?",Saint Petersburg,1,Saint Petersburg|St. Petersburg,,113;85;10,alias
+92,2026-11-28T06:33:08.147307+00:00,The Bells of Shandon are housed in the Church of St Anne in an Irish city; in which province is that city located?,Munster,1,Munster,,114;53;129,string_match
+93,2026-11-28T06:33:09.485316+00:00,In which New York City borough was the screen name of the actor Bernard Schwarz born?,Brooklyn,0,The Bronx|Bronx,,115;105;107,alias
+94,2026-11-28T06:33:10.806756+00:00,"Which country is the Bradford car manufacturer, up until 1954, that built the Javelin and Jupiter models, based in?",England,0,United Kingdom|UK,,119;125;89,alias
+95,2026-11-28T06:33:13.898796+00:00,In what year was the English football club that plays home matches at the Sports Direct Arena founded?,1997,0,1892,,121;59;103,numeric
+96,2026-11-28T06:33:18.386788+00:00,"Who is the founder of the Japanese martial art, similar to judo, which uses grappling, throws, and non-resistance, to debilitate opponents?",Miyamoto Musashi,0,Morihei Ueshiba|Ueshiba Morihei,,122;35;66,alias
+97,2026-11-28T06:33:20.238469+00:00,Who is the editor of the magazine that runs Dr. B. Ching's column 'Signal Failures'?,Paul Reynolds,0,Ian Hislop,,124;13;62,string_match
+98,2026-11-28T06:33:22.040865+00:00,Correct this quotation from FD Roosevelt: 'The only thing we have to fear is the enemy.' In what city was the speech containing the corrected quotation delivered?,Georgia,0,"Washington, D.C.|Washington DC|Washington, DC|D.C.",,123;33;61,alias
+99,2026-11-28T06:33:23.841950+00:00,"Which Norman duke won the battle in which Harold II, the last Saxon king, lost his life?",William III,0,William the Conqueror|William I|William of Normandy,,120;76;96,alias
+100,2026-11-28T06:33:25.790832+00:00,The animal to which the adjective leporine relates is the swift creature that loses a race to a tortoise in a fable traditionally attributed to which ancient Greek storyteller?,Aesop,1,Aesop|Aesopus,,126;29;82,alias
+101,2026-11-28T06:33:28.562548+00:00,"Which cruise line operates the longest, widest, tallest, largest passenger ship ever built at the time of her construction in 2003?",Royal Caribbean Cruises,0,Cunard Line|Cunard,,125;36;64,alias
+102,2026-11-28T06:33:30.139366+00:00,"What is the capital of the group of 1,196 islands in the North Indian Ocean, none bigger than five square miles?",Male,1,Malé|Male,,128;23;67,alias
+103,2026-11-28T06:33:32.197238+00:00,In which town was the present Prime Minister of the Irish Republic born?,Waterford,0,Castlebar|Baile an Chaisleáin,,129;79;114,alias

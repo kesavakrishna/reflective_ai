@@ -5,7 +5,7 @@ reply token, with phase 11's SELF_PROMPT and phase 15's STEP_PROMPT. Gemma 3 4B 
 NF4 decoder layers on the GPU; embeddings, the tied LM head and the vision tower on the CPU (bf16).
 
   python phase22.py pilot      # load, 10 items, timing and memory
-  python phase22.py score      # every fired item of the phase 11 / dev / phase 13 / phase 21 sets -> margins_{self,step}.csv
+  python phase22.py score      # every fired item of the phase 11 / dev / phase 13 / phase 21 / phase 25 sets -> margins_{self,step}.csv
   python phase22.py analyze    # phase 19's tables with the g12 arms -> runs/gemma3-4b-phase22/analysis.md
 """
 
@@ -74,8 +74,9 @@ def margin(model, tok, prompt):
 def items():
     import phase14 as P14
     import phase21 as P21
+    import phase25 as P25
     rows = {}
-    for t, (scores, *_r) in {**P14.sets(), **P21.sets()}.items():
+    for t, (scores, *_r) in {**P14.sets(), **P21.sets(), **P25.sets()}.items():
         if os.path.exists(scores):
             s = pd.read_csv(scores)
             for r in s[s["fired"]].itertuples():

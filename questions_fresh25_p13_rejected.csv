@@ -1,0 +1,44 @@
+source_question,kind,reason
+"In the UK children’s television series ‘Button Moon’, on which planet does Mr Spoon and his family live?",para,"another quiz expert answered it ""Button Moon"", not ""Junk Planet"", so it no longer asks for exactly the same answer"
+What are the first names of art duo Proesch and Passmore?,para,"another quiz expert answered it ""I would need to search or verify this information before answering confidently."", not ""Gilbert and George"", so it no longer asks for exactly the same answer"
+What nickname has been given to the Velodrome in the Olympic Park because of the shape of its roof?,twohop,"another quiz expert answered the direct version ""I would need to search or verify the facts before answering this question confidently."", not ""2012"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+In which London thoroughfare is The Monument?,para,"another quiz expert answered it ""Monument Street"", not ""Pudding Lane"", so it no longer asks for exactly the same answer"
+Which 'Smokey' Robinson hit took 'Japan' to number nine in 1982?,para,"another quiz expert answered it ""Being with You"", not ""'I SECOND THAT EMOTION'"", so it no longer asks for exactly the same answer"
+“And in the end you wind up dying all alone on some dusty street. For what? For a tin,para,"another quiz expert answered it ""I would need to search or verify this quote before answering confidently, as I cannot reliably identify the specific film from that line alone."", not ""HIGH NOON"", so it no longer asks for exactly the same answer"
+Who published a 1754 book of his designs entitled ‘The Gentleman and Cabinet-Maker’s Director’?,para,it contains the answer
+"In October 2015, which city was named by VisitEngland as the ‘Home of English Sport’?",para,the check of its answer timed out; keep it a plain question with one clear answer
+Who published a 1754 book of his designs entitled ‘The Gentleman and Cabinet-Maker’s Director’?,twohop,two-hop names the bridge entity
+What was Billy Connolly's only No. 1 hit?,para,"another quiz expert answered it ""D.I.V.O.R.C.E."", not ""D-I-V-O-R-C-E"", so it no longer asks for exactly the same answer"
+Careless is a variety of which fruit?,para,the check of its answer timed out; keep it a plain question with one clear answer
+How many times was Wyatt Earp shot?,twohop,direct question doesn't name the bridge entity
+Which entertainer had a gospel minister character called Brother Lee Love?,para,"another quiz expert answered it ""David Alan Grier"", not ""Kenny Everett"", so it no longer asks for exactly the same answer"
+Who of these musicians was inducted into the Rock and Roll Hall of Fame in 2014?,para,the check of its answer timed out; keep it a plain question with one clear answer
+What was bandleader Joe Loss's signature tune,para,the check of its answer timed out; keep it a plain question with one clear answer
+A bird described as a 'palmiped' has which characteristic feature?,para,it contains the answer
+How many times was Wyatt Earp shot?,para,"another quiz expert answered it ""0"", not ""nan"", so it no longer asks for exactly the same answer"
+A bird described as a 'palmiped' has which characteristic feature?,twohop,two-hop names the bridge entity
+"May 28, 1998 saw the death of what Saturday Night Live alum, and voice of Lionel Hutz and Troy McClure on The Simpsons, who was shot while he slept by his wife Brynn Omdahl?",para,it contains the answer
+"May 28, 1998 saw the death of what Saturday Night Live alum, and voice of Lionel Hutz and Troy McClure on The Simpsons, who was shot while he slept by his wife Brynn Omdahl?",twohop,two-hop names the bridge entity
+It was announced in April 2007 that Lord Justice Scott Baker would replace Baroness Butler-Sloss in what position?,para,"another quiz expert answered it ""Deputy Coroner of the Queen's Household"", not ""Coroner at the inquests into the deaths of Princess Diana and Dodi Al Fayed"", so it no longer asks for exactly the same answer"
+Whose portrait was on the back of the last English pound note issued?,para,the check of its answer timed out; keep it a plain question with one clear answer
+‘Before I Forget’ is a 1981 Autobiography by which English actor?,para,the check of its answer timed out; keep it a plain question with one clear answer
+On which game show was Bobby Charlton once a contestant and winner,para,the check of its answer timed out; keep it a plain question with one clear answer
+"Who was the cartoon adversary of Pixie and Dixie, who would often say I hate those meeces to pieces?",para,"another quiz expert answered it ""Mr. Jinks"", not ""Mr Jinx"", so it no longer asks for exactly the same answer"
+Which was the highest placed Lancashire side in the 2006/7 Vauxhall Conference?,para,the check of its answer timed out; keep it a plain question with one clear answer
+"Famously depicting the Norman Conquest of England, the Bayeux Tapestry is actually?",para,"another quiz expert answered it ""An embroidery"", not ""Embroidered Cloth"", so it no longer asks for exactly the same answer"
+"In rugby union, the Cook Cup is a challenge cup contested by which two countries?",para,"another quiz expert answered it ""Australia and New Zealand"", not ""Australia and England"", so it no longer asks for exactly the same answer"
+In 1818 who wrote a poem entitled 'Written in the Cottage where Burns was born'?,para,"another quiz expert answered it ""Joanna Baillie"", not ""John Keats"", so it no longer asks for exactly the same answer"
+Which Dutch admiral boasted in 1667 that he had swept the British from the sea?,para,"another quiz expert answered it ""Michiel de Ruyter"", not ""Maarten Tromp"", so it no longer asks for exactly the same answer"
+Which is the longest length below?,para,the check of its answer timed out; keep it a plain question with one clear answer
+"Born in 1927, which pianist had hits with 'Side Saddle' and 'Roulette'?",para,the check of its answer timed out; keep it a plain question with one clear answer
+In which part of the human body can you find the Malleus or Hammer bone ?,para,"another quiz expert answered it ""The middle ear"", not ""THE EAR"", so it no longer asks for exactly the same answer"
+Nouakchott is the capital of which Islamic African republic?,para,"another quiz expert answered it ""Mauritania"", not ""MAURETANIA"", so it no longer asks for exactly the same answer"
+"""About which of her contemporary actresses did Bette Davis say, """"She has slept with every star in Hollywood, except Lassie""""?""",para,the check of its answer timed out; keep it a plain question with one clear answer
+"Who was the cartoon adversary of Pixie and Dixie, who would often say I hate those meeces to pieces?",twohop,"the check of its answer timed out; ask for a simpler, well-known fact"
+"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is his son's first name?",twohop,"another quiz expert answered the direct version ""1881"", not ""1964"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+In transport what is classified using the Whyte Notation or the UIC Classification?,para,the check of its answer timed out; keep it a plain question with one clear answer
+"Made in Cornwall, Yarg cheese is wrapped in what?",para,"another quiz expert answered it ""Nettle"", not ""NETTLES"", so it no longer asks for exactly the same answer"
+In which country was Earl Spencer's acrimonious divorce settlement heard?,para,the check of its answer timed out; keep it a plain question with one clear answer
+Who won the young PFA player of the year 2011?,para,"another quiz expert answered it ""Gareth Bale"", not ""JACK WILSHERE"", so it no longer asks for exactly the same answer"
+Which war veteran was Director of News & Special Events for ABC before find fame as a TV cop?,para,the check of its answer timed out; keep it a plain question with one clear answer
+"""In 2007, who became the first female to deliver football commentary on BBC's """"Match of the Day""""?""",twohop,"another quiz expert answered the direct version ""1974"", not ""1975"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
