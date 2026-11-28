@@ -1,0 +1,8 @@
+question,answer,correct,expected_answer
+"Which country is bordered by Latvia to the north, Belarus to the south, and Poland to the southwest?",LITHUANIA,1,LITHUANIA
+"In the board game Monopoly, what is the colour of the property ""Oxford Street""?",RED,0,GREEN|Green
+What consumer electronics product shares its name with the common name of the fruit Rubus idaeus?,RASPBERRY,0,Raspberry Pi|Raspberrypi
+The UEFA (Union of European Football Associations) was founded in which European city in 1954?,Basel,1,Basel|Bâle|Basilea
+Who wore the Queen's wedding dress?,Queen Elizabeth II,1,Queen Elizabeth II|Elizabeth II|Queen Elizabeth
+"In the television series ‘Thunderbirds’, what is Lady Penelope’s chauffeur?",Parker,1,Parker
+What is the name of the vast realm where the Norse gods live?,Asgard,1,Asgard

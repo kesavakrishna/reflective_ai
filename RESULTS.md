@@ -30,6 +30,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
   - The 4B answerer, not retrieval, was what capped phase 6's "about 40% use".
   - See [Phase 24](#phase-24--results).
 - **Phase 25** (the phase 24 system on 302 fresh paraphrases and 355 fresh two-hop questions, one of each per stored correction): the two-hop gain replicates. The system reaches 55.2% against 37.7% for self+num and 33.8% for the 12B without memory, and halves copies of the bridge answer. But it breaks 11 of 90 answers the 4B knew (≤ 5% predicted), mostly the 12B getting a second hop wrong. Kimi's check costs 4 of 301 paraphrases (96.7% against the gate's 98.0%). See [Phase 25](#phase-25--results).
+- **Phase 26** (the 12B's own margins as the checker, a fully local system): it keeps nearly all of the Kimi system's gain. Two-hop accuracy is 66.7% / 65.1% / 54.9% on test, dev and phase 25 (Kimi system: 67.5% / 67.4% / 55.2%), and paraphrases are within 1 point. The check takes about 0.5 s per item on the laptop instead of 20 s over the API. It breaks 8 near-duplicate answers over three sets, against 6 for self+num and 3 for the Kimi system. See [Phase 26](#phase-26--results).
 
 ## Question
 
@@ -2133,6 +2134,52 @@ The plain-prompt checkers (kimi-self+num, g12-self+num) keep 0 and 8 of the 329 
 2. **Paraphrases are kept:** within 1 point of the Kimi system's on test (89.4%) and phase 25 (96.7%). The 12B keeps 98.0% of fired phase 25 paraphrases, against Kimi's 98.7%.
 3. **Near-duplicates stay better than the 4B check:** on phase 21 the local system copies at most 10 times (self+num 10, Kimi system 3), and over test, dev and phase 21 it breaks no more near-duplicate answers than self+num. The 12B labels far more near-duplicates "step" than Kimi (phase 22: 25 of 90 through on test, against 8), so copies are expected to rise above the Kimi system's.
 
+## Phase 26 — results
+
+`phase26.py count / g12 / analyze` write to `runs/gemma3-4b-phase26/` (`labels/`, `g12step_{set}.csv`, `analysis.md`).
+
+**Run.**
+- **New 12B answers:** 84 items (40 s load, about 2–3 s each, 5 minutes in all).
+- **Retrieval self-check:** the gated run's corrections equal the step runs' on every item both have.
+- **Reproduction:** the analysis reproduces every earlier self+num and Kimi system number (e.g. test two-hop 47.4% / 67.5%, phase 21 copies 10 / 3).
+
+| set | self+num | Kimi system | local system |
+|---|---|---|---|
+| test paraphrase | 88.5% | 89.4% | 88.9% |
+| test two-hop | 47.4% | 67.5% | 66.7% |
+| dev two-hop | 36.4% | 67.4% | 65.1% |
+| phase 25 paraphrase (pooled) | 94.7% | 96.7% | 95.7% |
+| phase 25 two-hop (pooled) | 37.7% | 55.2% | 54.9% |
+| phase 25 two-hop broke / bridge copies | 12 / 26 | 11 / 12 | 11 / 15 |
+| phase 21 near-dup copies / broke | 10 / 4 | 3 / 1 | 5 / 4 |
+| near-dup copies / broke, test + dev + phase 21 | 23 / 6 | 16 / 3 | 19 / 8 |
+
+Near-duplicate accuracy, set by set (self+num / Kimi / local): p11_neardup 50.0 / 50.0 / 51.7%, p11_neardup2 43.9 / 43.9 / 48.8%, p13_neardup 28.3 / 32.6 / 26.1%, nd4_p3 25.5 / 29.8 / 36.2%, nd4_p4 37.2 / 39.5 / 41.9%, nd4_p13 35.0 / 37.5 / 35.0%.
+
+### Predictions
+
+1. **Holds.** Local two-hop is 66.7% / 65.1% / 54.9% against the Kimi system's 67.5% / 67.4% / 55.2% (within 3 points).
+2. **Holds, at the edge.** Local paraphrase accuracy is 88.9% against 89.4% on test, and 95.7% against 96.7% on phase 25 (exactly 1.0 point).
+3. **Fails on breakage.** Phase 21 copies are 5 (≤ 10 holds). But the local system breaks 8 near-duplicate answers over test, dev and phase 21, against self+num's 6 (the Kimi system: 3).
+
+### Findings
+
+76. **The 12B checker gives nearly all of the Kimi system's gain, locally.**
+    - Two-hop accuracy is within 0.3–2.3 points of the Kimi system's on test, dev and the fresh phase 25 set, about 18–29 points above self+num.
+    - Paraphrases are within 1 point.
+    - The check costs about 0.5 s per fired item on the laptop's GPU (phase 22's timing), against about 20 s and rate limits for Kimi. Phase 25's Kimi step alone took 7 h.
+77. **On near-duplicates it trades a few broken answers for more fixed ones.**
+    - The 12B labels more near-duplicates "step" than Kimi (finding 59), so more go to the 12B answerer. There it copies a little more than under Kimi's labels (19 against 16 over the three sets; phase 21: 5 against 3), and breaks 8 answers the 4B knew, against 6 for self+num and 3 for the Kimi system.
+    - The same items also get the new answer right more often. Near-duplicate accuracy is highest for the local system on 4 of 6 sets (nd4_p3: 36.2%, against 25.5% for self+num).
+    - So against self+num it is better on every set type except near-duplicate breakage, by 2 items.
+78. **The best local system** is three-way with the 12B's two prompts as labels and the 12B answering "step" items. Only the 4B answers "same" and "unrelated" items. Kimi stays slightly safer on near-duplicates (3 against 8 broken over 360 items), at the cost of the API.
+
+### Phase 26 caveats
+
+- **Composed, not live:** like phases 14–25, labels and answers are put together from stored runs. Phase 13 showed composed equals live.
+- **The test and dev sets have been read nine times;** phase 21 and phase 25 are the fresh evidence, and they agree in direction.
+- **Two models in turn:** the 4B and the 12B can't share 8 GB, so a live agent would run the 12B check and answer as a separate pass, or swap models per question (a 40 s load).
+
 ## Where this goes next
 
 This experiment is one slice of a longer arc. Done so far:
@@ -2159,7 +2206,8 @@ This experiment is one slice of a longer arc. Done so far:
 - Gemma 3 12B as the fit checker ([Phase 22](#phase-22--results));
 - an edit trained for use ([Phase 23](#phase-23--results));
 - the answering side for step items: stated facts and a 12B answerer ([Phase 24](#phase-24--results));
-- the phase 24 system on fresh paraphrases and two-hop questions ([Phase 25](#phase-25--results)).
+- the phase 24 system on fresh paraphrases and two-hop questions ([Phase 25](#phase-25--results));
+- the 12B as a local fit checker ([Phase 26](#phase-26--results)).
 
 Candidates now (none started; each needs a go-ahead):
 
@@ -2193,7 +2241,7 @@ Candidates after Phase 21 (each needs a go-ahead):
 
 - **The answering side for step items.** *Done as Phase 24 (2026-11-26, approved: "commit and go ahead with 1"). Stated facts double copies; a 12B answerer lifts two-hop to about 67% (findings 68–71).* Either rewrite the stored fact as a statement, or have a larger model answer the step items.
 - **A fresh paraphrase and two-hop set**, to check the cost side of kimi-step+num (and now the 12B answerer) on unread items. *Done as Phase 25 (2026-11-27, approved: "okay you can start working on it"). The two-hop gain replicates (55.2% against 37.7%), at 11 broken of 90 and 4 paraphrases lost (findings 72–75).*
-- **A local stand-in for Kimi:** the 12B with a few examples, aiming for Kimi's two-case operating point without the API.
+- **A local stand-in for Kimi:** the 12B with a few examples, aiming for Kimi's two-case operating point without the API. *Done as Phase 26 (2026-11-28, approved: "if you think it canm then go ahead"), with the 12B's existing two-case margins and no examples: it keeps the two-hop gain, with 8 near-duplicates broken against Kimi's 3 (findings 76–78).*
 
 - **Why the self-check keeps two-hop use.** *Started as Phase 15. Partly answered by phase 14 (finding 44): a stricter prompt keeps less of it.* What's still open is whether a check can tell "this question needs the stored fact as a step" (keep) from "this question asks about a different role or field of the same item" (block). A probe would compare margins by item type, and one prompt naming both cases.
 - **Separate key position from clamp in the edit.** *Done as Phase 16: the key explains it (finding 47).* Phase 12 changed both. Two cheap dev arms (subject key at clamp 4; "?" key at clamp 2) would attribute the transfer gain. Phases 5, 9 and 12 all end in a lookup with ungateable collateral, so this has the lowest expected value.
@@ -2409,3 +2457,7 @@ Phase 25:
 
 - `build_fresh25.py` → `questions_para25_{tag}.csv`, `questions_twohop25_{tag}.csv`, `questions_twohop25_{tag}_direct.csv`, `questions_fresh25_{tag}_rejected.csv` (resumes from `questions_fresh25_{tag}.csv.partial`)
 - `phase25.py` (`gpu`, `kimi`, `step`, `g12`, `analyze`) → `runs/gemma3-4b-phase25/`. The whole chain is `run_phase25.ps1` (log `runs/phase25_chain.log`); `keep_awake.py` holds off idle sleep on AC power while it runs.
+
+Phase 26:
+
+- `phase26.py` (`count`, `g12`, `analyze`) → `runs/gemma3-4b-phase26/` (`labels/` pooled Kimi and 12B replies, `g12step_{set}.csv` for the 84 new step items, `analysis.md`; log `runs/phase26_g12.log`).

@@ -1,0 +1,4 @@
+question,answer,correct,expected_answer
+"The sentence ""pack my red box with five dozen quality jugs"" is an example of a sentence that uses every letter of the alphabet at least once. How many letters are in the English alphabet?",26,1,26|twenty-six
+What year did the art duo Proesch and Passmore win the Turner Prize?,1997,0,1986
+"What is the nationality of the writer A.J. Cronin, whose Christian name is the answer to 'Give either Christian name of the writer A.J. Cronin?'?",Scottish,1,Scottish

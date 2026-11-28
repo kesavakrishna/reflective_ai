@@ -1118,3 +1118,5 @@ User said "okay you can start working on it". Launched the 2-source pilot first 
 ## 2026-11-28 — Phase 26 (fully local system)
 
 User: "i dont think a local 12b model would run in my laptop. if you think it canm then go ahead". It does (phases 22/24/25 ran the 12B NF4 locally). Design pre-registered in RESULTS. phase26.py: labels from phase 22 12B margins; only 84 new 12B step answers needed (items the 12B labels step and Kimi did not); retrieval self-check (gated ids == step-run ids) passed. g12 pass launched detached (pid 14132, runs/phase26_g12.log).
+
+**Phase 26 done (2026-11-28).** g12 pass: 84 answers in about 5 min. analyze reproduces all earlier self+num / Kimi numbers. P1 holds (two-hop within 0.3–2.3 pts of the Kimi system), P2 holds at the edge (phase 25 paraphrase exactly 1.0 pt under), P3 fails (near-dup broke 8 vs self+num 6; phase 21 copies 5 ≤ 10 holds). Findings 76–78. Phase 25 committed and pushed as 6369f69 (user: "okay commit , push the chhanges and then go ahead").

@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–25
+# SUMMARY — reflective_ai, phases 1–26
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -101,6 +101,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
   - End to end (Kimi's labels, gated answer for "same", the 12B for "step"): two-hop accuracy is 67.5% on test and 67.4% on dev, against 47.4% and 36.4% for self+num. Paraphrases are unchanged, and the fresh set has 3 copies (the floor).
   - So the composition ceiling of phases 6–7 was the 4B's. The 12B's remaining copies are mostly fuzzy items the checker let through, not real steps.
 - **The system replicates on 302 fresh paraphrases and 355 fresh two-hop questions** (findings 72–75, phase 25). Two-hop accuracy is 55.2%, against 37.7% for self+num and 33.8% for the 12B without memory, and copies of the bridge answer halve (12, against 18–26). The costs that showed at this size: it breaks 11 of the 90 two-hop answers the 4B knew, mostly second hops the 4-bit 12B gets wrong (years, cities), and Kimi drops 4 of 301 paraphrases (96.7%, against the gate's 98.0%).
+- **The 12B can be the checker too, so the whole system runs locally** (findings 76–78, phase 26). With the 12B's own two-case margins as labels, two-hop accuracy is 66.7% / 65.1% / 54.9% on test, dev and phase 25, against 67.5% / 67.4% / 55.2% with Kimi. Paraphrases are within 1 point, and the check takes about 0.5 s per item instead of 20 s over the API. The price is near-duplicate breakage: 8 over three sets, against 6 for self+num and 3 with Kimi, though near-duplicate accuracy is highest on 4 of 6 sets.
 
 ### Weight editing (phases 5, 9, 12, 16)
 
@@ -133,6 +134,7 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 22, predictions 1, 3.** The 12B kept 94.8% of paraphrases (one short of 95%) and only 2.9% of two-hop questions (≥ 50% predicted).
 - **Phase 23, prediction 2.** The use-trained edit fixed 2 of 43 held-out two-hop targets, not ≥ 10.
 - **Phase 24, predictions 1, 3.** Stated facts doubled copies (12, ≤ 3 predicted). The 12B answerer had 5 copies (≤ 3 predicted).
+- **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 25, predictions 1, 4.** Paraphrase accuracy was 1.3 points under the gate's (within 1 predicted). The system broke 12.2% of two-hop answers the 4B knew (≤ 5% predicted).
 - **Phase 16, prediction 3.** The "?" key at clamp 2 drifted 15.6%, one item over its 15.2% bar, and train-right drift didn't follow the clamp. Key position and edit success (predictions 1–2) held.
 
@@ -195,7 +197,7 @@ No near-duplicates are broken.
 - **For retrieval memory:** the residual harm (about 8 copies per 100 near-duplicates, 3 of them the model's own belief) is small. Ways to reduce it further:
   - a multi-step check, for example comparing the answer types of the two questions;
   - a larger fresh near-duplicate set, so differences of a few items become measurable.
-  A single Yes/No prompt (phases 11, 14 and 15) seems to have reached its limit, and a decompose-then-match check (phase 18) is worse, because the 4B model splits nearly every question into steps. A larger checker (phase 19) only moved the trade-off on the old test sets. On a fresh set of 130 (phase 21) Kimi with the two-case prompt beats the 4B's self-check on near-duplicates, so the best balanced check today is a capable reader with the two-case prompt. A three-way label with a step header (phase 20) didn't change what the 4B answerer does with a step. So the remaining copies are on the answering side: a correct step that the 4B returns as the answer. Phase 24 tried both levers there. A stated fact makes the 4B copy more. A 12B answerer for step items gives the best system so far, at about 67% two-hop accuracy. Phase 25 confirmed it on fresh paraphrase and two-hop items (55.2% two-hop, against 37.7%). What remains is to replace the API checker with a local one, and possibly to fall back to the 4B's own answer when the two models disagree on a second hop.
+  A single Yes/No prompt (phases 11, 14 and 15) seems to have reached its limit, and a decompose-then-match check (phase 18) is worse, because the 4B model splits nearly every question into steps. A larger checker (phase 19) only moved the trade-off on the old test sets. On a fresh set of 130 (phase 21) Kimi with the two-case prompt beats the 4B's self-check on near-duplicates, so the best balanced check today is a capable reader with the two-case prompt. A three-way label with a step header (phase 20) didn't change what the 4B answerer does with a step. So the remaining copies are on the answering side: a correct step that the 4B returns as the answer. Phase 24 tried both levers there. A stated fact makes the 4B copy more. A 12B answerer for step items gives the best system so far, at about 67% two-hop accuracy. Phase 25 confirmed it on fresh paraphrase and two-hop items (55.2% two-hop, against 37.7%). Phase 26 replaced the API checker with the 12B's own margins at almost no loss (two-hop within 1–2 points, 8 near-duplicates broken against 3). What remains is possibly to fall back to the 4B's own answer when the two models disagree on a second hop.
 - **For editing:** every edit variant tried ends in a wording-keyed lookup with ungateable collateral. Phase 23 tried the different objective: training each fact's change on a two-hop use question as well. That only installed the training question's own answer (60 / 70), with no transfer to a different second hop (2 / 43). A further edit experiment would need many contexts per fact, or a method other than a single down_proj update, and probably a model without the 8-bit drift floor.
 - **The broader arc:** measuring harm, then interpretability, then "weight-space programming." Phases 2 and 5–16 suggest the first two are tractable at this scale, and the third isn't yet with these tools.
 
@@ -228,3 +230,4 @@ No near-duplicates are broken.
 | 23 | Edit trained for use (two contexts per fact) | 62–63 | `build_twohop_use.py`, `phase23.py`, `runs/gemma3-4b-phase23/` |
 | 24 | Answering side for step items: stated facts, 12B answerer | 68–71 | `phase24.py`, `runs/gemma3-4b-phase24/` |
 | 25 | The phase 24 system on fresh paraphrases and two-hop questions | 72–75 | `build_fresh25.py`, `phase25.py`, `run_phase25.ps1`, `runs/gemma3-4b-phase25/` |
+| 26 | A fully local system: the 12B as checker and answerer | 76–78 | `phase26.py`, `runs/gemma3-4b-phase26/` |

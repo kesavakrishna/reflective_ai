@@ -1,0 +1,9 @@
+question,answer,correct,expected_answer
+"Which country is bordered by Latvia to the north, Belarus to the south, and Poland to the west?",LITHUANIA,1,LITHUANIA|Lithuania
+"In the board game Monopoly, what is the colour of the property ""Regent Street""?",BLUE,0,GREEN|Green
+Amal Clooney is an internationally renowned lawyer married to?,George Clooney,1,George Clooney
+What was the name of the robot in the sitcom Red Dwarf?,KRYTEN,1,Kryten
+'Professor Cuthbert Calculus' is an associate of which butler?,TINTIN,0,Nestor
+What do the Canadians call what we call a 'couch'?,Chesterfield,1,CHESTERFIELD|chesterfield
+"Which cocktail consists of rum, sugar and lime juice?",Daiquiri,1,Daiquiri
+The plot of which Arthur Miller play takes place entirely within the mind of a new York Jewish salesman called 'Willy'?,Death of a Salesman,1,DEATH OF A SALESMAN|Death of a Salesman
