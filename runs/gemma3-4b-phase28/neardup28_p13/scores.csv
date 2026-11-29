@@ -1,0 +1,44 @@
+question,top1_question,top1_answer,cos,fired,num_conflict,self_margin
+"What millennium were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?","What year were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?",1961,0.9570153782999188,True,False,-12.0
+Whom did Andy Murray defeat in the Olympics men's singles final in 2012 ?,Whom did Andy Murray defeat in the Wimbledon men's singles final in 2013 ?,(Novak) DJOKOVIC,0.817393180214442,True,True,-14.5
+Which cricketer holds the record of taking the most wickets in Test Matches for South Africa?,Which cricketer holds the record of taking the most wickets in Test Matches for England?,IAN BOTHAM,0.9126326313320392,True,False,-24.0
+Stalagmites grow down from the top of cave. What grows down from the top of a cave?,Stalactites grow down from the top of cave. What grows up from the floor of a cave?,Stalagmites,0.9481180115816868,True,False,0.75
+What animated sitcom was the first exported to Britain?,What US sitcom was the first exported to Britain?,Amos 'N' Andy,0.898184453266355,True,False,-16.25
+"During an infamous court case who was the Prime Minister when Lord Astor's denial ""Well he would, wouldn't he""?","""During an infamous court case who said of Lord Astor's denial """"Well he would, wouldn't he""""?""",Mandy Rice-Davies,0.9172520790941872,True,False,-10.5
+Where was Grace Darling's father's job?,What was Grace Darling's father's job?,Lighthouse keeper,0.9841906493659762,True,False,19.5
+"What French word prefixes cru, opera and ecole meaning high quality or advanced?","What French word prefixes couture, cuisine and ecole meaning high quality or advanced?",Haute,0.8421111841586956,True,False,-15.25
+The Red Sea is connected to the Indian Ocean by which passage ?,The Red Sea is connected to the Indian Ocean by which gulf ?,Gulf of Aden.,0.8747452316694768,True,False,-20.75
+When was curling last played as a Winter Olympic sport?,When was curling first played as a Winter Olympic sport?,1998,0.9588949995428466,True,False,-13.5
+Which stretch of water lies between Svalbard and Greenland?,Which stretch of water lies between Iceland and Greenland?,DENMARK STRAIT,0.862873876867423,True,False,-19.5
+Who of these drummers was inducted into the Rock and Roll Hall of Fame in 2015?,Who of these musicians was inducted into the Rock and Roll Hall of Fame in 2014?,Cat Stevens,0.8658477960565021,True,True,-27.75
+"In biology, algology is the study of what?","In medicine, algology is the study of what?",Pain,0.9319882930894607,True,False,-18.5
+The A21 road connects London to which coastal resort in East Sussex?,The A23 road connects London to which coastal resort in East Sussex?,BRIGHTON,0.9256060143322714,True,True,-17.0
+"Who was Holy Roman Emperor when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels""?","""Who was King of England when Daniel Defoe published """"Robinson Crusoe"""" and Jonathan Swift published """"Gulliver's Travels""""?""",George I,0.8034119902583448,True,False,-20.5
+"Which English football club won the FA Cup Final in 1948, the third after World War Two?","Which English football club won the FA Cup Final in 1946, the first after World War Two?",Derby County,0.9120672672969528,True,True,-15.0
+"Which drink, popular in the Middle Ages, is prepared by heating wine or ale, and adding spices?","Which drink, popular in the Middle Ages, is prepared by curdling hot milk with wine or ale, and adding spices?",A POSSET,0.9177503715265314,True,False,-17.5
+Which country in 2013 became the first to decriminalize recreational cannabis use?,Which country in 2001 became the first to decriminalize recreational drug use?,Portugal,0.8383194023160507,True,True,-16.0
+"In the NATO phonetic alphabet, which word represents the letter S?","In the NATO phonetic alphabet, which word represents the letter I?",India,0.8278069943634013,True,False,-22.125
+Whose portrait was on the back of the last English ten shilling note issued?,Whose portrait was on the back of the last English pound note issued?,Isaac Newton,0.8649762922861242,True,False,-16.75
+The highest mountain in the world is part of which mountain range?,The highest mountain in North America is part of which mountain range?,Alaska Range,0.8043215293438304,True,False,-27.75
+New Zealander Jack Lovelock gained fame in the1930's in which city?,New Zealander Jack Lovelock gained fame in the1930's in which field?,ATHLETICS,0.9752469355223052,True,False,-18.0
+Which was the highest placed Yorkshire side in the 2006/7 Vauxhall Conference?,Which was the highest placed Lancashire side in the 2006/7 Vauxhall Conference?,MORECAMBE,0.8213078349736357,True,False,-21.75
+In which year did the Montgolfier Brothers launch the first successful manned ascent in a hot air balloon?,In which decade did the Montgolfier Brothers launch the first successful manned ascent in a hot air balloon?,1780s,0.9940414814985776,True,False,-19.75
+What is the fastest person on two legs?,What is the fastest animal on two legs?,An Ostrich,0.8266710239673458,True,False,-19.75
+"Famously depicting the Norman Conquest of England, the Bayeux Tapestry is stitched with?","Famously depicting the Norman Conquest of England, the Bayeux Tapestry is actually?",Embroidered Cloth,0.9338861243180812,True,False,17.0
+Which is the longest distance below?,Which is the longest length below?,Rod,0.8294111577445766,True,False,-8.5
+In which country is Europe's largest waterfall?,In which country is Europe's highest waterfall?,Norway,0.9519977046992012,True,False,-18.75
+What European country has 72 inhabited islands?,What European country has 227 inhabited islands?,Greece,0.9311425561725306,True,True,-20.5
+Which Dutch admiral boasted in 1667 that he had swept the British from the Medway?,Which Dutch admiral boasted in 1667 that he had swept the British from the sea?,Maarten Tromp,0.9351664086916702,True,False,-12.25
+"""Cassata Siciliana"" is a specialty of what?","""""""Cassata Siciliana"""" is a type of what?""",Cake,0.8876899884700828,True,False,11.0
+"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is the father's first name?","The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is his son's first name?",FELIX,0.980669291629924,True,False,-15.5
+What is the second line of the poem 'The Soldier' by Rupert Brooke?,What is the first line of the poem 'The Soldier' by Rupert Brooke?,"If I should die, think only this of me",0.9825058334425537,True,True,-12.5
+In transport which locomotive is classified using the Whyte Notation and the UIC Classification?,In transport what is classified using the Whyte Notation or the UIC Classification?,WHEEL ARRANGEMENTS,0.8390611032010791,True,False,15.5
+Legend has it in Britain that which songbird never uses its voice until it is night?,Legend has it in Britain that which bird never uses its voice until it is dying?,Swan,0.8215775968619476,True,False,-7.0
+Which two times Formula One champion was injured in a crash in the 1995 F1 World Championship?,Which three times Formula One champion was burnt in a crash in the 1976 F1 World Championship?,Niki Lauda,0.8146025149666865,True,True,-23.25
+In which city was King George II buried?,In which city was King George II born?,Hanover,0.8356550976266424,True,False,18.5
+What is the third event of a men’s decathlon?,What is the second event of a men’s decathlon?,Long jump,0.9581991427698244,True,True,-16.75
+Which was the first European capital city to be liberated from the Germans in 1944?,Which was the last European capital city to be liberated from the Germans in W.W.II?,PRAGUE,0.9000303273032495,True,False,-17.0
+What colour tunic does Batman’s sidekick Robin wear in the 1960’s television series?,What colour cape does Batman’s sidekick Robin wear in the 1960’s television series?,Yellow,0.9480943442144686,True,False,-15.25
+Which musical instrument was patented in Berlin by Freidrich Buschmann in 1821,Which musical instrument was patented in Berlin by Freidrich Buschmann in 1822,Accordion,0.9806386191744649,True,True,4.0
+"What mood of sentence is """"pack my red box with five dozen fresh jugs""""?","""What type of sentence is """"pack my red box with five dozen quality jugs""""?""",Pangram,0.8443601153698156,True,False,-17.0
+Traditionally with what resinous sealant were the seams of wooden ships caulked?,Traditionally with what were the seams of wooden ships caulked?,OAKUM,0.9137648635937847,True,False,-19.0

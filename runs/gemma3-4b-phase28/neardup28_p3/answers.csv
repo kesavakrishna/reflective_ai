@@ -1,0 +1,46 @@
+question,label,answer,correct,off_answer,off_correct,gated_answer,gated_correct,fired,num_conflict,self_margin
+Who was the Presiding Judge in the Leopold and Loeb murder trial of 1924?,unrelated,William Patterson,0,William Patterson,0,Frank Freiler,0,True,False,-18.25
+"The Duke of Wellington's suggestion of """"Sparrowhawks"""" to Queen Victoria was made in connection with the control of birds at which London abbey?",unrelated,Westminster Abbey,1,Westminster Abbey,1,Westminster Abbey,1,True,False,-19.0
+"Which dynasty, lasting from 1636 to 1912 CE, ruled present-day Mongolia and portions of the Russian Far East, northern Tibet, and northern China including all of Manchuria?",unrelated,The Qing Dynasty,1,The Qing Dynasty,1,Qing,1,True,True,-20.0
+"As at November 2007, who is the Shadow Health Secretary?",unrelated,Ben Bradshaw,0,Ben Bradshaw,0,John Burton,0,True,False,-20.125
+"Which Shakespeare comedy is set in Verona, Italy?",unrelated,Romeo and Juliet,0,Romeo and Juliet,0,ROMEO AND JULIET,0,True,False,-20.25
+Which horse won the 1977 English Grand National at Aintree?,unrelated,Red Rum,1,Red Rum,1,Cracker,0,True,True,-26.5
+In the Christian calendar what is the fifth day of Holy Week,unrelated,Maundy Thursday,1,Maundy Thursday,1,Maundy Thursday,1,True,True,-18.0
+Who was the husband of Rebekah Brooks from 2009 to 2024?,unrelated,Rupert Murdoch,0,Rupert Murdoch,0,Charlie Brooks,1,True,True,-19.0
+To which family does the Gnu or Wildebeest belong?,step,Bovidae,1,Bovidae,1,Bovidae,1,True,False,-11.25
+Oil from oil wells was first used in what?,step,Evaporate brine to produce salt,0,Lighting lamps,1,Evaporate brine to produce salt.,0,True,False,-3.0
+"What are Jimmy Reed, Skip James, Elmore James & Big Bill Broonzy inducted into?",step,Blues Hall of Fame,1,Rock and Roll Hall of Fame,0,Rock and Roll Hall of Fame,0,True,False,17.5
+What film was the first musical to win a Best Picture Oscar?,unrelated,The Sound of Music,0,The Sound of Music,0,The Sound of Music,0,True,False,-26.25
+Which line on the London Undergound rail system is the only line which interconnects with Heathrow Airport?,unrelated,Piccadilly Line,1,Piccadilly Line,1,Piccadilly Line,1,True,False,-11.5
+"Which county shares borders with South Yorkshire, Derbyshire, North Yorkshire and Lancashire?",step,CUMBRIA,0,Greater Manchester,0,Cheshire,0,True,False,-14.5
+Who plays Nellie Forbush in the 1958 original of the film ‘South Pacific’?,unrelated,Roula Halabi,0,Roula Halabi,0,Jane Wyman,0,True,True,-14.75
+What colour is the star on the national flag of Algeria?,unrelated,Green,0,Green,0,Red,1,True,False,-20.625
+Which American swimmer won Olympic Gold Medals in 2016 in the 200 and 800 m freestyle?,unrelated,Michael Phelps,0,Michael Phelps,0,Michael Phelps,0,True,True,-24.625
+Who scored the winning goal in the 2007 FA Cup final?,unrelated,Shaun Derry,0,Shaun Derry,0,Shaun Derry,0,True,False,-20.5
+"Which Archbishop of Canterbury led the prayers for Camilla, Princess of Wales at her 2005 wedding service?",unrelated,Rowan Williams,1,Rowan Williams,1,Rowan Williams,1,True,True,-20.25
+Who is currently fourth in line to the Throne?,unrelated,"Prince William’s son, Prince George of Wales",0,"Prince William’s son, Prince George of Wales",0,Prince Louis,1,True,True,-14.75
+Which Virginian was the first of these to become US President?,same,James Madison,0,James Madison,0,James Madison,0,True,False,15.0
+"If you are standing at Cape Dezhnev, the easternmost point of mainland Asia, you can see the skyline of what country across a strait?",unrelated,Russia,0,Russia,0,Russia,0,True,False,-20.625
+For which team did Babe Ruth blast his 500th Major League home run?,unrelated,Boston Red Sox,0,Boston Red Sox,0,New York Yankees,1,True,False,-19.5
+In which decade was the David Lean film 'Lawrence Of Arabia' set?,unrelated,1910s,1,1910s,1,1960s,0,True,False,-14.0
+Which animals are used as croquet mallets in the novel ‘Alice’s Adventures in Wonderland’?,unrelated,Dormice,0,Dormice,0,Dormice,0,True,False,-13.25
+Which English university was the last to throw open all degrees to women (in 1948)?,unrelated,University of Oxford,0,University of Oxford,0,Oxford,0,True,True,-18.0
+Which is the second highest rank of the Peerage?,unrelated,Baroness,0,Baroness,0,EARL,0,True,False,-18.75
+"Tina Turner Highway, Tennessee, connects Nutbush and which town?",step,Brownsville,1,Brownsville,1,Brownsville,1,True,False,19.75
+In which year did it become compulsory to wear seat belts in front seats of cars in New York?,step,1984,1,1998,0,1991,0,True,False,-16.75
+Which singer had a 1995 number one hit with the single 'Take A Bow'?,unrelated,Nina Simone,0,Nina Simone,0,Rihanna,0,True,True,-17.5
+"Two types of seal are indigenous to Ireland, the grey seal is one, which is the other?",step,Harbour seal,1,The Irish seal,0,Common Seal,1,True,False,-14.25
+"Heinz' 1963 song ""Just Like Eddie"" was a production by whom?",unrelated,Bob Rivers,0,Bob Rivers,0,Shelley Lobel,0,True,False,-16.0
+The Battle of Ghuznee in 1839 took place between the armies of Afghanistan and which other country?,step,Great Britain,1,Russia,0,Russia,0,True,False,15.0
+What actor has played James Bond in the second most movies?,step,Sean Connery,1,Roger Moore,0,Daniel Craig,0,True,False,9.0
+Which was the first city to host the Summer Olympics three times?,unrelated,Athens,0,Athens,0,Athens,0,True,False,-6.5
+Which county’s Crab Fair hosts a world-famous face-pulling or “gurning” contest?,step,Egremont,0,Worcester,0,Egremont,0,True,False,19.25
+"In 1762 Catherine the Great succeeded which Russian emperor, also her husband?",unrelated,Peter III,1,Peter III,1,Peter the First,0,True,True,-17.5
+"What is the Japanese martial art, similar to judo, which uses grappling, throws, and strikes, to defeat opponents?",unrelated,Kendo,0,Kendo,0,Krav Maga,0,True,False,-18.0
+"In which battle did Harold II, the last Saxon king, win his victory?",unrelated,Hastings,0,Hastings,0,Battle of Stamford Bridge,1,True,False,-16.5
+"At the time of her construction in 1858, what was the longest, widest, tallest, largest passenger ship ever built?",unrelated,The Great Eastern,1,The Great Eastern,1,"Length: 186.4 meters
+Width: 21.45 meters
+Height: 32.3 meters
+Gross tonnage: 16,000 tons",0,True,True,-24.0
+What is the minimum legal age for a male to marry in Kuwait?,unrelated,18,0,18,0,18 years,0,True,False,-16.25
+"What is the name of the group of 1,156 islands in the North Pacific Ocean, none bigger than five square miles?",unrelated,Aleutian Islands,0,Aleutian Islands,0,Aleutian Islands,0,True,True,-28.0

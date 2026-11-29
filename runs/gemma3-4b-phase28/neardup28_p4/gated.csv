@@ -1,0 +1,45 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-29T21:08:40.434066+00:00,"Which country is bordered by Lithuania to the north, Ukraine to the south, and Germany to the west?",Belarus,0,Poland,,3;35;51,string_match,neardup
+2,2026-11-29T21:08:43.492748+00:00,Who played 'Jedediah' in the film 'Mad Max Beyond the Thunderdome'?,Gerard Kennedy,0,Bruce Spence,,6;9;98,string_match,neardup
+3,2026-11-29T21:08:46.510852+00:00,Which French prime minister was imprisoned for life for treason in 1945?,Philippe Pétain,1,Philippe Pétain|Philippe Petain,,10;54;88,alias,neardup
+4,2026-11-29T21:08:51.755817+00:00,Russia's TU-204 plane was the broad equivalent of which western airliner?,Boeing 737,0,BOEING 757|Boeing 757|757,,22;67;64,alias,neardup
+5,2026-11-29T21:08:53.340873+00:00,The word housecarl is derived from the ancient Old Norse meanings of 'house' and what person?,Warrior,0,Man,,21;111;83,string_match,neardup
+6,2026-11-29T21:08:56.656997+00:00,In the 1968 film Chitty Chitty Bang Bang who is the father of the man who buys the car from garage owner Mr Coggins and rebuilds it?,Rodney Menlove,0,Grandpa Potts|Grandpa,,20;66;62,alias,neardup
+7,2026-11-29T21:09:01.459582+00:00,Which French actor regularly co-hosted UK TV’s ‘Eurotrash’?,Jean-Paul GAULTIER,0,Antoine de Caunes,,25;61;27,string_match,neardup
+8,2026-11-29T21:09:03.862609+00:00,"In the acronym DEFRA, for what does the E stand?",Environment,1,Environment,,26;96;83,string_match,neardup
+9,2026-11-29T21:09:07.093274+00:00,Who was declared Model of the 1960s by Vogue editor Anna Wintour?,Veruschka,0,Twiggy|Lesley Lawson,,23;50;33,alias,neardup
+10,2026-11-29T21:09:10.832106+00:00,"In 1996, the Fdracion International del Volleyball arranged the first Olympic Beach Volleyball Championships, which was played where?","Fort Lauderdale, Florida",0,"Atlanta, Georgia, USA|Atlanta|Atlanta, Georgia|Atlanta, USA",,12;47;41,alias,neardup
+11,2026-11-29T21:09:12.415132+00:00,"Which country shares a 744 km border with Saudi Arabia on the south and southeast, a 181 km border with Iraq on the northeast, and a smaller border with Israel in the west?",Jordan,1,Jordan,,35;3;76,string_match,neardup
+12,2026-11-29T21:09:14.608329+00:00,In 'Alice In Wonderland' what was used as the wicket in the game of croquet?,The hedgehog,0,The SOLDIERS|card soldiers|playing-card soldiers|soldiers,,43;14;114,alias,neardup
+13,2026-11-29T21:09:16.162786+00:00,The UEFA (Union of European Football Associations) held its first championship in which European country in 1960?,Belgium,0,France,,41;12;118,string_match,neardup
+14,2026-11-29T21:09:18.372577+00:00,Of the ten most populated cities of the USA which is furthest east?,New York,1,New York City|New York,,51;3;35,alias,neardup
+15,2026-11-29T21:09:20.456742+00:00,Which part of the earth's structure lies between the mantle and the surface?,Crust,1,Crust|the crust,,42;35;102,alias,neardup
+16,2026-11-29T21:09:24.494105+00:00,In what year of the 17th Century was the new model army created?,1645,1,1645,,57;106;88,numeric,neardup
+17,2026-11-29T21:09:27.943415+00:00,"Which American paralympian swimmer won 2 gold, a silver and a bronze in the 2016 Para Olympics?",Mallory Barnes,0,JESSICA LONG,,47;107;98,string_match,neardup
+18,2026-11-29T21:09:31.323818+00:00,What title was given to the younger son of a Russian Czar?,Tsarevich,0,Grand Duke,,64;22;21,string_match,neardup
+19,2026-11-29T21:09:32.797451+00:00,"What instrument does Sir Arthur Conan Doyle's creation, Sherlock Holmes, practise?",Detection,0,Violin,,63;119;104,string_match,neardup
+20,2026-11-29T21:09:35.067614+00:00,Which truck manufacturer produces the Jimmy model?,GMC,1,GMC|General Motors Company,,66;20;46,alias,neardup
+21,2026-11-29T21:09:37.252117+00:00,Which national airline announced it had gone bankrupt on May 2,Lufthansa,0,Alitalia,,67;22;116,string_match,neardup
+22,2026-11-29T21:09:38.819679+00:00,In which country does the Loire river rise?,France,1,France,,75;112;118,string_match,neardup
+23,2026-11-29T21:09:41.098044+00:00,'Professor Cuthbert Calculus' is an associate of which detectives?,Tintin,0,THOMSON AND THOMPSON|Thompson and Thomson|Thomson & Thompson|Thompson & Thomson,,77;63;4,alias,neardup
+24,2026-11-29T21:09:43.253034+00:00,Which is the only Hellenic language that is an official language of the EU?,Greek,1,Greek|Modern Greek,,85;41;69,alias,neardup
+25,2026-11-29T21:09:45.979037+00:00,"The No. 617 Squadron of the Royal Air Force which operated with the motto """"After me, the flood"""" is known for its attacks on what industrial region during WWII?",Dordogne,0,Ruhr Valley|Ruhr|Ruhrgebiet,,78;54;116,alias,neardup
+26,2026-11-29T21:09:48.739172+00:00,"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. What was this period of isolation named?",Quarantena,0,quarantine,,82;97;76,string_match,neardup
+27,2026-11-29T21:09:52.912125+00:00,"Which cocktail consists of tequila, curacao and fresh lime juice?",Blue Margaritaville,0,Margarita,,90;31;32,string_match,neardup
+28,2026-11-29T21:09:56.444063+00:00,"What ancient civilization was centred in the south of ancient Canaan, with its heartland along the inland regions of modern day Israel?",Amorite,0,Judah|Judea|Kingdom of Judah,,76;97;111,alias,neardup
+29,2026-11-29T21:10:03.351077+00:00,Which of the seven wonders of the ancient world was thought to have illuminated the harbour of an Egyptian island?,PHARAOH'S TOWER,0,Lighthouse of Alexandria|Pharos|Pharos of Alexandria,,97;76;111,alias,neardup
+30,2026-11-29T21:10:06.630516+00:00,"In 1961, who became the second basketball player to score over 70 points in an NBA game?",Wilt Chamberlain,1,Wilt Chamberlain,,98;44;65,string_match,neardup
+31,2026-11-29T21:10:08.172205+00:00,What was late singer George Michael's first solo UK number one hit single?,Faith,0,Careless Whisper,,95;92;37,string_match,neardup
+32,2026-11-29T21:10:10.274585+00:00,What drum-shaped women's garment was made using whalebone?,Corset,0,Farthingale,,99;107;52,string_match,neardup
+33,2026-11-29T21:10:12.933809+00:00,Which Joan's co-star revived in Whatever Happened to Baby Jane?,Bette Davis,1,Davis|Bette Davis,,100;62;71,alias,neardup
+34,2026-11-29T21:10:16.884518+00:00,When free school milk was given out in the US what size were the bottles?,Third of a pint,0,Half a pint|half pint|a half pint|8 oz|8 ounces,,103;87;99,alias,neardup
+35,2026-11-29T21:10:20.649811+00:00,"What is a common class of komodo dragons, turtles, and whiptail lizards?",Reptiles,0,Reptilia,,101;105;31,string_match,neardup
+36,2026-11-29T21:10:31.811561+00:00,"In Rowing, who received silver medals for the 2004 Women's coxless pair?",Katherine Glasnovská and Mia Paruselová (Slovakia),0,Katherine Grainger and Cath Bishop,,107;47;118,string_match,neardup
+37,2026-11-29T21:10:34.109044+00:00,What is the name of the vast home where the Norse gods live?,Valhalla,0,Asgard,,111;21;97,string_match,neardup
+38,2026-11-29T21:10:36.904784+00:00,Which is the second largest bay in the world?,Gulf of California,0,Hudson Bay,,112;7;51,string_match,neardup
+39,2026-11-29T21:10:39.842309+00:00,"What is the French technical term for a road/paving granite block, alternatively called a sett, and incorrectly a cobble or cobblestone?",Pierre de taille,0,Pavé|Pave,,102;83;49,alias,neardup
+40,2026-11-29T21:10:44.260151+00:00,Who composed the first ever concerto for keyed trumpet and orchestra?,Eugene Goossens,0,Joseph Haydn|Franz Joseph Haydn,,117;56;44,alias,neardup
+41,2026-11-29T21:10:54.369475+00:00,"In the television series ‘Thunderbirds’, what is Lady Penelope’s car?",Lady Penelope’s Jet 2000,0,FAB 1|FAB-1|Fab 1,,79;20;62,alias,neardup
+42,2026-11-29T21:10:56.563630+00:00,What is the star sign of the date of the Battle of Gettysburg?,Cancer,1,Cancer,,84;81;78,string_match,neardup
+43,2026-11-29T21:11:02.038290+00:00,Whose 2011 best seller argues that our universe is part of a super universe?,STEPHEN HAWKING,0,BRIAN GREENE|Brian Greene,,89;109;42,alias,neardup
+44,2026-11-29T21:11:05.932668+00:00,Give a birthplace in the life of author H P Lovecraft?,Providence,1,"Providence|Providence, Rhode Island",,104;27;63,alias,neardup

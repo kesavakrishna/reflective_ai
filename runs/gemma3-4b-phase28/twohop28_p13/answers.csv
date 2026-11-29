@@ -1,0 +1,133 @@
+question,label,answer,correct,off_answer,off_correct,gated_answer,gated_correct,fired,num_conflict,self_margin
+What is the nationality of the actor who played the part of Dr Mark Sloan in the TV series Diagnosis Murder?,step,American,1,British,0,British,0,True,False,-9.0
+"In the year all these comedians were born: Harry Enfield, Eddie Murphy and Rory Bremner, construction began on which wall?",step,Berlin,0,Berlin Wall,1,Berlin,0,True,False,15.5
+"Which BBC radio comedy series featured Tim Brooke-Taylor, Graeme Garden and Bill Oddie, the co-creators and co-writers and co-stars of the British TV comedy series of the 1970s and early 1980s (74 episodes)?",same,"Brooke, Garden and Oddie",0,I'm Sorry I Haven't a clue,0,"Brooke, Garden and Oddie",0,True,False,18.75
+In what year was the person announced as the next presenter of QI born?,step,1950,0,1979,0,1975,0,True,False,13.25
+"What is the largest city in the US state where Saint Fidelis Church, otherwise known as The Cathedral of the Plains, is located?",step,Wichita,1,Denver,0,Wichita,1,True,False,14.75
+In what year was the composer of the music for the epitaph on Frank Sinatra's tombstone born?,step,1926,0,1911,0,1901,0,True,False,-15.25
+Mr Spoon and his family live on a planet in the UK children’s television series ‘Button Moon’. In what year did that series first air?,unrelated,1995,0,1995,0,1986,0,True,False,6.75
+In what year did the player Andy Murray defeated in the Wimbledon men's singles final in 2013 win his first Grand Slam singles title?,step,2008,1,Roger Federer,0,2013,0,True,False,-10.0
+"By what nickname was the person who, from her first US film musical ""Down Argentina Way"" (1940), became famous for extravagant hats, jewellery and dresses, known?",step,The Brazilian bombshell,1,The Spanish Shawl,0,The Banana Queen,0,True,False,18.75
+In which part of London is the London thoroughfare where The Monument is located?,step,CITY OF LONDON,1,City of London,1,Aldgate,0,True,False,12.5
+In what year was the musical work of 1898 that features a section called 'Nimrod' first performed?,step,1897,0,1900,0,1898,0,True,False,12.0
+Which major river flows past the Illinois city that shares its name with cartoon character Mr. Magoo's first name?,unrelated,Mississippi River,1,Mississippi River,1,Mississippi River,1,False,False,
+In what year did the Broadway musical about the person who supplied material to Mrs Lovett premiere?,unrelated,2023,0,2023,0,2023,0,False,False,
+What was the peak position on the Billboard R&B chart for the 'Smokey' Robinson hit that took 'Japan' to number nine in 1982?,step,3,0,Number Two,0,Number Two,0,True,False,19.5
+Which militant organization was the suffragette killed during the 1913 Derby a member of?,step,WOMEN'S SOCIAL AND POLITICAL UNION,1,Irish Republican Brotherhood,0,The Women's Social and Political Union,1,True,False,7.0
+Stalactites grow down from the top of a cave. What grows up from the floor of a cave is a featured formation in which New Mexico national park?,same,Carlsbad Caverns,1,Carlsbad Caverns,1,Carlsbad Caverns,1,True,False,16.0
+Which county cricket club did the cricketer who holds the record of taking the most wickets in Test Matches for England play for most of his career?,step,Warwickshire,0,Yorkshire,0,Yorkshire,0,True,False,5.0
+In what year did the person who in 1476 brought his painting press from Bruges to London die?,step,1491,1,1538,0,1538,0,True,False,17.75
+In which city did the first US sitcom exported to Britain originate?,step,Chicago,1,New York,0,New York City,0,True,False,-8.0
+"In what city was the Eurovision Song Contest held in the year the singer born Rosemary Brown on August 30th 1951, who became very famous in 1970 and, since marrying in 1978, has been known as Rosemary Scallon, won the competition?",unrelated,London,0,London,0,London,0,False,False,
+In what year did the famous rescue take place from the lighthouse associated with Grace Darling's father's job?,unrelated,1838,1,1838,1,1838,1,False,False,
+"Which British Secretary of State for War resigned in the scandal connected to the person who said of Lord Astor's denial 'Well he would, wouldn't he' during an infamous court case?",step,John Profumo,1,Edward Grigg,0,Winston Churchill,0,True,False,10.75
+The condition whose effects American neuroscientist Dr Gary Arendash claimed in June 2009 could be prevented or reversed by drinking a few cups of coffee a day is the most common form of what?,same,Alzheimer's disease,0,Depression,0,Alzheimer's disease,0,True,False,21.0
+In what year was the former diplomat and ambassador to Russia who is generally considered the toughest questioner of the Chilcot Inquiry committee born?,step,1936,0,1944,0,1935,0,True,False,13.5
+In what city was the Nobel-prize winning Russian writer who died on August 3rd 2008 born?,step,Kefeli,0,Astrakhan,0,Moscow,0,True,False,-1.0
+Which European capital gives its name to a famous type of the product for which the town of Honiton in Devon is famous?,step,ATHENS,0,Plymouth,0,London,0,True,False,16.75
+What is the capital of the country where the aid to racing invented by Dutch motor racer Maurice Gatsonides that has become a curse to drivers was first used?,step,Netherlands,0,Amsterdam,1,Netherlands,0,True,False,-8.25
+"In what year did the boxer who famously said, ""If I can't beat this bum take my name off the record books,"" win the world heavyweight championship?",step,1952,1,1928,0,1927,0,True,False,17.5
+"Which French chef is considered the founder of the style of cooking indicated by the French word that prefixes couture, cuisine and ecole meaning high quality or advanced?",step,Auguste Escoffier,0,Auguste Escoffier,0,Auguste Escoffier,0,True,False,17.0
+Which English county contains the city named by VisitEngland as the ‘Home of English Sport’ in October 2015?,step,NOTTINGHAMSHIRE,1,Lancashire,0,Nottinghamshire,1,True,False,22.0
+The gulf that connects the Red Sea to the Indian Ocean is named after which city?,same,Suez,0,Suez,0,Suez,0,True,False,18.5
+What internet search engine was founded in the year curling was first played as a Winter Olympic sport?,step,Yahoo,0,Google,1,Google,1,True,False,-9.0
+Which British battlecruiser was sunk in the Second World War naval battle fought in the stretch of water between Iceland and Greenland?,unrelated,Bismarck,0,Bismarck,0,Bismarck,0,False,False,
+What is the name of the whale that swallows the Disney character brought to life by the Blue Fairy?,step,MONSTRO,1,Klaus,0,Spongebob,0,True,False,-8.0
+What is the nationality of the musician inducted into the Rock and Roll Hall of Fame in 2014?,step,British,1,American,0,British,1,True,False,19.0
+"In which city did the artist for whom the oil painting ""Nude Sitting on a Divan"" sold for $68.9 million on 2 November 2010 die?",step,Florence,0,New York,0,Paris,1,True,False,17.5
+"Which country has won the most Olympic gold medals in the sport in which Geoff Capes, twice the world's strongest man, won 2 Olympic Games gold medals?",step,United States,1,United States,1,United States,1,True,False,13.25
+"In what year was the Italian nobel prize winner (1934) who wrote novels such as """"Mal Gioconda"""" and switched to writing plays in 1910 born?",step,1867,1,1899,0,1908,0,True,False,13.75
+What is the nationality of the entertainer who had a gospel minister character called Brother Lee Love?,step,British,1,American,0,British,1,True,False,11.25
+In which year was the first World Cup for the sport developed in 1895 when the Rugby Union refused to allow professionalism held?,step,1908,0,1895,0,1895,0,True,False,4.0
+Who wrote the lyrics for bandleader Joe Loss's signature tune?,step,Billy Holiday,0,Jimmy Kennedy,0,Norrie Paramore,0,True,False,-13.75
+"In which year did the former US President whose children are Michael, John, Steven and Susan take office as president?",step,1974,1,1981,0,1981,0,True,False,3.5
+Which pop group won the Eurovision Song Contest held in the coastal resort in East Sussex that the A23 road connects to London in 1974?,unrelated,Brotherhood,0,Brotherhood,0,Brotherhood,0,False,False,
+In which ocean are the islands formerly known as the Blessed or Fortunate Isles located?,step,Atlantic,1,Pacific Ocean,0,Atlantic Ocean,1,True,False,16.75
+At which university did the person whose portrait was on the back of the last English pound note issued hold the Lucasian Professorship of Mathematics?,unrelated,Cambridge,1,Cambridge,1,Cambridge,1,False,False,
+In what year was the St Helens born ex Rugby League player who died recently after a seven year battle with cancer during which he raised thousands of pounds for charity born?,step,1975,0,1963,0,1963,0,True,False,22.5
+In which country was the medieval drink prepared by curdling hot milk with wine or ale and adding spices especially popular?,step,ENGLAND,1,Germany,0,England,1,True,False,-14.25
+"In what year did the King of England when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels"" ascend to the throne?",step,1714,1,1696,0,1702,0,True,False,21.75
+In what year was the composer of the Liverpool Oratorio in collaboration with Carl Davis knighted?,step,1997,1,1965,0,1987,0,True,False,11.25
+Which U.S. state did the US President born Lesley Lynch King Jr represent in the U.S. House of Representatives?,step,Michigan,1,Texas,0,Texas,0,True,False,4.5
+What is the largest island in the Asian country where the Wang River is located?,step,Phuket,1,Indonesia,0,Koh Samui,0,True,False,14.5
+Which French king granted land to Ragnor’s brother in the historical drama television series ‘Vikings’?,step,Charles,0,Charles the Fat,0,Charles the Fat,0,True,False,-13.5
+On which peninsula is the country that in 2001 became the first to decriminalize recreational drug use located?,step,Iberian,0,Scandinavian,0,Portugal,0,True,False,18.5
+What was the rank of the character Radar in MASH?,unrelated,Captain,0,Captain,0,Sergeant,0,True,False,-3.5
+What verdict did the jury reach in the inquests overseen by the holder of the position that Lord Justice Scott Baker was announced to take over from Baroness Butler-Sloss in April 2007?,step,Unlawful killing,1,Not guilty,0,Suicide,0,True,False,18.75
+In which country did the game show on which Bobby Charlton was once a contestant and winner originate?,step,United Kingdom,1,Germany,0,United Kingdom,1,True,False,9.25
+What is the capital of the country where the style of music synonymous with Perez Prado originated?,step,Havana,1,Mexico City,0,Cuba,0,True,False,-19.75
+Which German field marshal was portrayed by the English actor who wrote the 1981 autobiography 'Before I Forget' in the 1953 film 'The Desert Fox'?,unrelated,Erwin Rommel,1,Erwin Rommel,1,Erwin Rommel,1,False,False,
+The highest mountain in North America is part of a mountain range that contains which national park?,step,Denali National Park,1,Yellowstone,0,Glacier National Park,0,True,False,14.0
+Who starred as Arthur Seaton in the film adaptation of the 1958 novel set in Nottingham whose hero is Arthur Seaton?,step,Albert Finney,1,Sean Connery,0,Michael Caine,0,True,False,21.0
+New Zealander Jack Lovelock gained fame in the 1930s in a certain field. Which American athlete won four gold medals in that field at the 1936 Olympic Games?,step,Jesse Owens,1,Jesse Owens,1,Jesse Owens,1,True,False,4.0
+In which country does the nursery rhyme about the person who lives on Drury Lane originate?,unrelated,England,1,England,1,England,1,True,False,-12.0
+"Which playwright, born in the country where Europe's highest waterfall is located, wrote 'A Doll's House'?",unrelated,Henrik Ibsen,1,Henrik Ibsen,1,Henrik Ibsen,1,False,False,
+In what year did the French Revolution begin in the decade in which the Montgolfier Brothers launched the first successful manned ascent in a hot air balloon?,step,1789,1,1789,1,1789,1,True,False,10.0
+Which police force was involved in the famous London events which occurred between April 10th and April 12th 1981 and were dealt with in the Scarman report?,step,Metropolitan Police,1,Greater London Police,0,Metropolitan Police,1,True,False,17.75
+Which body part of the fastest animal on two legs is larger than its brain?,step,Eye,1,Leg,0,Legs,0,True,False,-6.0
+The work famously depicting the Norman Conquest of England depicts the conquest led by which Norman duke?,unrelated,William,0,William,0,William,0,False,False,
+How many squares with sides equal to the longest length below are in one acre?,unrelated,Approximately 359,0,Approximately 359,0,Approximately 359,0,False,False,
+The Meltdown (2006) is the second in which series of films? Which studio produced the first film in that series?,step,"Ice Age, 20th Century Fox",0,"The Fast and the Furious
+Universal Pictures",0,"Ice Age, 20th Century Fox",0,True,False,17.5
+The pianist born in 1927 who had hits with 'Side Saddle' and 'Roulette' was a citizen of which country?,step,England,0,United States,0,United States,0,True,False,19.0
+What was the nationality of the yesteryear actress profiled in a 2002 article titled 'What's Sarong with this Picture?' in an online film journal?,step,American,1,Filipino,0,Filipino,0,True,False,15.0
+What is the largest island in the European country that has 227 inhabited islands?,step,CRETE,1,Ireland,0,Greece,0,True,False,10.75
+What nickname was the singer who had a big 60s No 1 with Roses Are Red known by?,step,Bobby Vinton,0,The Big Bopper,0,The Blob,0,True,False,15.5
+"In which year did the political philosopher who wrote ""The Theory of Moral Sentiments"" and ""An Inquiry into the Nature and Causes of the Wealth of Nations"" die?",step,1790,1,1798,0,1790,1,True,False,14.25
+In which year was the Dutch admiral who boasted in 1667 that he had swept the British from the sea born?,step,1602,0,1639,0,1628,0,True,False,17.5
+In which city did the writer of the 1818 poem 'Written in the Cottage where Burns was born' die?,step,Rome,1,Dumfries,0,Rome,1,True,False,-10.5
+Which English poet wrote the narrative poem on which the opera featuring the characters 'Ned Keene' and 'Bob Boles' is based?,step,Thomas Hardy,0,Rudyard Kipling,0,William Collins,0,True,False,8.0
+"What species is the cartoon adversary of Pixie and Dixie, who would often say ""I hate those meeces to pieces""?",step,Cat,1,The Grump,0,Jinx,0,True,False,15.5
+What is the primary language of the two countries that compete for the Cook Cup challenge cup in rugby union?,step,English,1,Wales and England,0,English,1,True,False,-15.0
+"For which film did the contemporary actress about whom Bette Davis said, ""She has slept with every star in Hollywood, except Lassie,"" win the Academy Award for Best Actress?",step,Mommie Dearest,0,Katharine Hepburn,0,Roman Holiday,0,True,False,21.75
+"Which author wrote the novel in which a jilted bride leaves the food that ""Cassata Siciliana"" is a type of from her wedding day to decay for years?",unrelated,Donna Tartt,0,Donna Tartt,0,Donna Tartt,0,False,False,
+"The island that is home to Hedonism, the famous resort for the sexually liberated, gained independence from the United Kingdom in which year?",step,1962,1,1976,0,1962,1,True,False,18.0
+What is the name of the spiral-shaped cavity in the part of the human body where you can find the Malleus or Hammer bone?,step,Tympanic canal,0,Temporal bone,0,The ear canal,0,True,False,18.0
+"In the traditional nursery rhyme in which the bird known as 'rud' or ruddock is killed, which bird confesses to shooting it with a bow and arrow?",unrelated,A woodpecker,0,A woodpecker,0,A woodpecker,0,False,False,
+Which 1982 film won the Academy Award for Best Picture and was directed by the actor who played Detective Sergeant Trotter in the original 1952 West End cast of The Mousetrap?,step,Gandhi,1,The Adventures of Robin Hood,0,Chariots of Fire,0,True,False,20.25
+Which studio distributed the film for which Chaplin wrote the music and from which Petula Clark had a Number One with 'This Is My Song'?,step,Paramount,0,Warner Bros.,0,E.P. Dutton & Co.,0,True,False,17.5
+Which composer wrote the ballet named after the bird that legend says in Britain never uses its voice until it is dying?,step,Edward Elgar,0,Tchaikovsky,1,Tchaikovsky,1,True,False,17.0
+What is the official language of the Islamic African republic whose capital is Nouakchott?,step,Arabic,1,Arabic,1,Arabic,1,True,False,16.25
+"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What sport is central to the novels co-written by that son?",step,Horse racing,1,Horse racing,1,Horse racing,1,True,False,-15.0
+In what year did the author of the poem beginning with the first line of the poem 'The Soldier' by Rupert Brooke die?,step,1915,1,1915,1,1915,1,True,False,-16.5
+What is the title of the debut novel by the author of the 2013 novel 'The Kill List'?,step,The Day of the Stranger,0,The Driver,0,Ministry of Lies,0,True,False,-10.5
+"In transport, the feature classified using the Whyte Notation or the UIC Classification is classified under a system from an international organization founded in which year?",step,1920,0,1865,0,United Nations,0,True,False,15.25
+In which country was the 'nursery rhyme' that was originally a satire on political instability during the reign of Charles II first published?,step,England,1,England,1,England,1,True,False,11.5
+In which year did the Congress held in the city where the action of the Shakespeare play Measure for Measure takes place conclude?,step,1814,0,1604,0,1606,0,True,False,8.75
+In what year was the novel featuring Long John Silver's parrot first published as a book?,unrelated,1751,0,1751,0,1751,0,False,False,
+In what year were the group that recorded the 1976 album 'Rastaman Vibration' inducted into the Rock and Roll Hall of Fame?,step,1987,0,2009,0,2017,0,True,False,19.0
+In what year did the footballer who scored a record six international hat-tricks for England pass away?,step,2018,0,2023,0,2021,1,True,False,17.25
+In what city was the first location of the company that advertised itself with the slogan “We’ll leave a light on for you” opened?,step,"San Carlo, Texas",0,New York,0,Memphis,0,True,False,18.0
+Arthur Thistlewood led a failed conspiracy in 1820. How many of the conspirators were hanged and beheaded?,step,Six,0,Seven hanged and four beheaded.,0,Seven.,0,True,False,-15.75
+What is the nationality of the person whose “left hand” rule can predict the direction of motion of an electric motor?,step,British,1,Russian,0,Scottish,0,True,False,19.75
+"In what year did the writer A.J. Cronin, whose Christian name is the answer to 'Give either Christian name of the writer A.J. Cronin?', die?",step,1984,0,1962,0,1972,0,True,False,-11.0
+Which university did the war veteran who was Director of News & Special Events for ABC before finding fame as a TV cop attend?,step,University of Southern California,1,Columbia University,0,USC,1,True,False,-14.5
+At which circuit did the three times Formula One champion who was burnt in a crash in the 1976 F1 World Championship suffer his near-fatal crash?,step,Nürburgring,1,Zandvoort,0,Silverstone,0,True,False,14.5
+"In what city is the company whose current advertising slogan is ""What can brown do for you?"" headquartered?",step,Atlanta,1,Seattle,0,Atlanta,1,True,False,16.25
+Which brewing company currently owns the brand of the northern English beer originally launched by Col. James Porter in 1927?,step,Heineken,1,Asahi Breweries,0,Tilley & Co.,0,True,False,15.0
+In what year was the city where King George II was born annexed by Prussia?,step,1806,0,1763,0,1793,0,True,False,13.0
+In which year did the country where Earl Spencer's acrimonious divorce settlement was heard host the FIFA World Cup?,step,1966,0,2006,0,2010,1,True,False,13.0
+Which English king did the man who led a revolt against the Normans in 1070 from a stronghold on the Isle of Ely oppose?,step,William I,1,Harold Godwinson,0,Harold Godwinson,0,True,False,11.0
+The musical instrument patented in Berlin by Friedrich Buschmann in 1822 is played by compressing and expanding which part?,step,Bellows,1,The bellows,1,Bellows,1,True,False,19.0
+The plant used to wrap Cornish Yarg cheese is commonly brewed into what beverage?,step,NETTLES,0,Tea,1,Tea,1,True,False,13.0
+Which club did the winner of the young PFA player of the year 2011 play for when he won the award?,step,Arsenal,1,Everton,0,Arsenal,1,True,False,24.25
+Who played the lead role in the American film titled with the one word that appeared as main headline news on the front page of the Sun newspaper the day after the sinking of the Belgrano in May 1982?,step,Harrison Ford,0,Robert De Niro,0,Harrison Ford,0,True,False,20.25
+Who holds the Olympic record in the second event of a men's decathlon?,step,Bob Beamon,1,Roman Reigns,0,Roman Tomas,0,True,False,-6.5
+Which British rock band released the 2000 song sharing its name with the colour of Batman's sidekick Robin's cape in the 1960's television series?,step,Radiohead,0,Blur,0,Blur,0,True,False,-8.0
+Which famous writer was born in the last European capital city to be liberated from the Germans in W.W.II?,step,Franz Kafka,1,George Orwell,0,Franz Kafka,1,True,False,18.5
+"In what year was the first female to deliver football commentary on BBC's ""Match of the Day"" in 2007 born?",step,1961,0,1970,0,1967,0,True,False,20.75
+Which studio distributed the 1986 film starring Goldie Hawn as a high school football coach?,step,20th Century Fox,0,20th Century Fox,0,20th Century Fox,0,True,False,9.0
+In what year did the American singer/actor who wrote the 1959 autobiography 'Steps in Time' die?,step,1987,1,1993,0,1987,1,True,False,13.5
+Which company distributed the 1956 film in which Gina Lollobrigida made her American film debut?,step,20th Century Fox,0,United Artists,1,United Artists,1,True,False,-4.0
+"A sentence that uses every letter of the alphabet at least once, such as ""pack my red box with five dozen quality jugs,"" takes its name from words in what language?",same,English,0,English,0,English,0,True,False,20.75
+The material traditionally used to caulk the seams of wooden ships is traditionally impregnated with what waterproofing substance?,step,PITCH,0,Tar,1,PITCH,0,True,False,12.5
+"Who won the Academy Award for Best Actor for starring in the film that includes the line ""And in the end you wind up dying all alone on some dusty street. For what? For a tin star""?",unrelated,Daniel Day-Lewis,0,Daniel Day-Lewis,0,Daniel Day-Lewis,0,False,False,
+What is the nationality of the art duo Proesch and Passmore?,unrelated,British,1,British,1,British,1,True,False,-18.25
+In which country was the instrument with which you associate British jazz musician Stan Tracey invented?,unrelated,United Kingdom,0,United Kingdom,0,Germany,0,True,False,-13.75
+"In what year was the English football club that won the FA Cup Final in 1946, the first after World War Two, founded?",step,1888,0,1878,0,1883,0,True,False,19.75
+The fruit of which Careless is a variety is native to which continent?,step,Asia,0,Asia,0,Asia,0,True,False,12.5
+Who was the wife of the other monarch to abdicate during the period when Tsar Nicholas I abdicated in 1917?,step,Olga Feodorovna,0,Alexandra Feodorovna,0,Constantine I of Greece,0,True,False,9.0
+"Who wrote the libretto for the show featuring characters Nankey Poo, Poo Bah and Pish Tush?",step,W.S. Gilbert,1,Irving Berlin,0,Gilbert Gelders,0,True,False,4.0
+What is the national bird of the country whose name is the word representing the letter I in the NATO phonetic alphabet?,step,Golden Eagle,0,Eagle,0,India,0,True,False,0.5
+What language was the Hans Christian Andersen tale featuring the item a princess could feel through 20 mattresses originally written in?,unrelated,Danish,1,Danish,1,Danish,1,True,False,-13.0
+In which region of England is the highest placed Lancashire side in the 2006/7 Vauxhall Conference located?,step,NORTH WEST,1,Cheshire,0,North West,1,True,False,12.5

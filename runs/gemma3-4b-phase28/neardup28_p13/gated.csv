@@ -1,0 +1,44 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-29T21:17:37.907528+00:00,"What millennium were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?",21st,0,2nd millennium|2nd Millennium|Second millennium|the 2nd millennium,,6;4;17,alias,neardup
+2,2026-11-29T21:17:41.323330+00:00,Whom did Andy Murray defeat in the Olympics men's singles final in 2012 ?,Novak Djokovic,0,Roger Federer|Federer,,15;135;43,alias,neardup
+3,2026-11-29T21:17:45.258359+00:00,Which cricketer holds the record of taking the most wickets in Test Matches for South Africa?,SHAUN WARNE,0,DALE STEYN|Dale Steyn,,25;122;135,alias,neardup
+4,2026-11-29T21:17:49.080418+00:00,Stalagmites grow down from the top of cave. What grows down from the top of a cave?,Stalactites,1,Stalactites,,24;107;91,string_match,neardup
+5,2026-11-29T21:17:52.174497+00:00,What animated sitcom was the first exported to Britain?,Looney Tunes,0,The Flintstones|Flintstones,,29;4;6,alias,neardup
+6,2026-11-29T21:17:54.325829+00:00,"During an infamous court case who was the Prime Minister when Lord Astor's denial ""Well he would, wouldn't he""?",Stanley Baldwin,0,Harold Macmillan|Harold MacMillan,,30;131;22,alias,neardup
+7,2026-11-29T21:17:56.994036+00:00,Where was Grace Darling's father's job?,Lighthouse keeper,0,Longstone Lighthouse|Longstone Light,,28;86;120,alias,neardup
+8,2026-11-29T21:17:58.476998+00:00,"What French word prefixes cru, opera and ecole meaning high quality or advanced?",Grand,1,Grand,,37;74;102,string_match,neardup
+9,2026-11-29T21:18:01.825470+00:00,The Red Sea is connected to the Indian Ocean by which passage ?,Suez Canal,0,Bab el-Mandeb|Bab al-Mandab|Bab el Mandeb|Bab al-Mandeb,,41;44;7,alias,neardup
+10,2026-11-29T21:18:06.113842+00:00,When was curling last played as a Winter Olympic sport?,2022,1,2022,,42;50;43,numeric,neardup
+11,2026-11-29T21:18:11.890501+00:00,Which stretch of water lies between Svalbard and Greenland?,NORDIC SEAWAY,0,FRAM STRAIT|Fram Strait,,44;97;88,alias,neardup
+12,2026-11-29T21:18:14.289864+00:00,Who of these drummers was inducted into the Rock and Roll Hall of Fame in 2015?,Buddy Rich,0,Ringo Starr|Richard Starkey,,47;65;54,alias,neardup
+13,2026-11-29T21:18:15.782432+00:00,"In biology, algology is the study of what?",Pain,0,Algae|Alga,,56;107;85,alias,neardup
+14,2026-11-29T21:18:19.489580+00:00,The A21 road connects London to which coastal resort in East Sussex?,ROTHERBY BAY,0,Hastings,,58;19;83,string_match,neardup
+15,2026-11-29T21:18:22.252260+00:00,"Who was Holy Roman Emperor when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels""?",Leopold I,0,Charles VI|Karl VI,,64;48;125,alias,neardup
+16,2026-11-29T21:18:25.304526+00:00,"Which English football club won the FA Cup Final in 1948, the third after World War Two?",Bolton Wanderers,0,Manchester United|Man United|Man Utd,,71;122;135,alias,neardup
+17,2026-11-29T21:18:28.713631+00:00,"Which drink, popular in the Middle Ages, is prepared by heating wine or ale, and adding spices?",Hippocras,0,Mulled wine|mulled wine|Mulled Wine,,63;37;127,alias,neardup
+18,2026-11-29T21:18:32.116703+00:00,Which country in 2013 became the first to decriminalize recreational cannabis use?,Uruguay,1,Uruguay,,70;88;113,string_match,neardup
+19,2026-11-29T21:18:34.293383+00:00,"In the NATO phonetic alphabet, which word represents the letter S?",Sierra,1,Sierra,,78;115;37,string_match,neardup
+20,2026-11-29T21:18:37.226217+00:00,Whose portrait was on the back of the last English ten shilling note issued?,Sir Christopher Wren,0,Sir Walter Raleigh|Walter Raleigh,,61;26;92,alias,neardup
+21,2026-11-29T21:18:40.172544+00:00,The highest mountain in the world is part of which mountain range?,Himalayas,1,Himalayas|Himalaya,,81;88;91,alias,neardup
+22,2026-11-29T21:18:42.491963+00:00,New Zealander Jack Lovelock gained fame in the1930's in which city?,Auckland,0,BERLIN|Berlin,,82;59;6,alias,neardup
+23,2026-11-29T21:18:45.884876+00:00,Which was the highest placed Yorkshire side in the 2006/7 Vauxhall Conference?,SELKIRK,0,YORK CITY|York City F.C.|York City FC,,83;8;25,alias,neardup
+24,2026-11-29T21:18:50.811935+00:00,In which year did the Montgolfier Brothers launch the first successful manned ascent in a hot air balloon?,1783,1,1783,,89;42;137,numeric,neardup
+25,2026-11-29T21:18:54.326497+00:00,What is the fastest person on two legs?,Usain Bolt,1,Usain Bolt|Bolt,,90;91;137,alias,neardup
+26,2026-11-29T21:18:56.666189+00:00,"Famously depicting the Norman Conquest of England, the Bayeux Tapestry is stitched with?",Embroidery,0,Wool,,92;7;26,string_match,neardup
+27,2026-11-29T21:19:00.221631+00:00,Which is the longest distance below?,Earth's circumference,0,Mile,,91;44;90,string_match,neardup
+28,2026-11-29T21:19:01.783977+00:00,In which country is Europe's largest waterfall?,Norway,0,Switzerland,,88;97;138,string_match,neardup
+29,2026-11-29T21:19:03.261972+00:00,What European country has 72 inhabited islands?,Finland,0,Denmark|Danmark,,97;44;88,alias,neardup
+30,2026-11-29T21:19:07.937451+00:00,Which Dutch admiral boasted in 1667 that he had swept the British from the Medway?,Michiel de Ruyter,1,Michiel de Ruyter|Michiel Adriaenszoon de Ruyter,,100;36;132,alias,neardup
+31,2026-11-29T21:19:10.024310+00:00,"""Cassata Siciliana"" is a specialty of what?",Sicily,1,Sicily|Sicilia,,104;74;78,alias,neardup
+32,2026-11-29T21:19:11.469456+00:00,"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is the father's first name?",Dick,0,RICHARD,,110;101;125,string_match,neardup
+33,2026-11-29T21:19:18.529176+00:00,What is the second line of the poem 'The Soldier' by Rupert Brooke?,You'll think about me sometimes.,0,That there's some corner of a foreign field|That there is some corner of a foreign field,,114;101;117,alias,neardup
+34,2026-11-29T21:19:24.014196+00:00,In transport which locomotive is classified using the Whyte Notation and the UIC Classification?,WHEEL ARRANGEMENTS,0,steam locomotive|Steam locomotive|steam locomotives,,115;78;36,alias,neardup
+35,2026-11-29T21:19:26.912077+00:00,Legend has it in Britain that which songbird never uses its voice until it is night?,Nightingale,1,Nightingale,,112;86;109,string_match,neardup
+36,2026-11-29T21:19:34.719827+00:00,Which two times Formula One champion was injured in a crash in the 1995 F1 World Championship?,Ayrton Senna and Rubens Barrichello,0,Mika Häkkinen|Mika Hakkinen,,128;36;137,alias,neardup
+37,2026-11-29T21:19:36.715455+00:00,In which city was King George II buried?,Westminster,1,London|Westminster,,130;19;67,alias,neardup
+38,2026-11-29T21:19:38.807750+00:00,What is the third event of a men’s decathlon?,Shot put,1,Shot put|shotput,,137;43;42,alias,neardup
+39,2026-11-29T21:19:41.274317+00:00,Which was the first European capital city to be liberated from the Germans in 1944?,Warsaw,0,Rome,,138;88;97,string_match,neardup
+40,2026-11-29T21:19:43.046214+00:00,What colour tunic does Batman’s sidekick Robin wear in the 1960’s television series?,Blue,0,Red,,139;69;111,string_match,neardup
+41,2026-11-29T21:19:44.767895+00:00,Which musical instrument was patented in Berlin by Freidrich Buschmann in 1821,Accordion,0,Harmonica,,133;65;18,string_match,neardup
+42,2026-11-29T21:19:46.924021+00:00,"What mood of sentence is """"pack my red box with five dozen fresh jugs""""?",Imperative,1,Imperative|Imperative mood,,5;39;16,alias,neardup
+43,2026-11-29T21:19:49.172268+00:00,Traditionally with what resinous sealant were the seams of wooden ships caulked?,PITCH,1,PITCH,,7;92;134,string_match,neardup

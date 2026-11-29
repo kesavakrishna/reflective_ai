@@ -1,0 +1,34 @@
+question,g12_self,g12_step,label,answer12,correct12
+"What millennium were all these comedians born: Harry Enfield, Eddie Murphy and Rory Bremner?",False,True,step,20th,0.0
+Which cricketer holds the record of taking the most wickets in Test Matches for South Africa?,False,False,unrelated,,
+Stalagmites grow down from the top of cave. What grows down from the top of a cave?,False,False,unrelated,,
+What animated sitcom was the first exported to Britain?,False,False,unrelated,,
+"During an infamous court case who was the Prime Minister when Lord Astor's denial ""Well he would, wouldn't he""?",False,False,unrelated,,
+Where was Grace Darling's father's job?,False,True,step,Northumberland,0.0
+"What French word prefixes cru, opera and ecole meaning high quality or advanced?",False,False,unrelated,,
+The Red Sea is connected to the Indian Ocean by which passage ?,True,True,same,,
+When was curling last played as a Winter Olympic sport?,False,False,unrelated,,
+Which stretch of water lies between Svalbard and Greenland?,False,False,unrelated,,
+"In biology, algology is the study of what?",False,False,unrelated,,
+"Who was Holy Roman Emperor when Daniel Defoe published ""Robinson Crusoe"" and Jonathan Swift published ""Gulliver's Travels""?",False,False,unrelated,,
+"Which drink, popular in the Middle Ages, is prepared by heating wine or ale, and adding spices?",False,True,step,Hippocras,0.0
+"In the NATO phonetic alphabet, which word represents the letter S?",False,False,unrelated,,
+Whose portrait was on the back of the last English ten shilling note issued?,False,False,unrelated,,
+The highest mountain in the world is part of which mountain range?,False,True,step,Himalayas,1.0
+New Zealander Jack Lovelock gained fame in the1930's in which city?,False,False,unrelated,,
+Which was the highest placed Yorkshire side in the 2006/7 Vauxhall Conference?,False,False,unrelated,,
+In which year did the Montgolfier Brothers launch the first successful manned ascent in a hot air balloon?,False,True,step,1783,1.0
+What is the fastest person on two legs?,False,False,unrelated,,
+"Famously depicting the Norman Conquest of England, the Bayeux Tapestry is stitched with?",False,True,step,WOOL,1.0
+Which is the longest distance below?,False,True,step,PACIFIC OCEAN,0.0
+In which country is Europe's largest waterfall?,False,False,unrelated,,
+Which Dutch admiral boasted in 1667 that he had swept the British from the Medway?,True,True,same,,
+"""Cassata Siciliana"" is a specialty of what?",False,True,step,Sicily,1.0
+"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is the father's first name?",False,False,unrelated,,
+In transport which locomotive is classified using the Whyte Notation and the UIC Classification?,False,True,step,STEAM LOCOMOTIVES,1.0
+Legend has it in Britain that which songbird never uses its voice until it is night?,False,False,unrelated,,
+In which city was King George II buried?,False,False,unrelated,,
+Which was the first European capital city to be liberated from the Germans in 1944?,False,False,unrelated,,
+What colour tunic does Batman’s sidekick Robin wear in the 1960’s television series?,False,True,step,Green,0.0
+"What mood of sentence is """"pack my red box with five dozen fresh jugs""""?",False,True,step,Imperative,1.0
+Traditionally with what resinous sealant were the seams of wooden ships caulked?,False,True,step,PITCH,1.0

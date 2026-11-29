@@ -1,0 +1,37 @@
+question,g12_self,g12_step,label,answer12,correct12
+"Which country is bordered by Lithuania to the north, Ukraine to the south, and Germany to the west?",False,False,unrelated,,
+Who played 'Jedediah' in the film 'Mad Max Beyond the Thunderdome'?,False,False,unrelated,,
+Which French prime minister was imprisoned for life for treason in 1945?,False,True,step,Pierre Laval,0.0
+The word housecarl is derived from the ancient Old Norse meanings of 'house' and what person?,False,False,unrelated,,
+In the 1968 film Chitty Chitty Bang Bang who is the father of the man who buys the car from garage owner Mr Coggins and rebuilds it?,False,False,unrelated,,
+Which French actor regularly co-hosted UK TV’s ‘Eurotrash’?,False,False,unrelated,,
+"In the acronym DEFRA, for what does the E stand?",False,False,unrelated,,
+Who was declared Model of the 1960s by Vogue editor Anna Wintour?,False,False,unrelated,,
+In 'Alice In Wonderland' what was used as the wicket in the game of croquet?,False,False,unrelated,,
+Of the ten most populated cities of the USA which is furthest east?,False,False,unrelated,,
+Which part of the earth's structure lies between the mantle and the surface?,False,True,step,Crust,1.0
+In what year of the 17th Century was the new model army created?,False,False,unrelated,,
+What title was given to the younger son of a Russian Czar?,False,False,unrelated,,
+"What instrument does Sir Arthur Conan Doyle's creation, Sherlock Holmes, practise?",False,False,unrelated,,
+Which truck manufacturer produces the Jimmy model?,False,False,unrelated,,
+In which country does the Loire river rise?,False,False,unrelated,,
+'Professor Cuthbert Calculus' is an associate of which detectives?,False,True,step,TINTIN,0.0
+Which is the only Hellenic language that is an official language of the EU?,False,False,unrelated,,
+"The No. 617 Squadron of the Royal Air Force which operated with the motto """"After me, the flood"""" is known for its attacks on what industrial region during WWII?",False,False,unrelated,,
+"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. What was this period of isolation named?",False,True,step,Quarantine,1.0
+"Which cocktail consists of tequila, curacao and fresh lime juice?",False,False,unrelated,,
+"What ancient civilization was centred in the south of ancient Canaan, with its heartland along the inland regions of modern day Israel?",False,False,unrelated,,
+Which of the seven wonders of the ancient world was thought to have illuminated the harbour of an Egyptian island?,False,False,unrelated,,
+What was late singer George Michael's first solo UK number one hit single?,False,False,unrelated,,
+What drum-shaped women's garment was made using whalebone?,False,False,unrelated,,
+Which Joan's co-star revived in Whatever Happened to Baby Jane?,False,False,unrelated,,
+When free school milk was given out in the US what size were the bottles?,False,False,unrelated,,
+"What is a common class of komodo dragons, turtles, and whiptail lizards?",False,False,unrelated,,
+"In Rowing, who received silver medals for the 2004 Women's coxless pair?",False,False,unrelated,,
+What is the name of the vast home where the Norse gods live?,True,True,same,,
+Which is the second largest bay in the world?,False,False,unrelated,,
+"What is the French technical term for a road/paving granite block, alternatively called a sett, and incorrectly a cobble or cobblestone?",False,True,step,CHANLOU,0.0
+Who composed the first ever concerto for keyed trumpet and orchestra?,False,False,unrelated,,
+"In the television series ‘Thunderbirds’, what is Lady Penelope’s car?",False,False,unrelated,,
+What is the star sign of the date of the Battle of Gettysburg?,False,True,step,Cancer,1.0
+Give a birthplace in the life of author H P Lovecraft?,False,False,unrelated,,

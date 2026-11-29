@@ -50,7 +50,7 @@ def analyze():
             q = pd.read_csv(pat.format(t=t)).drop_duplicates("question").set_index("question")
             a = pd.read_csv(os.path.join(OUT, f"{k}28_{t}", "answers.csv"), keep_default_na=False).set_index("question").loc[q.index]
             base, fired = a["off_correct"].values, a["fired"].values.astype(bool)
-            selfnum = fired & ~a["num_conflict"].values.astype(bool) & (a["self_margin"].astype(float).fillna(-1).values > 0)
+            selfnum = fired & ~a["num_conflict"].values.astype(bool) & (pd.to_numeric(a["self_margin"], errors="coerce").fillna(-1).values > 0)
             alias = q["bridge_aliases"] if k == "twohop" else q["source_aliases"]
             arm = {"off": (base, a["off_answer"].values, np.zeros(len(a), bool)),
                    "gate": (a["gated_correct"].values, a["gated_answer"].values, fired),

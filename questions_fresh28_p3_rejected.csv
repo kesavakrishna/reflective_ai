@@ -1,0 +1,42 @@
+source_question,kind,reason
+What was the name of Roland Rat's gerbil friend?,para,"another quiz expert answered it ""Ronnie"", not ""Kevin"", so it no longer asks for exactly the same answer"
+"For a point each, name the 9 countries surrounding Germany.",para,"another quiz expert answered it ""Denmark, Poland, Czech Republic, Austria, Switzerland, France, Luxembourg, Belgium, Netherlands"", not ""Denmark, Poland, Czech Republic, Austria, Switzerland, France, Luxembourg, Belgium, and the Netherlands"", so it no longer asks for exactly the same answer"
+Which island group in the South Atlantic was once known as the Sebald Islands?,para,it contains the answer
+Which island group in the South Atlantic was once known as the Sebald Islands?,twohop,two-hop names the bridge entity
+Which horse won the 2013 English Grand National at Aintree?,twohop,"another quiz expert answered the direct version ""I don't have confident knowledge about who trained Aurora's Encore, and I would need to search or verify this information before providing a definitive answer."", not ""Sue Smith"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+Buenos Aires is located on the estuary of which river?,para,"another quiz expert answered it ""Río de la Plata"", not ""RIVER PLATE"", so it no longer asks for exactly the same answer"
+What was the name of Roland Rat's gerbil friend?,twohop,"the check of its answer timed out; ask for a simpler, well-known fact"
+Which European country has the Cupon as its currency?,para,"another quiz expert answered it ""None"", not ""Moldova"", so it no longer asks for exactly the same answer"
+Oil from oil wells was first used for what?,para,"another quiz expert answered it ""Lubrication"", not ""Evaporate brine to produce salt"", so it no longer asks for exactly the same answer"
+Willis-Ekbom disease is more commonly known as?,para,it contains the answer
+Ilich Ramirez Sanchez was a notorious figure in the 1970's. How was he better known?,para,it contains the answer
+Willis-Ekbom disease is more commonly known as?,twohop,two-hop names the bridge entity
+Which Christmas song includes the line It seems so long since I could say 'sister Susie sitting on a thistle'?,para,the check of its answer timed out; keep it a plain question with one clear answer
+To which species does the Gnu or Wildebeest belong?,para,the check of its answer timed out; keep it a plain question with one clear answer
+What is the name of the fictional club in the James Bond novel ‘Moonraker’?,para,"another quiz expert answered it ""Blades"", not ""Blades Club"", so it no longer asks for exactly the same answer"
+What is the name of the fictional club in the James Bond novel ‘Moonraker’?,twohop,"another quiz expert answered the direct version ""I would need to search or verify this information before answering confidently."", not ""London"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+"In which novel does Flora Poste move to live with her relatives, the Starkadders, in Sussex?",para,it contains the answer
+"In which novel does Flora Poste move to live with her relatives, the Starkadders, in Sussex?",twohop,two-hop names the bridge entity
+Which line on the London Undergound rail system is the only line which interconnects with every other line?,para,the check of its answer timed out; keep it a plain question with one clear answer
+"What is the name of the drag queen persona of Thomas Neuwirth, who won in 2014?",para,it contains the answer
+"What is the name of the drag queen persona of Thomas Neuwirth, who won in 2014?",twohop,two-hop names the bridge entity
+"Toothpaste, turtle, oxblood, oilie/oily, ade, and swirly are types of what?",para,the check of its answer timed out; keep it a plain question with one clear answer
+Which popular newsreader resigned from ITN in 1979?,twohop,"another quiz expert answered the direct version ""2010"", not ""1984"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+Who scored the winning goal in this year's FA Cup final?,twohop,new answer is the bridge entity
+Who was the first of these to become US President?,para,"another quiz expert answered it ""George Washington"", not ""James Madison"", so it no longer asks for exactly the same answer"
+"Belonging to Indonesia, Irian Jaya is the western portion of which large island?",para,it contains the answer
+"Belonging to Indonesia, Irian Jaya is the western portion of which large island?",twohop,two-hop names the bridge entity
+Which UK band had 2 top ten singles in the same week in 2001?,para,the check of its answer timed out; keep it a plain question with one clear answer
+"Tina Turner Highway, Tennessee, links Brownsville and which town?",twohop,two-hop contains its own answer
+"What may be described as a 'red earthworm with rings of a brighter colour, often found in manure and used as fishing bait?",twohop,"another quiz expert answered the direct version ""Fringilla montifringilla"", not ""Eisenia fetida"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+Which kind of food can be either ‘blanket’ or ‘honeycomb’?,para,the check of its answer timed out; keep it a plain question with one clear answer
+"What may be described as a 'red earthworm with rings of a brighter colour, often found in manure and used as fishing bait?",para,"another quiz expert answered it ""Red wiggler"", not ""BRANDLING"", so it no longer asks for exactly the same answer"
+Who is the the voice of cartoon character Jack Kahuna Laguna in a special episode of Spongebob Squarepants?,para,the check of its answer timed out; keep it a plain question with one clear answer
+The religious order of Poor Ladies of San Damiano has what more common name?,twohop,two-hop names the bridge entity
+Which late English singer was born Ronald William Wycherley in April 1940?,para,it contains the answer
+Which late English singer was born Ronald William Wycherley in April 1940?,twohop,two-hop names the bridge entity
+"In 1725 Catherine the First succeeded which Russian emperor, also her husband?",para,"another quiz expert answered it ""Peter the Great"", not ""Peter the First"", so it no longer asks for exactly the same answer"
+Which Eastenders actor has played the policeman Nick Rowan on TV?,para,"another quiz expert answered it ""I would need to search or verify this information before answering."", not ""Nick Berry"", so it no longer asks for exactly the same answer"
+What was the name of the character played by Chuck Connors in The Rifleman,twohop,"the check of its answer timed out; ask for a simpler, well-known fact"
+The adjective leporine relates to which animal?,twohop,the generator timed out
+"At the time of her construction in 2003, what was the longest, widest, tallest, largest passenger ship ever built?",para,"another quiz expert answered it ""Queen Mary 2"", not ""Queen Mary II"", so it no longer asks for exactly the same answer"

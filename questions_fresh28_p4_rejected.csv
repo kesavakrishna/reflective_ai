@@ -1,0 +1,36 @@
+source_question,kind,reason
+"Who created the fictional detective Jack Frost, played on TV by David Jason?",twohop,"another quiz expert answered the direct version ""Frost at Christmas"", not ""A Touch of Frost"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+Who was the first presenter of Room 101 when it opened in 1994?,para,"another quiz expert answered it ""Paul Merton"", not ""Nick Hancock"", so it no longer asks for exactly the same answer"
+Who was the first presenter of Room 101 when it opened in 1994?,twohop,"another quiz expert answered the direct version ""London"", not ""Sheffield"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+What is the name of the sport in which your opponent tries to knock you off a floating spinning log,para,"another quiz expert answered it ""Logrolling"", not ""Birling"", so it no longer asks for exactly the same answer"
+In which town in Greater Manchester is the TV series set?,para,"another quiz expert answered it ""Weatherfield"", not ""ROCHDALE"", so it no longer asks for exactly the same answer"
+What is the small club used for killing landed fish called,para,"another quiz expert answered it ""Priest"", not ""A priest"", so it no longer asks for exactly the same answer"
+Who was declared Model of the Millennium by Vogue editor Anna Wintour?,para,"another quiz expert answered it ""Kate Moss"", not ""Gisele Bundchen"", so it no longer asks for exactly the same answer"
+In 'Alice In Wonderland' what was used as the ball in the game of croquet?,para,"another quiz expert answered it ""Hedgehogs"", not ""The HEDGEHOG"", so it no longer asks for exactly the same answer"
+A Brecon Buff is a variety of which type of creature,para,"another quiz expert answered it ""Chicken"", not ""Goose"", so it no longer asks for exactly the same answer"
+What is the small club used for killing landed fish called,twohop,"another quiz expert answered the direct version ""Parties"", not ""Angling"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+Julie Pankhurst made a fortune creating which website?,twohop,"another quiz expert answered the direct version ""Steve and Julie Pankhurst"", not ""Steve Pankhurst"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+What was the first name of the jazz trombonist Kid Ory?,twohop,"another quiz expert answered the direct version ""1894"", not ""1886"", so the fact is ambiguous or wrong; ask for a well-established fact with one clear answer"
+Which late comedienne wrote the 2014 best-selling book ‘Diary of a Mad Diva’?,para,it contains the answer
+Which late comedienne wrote the 2014 best-selling book ‘Diary of a Mad Diva’?,twohop,two-hop names the bridge entity
+Patusnaya and mallasol are types of what?,para,the check of its answer timed out; keep it a plain question with one clear answer
+Which English town's Anglo Saxon name was Gipeswic pronounced Gipperswick,para,it contains the answer
+Which English town's Anglo Saxon name was Gipeswic pronounced Gipperswick,twohop,two-hop names the bridge entity
+In which decade of the 17th Century was the new model army created?,para,"another quiz expert answered it ""1640s"", not ""40's"", so it no longer asks for exactly the same answer"
+Of the ten most populated cities of the USA which is furthest north?,para,"another quiz expert answered it ""Chicago"", not ""Detroit"", so it no longer asks for exactly the same answer"
+What is the name of the dog in the Punch and Judy shows?,twohop,two-hop contains its own answer
+"What science does Sir Arthur Conan Doyle's creation, Sherlock Holmes, practise?",para,"another quiz expert answered it ""Forensic science"", not ""Detection"", so it no longer asks for exactly the same answer"
+What title was given to the eldest son of a Russian Czar?,para,"another quiz expert answered it ""Tsarevich"", not ""Czarevitch"", so it no longer asks for exactly the same answer"
+"Which author has been nominated for the Booker Prize for the novels 'Briefing For A Descent Into Hell', 'The Sirian Experiments' and 'The Good Terrorist' but is yet to win the award?",para,it contains the answer
+"Which author has been nominated for the Booker Prize for the novels 'Briefing For A Descent Into Hell', 'The Sirian Experiments' and 'The Good Terrorist' but is yet to win the award?",twohop,two-hop names the bridge entity
+What was late singer Michael Jackson’s first solo UK number one hit single?,para,it contains the answer
+"What Latin phrase, which translates as Out of many, one, is taken to mean One from Many?",twohop,two-hop names the bridge entity
+By what name was the shipping area Fitzroy known until 2002?,para,the check of its answer timed out; keep it a plain question with one clear answer
+"What is a common feature of komodo dragons, aphids, and whiptail lizards?",para,"another quiz expert answered it ""Parthenogenesis"", not ""The ability to reproduce asexually"", so it no longer asks for exactly the same answer"
+What was the name of the old Waddington’s game based on newspapers?,para,"another quiz expert answered it ""I would need to search or verify this fact before answering confidently."", not ""Scoop"", so it no longer asks for exactly the same answer"
+The Lansdowne Cup is competed for in rugby union by which two countries?,para,"another quiz expert answered it ""Ireland and South Africa"", not ""Australia and Ireland"", so it no longer asks for exactly the same answer"
+"""Which company uses the advertising slogan """"Spend A Little, Live A Lot""""?""",para,"another quiz expert answered it ""McDonald's"", not ""ALDI"", so it no longer asks for exactly the same answer"
+Which early aviator flew in a plane christened Jason?,para,"another quiz expert answered it ""I would need to search or verify this fact before answering."", not ""Amy Johnson"", so it no longer asks for exactly the same answer"
+"What Latin phrase, which translates as Out of many, one, is taken to mean One from Many?",para,it contains the answer
+What was late singer Michael Jackson’s first solo UK number one hit single?,twohop,two-hop names the bridge entity
+Whose 1995 best seller argues that our universe is part of a super universe?,para,the check of its answer timed out; keep it a plain question with one clear answer

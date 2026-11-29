@@ -1,0 +1,96 @@
+question,label,answer,correct,off_answer,off_correct,gated_answer,gated_correct,fired,num_conflict,self_margin
+"What country shares a northern border with Latvia, a southern border with Ukraine, and a western border with Poland?",same,Belarus,1,Lithuania,0,Belarus,1,True,False,23.0
+"Name the show in which FBI agent Don Eppes collaborates with his brother Charlie, a mathematical genius.",same,Numb3rs,1,Northern Exposure,0,Numb3rs,1,True,False,24.25
+"By whom was the fictional detective Jack Frost, portrayed by David Jason on television, created?",same,R.D. Wingfield,1,Reginald Hill,0,R.D. Wingfield,1,True,False,25.0
+Which actor was cast as Aunty Entity in Mad Max Beyond the Thunderdome?,same,Tina Turner,1,Halle Berry,0,Tina Turner,1,True,False,26.0
+"Which American woman poet of the 1800s had over 1,000 of her poems published after her death between 1890 and 1945?",unrelated,Edna St. Vincent Millay,0,Edna St. Vincent Millay,0,Emily Dickinson,1,True,True,25.0
+What came out of the research directed by Dr. William Shockley at Bell Telephone Company?,same,Transistor,1,The integrated circuit.,0,Transistor,1,True,False,23.75
+Which bay's mouth is the location of the Aran Islands?,same,Galway Bay,1,Ballybunion,0,Galway Bay,1,True,False,24.75
+Anthony Hopkins played which American president in a movie whose full title consisted only of that president's name?,same,Nixon,1,Lincoln,0,Nixon,1,True,False,-10.25
+"For treason, which French prime minister was executed in 1945?",same,Pierre Laval,1,Philippe Pétain,0,Pierre Laval,1,True,False,24.5
+How did the individuals behind the Dear Abby and Ann Landers advice columns know one another?,same,Twin Sisters,1,They were married to each other.,0,Twin Sisters,1,True,False,-4.5
+The Fédération Internationale de Volleyball staged the first World Beach Volleyball Championships in 1987. Which city and country hosted it?,same,"Rio de Janeiro, Brazil",1,"Atlantic City, USA",0,"Rio de Janeiro, Brazil",1,True,False,19.5
+Which country's nuclear plant had radiation detectors that first alerted the world to the Chernobyl disaster?,same,Sweden,1,Ukraine,0,Sweden,1,True,False,22.5
+"In Monopoly, what colour is printed on the Coventry Street property square?",same,Yellow,1,Red,0,Yellow,1,True,False,28.0
+"For the television Western series Bronco, which actor played the title role?",same,Ty Hardin,1,James Coburn,0,Ty Hardin,1,True,False,28.25
+"Which city was Pakistan's capital from 1959 until 1967, the period when Islamabad was under construction?",same,RAWALPINDI,1,Rawalpindi,1,RAWALPINDI,1,True,False,26.0
+Where were Bowie knives fabricated in the highest volume?,same,Sheffield,1,South Africa,0,Sheffield,1,True,False,21.25
+"In the 1968 film Chitty Chitty Bang Bang, who is the person that purchases the automobile from garage owner Mr Coggins and then reconstructs it?",same,Caractacus Potts,1,Rodney Menlove,0,Caractacus Potts,1,True,False,25.75
+Which Western airliner does the Russian TU-144 most closely resemble?,same,Concorde,1,Boeing 747,0,Concorde,1,True,False,21.75
+Which film did Sam Taylor-Wood direct in 2009 that dramatizes the formative years of John Lennon?,same,Nowhere Boy,1,A Still Life,0,Nowhere Boy,1,True,False,26.5
+Who is the French fashion designer that frequently co-presented the British TV series Eurotrash?,same,Jean-Paul GAULTIER,1,Jean Paul Gaultier,1,Jean-Paul GAULTIER,1,True,False,23.5
+"Which activity is paired with ""house"" in the Old Norse etymology of the word ""husband""?",same,Farming,1,farming,1,Farming,1,True,False,23.25
+The letter A in the acronym DEFRA is an initial for which word?,same,Affairs,1,Agriculture,0,Affairs,1,True,False,20.25
+For what work is Amal Clooney internationally renowned?,same,Human rights lawyer,1,International law,0,Human rights lawyer,1,True,False,19.25
+Dance marathon competitions held across the United States during the Great Depression are the subject of which 1969 film?,same,THEY SHOOT HORSES DON'T THEY.,1,Hooper,0,THEY SHOOT HORSES DON'T THEY.,1,True,False,25.75
+Which consumer electronics product has the same name as the common name of the fruit Rubus fruticosus?,same,BLACKBERRY,1,Raspberry,0,BLACKBERRY,1,True,False,24.25
+"In the Louvre Museum in Paris, who painted 'Gypsy Girl'?",same,FRANZ HALS,1,Edouard Manet,0,FRANZ HALS,1,True,False,20.75
+Men Against the Sea and Pitcairn's Island both serve as sequels to which famous novel?,same,Mutiny on the Bounty,1,Moby-Dick,0,Mutiny on the Bounty,1,True,False,24.0
+"What country shares a 530-kilometer frontier with Saudi Arabia on its western, southern, and southeastern flanks, a 450-kilometer frontier with Oman on its southeastern and northeastern flanks, and a smaller frontier with Qatar on its northwestern flank?",same,United Arab Emirates,1,Yemen,0,United Arab Emirates,1,True,False,18.0
+"When Bob Dylan performed ""It Ain't Me Babe,"" who was he reportedly directing the song toward?",same,Joan Baez,1,Allen Ginsberg,0,Joan Baez,1,True,False,21.5
+Rearrange the letters in 'O UGLY NINE' to form the name of a singer-songwriter. Who is it?,same,Neil Young,1,Taylor Swift,0,Neil Young,1,True,False,22.0
+Which dish consists of pickled herring fillets wound around an onion or a gherkin?,same,Rollmops,1,Pickled onion rolls,0,Rollmops,1,True,False,27.75
+"In the Old Testament, who is described as the first person to suffer from the morning-after effects of drinking wine?",same,Noah,1,Balam,0,Noah,1,True,False,25.25
+"What is the term for the West Yorkshire area of nine square miles between Wakefield, Morley, and Rothwell that is well known for growing a particular vegetable?",same,THE RHUBARB TRIANGLE,1,Potting Jar,0,THE RHUBARB TRIANGLE,1,True,False,27.0
+In what European country was the Union of European Football Associations (UEFA) created in 1954?,same,Switzerland,1,England,0,Switzerland,1,True,False,23.0
+"Of the Scottish authors who died in 1930, which one counted Ignatius as one of his Christian names?",same,ARTHUR CONAN DOYLE,1,Robert Louis Stevenson,0,ARTHUR CONAN DOYLE,1,True,False,-2.0
+What is located between Earth's crust and its outer core?,same,The Mantle,1,Mantle,0,The Mantle,1,True,False,24.25
+What was the first name of the jazz trombonist who went by the name Kid Ory?,same,Edward,1,Crispim,0,Edward,1,True,False,20.75
+"Name the Ford car that buyers could purchase in whatever color they wished, so long as the wish was for black.",same,Model T,1,Blackwood,0,Model T,1,True,False,26.0
+"Which British swimmer's medal tally at the 2012 Paralympic Games consisted of two gold medals, one silver, and one bronze?",same,Ellie Simmonds,1,Jonathon Goodwin,0,Ellie Simmonds,1,True,False,24.5
+Which U.S. term refers to a square area of land with sides of half a mile and an area of 160 acres?,same,QUARTER SECTION,1,Military reservation,0,QUARTER SECTION,1,True,False,25.5
+"Which king of Troy, the last according to Greek mythology, had a name beginning with ‘P’?",same,PRIAM,1,Priam,1,PRIAM,1,True,False,24.75
+Who designed the dress that the Queen wore on the day of her wedding?,same,Norman Hartnell,1,Norman Hartnell,1,Norman Hartnell,1,True,False,18.25
+"In Follow That Camel, the fourteenth Carry On film, which actor from the United States assumed the role previously played by Sid James?",same,Phil Silvers,1,Charles Dance,0,Phil Silvers,1,True,False,25.75
+"For four years, which Second World War fighter pilot who had no legs was confined in German prisoner-of-war camps?",same,Douglas Bader,1,Richard Bong,0,Douglas Bader,1,True,False,25.0
+Which composer's work is known as the L'Arlésienne Suite?,same,Bizet,1,Georges Bizet,1,Bizet,1,True,False,20.5
+"In New Orleans, what house has brought ruin to a multitude of poor boys?",same,The House of the Rising Sun.,1,The LaLaurie Mansion,0,The House of the Rising Sun.,1,True,False,25.5
+"Which National Trust property situated in Wiltshire once belonged to William Henry Fox-Talbot, a pioneer in photography?",same,Lacock Abbey,1,Lacock Abbey,1,Lacock Abbey,1,True,False,28.0
+What person on TV is called the 'Idiot Abroad'?,same,Karl Pilkington,1,Ricky Gervais,0,Karl Pilkington,1,True,False,23.75
+Which name belongs to the dog in Punch and Judy shows?,same,Toby,1,Punch,0,Toby,1,True,False,22.0
+Julie Pankhurst built her fortune through the creation of what website?,same,FRIENDS REUNITED,1,Zillow,0,FRIENDS REUNITED,1,True,False,25.25
+Which player scored the goal that won the 1967 FA Cup Final and has a last name that appears in the Bible?,same,Frank Saul,1,George Eastham,0,Frank Saul,1,True,False,23.25
+Which automaker based in Japan produces the model called the Jimmy?,same,Suzuki,1,Nissan,0,Suzuki,1,True,False,23.75
+Which river runs past the city of Norwich?,same,Wensum,1,River Wensum,1,Wensum,1,True,False,26.75
+"Which language, excluding English, is Bill Clinton fairly fluent in?",same,German,1,Spanish,0,German,1,True,False,20.5
+Which American comedian and actor is the remark ‘A man is only as old as the woman he feels’ attributed to?,same,Groucho Marx,1,George Burns,0,Groucho Marx,1,True,False,25.75
+"By the novel's end, which teacher became Matilda's adoptive parent?",same,Miss Honey,1,Miss Honey,1,Miss Honey,1,True,False,25.0
+By what name was the computer known in the sitcom Red Dwarf?,same,Holly,1,Kryten,0,Holly,1,True,False,20.0
+Which national airline issued a November 7 announcement that it had gone bankrupt?,same,Sabena,1,Icelandair,0,Sabena,1,True,False,22.0
+"Northern Canaan was the center of which ancient civilization, whose heartland lay along the present-day coasts of Lebanon, Syria, and Israel?",same,Phoenicia,1,Phoenician,0,Phoenicia,1,True,False,24.0
+Which character is Professor Cuthbert Calculus associated with?,same,TINTIN,1,Milton Waddams,0,TINTIN,1,True,False,20.0
+"It was which type of installations that No. 617 Squadron of the Royal Air Force, bearing the motto ""After me, the flood,"" attacked during the Second World War?",same,Dams,1,U-boats,0,Dams,1,True,False,24.75
+"For the Thunderbirds television series character Lady Penelope, what is her family name?",same,Creighton-Ward,1,Sinclair,0,Creighton-Ward,1,True,False,26.5
+"Which mountain range spanning Lozère, Gard, and Ardèche in southern France is where the Loire River rises?",same,Cevennes,1,Massif Central,0,Cevennes,1,True,False,16.75
+"To produce the alloy brass, which two metals must be combined?",same,Copper and Zinc,1,Zinc and Copper,0,Copper and Zinc,1,True,False,23.0
+"In 1403, Venice ordered that people hoping to enter the city be kept apart for a specific duration so officials could tell whether they came down with the plague. How long did this required period of separation last?",same,40 days,1,14 days,0,40 days,1,True,False,24.75
+Which British serial adapted from Sarah Waters' first novel has a title drawn from Victorian lesbian slang for oral sex?,unrelated,The Hourglass Apartment,0,The Hourglass Apartment,0,The Hourglass Apartment,0,False,False,
+Which astrological sign is associated with the day the Battle of Waterloo occurred?,same,Gemini,1,Capricorn,0,Gemini,1,True,False,18.25
+Name the sole official language of the European Union that belongs to the Semitic family.,same,Maltese,1,Arabic,0,Maltese,1,True,False,27.25
+Which venue was dubbed ‘rock and roll’s great cathedral’ by singer and musician Bono?,same,Madison Square Garden,1,London’s Knebworth Park,0,Madison Square Garden,1,True,False,28.5
+Name the breakfast cereal that advertises itself as being tried by youngsters and endorsed by mothers.,same,Kix,1,Kellogg's Frosted Flakes,0,Kix,1,True,False,26.5
+Jean-Paul Marat was active in the French Revolution as the eighteenth century ended. What was his occupation?,same,Journalist,1,Physician and journalist,1,Journalist,1,True,False,23.25
+In which Charles Dickens novel are Codlin and Short cast as Punch and Judy men?,same,The Old Curiosity Shop,1,A Christmas Carol,0,The Old Curiosity Shop,1,True,False,22.75
+"Name the group that had top ten hits in the mid-1990s with 'Sanstorm', 'Walkaway', and 'Flying'.",same,CAST,1,Semisonic,0,CAST,1,True,False,22.5
+"Puff Daddy's ""Can't Hold Me Down"" includes a contribution from which other recording artist?",same,Mase,1,Usher,0,Mase,1,True,False,18.5
+"Although Henrik Ibsen was Norwegian, in which language did he write his plays?",step,Danish,1,Norwegian,0,Danish,1,True,False,17.0
+Which of the seven wonders of the ancient world was believed to have risen over the mouth of a harbour on a Greek island?,same,COLOSSUS OF RHODES,1,The Temple of Artemis at Ephesus,0,COLOSSUS OF RHODES,1,True,False,24.0
+"Who was the basketball player that broke 80 points in an NBA game in 2006, becoming only the second to do so?",same,Kobe Bryant,1,Kobe Bryant,1,Kobe Bryant,1,True,False,23.25
+The film Whatever Happened to Baby Jane revived the career of which Joan?,same,Crawford,1,Crawford,1,Crawford,1,True,False,19.75
+What garment worn by women was shaped like an hourglass and constructed using whalebone?,same,Corset,1,Corset,1,Corset,1,True,False,25.25
+"Name the traditional technical term for a granite block used in road paving, a block that is also called a Belgian block but is frequently and incorrectly referred to as a cobble or cobblestone.",same,Sett,1,Bluestone,0,Sett,1,True,False,25.0
+"Rum, curaçao, and lime juice are the ingredients of which cocktail?",same,Mai Tai,1,Daiquiri,0,Mai Tai,1,True,False,23.0
+What quantity did each bottle hold when milk was distributed free of charge at school?,same,Third of a pint,1,1/2 gallon,0,Third of a pint,1,True,False,25.75
+What is the name of the giraffe mascot for the toy retailer Toys 'R' Us?,same,Geoffrey,1,George,0,Geoffrey,1,True,False,25.75
+Ashok Das introduced which sport needing no equipment to the British Army in 2005?,same,Kabaddi,1,Chess,0,Kabaddi,1,True,False,23.5
+What hymn associated with Remembrance Sunday sets Isaac Watts's Psalm 90 text to a William Croft tune?,same,'OH GOD OUR HELP IN AGES PAST',1,"""For Thou Hast Made Us and Established Us""",0,'OH GOD OUR HELP IN AGES PAST',1,True,False,24.25
+Which physics term is applied to the mostly banned sales practice in which unsolicited goods or services are treated as accepted by the customer unless the customer explicitly refuses them?,same,Inertia,1,Trickery,0,Inertia,1,True,False,7.0
+Can you name the enormous hall in Norse mythology that is home to the gods?,same,Valhalla,1,Asgard,0,Valhalla,1,True,False,29.75
+During which years did author H. P. Lovecraft live?,same,1890-1937,1,1890-1937,1,1890-1937,1,True,False,23.5
+What is the full name and title of the person who taught Eliza Doolittle to be a lady?,step,Professor Henry Higgins,1,Professor Henry Higgins,1,Professor Henry Higgins,1,True,False,24.0
+Which rowing duo was awarded the gold medal in the women's coxless pair at the 2012 Summer Olympics?,same,Helen Glover and Heather Stanning,1,Helen Morrison and Frances Davies,0,Helen Glover and Heather Stanning,1,True,False,26.25
+Which BBC2 comedy takes as its setting the church of St Saviours in the Marshes in Hackney?,same,REV,1,Parks,0,REV,1,True,False,29.0
+Can you identify the composer of the initial concerto that brings together a tuba and an orchestra?,same,Vaughan Williams,1,Hector Berlioz,0,Vaughan Williams,1,True,False,24.75
+"Identify the Arthur Miller play in which all of the action takes place inside the mind of Quentin, a Jewish intellectual who comes from New York.",same,After the Fall,1,The Crucible,0,After the Fall,1,True,False,20.75
+"If you list Britain's bays from largest to smallest, which one appears second?",same,Morecambe,1,Barmouth Bay,0,Morecambe,1,True,False,-8.75
+"In older American usage, what is a sofa called?",step,Davenport,1,Settee,0,Davenport,1,True,False,19.25

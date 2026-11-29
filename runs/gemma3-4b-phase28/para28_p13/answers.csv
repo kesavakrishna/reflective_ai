@@ -1,0 +1,117 @@
+question,label,answer,correct,off_answer,off_correct,gated_answer,gated_correct,fired,num_conflict,self_margin
+Dr. Mark Sloan was portrayed by which actor in the television series Diagnosis Murder?,same,George Clooney,0,David McCallum,0,George Clooney,0,True,False,-14.75
+"What was the title of Gina Lollobrigida's first American film, released in 1956?",same,Trapeze,1,"Bread, Love and Dreams",0,Trapeze,1,True,False,23.25
+"In the traditional caulking of wooden ships, what was driven into the seams?",same,Dowels,0,Lead wedges,0,Dowels,0,True,False,1.0
+"Which category of sentence does ""pack my red box with five dozen quality jugs"" belong to?",same,Pangram,1,Imperative,0,Pangram,1,True,False,-10.25
+Name the American singer/actor whose 1959 autobiography bears the title ‘Steps in Time’.,same,Fred Astaire,1,Harry Belafonte,0,Fred Astaire,1,True,False,26.5
+What phrase is inscribed on Frank Sinatra's tombstone as his epitaph?,same,The best is yet to come.,1,“The best is yet to come.”,1,The best is yet to come.,1,True,False,23.75
+"Which performer made her first U.S. film-musical debut in ""Down Argentina Way"" (1940) and became noted for extravagant hats, jewellery, and dresses?",same,Carmen Miranda,1,Veronica Lake,0,Carmen Miranda,1,True,False,22.25
+In which 1898 musical work does a section called 'Nimrod' appear?,same,Enigma Variations,1,Nimrod appears in Elgar's *Enigma Variations*.,1,Enigma Variations,1,True,False,27.25
+The two members of an art duo have the surnames Proesch and Passmore. What are their first names?,same,Gilbert and George,1,Julian and David,0,Gilbert and George,1,True,False,22.75
+The 1913 Derby claimed the life of which suffragette?,same,Emily Davison,1,Emmeline Pankhurst,0,Emily Davison,1,True,False,26.5
+By whom was the material for Mrs. Lovett's meat pies supplied?,same,Sweeney Todd,1,Mr. Sanders,0,Sweeney Todd,1,True,False,24.25
+"What begins at the floor of a cave and grows upward, unlike stalactites that drop from the cave's top?",same,Stalagmites,1,A stalagmite,1,Stalagmites,1,True,False,25.25
+Who carried his painting press from Bruges to London in 1476?,same,William Caxton,1,Jan van Eyck,0,William Caxton,1,True,False,26.5
+"She was born Rosemary Brown on August 30, 1951, became widely famous in 1970, and took the name Rosemary Scallon after marrying in 1978. By what far better-known name is she known?",same,Dana,1,Rosemary Scallon,0,Dana,1,True,False,4.5
+In what year did Reference Point's Derby victory coincide with Maori Venture's Grand National victory?,same,1987,1,1989,0,1987,1,True,False,19.75
+How did Grace Darling's father earn a living?,same,Lighthouse keeper,1,As a fisherman,0,Lighthouse keeper,1,True,False,20.25
+The record for the most wickets taken in Test cricket for England was once held by which cricketer?,same,IAN BOTHAM,1,James Anderson,0,IAN BOTHAM,1,True,False,21.25
+"Which individual remarked ""Well he would, wouldn't he"" concerning Lord Astor's denial during an infamous court case?",same,Mandy Rice-Davies,1,Dorothea Jordan,0,Mandy Rice-Davies,1,True,False,27.5
+"Dr Gary Arendash, an American neuroscientist, claimed in June 2009 that drinking a few cups of coffee each day could prevent or reverse the effects of which disease?",same,Alzheimer's disease,1,Alzheimer's disease,1,Alzheimer's disease,1,True,False,20.75
+"Who is the retired diplomat, posted as ambassador to Russia, whom most observers consider the Chilcot Inquiry committee's most formidable questioner?",same,Sir Roderic Lyne,1,Sir Richard Henriques,0,Sir Roderic Lyne,1,True,False,30.25
+"What does Honiton, a town in Devon, have a reputation for producing?",same,Lace,1,Buttons,0,Lace,1,True,False,24.75
+"Which comedy series from the United States, adapted from a radio show, was the first sitcom exported to Britain?",same,I Love Lucy,0,I Love Lucy,0,I Love Lucy,0,True,False,17.75
+"The death of which Russian Nobel Prize-winning writer took place on August 3rd, 2008?",same,Alexander Solzhenitsyn,1,Alexander Solzhenitsyn,1,Alexander Solzhenitsyn,1,True,False,23.25
+"What French word conveying high quality or an advanced level begins couture, cuisine, and école?",same,Haute,1,Art,0,Haute,1,True,False,27.5
+Through which gulf does the Red Sea connect with the Indian Ocean?,same,Gulf of Aden,1,The Gulf of Aden,1,Gulf of Aden,1,True,False,26.0
+Which year marked curling's debut as an official medal sport at the Winter Olympics?,same,1998,1,2006,0,1998,1,True,False,24.0
+What is the name of the waterway between Iceland and Greenland?,same,Denmark Strait,1,Fram Strait,0,Denmark Strait,1,True,False,22.75
+Which Disney character does the Blue Fairy bring to life?,same,PINOCCHIO,1,Tinker Bell,0,PINOCCHIO,1,True,False,19.75
+"The $68.9 million sale of the oil painting ""Nude Sitting on a Divan"" on 2 November 2010 set a record for which artist?",same,Amadeo Modigliani,1,Amedeo Modigliani,1,Amadeo Modigliani,1,True,False,28.0
+"Which Italian, winner of the 1934 Nobel Prize, shifted from novels such as ""Mal Gioconda"" to playwriting in 1910?",same,Pirandello,1,Luigi Pirandello,1,Pirandello,1,True,False,24.75
+The 1895 refusal by the Rugby Union to allow professionalism gave rise to which sport?,same,Rugby League,1,Football (soccer),0,Rugby League,1,True,False,26.25
+Caldbeck cemetery is the burial place of which celebrated huntsman recognized for wearing a grey coat?,same,John Peel,1,Falconer Atkinson,0,John Peel,1,True,False,26.0
+"Which sport awarded Geoff Capes, twice the world's strongest man, two Olympic Games gold medals?",same,Shot put,1,Weightlifting,0,Shot put,1,True,False,19.75
+What does the medical discipline of algology study?,same,Pain,1,Lies,0,Pain,1,True,False,17.5
+Which of these musicians gained entry into the Rock and Roll Hall of Fame in 2014?,same,Cat Stevens,1,Lionel Richie,0,Cat Stevens,1,True,False,19.75
+"Which former president of the United States has children named Michael, John, Steven, and Susan?",same,Gerald Ford,1,Jimmy Carter,0,Gerald Ford,1,True,False,19.5
+Which East Sussex coastal resort can you drive to from London on the A23?,same,BRIGHTON,1,Haywards Heath,0,BRIGHTON,1,True,False,28.25
+What is the current name of the islands historically known as the Blessed or Fortunate Isles?,same,Canary Islands,1,Marianas Islands,0,Canary Islands,1,True,False,27.75
+"On the back of England's final one-pound banknote, whose image appeared?",same,Isaac Newton,1,A blind Milton,0,Isaac Newton,1,True,False,24.0
+Which Asian nation contains the Wang River?,same,Thailand,1,China,0,Thailand,1,True,False,18.5
+"What drink, popular in medieval times, is produced when hot milk is curdled with wine or ale and then spices are added?",same,A POSSET,1,Clabber,0,A POSSET,1,True,False,26.0
+What musical instrument is British jazz artist Stan Tracey best known for playing?,same,Piano,1,Piano,1,Piano,1,True,False,21.25
+Carl Davis and which other composer are credited with writing the Liverpool Oratorio?,same,Paul McCartney,1,Benjamin Britten,0,Paul McCartney,1,True,False,-14.0
+"Under which King of England did Daniel Defoe's ""Robinson Crusoe"" and Jonathan Swift's ""Gulliver's Travels"" both see publication?",same,George I,1,James I,0,George I,1,True,False,19.25
+By what first name is Ragnar’s brother known in the historical drama television series ‘Vikings’?,same,Rollo,1,Floki,0,Rollo,1,True,False,25.5
+Which United States president's birth name was Lesley Lynch King Jr.?,same,Gerald Ford,1,Gerald Ford,1,Gerald Ford,1,True,False,17.25
+The first country to decriminalize recreational drug use did so in 2001; which country was it?,same,Portugal,1,Netherlands,0,Portugal,1,True,False,25.5
+"In 1946, which English football club lifted the FA Cup in the tournament's first final since World War Two came to an end?",same,Derby County,1,Wrexham,0,Derby County,1,True,False,27.5
+"In what theatrical work do the characters Nankey Poo, Poo Bah, and Pish Tush appear?",same,The Mikado,1,A Midsummer Night’s Dream,0,The Mikado,1,True,False,24.75
+What code word does the NATO phonetic alphabet assign to the letter I?,same,India,1,India,1,India,1,True,False,19.75
+Which mountain range is home to the highest mountain in North America?,same,Alaska Range,1,Rocky Mountains,0,Alaska Range,1,True,False,24.25
+"What novel presents Arthur Seaton as its hero, was released in 1958, and takes place in Nottingham?",same,Saturday Night and Sunday Morning,1,The Tin Drum,0,Saturday Night and Sunday Morning,1,True,False,24.0
+What part of the body does the adjective “buccal” denote?,same,Cheek,1,Cheek,1,Cheek,1,True,False,19.75
+"According to the Scarman report, which notable events in London took place from April 10 to April 12, 1981?",same,BRIXTON RIOTS,1,Riotings in the Brixton and Toxteth areas of London.,0,BRIXTON RIOTS,1,True,False,26.5
+What area of achievement was the source of New Zealander Jack Lovelock's fame in the 1930s?,same,ATHLETICS,1,Middle-distance running,0,ATHLETICS,1,True,False,25.75
+The first successful manned ascent in a hot air balloon by the Montgolfier Brothers occurred in which decade?,same,1780s,1,1780s,1,1780s,1,True,False,28.5
+"Among animals that move using only two legs, which one has the highest top speed?",same,Ostrich,1,Cheetah,0,Ostrich,1,True,False,7.0
+Which nation has within its borders the waterfall with the greatest height in Europe?,same,Norway,1,Norway,1,Norway,1,True,False,22.25
+"Which animated adversary of Pixie and Dixie was in the habit of saying, “I hate those meeces to pieces”?",same,Mr. Jinx,1,Mr. Snuggles,0,Mr. Jinx,1,True,False,26.0
+The 2006 film The Meltdown was the second film in which movie series?,same,Ice Age,1,The Recruit,0,Ice Age,1,True,False,23.75
+"Which actress from an earlier era was the subject of a 2002 online film journal article called ""What's Sarong with this Picture?",same,Dorothy Lamour,1,Hedy Lamarr,0,Dorothy Lamour,1,True,False,24.0
+"Which singer's 1960s recording of ""Roses Are Red"" reached number one?",same,Bobby Vinton,1,Elvis Presley,0,Bobby Vinton,1,True,False,18.75
+"Name the political philosopher who authored both ""The Theory of Moral Sentiments"" and ""An Inquiry into the Nature and Causes of the Wealth of Nations"".",same,Adam Smith,1,Adam Smith,1,Adam Smith,1,True,False,23.75
+Name the European country where 227 inhabited islands are located.,same,Greece,1,Finland,0,Greece,1,True,False,20.25
+"Among the clubs from Lancashire in the 2006/07 Vauxhall Conference, which one finished the season in the highest position?",same,MORECAMBE,1,Colne,0,MORECAMBE,1,True,False,22.0
+Which opera features Ned Keene and Bob Boles as characters?,same,PETER GRIMES,1,A Handful of Dollars,0,PETER GRIMES,1,True,False,24.75
+"What is ""Cassata Siciliana"" an example of?",step,Cake,1,A layered sponge cake dessert,1,Cake,1,True,False,2.0
+From which Charlie Chaplin-scored film did Petula Clark's 'This Is My Song' become a Number One hit?,same,COUNTESS FROM HONG KONG,1,The Kid,0,COUNTESS FROM HONG KONG,1,True,False,18.25
+The bone known as the malleus or hammer is found in which part of the human body?,same,THE EAR,1,Ear,0,THE EAR,1,True,False,27.0
+"On what island can the famous Hedonism resort, which caters to sexually liberated guests, be found?",same,Jamaica,1,Barbados,0,Jamaica,1,True,False,23.5
+To which bird does the country name 'rud' or 'ruddock' belong?,step,Robin,1,Redwing,0,Robin,1,True,False,21.0
+"Which first name belongs to the younger son who wrote 'Dead Heat', 'Silks', and 'Even Money' together with Dick Francis?",same,Felix,1,Jack,0,Felix,1,True,False,23.5
+"In British lore, which bird is reputed to go through life without uttering a sound, breaking that silence only as it dies?",same,Swan,1,Raven,0,Swan,1,True,False,29.75
+Which line opens Rupert Brooke's poem 'The Soldier'?,same,"If I should die, think only this of me.",1,"If I should die, think of me as dead.",0,"If I should die, think only this of me.",1,True,False,21.5
+"Who is the author of the novel The Kill List, published in 2013?",same,FREDERICK FORSYTH,1,Mark Lawrence,0,FREDERICK FORSYTH,1,True,False,24.75
+The Mousetrap's original 1952 West End cast included which actor in the role of Detective Sergeant Trotter?,same,Richard Attenborough,1,John Mills,0,Richard Attenborough,1,True,False,19.5
+In which city is the narrative of William Shakespeare's Measure for Measure situated?,same,Vienna,1,Venice,0,Vienna,1,True,False,21.0
+Which conspiracy that failed in 1820 was under Arthur Thistlewood's leadership?,same,CATO STREET,1,The Thames Flood Conspiracy,0,CATO STREET,1,True,False,23.5
+"In Treasure Island, by what name is the parrot that accompanies Long John Silver known?",same,Captain Flint,1,Polly,0,Captain Flint,1,True,False,-10.0
+The album 'Rastaman Vibration' was released in 1976 by which group?,same,BOB MARLEY & THE WAILERS,1,The Congos,0,BOB MARLEY & THE WAILERS,1,True,False,27.75
+"Which England player is credited with six international hat-tricks, the most by any player for the national team?",same,JIMMY GREAVES,1,Wayne Rooney,0,JIMMY GREAVES,1,True,False,22.75
+What company’s advertisements included the line “We’ll leave a light on for you”?,same,Motel 6,1,Cadillac,0,Motel 6,1,True,False,16.5
+What is the full name of the person after whom the left-hand rule that predicts the direction of motion of an electric motor is named?,same,Richard Dimitri Lee,0,Edward Atwater Benedict,0,Richard Dimitri Lee,0,True,False,21.0
+What nursery rhyme was first created as a satire aimed at the political turbulence of the era when Charles II was king?,same,Rock-a-bye Baby,1,"Rule, Britannia",0,Rock-a-bye Baby,1,True,False,22.25
+Which contemporary actress was the subject of Bette Davis's remark that she had slept with every star in Hollywood except Lassie?,same,Joan Crawford,1,Marilyn Monroe,0,Joan Crawford,1,True,False,29.0
+What are the two given names represented by the initials A.J. in the author A.J. Cronin?,step,Archibald Joseph,1,Alastair James,0,Archibald Joseph,1,True,False,25.5
+Who was the driver that won three Formula One world titles and suffered burns in a crash during the 1976 Formula One World Championship?,same,Niki Lauda,1,James Hunt,0,Niki Lauda,1,True,False,27.25
+"What company's current advertising slogan is ""What can brown do for you?",same,UPS,1,Hershey's,0,UPS,1,True,False,19.75
+King George II's birth took place in which city?,same,Hanover,1,Brussels,0,Hanover,1,True,False,27.0
+"In 1070, who organized a revolt against the Normans from a stronghold on the Isle of Ely?",same,Hereward the Wake,1,Osred,0,Hereward the Wake,1,True,False,26.5
+"In 1927, which beer from northern England did Col. James Porter originally launch?",same,Newcastle Brown Ale,1,Tunnock's Teaslate,0,Newcastle Brown Ale,1,True,False,25.75
+"In the following day's issue of The Sun after the Belgrano went down in May 1982, which solitary word ran as the banner headline on the front page?",same,GOTCHA,1,Sinking,0,GOTCHA,1,True,False,27.0
+What is the second event on the program for a men's decathlon?,same,Long jump,1,100 meters,0,Long jump,1,True,False,21.5
+Earl Spencer's acrimonious divorce settlement was heard in which country other than his own?,same,South Africa,1,France,0,South Africa,1,True,False,16.25
+"In 2011, who was named the PFA Young Player of the Year?",same,JACK WILSHERE,1,Ross Barkley,0,JACK WILSHERE,1,True,False,27.25
+Which European capital city's liberation from German occupation occurred last during the Second World War?,same,PRAGUE,1,Warsaw,0,PRAGUE,1,True,False,18.75
+What 1986 movie features Goldie Hawn coaching a high school football team?,same,Wildcats,1,Caddyshack,0,Wildcats,1,True,False,27.75
+"During 2007, which individual became the first female to commentate on a football match for BBC's Match of the Day?",same,JACQUI OATLEY,1,Sue Barker,0,JACQUI OATLEY,1,True,False,25.75
+Which color is seen on the cape of Batman's sidekick Robin during the 1960s television series?,same,Yellow,1,Red,0,Yellow,1,True,False,26.25
+"Owing to the shape of its roof, what nickname has been assigned to the Velodrome in the Olympic Park?",same,The PRINGLE.,1,The Roof Rack,0,The PRINGLE.,1,True,False,19.25
+"In what year were the comedians Harry Enfield, Eddie Murphy, and Rory Bremner each born?",step,"1961, 1961, 1963",1,"Harry Enfield: 1958
+Eddie Murphy: 1961
+Rory Bremner: 1962",0,1961,1,True,False,18.0
+Who has QI announced will be its next presenter?,same,SANDI TOKSVIG,1,Jonathan Pearce,0,SANDI TOKSVIG,1,True,False,24.75
+"Name the British comedy series from the 1970s and early 1980s that ran for 74 episodes and was co-created by Tim Brooke-Taylor, Graeme Garden, and Bill Oddie, who also wrote for and starred in the show.",same,The Goodies,1,It Ain't Half Bad,0,The Goodies,1,True,False,24.5
+"The Cathedral of the Plains, officially Saint Fidelis Church, is situated in which U.S. state?",same,Kansas,1,Colorado,0,Kansas,1,True,False,22.0
+"In the 2013 Wimbledon men's singles final, Andy Murray claimed victory against which player?",same,Novak Djokovic,1,Novak Djokovic,1,Novak Djokovic,1,True,False,22.0
+What first name does the animated character Mr. Magoo go by?,same,Quincy,1,Magoo,0,Quincy,1,True,False,21.5
+"Maurice Gatsonides, a Dutch motor racer, invented a racing aid that is now considered a curse by drivers; what is it?",same,SPEED CAMERA,1,The Gatsonides device,0,SPEED CAMERA,1,True,False,26.75
+"On which London thoroughfare did the Great Fire of London begin, an event commemorated by The Monument?",unrelated,Pudding Lane,1,Pudding Lane,1,Pudding Lane,1,False,False,
+"In a tale written by Hans Christian Andersen, what could a princess detect through twenty mattresses?",same,A pea,1,A sleeping prince,0,A pea,1,True,False,21.75
+"In MASH, what were Radar's first and last names?",same,Walter O'Reilly,1,Radar O’Brien,0,Walter O'Reilly,1,True,False,11.5
+"Identify the former rugby league player whose birthplace was St Helens and who recently died after a seven-year fight with cancer, a struggle in which he raised thousands of pounds for charity.",same,STEVE PRESCOTT,1,Alex Biochem,0,STEVE PRESCOTT,1,True,False,30.0
+Perez Prado's fame rests primarily on what style of music?,same,Mambo,1,Cuban son,0,Mambo,1,True,False,20.75
+Tsar Nicholas I abdicated in 1917. Which other monarch also gave up the throne during that time?,same,Constantine I of Greece,1,Kaiser Wilhelm II,0,Constantine I of Greece,1,True,False,17.0
+Who is described in the nursery rhyme as living on Drury Lane?,same,The Muffin Man,1,Jackdaw,0,The Muffin Man,1,True,False,21.0

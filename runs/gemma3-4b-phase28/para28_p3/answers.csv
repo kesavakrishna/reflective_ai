@@ -1,0 +1,105 @@
+question,label,answer,correct,off_answer,off_correct,gated_answer,gated_correct,fired,num_conflict,self_margin
+Which attorney acted as defense counsel for Leopold and Loeb when they were tried for murder in 1924?,same,CLARENCE DARROW,1,Clarke Gray,0,CLARENCE DARROW,1,True,False,27.25
+"From what musical did the popular song ""If I Were a Rich Man"" originate?",unrelated,The Lion King,0,The Lion King,0,The Lion King,0,False,False,
+Which writer convicted of sodomy was sentenced to hard labor?,same,Oscar Wilde,1,Walt Whitman,0,Oscar Wilde,1,True,False,26.5
+Which disc jockey was the first to take to the airwaves on Radio 1 in 1967?,same,Tony Blackburn,1,Kenny Everett,0,Tony Blackburn,1,True,False,26.5
+In which European nation do the World Bog Snorkelling Championships take place each year?,same,Wales,1,Wales,1,Wales,1,True,False,27.0
+"Between 907 and 1125 CE, which dynasty held authority over lands comprising present-day Mongolia, portions of the Russian Far East, northern Korea, and all of Manchuria in northern China?",same,Liao,1,The Yuan Dynasty,0,Liao,1,True,False,26.5
+"After 23 years on television, America's Most Wanted is ending. Who has hosted the show since it first began?",same,John Walsh,1,Walter Cronkite,0,John Walsh,1,True,False,28.75
+"Which London building, constructed for the Great Exhibition, was the site where the Duke of Wellington recommended to Queen Victoria that sparrowhawks be employed for bird control?",same,Crystal Palace,1,Crystal Palace,1,Crystal Palace,1,True,False,25.75
+Who was it that served as Shadow Home Secretary in November 2007?,same,Yvette Cooper,0,Yvette Cooper,0,Yvette Cooper,0,True,False,27.5
+"What comedy written by Shakespeare is situated in Messina, Italy?",same,MUCH ADO ABOUT NOTHING,1,The Comedy of Errors,0,MUCH ADO ABOUT NOTHING,1,True,False,28.0
+What breed of dog does the animated series portray Scooby-Doo as?,same,Great Dane,1,Great Dane,1,Great Dane,1,True,False,21.25
+Which day does the Christian calendar identify as the first day of Holy Week?,same,Palm Sunday,1,Wednesday,0,Palm Sunday,1,True,False,22.0
+Name the horse that finished first in the 2013 English Grand National at Aintree.,same,Auroras Encore,1,Cue Money,0,Auroras Encore,1,True,False,24.0
+"In the UK charts, which Bill Wyman solo single ranked above every other solo release issued by a Rolling Stone?",same,Je Suis un Rock Star,1,"""Celebration""",0,Je Suis un Rock Star,1,True,False,20.25
+"Who was serving as Speaker of the House of Commons prior to Betty Boothroyd taking up the role on April 27th, 1992?",same,James Foulkes,0,David Hunt,0,James Foulkes,0,True,False,-4.5
+Name the novel in which Catherine Earnshaw becomes Edgar Linton's wife.,same,WUTHERING HEIGHTS,1,*Pride and Prejudice*,0,WUTHERING HEIGHTS,1,True,False,22.5
+An abscess known as quinsy affects which paired structures at the back of the throat?,same,Tonsils,1,Palatine tonsils and nasopharyngeal tonsils,1,Tonsils,1,True,False,0.0
+The sitcom ‘Allo ‘Allo!’ featured a character named René—what was his last name?,same,ARTOIS,1,Delacroix,0,ARTOIS,1,True,False,24.75
+Rebekah Brooks was married to which person from 2002 until 2009?,same,Ross Kemp,1,Charles Moore,0,Ross Kemp,1,True,False,16.0
+Who was the first person to present 'Top of the Pops'?,same,Jimmy Saville,1,Tomfoolery,0,Jimmy Saville,1,True,False,20.25
+Name the film from 2001 in which Joseph Fiennes and Ed Harris appear as snipers on opposing sides during the Battle of Stalingrad.,same,Enemy at the Gates,1,One Shot,0,Enemy at the Gates,1,True,False,26.75
+"Which individual has vowed to end Will Kane's life in the film High Noon, where Kane is played by Gary Cooper?",same,Frank Miller,1,Bart Sayles,0,Frank Miller,1,True,False,26.5
+For what product did Millais's painting 'Bubbles' serve as an advertising image for many years?,same,Pears Soap,1,British Gum,0,Pears Soap,1,True,False,25.5
+"Which future occupant of the White House, born on October 27, 1858, spent time as a North Dakota rancher and was appointed assistant Secretary of the Navy in 1899 before becoming the 26th U.S. president?",same,Theodore Roosevelt,1,William Howard Taft,0,Theodore Roosevelt,1,True,False,27.5
+What television quiz show gave a dustbin to its losing contestants as the consolation prize?,same,3-2-1,1,Hollywood Fortune,0,3-2-1,1,True,False,21.25
+What was the first movie sequel to be awarded the Academy Award for Best Picture?,same,The Godfather Part II,1,Gone with the Wind,0,The Godfather Part II,1,True,False,21.75
+"Which singer's 1980s single ""Hold On to the Nights"" became a number-one hit?",same,Richard Marx,1,Tom Petty,0,Richard Marx,1,True,False,24.25
+Which person serves as Countdown's on-screen lexicographer and adjudicator and has spent more time with the team than any other member?,same,Susie Dent,1,Dictionary Dave,0,Susie Dent,1,True,False,27.0
+"Identify the county bordered by Northumberland, County Durham, North Yorkshire, and Lancashire.",same,CUMBRIA,1,Yorkshire,0,CUMBRIA,1,True,False,27.25
+"What BBC television sitcom, featuring a retired security guard, used 37 Wyngate Drive as its setting for series one and 19 Riverbank as its setting for the final five series?",same,One Foot In The Grave,1,Only Fools and Horses,0,One Foot In The Grave,1,True,False,25.5
+In the catalog of which composer does the fifth symphony carry the nickname “The Reformation”?,same,Felix Mendelssohn,1,Beethoven,0,Felix Mendelssohn,1,True,False,21.25
+"Within the plant kingdom, under what classification are mosses placed?",same,Bryophyta,1,Bryophyte,0,Bryophyta,1,True,False,22.5
+Which robot serves as co-pilot on the XL5 in the children's television series Fireball XL5?,same,Robert the Robot,1,Easyway,0,Robert the Robot,1,True,False,20.75
+"What category do Jimmy Reed, Skip James, Elmore James, and Big Bill Broonzy belong to?",same,Blues musicians,1,Blues,0,Blues musicians,1,True,False,20.0
+What first name does Jonathan Swift's fictional character Gulliver have?,same,Lemuel,1,Gulliver,0,Lemuel,1,True,False,27.5
+Which performer is assigned the part of Nellie Forbush in the 2001 remake of the movie South Pacific?,same,Glenn Close,1,Francesca Reyes,0,Glenn Close,1,True,False,22.75
+Name the swimmer representing Great Britain who earned gold medals in the 400-meter and 800-meter freestyle at the 2008 Olympic Games.,same,Rebecca Adlington,1,Bradley Strauch,0,Rebecca Adlington,1,True,False,24.5
+What is the colour of the star on Liberia's national flag?,same,White,1,Red,0,White,1,True,False,21.75
+"For whose path-breaking work did St Thomas's Abbey in Brno, Czech Republic, serve as the scene from 1856 to 1863?",same,Gregor Mendel,1,Antonín Dvořák,0,Gregor Mendel,1,True,False,21.0
+"At the 1997 funeral service for Diana, Princess of Wales, who led the prayers while serving as Archbishop of Canterbury?",same,George Carey,1,Rowan Williams,0,George Carey,1,True,False,30.5
+"Keith Waterhouse created it, Tom Courtenay played it in a film, and Jeff Rawle played it on television. What is it?",unrelated,The Grim Reaper,0,The Grim Reaper,0,The Grim Reaper,0,False,False,
+Which British band's name comes from a South African football club?,same,Kaiser Chiefs,1,Queen,0,Kaiser Chiefs,1,True,False,23.75
+Which player scored the match-winning goal in the 2013 FA Cup final?,unrelated,Oriol Romeu,0,Oriol Romeu,0,ASHTON UNDERWOOD,0,True,False,-12.25
+"Who, in a poetic tale, crossed the sea to the land where the bong-tree grows?",same,The owl and the pussycat,1,The Wanderer,0,The owl and the pussycat,1,True,False,18.5
+Who currently holds fifth place in the British line of succession and is the elder daughter of the Duke of York?,unrelated,Princess Charlotte of Wales,0,Princess Charlotte of Wales,0,Princess Charlotte of Wales,0,False,False,
+"What country has a skyline visible across the strait from Tanjung Piai, the southernmost point of mainland Asia?",same,Singapore,1,Malaysia,0,Singapore,1,True,False,24.75
+Which Chinese-American detective's first novel appearance was in Earl Derr Biggers' 1925 'The House Without A Key'?,same,Charlie Chan,1,Charlie Chan,1,Charlie Chan,1,True,False,29.25
+"In what 2008 Western do Ed Harris and Viggo Mortensen appear as lawmen, Jeremy Irons as a rancher, and Renee Zellweger as a piano-playing widow?",same,Appaloosa,1,The Assassination of Jesse James by the Coward Robert Ford,0,Appaloosa,1,True,False,23.0
+"On the cover of The Smiths' album The Queen Is Dead, which French actor is depicted?",same,Alain Delon,1,Alain Delon,1,Alain Delon,1,True,False,24.75
+With which team was Babe Ruth affiliated when he connected for his final Major League home run?,same,Boston Braves,1,Boston Red Sox,0,Boston Braves,1,True,False,24.0
+Cockney rhyming slang uses ‘Boat Race’ to mean which part of the body?,same,Face,1,Face,1,Face,1,True,False,21.25
+Which British university led the way in 1878 by enabling women to earn any degree it offered?,same,LONDON,1,Cambridge,0,LONDON,1,True,False,11.5
+"The film Lawrence of Arabia, directed by David Lean, first appeared in theaters during which decade?",same,1960's,1,1962,0,1960's,1,True,False,26.25
+Mick Jagger married Jerry Hall on which Far Eastern island?,same,BALI,1,Bora Bora,0,BALI,1,True,False,26.5
+Which creatures does the croquet match in 'Alice's Adventures in Wonderland' use as substitutes for the balls?,step,Hedgehogs,1,Hares and beatles,0,Hedgehogs,1,True,False,20.75
+"Which contemporary author created the character Dirk Pitt, who features in his novels?",same,Clive Cussler,1,Clive Cussler,1,Clive Cussler,1,True,False,22.0
+"To which king of the UK did the sobriquet ""The Uncle of Europe"" apply?",same,Edward VII,1,Edward VII,1,Edward VII,1,True,False,24.75
+The Tina Turner Highway in Tennessee runs between Brownsville and which town?,same,Nutbush,1,Oak Ridge,0,Nutbush,1,True,False,30.75
+Which British Prime Minister most recently represented a constituency in Wales?,same,MARK HARPER,0,Mark Drakeford,0,MARK HARPER,0,True,False,21.25
+Which popular newsreader's resignation from ITN occurred in 1979?,same,REGINALD BOSANQUET,1,Frank Bumbury,0,REGINALD BOSANQUET,1,True,False,23.25
+Which Peerage rank is below every other rank?,same,Baron,1,Baron,1,Baron,1,True,False,6.0
+"In The Scaffold's 'Lily the Pink', who is the individual associated with 'terrible freckles'?",same,Jennifer Eccles,1,Mr. and Mrs. Pumblechug.,0,Jennifer Eccles,1,True,False,24.5
+"Which boxer, a former world heavyweight champion, signed up for Celebrity Big Brother in 2014?",same,Evander Holyfield,1,Mike Tyson,0,Evander Holyfield,1,True,False,25.75
+What first name did the poet Mr. Pope (1688-1744) have?,same,ALEXANDER,1,John,0,ALEXANDER,1,True,False,23.5
+The Khyber Pass extends for approximately how many miles?,same,33,1,Approximately 55 miles,0,33,1,True,False,21.0
+"Excluding the Queen, which individual was depicted in the portrait on the obsolete one-pound banknote?",same,Isaac Newton,1,William Gladstone,0,Isaac Newton,1,True,False,22.0
+Which role did Bonnie Langford play in Just William?,same,Violet Elizabeth Bott,1,She played the role of Miss Pettifer in the 1980s television series.,0,Violet Elizabeth Bott,1,True,False,21.75
+In what year did the law in the United Kingdom first require people in the front seats of cars to wear seat belts?,same,1983,1,1981,0,1983,1,True,False,23.25
+"Golfers use it, it names a space vehicle, and it was once the title of a boys' comic. What word is it?",same,Eagle,1,Orbit,0,Eagle,1,True,False,21.25
+"Which village contains The Bull, the pub featured in the programme known as an everyday tale of country folk?",same,Ambridge,1,Haughmond,0,Ambridge,1,True,False,24.75
+For which singer was 'Take A Bow' a number one hit in 2008?,same,Rihanna,1,Gladys Knight,0,Rihanna,1,True,False,19.25
+"In a traditional English proverb, what quantity of bread is said to be better than none?",same,HALF A LOAF,1,A loaf.,0,HALF A LOAF,1,True,False,27.25
+"Apart from the common seal, what is the other seal species that is indigenous to the United Kingdom, given that exactly two seal species are indigenous there?",same,Grey Seal,1,Grey seal,1,Grey Seal,1,True,False,15.5
+"Which individual did Heinz honor through his 1963 song ""Just Like Eddie""?",same,Eddie Cochrane,1,Eddie Fisher,0,Eddie Cochrane,1,True,False,23.5
+"On the night of May 30th–31st, 1942, which urban center was bombed in the first operation to deploy one thousand aircraft?",same,Cologne,1,Dortmund,0,Cologne,1,True,False,23.75
+'Bunthorne's Bride' is the subtitle of which Gilbert and Sullivan operetta?,same,PATIENCE,1,Ruddigore,0,PATIENCE,1,True,False,22.25
+"In June 1939, a submarine was lost in Liverpool Bay; what was its name?",same,Thetis,0,HMSartan,0,Thetis,0,True,False,23.0
+In which English location did the actor Nigel Hawthorne first see the light of day?,same,Coventry,1,"Springfield, Cornwall",0,Coventry,1,True,False,23.25
+"In the Scottish legal system, what position corresponds to that of an English barrister?",same,Advocate,1,Solicitor,0,Advocate,1,True,False,22.0
+Which British fashion designer was tasked by Stanley Kubrick with designing the costumes for 2001: A Space Odyssey?,same,Hardy Amies,1,Mary Quant,0,Hardy Amies,1,True,False,24.75
+Which competitor was victorious at the European Ladies' Three-Day Event Championship staged at Burghley in 1971?,same,PRINCESS ANNE,1,Lucinda Prior-Palmer,0,PRINCESS ANNE,1,True,False,27.5
+What is the name of the TV personality who is the current Chief Scout?,same,Bear Grylls,1,Bear Grylls,1,Bear Grylls,1,True,False,25.75
+"Which singing actress had a chart hit with ""Santa Baby,"" took the role of Catwoman, and died on December 25, 2008?",same,Eartha Kitt,1,Eartha Kitt,1,Eartha Kitt,1,True,False,26.75
+Great Britain's army engaged in battle with the forces of which country at the Battle of Ghuznee in 1839?,same,Afghanistan,1,Persia,0,Afghanistan,1,True,False,22.0
+Which city hosted the Summer Olympic Games two times before any other city did?,unrelated,Athens,0,Athens,0,Athens,0,True,True,15.0
+"In which town does a Crab Fair stage a world-famous gurning competition, or face-pulling contest?",same,Egremont,1,Devon,0,Egremont,1,True,False,23.0
+Which London Underground station does EastEnders feature?,same,Walford East,1,Liverpool Street Station,0,Walford East,1,True,False,21.0
+"Which Doctor Who adversary's portrayers include Roger Delgado, Anthony Ainley, Eric Roberts, and other actors?",same,The Master,1,The Daleks,0,The Master,1,True,False,28.0
+Which song reached the Christmas number-one spot in 1983 for the British vocal group The Flying Pickets?,same,Only You,1,“Father Christmas”,0,Only You,1,True,False,26.75
+The Bells of Shandon are housed in the Church of St Anne; in which Irish city is that church located?,same,CORK,1,Cork,1,CORK,1,True,False,26.0
+What screen name did the actor Bernard Schwarz use?,same,Tony Curtis,1,BernieS,0,Tony Curtis,1,True,False,27.75
+What common name does the religious order first called the Poor Ladies of San Damiano go by?,step,POOR CLARES,1,Dominicans,0,POOR CLARES,1,True,False,22.0
+The Rifleman featured Chuck Connors as which character?,same,Lucas McCain,1,Rocky Malory,0,Lucas McCain,1,True,False,26.0
+Who holds the record for the most James Bond movie appearances?,same,Roger Moore,1,Roger Moore,1,Roger Moore,1,True,False,25.25
+"In which battle did the last Saxon king, Harold II, perish?",same,Battle of Hastings,1,Hastings,0,Battle of Hastings,1,True,False,25.0
+"Up until 1954, the Javelin and Jupiter models were built by which Bradford car manufacturer?",same,Jowett,1,William Cars,0,Jowett,1,True,False,24.25
+For which English football club does the Sports Direct Arena host home matches?,same,NEWCASTLE UNITED,1,Nottingham Forest,0,NEWCASTLE UNITED,1,True,False,23.25
+"Which Japanese discipline, like judo, subdues opponents through a combination of non-resistance, grappling, and throws?",same,Aikido,1,Aikido,1,Aikido,1,True,False,22.0
+"Franklin D. Roosevelt never said, ""The only thing we have to fear is the enemy."" What are the actual words of the quotation?",step,The only thing we have to fear is FEAR ITSELF.,1,“The only thing we have to fear is fear itself.”,1,The only thing we have to fear is FEAR ITSELF.,1,True,False,14.5
+"The column ""Signal Failures"" is written by Dr. B. Ching; which magazine prints it?",same,PRIVATE EYE,1,Microwave Journal,0,PRIVATE EYE,1,True,False,24.0
+Which animal does the adjective 'leporine' refer to?,same,Hare,1,Rabbit,0,Hare,1,True,False,23.5
+What is the youngest age at which a female can legally marry in Kuwait?,same,15 years.,1,18,0,15 years.,1,True,False,25.25
+"Which island group in the North Indian Ocean is made up of 1,196 islands, with each individual island measuring no more than five square miles?",same,Maldives,1,Maldives,1,Maldives,1,True,False,25.5
+"During the years 2011 to 2017, who was the Prime Minister of the Irish Republic?",same,Enda Kenny,1,Enda Kenny,1,Enda Kenny,1,True,False,-1.5

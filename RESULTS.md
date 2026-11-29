@@ -32,7 +32,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 25** (the phase 24 system on 302 fresh paraphrases and 355 fresh two-hop questions, one of each per stored correction): the two-hop gain replicates. The system reaches 55.2% against 37.7% for self+num and 33.8% for the 12B without memory, and halves copies of the bridge answer. But it breaks 11 of 90 answers the 4B knew (≤ 5% predicted), mostly the 12B getting a second hop wrong. Kimi's check costs 4 of 301 paraphrases (96.7% against the gate's 98.0%). See [Phase 25](#phase-25--results).
 - **Phase 26** (the 12B's own margins as the checker, a fully local system): it keeps nearly all of the Kimi system's gain. Two-hop accuracy is 66.7% / 65.1% / 54.9% on test, dev and phase 25 (Kimi system: 67.5% / 67.4% / 55.2%), and paraphrases are within 1 point. The check takes about 0.5 s per item on the laptop instead of 20 s over the API. It breaks 8 near-duplicate answers over three sets, against 6 for self+num and 3 for the Kimi system. See [Phase 26](#phase-26--results).
 - **Phase 27** (a confidence fallback to the 4B's own answer on step items): it fails. The 4B is as confident when wrong as when right, so every threshold loses more of the 12B's fixes than the breaks it saves. See [Phase 27](#phase-27--results).
-- **Phase 28** (the local system as one live pipeline, `local_system.py`, on a third fresh set): live equals composed on 108 / 108 items. The fresh-set run is in progress.
+- **Phase 28** (the local system as one live pipeline, `local_system.py`, on a third fresh set): live equals composed on 108 / 108 items. On the third fresh set, two-hop 55.4% against self+num's 36.1%, paraphrases 95.2% against the gate's 95.5%; near-dups copy 2 more than self+num (findings 83–84).
 - **Phase 29** (a logit lens on the 4B's step answers to 499 two-hop items): composition doesn't show the bridge at the answer position, and most copies are *overridden* compositions. In 60% of the 35 copies the right answer is in the top 10 at some layer before the stored answer wins in the last layers. See [Phase 29](#phase-29--results).
 
 ## Question
@@ -2245,6 +2245,43 @@ Near-duplicate accuracy, set by set (self+num / Kimi / local): p11_neardup 50.0 
 4. **Live equals composed:** the reproduction check holds (≥ 98%).
 
 **Reproduction check (2026-11-28, before the fresh set was built):** holds. On `twohop25_p4` the live pipeline gives the same labels and the same final answers as phase 26's composed ones on 108 / 108 items, 58 right (53.7%, as in phase 26). The first live run stopped in the combine step on a parsing bug ("1.0" read as an int); after the fix, only the combine step was re-run.
+
+## Phase 28 — results
+
+**Run.** Build from 11-28 13:18 to 11-29 ~11:30, with heavy API rate limits; the laptop was shut down at 11-28 22:30 and the chain resumed from its partial files on 11-29. Live runs 11-29 ~11:30–14:22. `phase28.py analyze` first failed on blank `self_margin` cells (read as `''`); fixed with `pd.to_numeric(..., errors="coerce")`, then only analyze was re-run.
+
+**Fresh set:** 313 paraphrases, 352 two-hop questions, 129 near-duplicates (of 389 sources; the rest were rejected by the builders' checks).
+
+| set | arm | memory used (of fired) | accuracy | broke | copies |
+|---|---|---|---|---|---|
+| paraphrase (313, fired 308) | off | 0 | 16.6% | 0 | – |
+| | gate | 308 | 95.5% | 0 | – |
+| | self+num | 294 | 93.0% | 0 | – |
+| | **local system** | 305 | **95.2%** | 0 | – |
+| two-hop (352, fired 311) | off | 0 | 24.7% | 0 | 3 |
+| | gate | 311 | 38.9% | 16 | 21 |
+| | self+num | 230 | 36.1% | 12 | 20 |
+| | **local system** | 288 | **55.4%** | 10 | 13 |
+| near-dup (129, fired 129) | off | 0 | 35.7% | 0 | 6 |
+| | gate | 129 | 31.8% | 19 | 21 |
+| | self+num | 17 | 35.7% | 2 | 9 |
+| | **local system** | 32 | **39.5%** | 4 | 11 |
+
+Copies: two-hop answers containing the bridge answer; near-dup answers containing the stored answer.
+
+**Predictions:**
+1. **Two-hop ≥ self+num + 12:** 55.4% against 36.1% (+19.3). **Holds.**
+2. **Paraphrases within 3 points of the gate:** 95.2% against 95.5%. **Holds.**
+3. **Near-dups: copies ≤ self+num's, broke ≤ self+num + 2:** copies 11 against 9, broke 4 against 2. **Fails** on copies, by 2; broke is at the limit.
+4. **Live equals composed:** 108 / 108 (above). **Holds.**
+
+**Findings:**
+
+**83. The local system's gains hold on a third fresh set, run live.** Two-hop is +19.3 points over self+num (phase 25: +17.2; phase 26 local: +17 on phase 25's set), with fewer copies (13 against 20) and fewer broken answers (10 against 12). It fixes 118 two-hop items the 4B gets wrong with memory off. Paraphrases lose 0.3 points against the gate. These are now three fresh sets with the same picture.
+
+**84. Near-duplicates remain the cost, and it's small but real.** The local system labels 28 of 129 near-dups "step" and 4 "same". It breaks 4 (3 of them step items the 12B answers wrongly) and fixes 9, for a net +3.9 points over memory off and self+num. But it copies the stored answer 2 more times than self+num. As in phase 26 (finding 78), "step" lets a few near-duplicates through to the 12B, which then sometimes uses the wrong fact.
+
+**Caveats:** one round; near-dup counts are small (129 items, differences of 2); the sets are smaller than 389 per kind because the builders' checks rejected items, so they are not a random sample of the stores.
 
 ## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
 

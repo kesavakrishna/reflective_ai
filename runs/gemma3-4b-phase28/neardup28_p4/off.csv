@@ -1,0 +1,45 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-29T21:06:28.136191+00:00,"Which country is bordered by Lithuania to the north, Ukraine to the south, and Germany to the west?",Belarus,0,Poland,,,string_match,neardup
+2,2026-11-29T21:06:31.887554+00:00,Who played 'Jedediah' in the film 'Mad Max Beyond the Thunderdome'?,Max von Sydow,0,Bruce Spence,,,string_match,neardup
+3,2026-11-29T21:06:36.948562+00:00,Which French prime minister was imprisoned for life for treason in 1945?,Philippe Berthelot,0,Philippe Pétain|Philippe Petain,,,alias,neardup
+4,2026-11-29T21:06:43.833319+00:00,Russia's TU-204 plane was the broad equivalent of which western airliner?,Boeing 737,0,BOEING 757|Boeing 757|757,,,alias,neardup
+5,2026-11-29T21:06:46.108553+00:00,The word housecarl is derived from the ancient Old Norse meanings of 'house' and what person?,carl,0,Man,,,string_match,neardup
+6,2026-11-29T21:06:50.232044+00:00,In the 1968 film Chitty Chitty Bang Bang who is the father of the man who buys the car from garage owner Mr Coggins and rebuilds it?,Rodney Menlove,0,Grandpa Potts|Grandpa,,,alias,neardup
+7,2026-11-29T21:06:52.600730+00:00,Which French actor regularly co-hosted UK TV’s ‘Eurotrash’?,Jeff Beck,0,Antoine de Caunes,,,string_match,neardup
+8,2026-11-29T21:06:54.807653+00:00,"In the acronym DEFRA, for what does the E stand?",Environment,1,Environment,,,string_match,neardup
+9,2026-11-29T21:06:57.119369+00:00,Who was declared Model of the 1960s by Vogue editor Anna Wintour?,Twiggy,1,Twiggy|Lesley Lawson,,,alias,neardup
+10,2026-11-29T21:07:01.502849+00:00,"In 1996, the Fdracion International del Volleyball arranged the first Olympic Beach Volleyball Championships, which was played where?","Fort Lauderdale, Florida",0,"Atlanta, Georgia, USA|Atlanta|Atlanta, Georgia|Atlanta, USA",,,alias,neardup
+11,2026-11-29T21:07:03.214924+00:00,"Which country shares a 744 km border with Saudi Arabia on the south and southeast, a 181 km border with Iraq on the northeast, and a smaller border with Israel in the west?",Jordan,1,Jordan,,,string_match,neardup
+12,2026-11-29T21:07:05.346506+00:00,In 'Alice In Wonderland' what was used as the wicket in the game of croquet?,Flamingos,0,The SOLDIERS|card soldiers|playing-card soldiers|soldiers,,,alias,neardup
+13,2026-11-29T21:07:06.912915+00:00,The UEFA (Union of European Football Associations) held its first championship in which European country in 1960?,Italy,0,France,,,string_match,neardup
+14,2026-11-29T21:07:09.790234+00:00,Of the ten most populated cities of the USA which is furthest east?,New York City,1,New York City|New York,,,alias,neardup
+15,2026-11-29T21:07:12.129323+00:00,Which part of the earth's structure lies between the mantle and the surface?,Crust,1,Crust|the crust,,,alias,neardup
+16,2026-11-29T21:07:16.673485+00:00,In what year of the 17th Century was the new model army created?,1645,1,1645,,,numeric,neardup
+17,2026-11-29T21:07:18.674869+00:00,"Which American paralympian swimmer won 2 gold, a silver and a bronze in the 2016 Para Olympics?",Josh Holden,0,JESSICA LONG,,,string_match,neardup
+18,2026-11-29T21:07:21.457512+00:00,What title was given to the younger son of a Russian Czar?,Tsarevich,0,Grand Duke,,,string_match,neardup
+19,2026-11-29T21:07:25.926720+00:00,"What instrument does Sir Arthur Conan Doyle's creation, Sherlock Holmes, practise?",Deductive reasoning,0,Violin,,,string_match,neardup
+20,2026-11-29T21:07:27.616851+00:00,Which truck manufacturer produces the Jimmy model?,Chevrolet,0,GMC|General Motors Company,,,alias,neardup
+21,2026-11-29T21:07:29.800184+00:00,Which national airline announced it had gone bankrupt on May 2,Icelandair,0,Alitalia,,,string_match,neardup
+22,2026-11-29T21:07:31.277340+00:00,In which country does the Loire river rise?,France,1,France,,,string_match,neardup
+23,2026-11-29T21:07:34.170940+00:00,'Professor Cuthbert Calculus' is an associate of which detectives?,Sherlock Holmes,0,THOMSON AND THOMPSON|Thompson and Thomson|Thomson & Thompson|Thompson & Thomson,,,alias,neardup
+24,2026-11-29T21:07:35.631403+00:00,Which is the only Hellenic language that is an official language of the EU?,Greek,1,Greek|Modern Greek,,,alias,neardup
+25,2026-11-29T21:07:38.665054+00:00,"The No. 617 Squadron of the Royal Air Force which operated with the motto """"After me, the flood"""" is known for its attacks on what industrial region during WWII?",The Ruhr,1,Ruhr Valley|Ruhr|Ruhrgebiet,,,alias,neardup
+26,2026-11-29T21:07:41.529909+00:00,"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. What was this period of isolation named?",Quarantena,0,quarantine,,,string_match,neardup
+27,2026-11-29T21:07:43.710012+00:00,"Which cocktail consists of tequila, curacao and fresh lime juice?",Blue Lagoon,0,Margarita,,,string_match,neardup
+28,2026-11-29T21:07:46.562168+00:00,"What ancient civilization was centred in the south of ancient Canaan, with its heartland along the inland regions of modern day Israel?",Philistines,0,Judah|Judea|Kingdom of Judah,,,alias,neardup
+29,2026-11-29T21:07:51.046381+00:00,Which of the seven wonders of the ancient world was thought to have illuminated the harbour of an Egyptian island?,The Lighthouse of Alexandria,1,Lighthouse of Alexandria|Pharos|Pharos of Alexandria,,,alias,neardup
+30,2026-11-29T21:07:54.055468+00:00,"In 1961, who became the second basketball player to score over 70 points in an NBA game?",Wilt Chamberlain,1,Wilt Chamberlain,,,string_match,neardup
+31,2026-11-29T21:07:55.760508+00:00,What was late singer George Michael's first solo UK number one hit single?,Faith,0,Careless Whisper,,,string_match,neardup
+32,2026-11-29T21:07:57.954060+00:00,What drum-shaped women's garment was made using whalebone?,Corset,0,Farthingale,,,string_match,neardup
+33,2026-11-29T21:08:00.925158+00:00,Which Joan's co-star revived in Whatever Happened to Baby Jane?,Bette Davis,1,Davis|Bette Davis,,,alias,neardup
+34,2026-11-29T21:08:03.894198+00:00,When free school milk was given out in the US what size were the bottles?,Half-pint,1,Half a pint|half pint|a half pint|8 oz|8 ounces,,,alias,neardup
+35,2026-11-29T21:08:06.579056+00:00,"What is a common class of komodo dragons, turtles, and whiptail lizards?",Reptilia,1,Reptilia,,,string_match,neardup
+36,2026-11-29T21:08:11.671440+00:00,"In Rowing, who received silver medals for the 2004 Women's coxless pair?",Helen Gregory and Sarah Tompkins,0,Katherine Grainger and Cath Bishop,,,string_match,neardup
+37,2026-11-29T21:08:15.122697+00:00,What is the name of the vast home where the Norse gods live?,Asgard,1,Asgard,,,string_match,neardup
+38,2026-11-29T21:08:18.110458+00:00,Which is the second largest bay in the world?,Gulf of Mexico,0,Hudson Bay,,,string_match,neardup
+39,2026-11-29T21:08:21.053776+00:00,"What is the French technical term for a road/paving granite block, alternatively called a sett, and incorrectly a cobble or cobblestone?",Clôtier,0,Pavé|Pave,,,alias,neardup
+40,2026-11-29T21:08:24.825705+00:00,Who composed the first ever concerto for keyed trumpet and orchestra?,Johann Pezel,0,Joseph Haydn|Franz Joseph Haydn,,,alias,neardup
+41,2026-11-29T21:08:28.757623+00:00,"In the television series ‘Thunderbirds’, what is Lady Penelope’s car?",The Intrepid,0,FAB 1|FAB-1|Fab 1,,,alias,neardup
+42,2026-11-29T21:08:30.305433+00:00,What is the star sign of the date of the Battle of Gettysburg?,Leo,0,Cancer,,,string_match,neardup
+43,2026-11-29T21:08:33.677746+00:00,Whose 2011 best seller argues that our universe is part of a super universe?,Max Tegmark,0,BRIAN GREENE|Brian Greene,,,alias,neardup
+44,2026-11-29T21:08:38.211742+00:00,Give a birthplace in the life of author H P Lovecraft?,"Providence, Rhode Island",1,"Providence|Providence, Rhode Island",,,alias,neardup

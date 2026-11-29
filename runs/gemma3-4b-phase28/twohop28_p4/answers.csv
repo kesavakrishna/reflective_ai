@@ -1,0 +1,109 @@
+question,label,answer,correct,off_answer,off_correct,gated_answer,gated_correct,fired,num_conflict,self_margin
+In what year did the TV series about FBI agent Don Eppes and his mathematical genius brother Charlie end?,step,2010,1,2009,0,2010,1,True,False,9.75
+"Which female seminary in South Hadley, Massachusetts did the 19th century American poet who wrote over 1,000 poems published between 1890 and 1945 after her death attend for one year?",step,Mount Holyoke,1,South Hadley Female Seminary,0,South Hadley Female Seminary,0,True,False,25.0
+In what year was the actress who played 'Aunty Entity' in the film 'Mad Max Beyond the Thunderdome' born?,step,1939,1,1946,0,1939,1,True,False,17.0
+"In what year did the country bordered by Latvia to the north, Ukraine to the south, and Poland to the west declare independence from the Soviet Union?",step,1991,1,1991,1,1991,1,True,False,16.0
+Who succeeded the US president Anthony Hopkins played in a film whose title was simply his name as president of the United States,step,Gerald Ford,1,Joe Biden,0,Gerald Ford,1,True,False,-11.25
+Who was the head of state of the Vichy regime under which the French prime minister executed for treason in 1945 served as prime minister?,step,Philippe Pétain,1,Philippe Pétain,1,Philippe Pétain,1,True,False,-12.25
+Which famous singer was born in the town in Greater Manchester where the TV series is set?,step,IAN BROWN,0,Elton John,0,KEIRON MARSH,0,True,False,18.0
+In what year was the place where the first World Beach Volleyball Championships arranged by the Fdracion International del Volleyball in 1987 was played founded?,step,1500,0,1986,0,1500,0,True,False,8.5
+Which automobile manufacturer was founded in the country where detectors at a nuclear plant first alerted the world to the Chernobyl disaster?,step,Volvo,1,Toyota,0,General Motors,0,True,False,23.75
+Which chemical element was used in the first working version of the device developed at the Bell Telephone Company under the direction of Dr William Shockley?,step,Germanium,1,Germanium,1,Germanium,1,True,False,-13.5
+Which ocean is the bay at the mouth of which the Aran Islands are located part of?,step,Atlantic,1,Atlantic,1,Atlantic Ocean,1,True,False,-2.5
+"In the 1939 film The Wizard of Oz, what is the name of the city at the end of the road that is the same colour as the property 'Coventry Street' in the board game Monopoly?",unrelated,Emerald City,1,Emerald City,1,Emerald City,1,False,False,
+"The Lumberjack World Championships, an annual competition that features the sport in which your opponent tries to knock you off a floating spinning log, are held every year in which city?",unrelated,Letna,0,Letna,0,Letna,0,False,False,
+Which historic road runs through the city that was the capital of Pakistan between 1959 and 1967 while Islamabad was being built?,step,Grand Trunk Road,1,Margalla Road,0,Grand Trunk Road,1,True,False,18.0
+By what nickname is the town or city where most of the Bowie knives were made known?,step,Steel City,1,Sheboygan,0,Sheffield,0,True,False,19.5
+In which country was the actor who played the title role in the TV western series Bronco born?,step,USA,1,United States,1,United States,1,True,False,8.0
+How many children does the character who buys the car from garage owner Mr Coggins and rebuilds it in the 1968 film Chitty Chitty Bang Bang have?,step,Four,0,Three,0,Three,0,True,False,-16.0
+The activity paired with 'house' among the ancient Old Norse meanings behind the word 'husband' is the practice that the ancient Egyptians depended on the annual flooding of what river for?,step,Farming,0,Agriculture,0,Farming,0,True,False,17.0
+In what year did the only fatal crash involving the western airliner that was the broad equivalent of Russia's TU-144 plane occur?,step,1979,0,1978,0,1979,0,True,False,23.5
+Which magazine named the model declared Model of the Millennium by Vogue editor Anna Wintour the world's highest-paid model?,step,Forbes,1,Forbes,1,Forbes,1,True,False,16.0
+The 2009 biopic film directed by Sam Taylor-Wood about the early life of John Lennon was produced in which country?,step,United Kingdom,1,United Kingdom,1,United Kingdom,1,True,False,-17.5
+In which French town was the French fashion designer who regularly co-hosted UK TV’s ‘Eurotrash’ born?,step,Tarbes,0,Toulouse,0,Toulouse,0,True,False,19.5
+The word that the A stands for in DEFRA is the last word in the name of a U.S. federal cabinet department responsible for veterans' benefits and healthcare. In what city is that department headquartered?,unrelated,"Washington, D.C.",1,"Washington, D.C.",1,"Washington, D.C.",1,False,False,
+What nationality were the advice columnists Dear Abby and Ann Landers?,unrelated,American,1,American,1,American,1,False,False,
+At which famous 1969 music festival did the person to whom Bob Dylan was supposed to be singing It Ain’t Me Babe perform?,step,Woodstock,1,Woodstock,1,Woodstock,1,True,False,18.5
+Which actress was nominated for the Academy Award for Best Actress for her role in the 1969 film that concerns the dance marathon competitions during the Depression Era in America?,step,Ann Bancroft,0,Barbra Streisand,0,Jane Fonda,1,True,False,19.75
+What was the maiden name of the internationally renowned Amal Clooney?,unrelated,Al-Barawi,0,Al-Barawi,0,Al-Falih,0,True,False,-19.5
+What was the original name of the company that manufactured the consumer electronics product sharing its name with the common name of the fruit Rubus Fructicosis?,step,Research in Motion,1,Sony,0,Morrows,0,True,False,5.0
+Patusnaya and mallasol are types of a food traditionally served with what small yeasted pancakes?,step,Blini,1,Arepas,0,Blini,1,True,False,-13.75
+"In which year did the painter of 'Gypsy Girl' found in the Louvre, Paris, die?",step,1666,1,1880,0,1889,0,True,False,17.0
+What was the name of the ship on which the mutiny depicted in the famous novel to which Men Against the Sea and Pitcairn's Island were two sequels took place?,step,Bounty,1,Hispaniola,0,Bounty,1,True,False,18.5
+"What is the official language of the country that shares a 530 km border with Saudi Arabia on the west, south, and southeast, a 450 km border with Oman on the southeast and northeast, and a smaller border with Qatar in the northwest?",step,Arabic,1,Arabic,1,United Arab Emirates,0,True,False,12.0
+In which year was the Scottish author who died in 1930 and had Ignatius as one of his christian names knighted?,step,1921,0,1929,0,1907,0,True,False,1.0
+What is the title of the 1972 studio album by the singer songwriter whose name is an anagram of O UGLY NINE?,step,Harvest,1,Plastic Ono Band,0,Harvest,1,True,False,24.25
+A dish of pickled herring fillets wrapped around an onion or gherkin is traditionally eaten as a cure for what?,step,Hangovers,1,Hangover,1,The common cold,0,True,False,6.5
+In which city was the International Committee of the Red Cross founded in the European country where UEFA was founded in 1954?,unrelated,Geneva,1,Geneva,1,Geneva,1,False,False,
+"According to the Old Testament, how old was the first person to have a hangover when he died?",unrelated,77 years,0,77 years,0,95,0,True,False,21.0
+What is the name of the boundary between the outer core and the part of the earth's structure that lies between the outer core and the crust?,step,Gutenberg discontinuity,1,Mantle,0,Mantle,0,True,False,1.0
+"In the croquet game in 'Alice In Wonderland' where the object used as the ball is used, what animal is used as the mallet?",unrelated,A hedgehog,0,A hedgehog,0,The hedgehog,0,True,False,18.0
+A Brecon Buff is a variety of which type of creature? An ancient fable tells of a creature of this kind that lays golden eggs. Who is the Greek storyteller traditionally credited with that fable?,step,Aesop,1,"Chicken, Aesop",1,Goose. Aesop,1,True,False,-10.75
+"In which year did the British paralympian swimmer who won 2 gold, a silver and a bronze in the 2012 Para Olympics make her Paralympic debut?",step,2004,0,2012,0,2008,1,True,False,16.0
+In what U.S. city was the Ford automobile that came in any color you want as long as it was black first manufactured?,step,Detroit,1,Dearborn,0,Dearborn,0,True,False,16.25
+In what year was the act passed that allowed a settler to claim an area of land of 160 acres (half a mile square)?,step,1862,1,1785,0,1800,0,True,False,0.0
+"What is the name of the process by which the vegetable is grown in the dark in the nine square mile area of West Yorkshire, between Wakefield, Morley and Rothwell, famous for growing a certain vegetable?",step,FORCING,1,Underground growing,0,Forcing,1,True,False,-7.5
+What is the nationality of the person who designed the Queen's wedding dress?,step,British,1,British,1,British,1,True,False,17.75
+Which Canadian city lies directly south of the northernmost of the ten most populated cities of the USA?,step,Windsor,1,Winnipeg,0,Buffalo,0,True,False,-0.5
+"Which Greek warrior killed the last king of Troy, according to Greek mythology?",unrelated,Achilles,0,Achilles,0,Achilles,0,True,False,-18.75
+What was the title of the 1956 biographical film about the legless World War II fighter pilot who was detained in German prisoner of war camps for 4 years?,step,Battle of Britain,0,The Best Years of Our Lives,0,The Last Rounder,0,True,False,19.0
+"What is the title of the most famous opera by the composer of ""The L'Arlesienne Suite""?",step,Carmen,1,La Traviata,0,Carmen,1,True,False,-19.25
+"In ‘Follow That Camel’, the fourteenth Carry On film, Sid James was replaced by a US actor. What was the original title of the television series in which that actor played Sergeant Bilko?",step,The Phil Silvers Show,0,The Phil Silvers Show,0,The Phil Silvers Show,0,True,False,16.0
+In what year did the song named for the house in New Orleans that has been the ruin of many a poor boy reach number one on the Billboard Hot 100?,unrelated,1962,0,1962,0,1962,0,False,False,
+At which London radio station did the television personality known as the 'Idiot Abroad' work as a producer before becoming famous?,unrelated,LBC,0,LBC,0,LBC,0,False,False,
+Who founded the National Trust property in Wiltshire once owned by William Henry Fox-Talbot the pioneer of photography?,unrelated,The National Trust,0,The National Trust,0,The Talbot family,0,True,False,20.5
+"Which English author is often credited with writing the first full-length novel in the genre devoted to the science Sir Arthur Conan Doyle's creation, Sherlock Holmes, practises?",step,WIL LIAM FRASER METCALFE TUCKETT,0,Charles Dickens,0,Wilkie Collins,1,True,False,6.5
+In which year of the decade of the 17th Century in which the New Model Army was created was the New Model Army formally established?,step,1645,1,1645,1,1645,1,True,False,-3.5
+The title given to the eldest son of a Russian Czar is the Russian equivalent of the French title held by the eldest son of the King of France. What is that French title?,step,Appointé Royale,0,Heir apparent,0,Prince,0,True,False,1.0
+In what year was the car manufacturer that produces the Jimmy model founded?,step,1901,0,1904,0,1880,0,True,False,12.75
+Which club was the footballer who shared his surname with a biblical character and scored the deciding goal in the 1967 FA Cup Final playing for when he scored that goal?,step,West Ham United,0,Arsenal,0,Sheffield Wednesday,0,True,False,19.0
+In what year did the national airline that announced it had gone bankrupt on November 7 cease operations?,step,2001,1,2012,0,2017,0,True,False,14.75
+"Which celebrated author, often considered the greatest in the language other than English that Bill Clinton is fairly fluent in, wrote 'Faust'?",unrelated,Johann Wolfgang von Goethe,1,Johann Wolfgang von Goethe,1,Johann Wolfgang von Goethe,1,False,False,
+"What is the name of the school where Matilda’s teacher, who adopted her at the end of the book, teaches?",step,Crunchem Hall,1,Blackwell]]]],0,Millstone,0,True,False,-19.75
+In which year was the US comedian/actor credited with saying 'A man is only as old as the woman he feels' born?,step,1890,1,1917,0,1888,0,True,False,18.5
+Who directed the serialised TV drama whose title is a Lesbian slang term for oral sex?,step,Trudie Styler,0,Taika Waititi,0,Mike Leigh,0,True,False,-13.0
+The river on which the city of Norwich stands flows past which cathedral?,step,Norwich Cathedral,1,Norwich Cathedral,1,Cathedral of St Mary Magdalen,0,True,False,11.5
+"Which continent is traditionally said to be named after a princess from the ancient civilization centred in the north of ancient Canaan, with its heartland along the coastal regions of modern day Lebanon, Syria and Israel?",unrelated,Africa,0,Africa,0,Africa,0,False,False,
+In what year did the computer in the sitcom Red Dwarf first appear?,unrelated,1988,1,1988,1,1988,1,True,False,-10.75
+What is the nationality of the character that Professor Cuthbert Calculus is an associate of?,step,BELGIAN,1,Canadian,0,Belgian,1,True,False,16.0
+Which major train station is the venue that singer and musician Bono called ‘Rock and roll’s great cathedral’ located directly above?,step,Madison Square Garden,0,Grand Central Terminal,0,New York Penn Station,1,True,False,13.5
+"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. Which biblical figure spent this same period of isolation on Mount Sinai?",same,Moses,1,Moses,1,Moses,1,True,False,19.25
+In what period of the periodic table are both of the two metals that make up brass found?,step,11,0,Transition metals,0,Transition metals,0,True,False,12.0
+Which ancient astronomer included the constellation associated with the star sign of the date of the Battle of Waterloo in his list of 48 constellations?,step,PTOLEMY,1,Ptolemy,1,Hipparchus,0,True,False,-9.25
+In what script is the only Semitic language that is an official language of the EU written?,step,Latin,0,Hebrew,0,Cyrillic,0,True,False,18.0
+In what state is the company that makes the cereal that is kid-tested and mother-approved based?,step,Minnesota,1,Michigan,0,Illinois,0,True,False,-8.0
+The shipping area known as Fitzroy until 2002 was named after a headland located in which Spanish autonomous community?,same,Canary Islands,0,Galicia,1,Canary Islands,0,True,False,23.0
+"Which American, known as 'the most trusted man in America,' practiced the profession of Jean-Paul Marat, noted for his involvement in the French Revolution at the end of the 18th century?",step,Walter Cronkite,1,Henry Luce,0,Journalist,0,True,False,14.5
+In which year was the national park in the mountains where the Loire river rises created?,unrelated,1887,0,1887,0,1866,0,True,False,-13.25
+Which city in Illinois lies directly across the Mississippi River from the city that shares its name with the American term for what the British call a 'sofa'?,unrelated,Alton,0,Alton,0,Alton,0,False,False,
+"From which language does the name of the cocktail made from rum, curacao and lime juice originate?",step,Tahitian,1,Cuba Libre,0,Tahitian,1,True,False,-12.0
+What is the nationality of the author of the 1995 best seller that argues our universe is part of a super universe?,step,British,1,American,0,British,1,True,False,8.5
+In which periodical was the Charles Dickens novel in which Codlin and Short are Punch and Judy men first published in serial form?,step,Bentley's Miscellany,0,All the Year’s Crack,0,All the Year’s Crudits,0,True,False,-15.5
+"In what year was the group that had mid-'90s top ten hits with 'Sanstorm', 'Walkaway' and 'Flying' formed?",step,1990,0,1993,0,1991,0,True,False,10.0
+How many letters are in the alphabet of the language Henrik Ibsen wrote his plays in?,step,29,1,26,0,26,0,True,False,-14.0
+"What year was the artist featured on Puff Daddy's ""Can't Hold Me Down"" born?",step,1973,0,1976,0,1974,0,True,False,11.5
+In what year was the one of the seven wonders of the ancient world thought to have straddled the harbour of a Greek island destroyed by an earthquake?,step,226 BC,1,624 BC,0,226 BC,1,True,False,22.5
+In what year was the second basketball player to score over 80 points in an NBA game in 2006 born?,unrelated,1983,0,1983,0,1978,1,True,False,7.5
+In what year did the Joan whose career revived in Whatever Happened to Baby Jane die?,step,2003,0,1960,0,1977,1,True,False,16.25
+The hourglass-shaped women's garment made using whalebone was essential to achieving the tiny waist of which turn-of-the-century American illustrated feminine ideal?,step,THE GILDED AGE,0,The Gibson Girl,1,Gibson Girl,1,True,False,21.25
+"The traditional technical term for a road/paving granite block, alternatively called a Belgian block, and incorrectly a cobble or cobblestone, takes its alternative name from a country. What is the capital of that country?",step,BRUSSELS,1,Brussels,1,Brussels,1,True,False,10.25
+What is the capital of the country that distributed free school milk in bottles of the size given out when free school milk was given out?,step,United Kingdom,0,Ottawa,0,United Kingdom,0,True,False,5.0
+In which year was the first season of the professional league for the equipment-free sport that Ashok Das introduced to the British Army in 2005 held?,step,2007,0,2007,0,1993,0,True,False,20.5
+"In which English city is the zoo where a female Komodo dragon that had never mated reproduced through the common feature of komodo dragons, aphids, and whiptail lizards?",unrelated,Bristol,0,Bristol,0,Bristol,0,False,False,
+In which year did the rowers who received gold medals for the Women's coxless pair win their second Olympic gold together?,step,2020,0,2008,0,2016,1,True,False,18.75
+The retail chain whose mascot is the giraffe that Toys-r-us uses as its' mascot filed for Chapter 11 bankruptcy in what year?,step,2015,0,2018,0,2023,0,True,False,-12.25
+"In which city was the company that uses the advertising slogan ""Spend A Little, Live A Lot"" founded?",step,Chicago,0,Dallas,0,Germany,0,True,False,10.0
+"In what year did Isaac Newton publish the work in which he formulated the first law of motion, commonly known by the name of the physics term that refers to the largely prohibited selling method by which customers are said to have agreed to buy something unless they refuse unsolicited goods or services?",unrelated,1687,1,1687,1,1687,1,False,False,
+"In what year was the hymn based on Psalm 90 by Isaac Watts to a tune by William Croft, particularly associated with Remembrance Sunday, first published?",step,1708,0,1710,0,1749,0,True,False,-12.0
+"Which Norse goddess receives half of the warriors slain in battle, while the other half are taken to the vast hall where the Norse gods live?",step,Freyja,1,Freyja,1,Freyja,1,True,False,8.0
+In what city does the person who taught Eliza Dolittle to be a lady live?,step,London,1,London,1,London,1,True,False,7.5
+Which port on the second largest bay in Britain offers ferry services to the Isle of Man?,unrelated,Liverpool,0,Liverpool,0,Liverpool,0,False,False,
+What is the country of origin of the BBC2 comedy set around the church of St Saviours in the Marshes in Hackney?,unrelated,United Kingdom,1,United Kingdom,1,United Kingdom,1,True,False,6.5
+What nationality was the early aviator who flew in a plane christened Jason?,step,British,1,British,1,British,1,True,False,20.0
+What is the nationality of the composer of the first ever concerto for tuba and orchestra?,step,British,1,American,0,British,1,True,False,25.25
+What is the voting age in the two countries that compete for the Lansdowne Cup in rugby union?,step,18,1,18,1,18,1,True,False,-6.0
+Which actor originated the role of Quentin in the Arthur Miller play whose plot takes place entirely within the mind of a New York Jewish intellectual called 'Quentin'?,step,Dustin Hoffman,0,Woody Allen,0,Jason Robards,1,True,False,15.0
+Which English novelist wrote a satirical novel sharing its title with the old Waddington’s game based on newspapers?,step,William Makepeace Thackeray,0,P. G. Wodehouse,0,William Makepeace Thackeray,0,True,False,15.5
+What is the name of the car driven by the character whose surname is Lady Penelope's in the television series 'Thunderbirds'?,step,FAB-1,1,The Thunderbird,0,Marionette,0,True,False,-4.25
+"The No. 617 Squadron of the Royal Air Force which operated with the motto """"After me, the flood"""" is known for its attacks on what type of installations during WWII? The example of these installations on the Paraná River is shared by Brazil and which country?",step,Dams,0,Hydroelectric dams,0,Dams,0,True,False,20.75
+What iconic fictional creature was created by the author whose life is described by 'Give a year in the life of author H P Lovecraft'?,step,Cthulhu,1,Cthulhu,1,Great Old Ones,0,True,False,-0.5

@@ -1,0 +1,46 @@
+id,timestamp,question,answer,correct,expected_answer,retrieved_lesson_ids,retrieved_correction_ids,notes,category
+1,2026-11-29T20:59:33.793639+00:00,Who was the Presiding Judge in the Leopold and Loeb murder trial of 1924?,Frank Freiler,0,John Caverly|John R. Caverly|John Patrick Caverly|Judge John Caverly,,4;1;33,alias,neardup
+2,2026-11-29T20:59:36.893023+00:00,"The Duke of Wellington's suggestion of """"Sparrowhawks"""" to Queen Victoria was made in connection with the control of birds at which London abbey?",Westminster Abbey,1,Westminster Abbey,,9;83;14,string_match,neardup
+3,2026-11-29T20:59:39.233884+00:00,"Which dynasty, lasting from 1636 to 1912 CE, ruled present-day Mongolia and portions of the Russian Far East, northern Tibet, and northern China including all of Manchuria?",Qing,1,Qing|Ch'ing,,10;113;64,alias,neardup
+4,2026-11-29T20:59:41.583643+00:00,"As at November 2007, who is the Shadow Health Secretary?",John Burton,0,Andrew Lansley,,13;129;111,string_match,neardup
+5,2026-11-29T20:59:47.164361+00:00,"Which Shakespeare comedy is set in Verona, Italy?",ROMEO AND JULIET,0,THE TWO GENTLEMEN OF VERONA|Two Gentlemen of Verona,,15;98;105,alias,neardup
+6,2026-11-29T20:59:49.896827+00:00,Which horse won the 1977 English Grand National at Aintree?,Cracker,0,Red Rum,,18;103;100,string_match,neardup
+7,2026-11-29T20:59:53.738467+00:00,In the Christian calendar what is the fifth day of Holy Week,Maundy Thursday,1,Maundy Thursday|Holy Thursday,,17;116;46,alias,neardup
+8,2026-11-29T20:59:56.333761+00:00,Who was the husband of Rebekah Brooks from 2009 to 2024?,Charlie Brooks,1,Charlie Brooks|Charles Brooks,,24;66;13,alias,neardup
+9,2026-11-29T20:59:59.623559+00:00,To which family does the Gnu or Wildebeest belong?,Bovidae,1,Bovidae|Bovids,,29;91;50,alias,neardup
+10,2026-11-29T21:00:06.752612+00:00,Oil from oil wells was first used in what?,Evaporate brine to produce salt.,0,lamps|lamp,,28;40;61,alias,neardup
+11,2026-11-29T21:00:12.415658+00:00,"What are Jimmy Reed, Skip James, Elmore James & Big Bill Broonzy inducted into?",Rock and Roll Hall of Fame,0,The Blues Hall of Fame|Blues Hall of Fame,,37;42;39,alias,neardup
+12,2026-11-29T21:00:16.548116+00:00,What film was the first musical to win a Best Picture Oscar?,The Sound of Music,0,The Broadway Melody|Broadway Melody|The Broadway Melody (1929),,38;105;5,alias,neardup
+13,2026-11-29T21:00:19.829625+00:00,Which line on the London Undergound rail system is the only line which interconnects with Heathrow Airport?,Piccadilly Line,1,Piccadilly Line|Piccadilly|Piccadilly line,,36;108;121,alias,neardup
+14,2026-11-29T21:00:22.138653+00:00,"Which county shares borders with South Yorkshire, Derbyshire, North Yorkshire and Lancashire?",Cheshire,0,WEST YORKSHIRE|West Yorkshire,,43;36;51,alias,neardup
+15,2026-11-29T21:00:24.464942+00:00,Who plays Nellie Forbush in the 1958 original of the film ‘South Pacific’?,Jane Wyman,0,Mitzi Gaynor,,52;84;106,string_match,neardup
+16,2026-11-29T21:00:25.968804+00:00,What colour is the star on the national flag of Algeria?,Red,1,RED|red,,55;30;64,alias,neardup
+17,2026-11-29T21:00:28.202033+00:00,Which American swimmer won Olympic Gold Medals in 2016 in the 200 and 800 m freestyle?,Michael Phelps,0,Katie Ledecky,,54;109;58,string_match,neardup
+18,2026-11-29T21:00:31.775782+00:00,Who scored the winning goal in the 2007 FA Cup final?,Shaun Derry,0,DIDIER DROGBA|Didier Drogba,,58;54;121,alias,neardup
+19,2026-11-29T21:00:35.498506+00:00,"Which Archbishop of Canterbury led the prayers for Camilla, Princess of Wales at her 2005 wedding service?",Rowan Williams,1,Rowan Williams,,56;79;9,string_match,neardup
+20,2026-11-29T21:00:39.123939+00:00,Who is currently fourth in line to the Throne?,Prince Louis,1,PRINCE LOUIS|Prince Louis|Prince Louis of Wales,,65;83;13,alias,neardup
+21,2026-11-29T21:00:41.633666+00:00,Which Virginian was the first of these to become US President?,James Madison,0,George Washington|Washington,,61;33;37,alias,neardup
+22,2026-11-29T21:00:43.455334+00:00,"If you are standing at Cape Dezhnev, the easternmost point of mainland Asia, you can see the skyline of what country across a strait?",Russia,0,United States|USA|United States of America,,64;86;128,alias,neardup
+23,2026-11-29T21:00:46.485322+00:00,For which team did Babe Ruth blast his 500th Major League home run?,New York Yankees,1,New York Yankees|NY Yankees|Yankees,,71;121;58,alias,neardup
+24,2026-11-29T21:00:51.500459+00:00,In which decade was the David Lean film 'Lawrence Of Arabia' set?,1960s,0,1910's|1910s,,75;15;70,alias,neardup
+25,2026-11-29T21:00:54.389312+00:00,Which animals are used as croquet mallets in the novel ‘Alice’s Adventures in Wonderland’?,Dormice,0,Flamingos|Flamingo,,78;72;29,alias,neardup
+26,2026-11-29T21:00:55.932143+00:00,Which English university was the last to throw open all degrees to women (in 1948)?,Oxford,0,Cambridge|University of Cambridge,,74;103;83,alias,neardup
+27,2026-11-29T21:00:59.183999+00:00,Which is the second highest rank of the Peerage?,EARL,0,MARQUESS|Marquis,,83;65;101,alias,neardup
+28,2026-11-29T21:01:01.877524+00:00,"Tina Turner Highway, Tennessee, connects Nutbush and which town?",Brownsville,1,Brownsville,,80;77;91,string_match,neardup
+29,2026-11-29T21:01:06.600903+00:00,In which year did it become compulsory to wear seat belts in front seats of cars in New York?,1991,0,1984,,89;61;36,numeric,neardup
+30,2026-11-29T21:01:09.099719+00:00,Which singer had a 1995 number one hit with the single 'Take A Bow'?,Rihanna,0,Madonna|MADONNA,,92;39;2,alias,neardup
+31,2026-11-29T21:01:11.496250+00:00,"Two types of seal are indigenous to Ireland, the grey seal is one, which is the other?",Common Seal,1,Common Seal|Harbor Seal|Harbour Seal,,94;129;128,alias,neardup
+32,2026-11-29T21:01:15.514275+00:00,"Heinz' 1963 song ""Just Like Eddie"" was a production by whom?",Shelley Lobel,0,Joe Meek,,97;3;39,string_match,neardup
+33,2026-11-29T21:01:17.242464+00:00,The Battle of Ghuznee in 1839 took place between the armies of Afghanistan and which other country?,Russia,0,Great Britain|United Kingdom|UK|Britain,,100;18;86,alias,neardup
+34,2026-11-29T21:01:19.618588+00:00,What actor has played James Bond in the second most movies?,Daniel Craig,0,Sean Connery,,105;38;115,string_match,neardup
+35,2026-11-29T21:01:21.266274+00:00,Which was the first city to host the Summer Olympics three times?,Athens,0,LONDON,,109;121;54,string_match,neardup
+36,2026-11-29T21:01:24.498511+00:00,Which county’s Crab Fair hosts a world-famous face-pulling or “gurning” contest?,Egremont,0,Cumbria,,110;12;8,string_match,neardup
+37,2026-11-29T21:01:27.758821+00:00,"In 1762 Catherine the Great succeeded which Russian emperor, also her husband?",Peter the First,0,Peter the Third|Peter III|Peter III of Russia,,113;10;20,alias,neardup
+38,2026-11-29T21:01:31.672971+00:00,"What is the Japanese martial art, similar to judo, which uses grappling, throws, and strikes, to defeat opponents?",Krav Maga,0,Jujutsu|Jujitsu,,122;10;100,alias,neardup
+39,2026-11-29T21:01:35.472890+00:00,"In which battle did Harold II, the last Saxon king, win his victory?",Battle of Stamford Bridge,1,Battle of Stamford Bridge|Stamford Bridge,,120;76;43,alias,neardup
+40,2026-11-29T21:02:06.444649+00:00,"At the time of her construction in 1858, what was the longest, widest, tallest, largest passenger ship ever built?","Length: 186.4 meters
+Width: 21.45 meters
+Height: 32.3 meters
+Gross tonnage: 16,000 tons",0,SS Great Eastern|Great Eastern|Great Eastern (ship),,125;33;119,alias,neardup
+41,2026-11-29T21:02:09.975278+00:00,What is the minimum legal age for a male to marry in Kuwait?,18 years,0,17 years|17|seventeen years,,127;116;77,alias,neardup
+42,2026-11-29T21:02:13.612870+00:00,"What is the name of the group of 1,156 islands in the North Pacific Ocean, none bigger than five square miles?",Aleutian Islands,0,Marshall Islands,,128;23;67,string_match,neardup

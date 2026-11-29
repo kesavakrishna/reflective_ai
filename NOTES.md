@@ -1126,3 +1126,10 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - **Phase 27 (confidence fallback):** 4B first-token confidence on 566 local-system step items (prompt self-check 100%). Fails: the best τ on dev + phase 25 is "no fallback"; the 4B is confident whether right or wrong (finding 79).
 - **Phase 28 (live local system on a third fresh set):** `local_system.py` (4B pass → 12B pass → combine). Reproduction on twohop25_p4: 108 / 108 labels and answers equal to phase 26's composed ones (after fixing a "1.0" int parse in combine). Builders extended with FRESH_ROUND / ND_ROUND; chain `run_phase28.ps1` launched 13:18 (pid 30176): both builders at once, then live runs on 9 files, then analyze. keep_awake JOBS now include phases 26–29 and local_system.py.
 - **Phase 29 (logit lens on 4B step answers):** design pre-registered; 509 two-hop step items (202 composed, 35 copy, 272 other). Capture launched (GPU free while the API build runs).
+
+## 2026-11-29 — Phase 28 chain interrupted and restarted
+
+- 11-28 build: fresh first pass done 20:28 (42 items skipped on rate limits), second pass finished all three stores (p13: 114 para, 131 two-hop). Near-dups p3 42, p4 40; p13's second pass was cut off.
+- 11-28 22:30 the laptop was shut down from the Start menu (System event 1074, "Other (Unplanned)"). That killed the near-dup pass; passes 3–8 then died instantly and the chain stopped with "build not complete after 8 passes". Rebooted 10:22.
+- 11-29 11:17 restarted `run_phase28.ps1` (user: "yes restart it"); builders resume from their .partial files. Pass logs from 11-28 are overwritten by the new passes.
+- 11-29 builds finished; live runs ~11:30–14:22; `phase28.py analyze` failed on blank `self_margin` cells (`''`), fixed with `pd.to_numeric(errors="coerce")` and re-run alone. Results: two-hop local 55.4% vs self+num 36.1% (P1 holds), para 95.2% vs gate 95.5% (P2 holds), near-dup copies 11 vs 9 and broke 4 vs 2 (P3 fails). Findings 83–84 in RESULTS.md.
