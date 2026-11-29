@@ -1139,3 +1139,9 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - Phase 28 committed and pushed as 7db986a.
 - Phase 30 (ban the stored answer's first token while the 4B decodes, on phase 28's 315 step-labelled items): design pre-registered in RESULTS.md; `phase30.py run` launched detached (pid 15176), log runs/phase30_run.log. keep_awake JOBS now include phase29.py and phase30.py.
 - Phase 30 done 16:20. Copies 8 → 2 (P1 holds), two-hop accuracy 40.4% → 39.0% (P2 fails), 2 / 8 copies right under the ban (P3 fails). The ban lost 5 right answers sharing a first token with another retrieved correction's answer, won 1 non-copy. Findings 85–86.
+
+## 2026-11-29 — Phase 30 committed, folder tidied, write-up (user: "commit and push the code. do the write up and tidy the folder", then the untried directions)
+
+- Phase 30 committed and pushed as 5359823.
+- Tidy: pilots, `.bak_*` backups, the empty root corrections.csv and all finished builders' `.partial` files were moved into `archive/` (gitignored), not deleted. `*.err` logs are now gitignored. `runs/gemma3-4b-phase22/with_kimi/` was left in place, since phase22.py writes there.
+- WRITEUP.md: the whole project in one read; README points to it first.

@@ -214,3 +214,7 @@ runs/gemma3-4b-edit/cache/
 
 # resume files written by the API builders (build_neardup.py, build_rewordings.py)
 *.partial
+
+# local leftovers (pilots, backups, finished builders' resume files) and stderr logs of finished jobs
+archive/
+*.err
