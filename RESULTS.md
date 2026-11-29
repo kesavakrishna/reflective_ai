@@ -34,6 +34,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 27** (a confidence fallback to the 4B's own answer on step items): it fails. The 4B is as confident when wrong as when right, so every threshold loses more of the 12B's fixes than the breaks it saves. See [Phase 27](#phase-27--results).
 - **Phase 28** (the local system as one live pipeline, `local_system.py`, on a third fresh set): live equals composed on 108 / 108 items. On the third fresh set, two-hop 55.4% against self+num's 36.1%, paraphrases 95.2% against the gate's 95.5%; near-dups copy 2 more than self+num (findings 83–84).
 - **Phase 29** (a logit lens on the 4B's step answers to 499 two-hop items): composition doesn't show the bridge at the answer position, and most copies are *overridden* compositions. In 60% of the 35 copies the right answer is in the top 10 at some layer before the stored answer wins in the last layers. See [Phase 29](#phase-29--results).
+- **Phase 30** (banning the stored answer's first token while the 4B decodes step items): copies drop 8 → 2, but accuracy falls 1.4 points. The 4B rarely copies on step items, and the ban blocks right answers sharing a first token (findings 85–86).
 
 ## Question
 
@@ -2282,6 +2283,59 @@ Copies: two-hop answers containing the bridge answer; near-dup answers containin
 **84. Near-duplicates remain the cost, and it's small but real.** The local system labels 28 of 129 near-dups "step" and 4 "same". It breaks 4 (3 of them step items the 12B answers wrongly) and fixes 9, for a net +3.9 points over memory off and self+num. But it copies the stored answer 2 more times than self+num. As in phase 26 (finding 78), "step" lets a few near-duplicates through to the 12B, which then sometimes uses the wrong fact.
 
 **Caveats:** one round; near-dup counts are small (129 items, differences of 2); the sets are smaller than 389 per kind because the builders' checks rejected items, so they are not a random sample of the stores.
+
+## Phase 30 design — blocking the stored answer while the 4B decodes (pre-registered 2026-11-29, before any run)
+
+**Why.** Finding 81: in 60% of the 4B's copies, the right answer is in the top 10 at some layer before the stored answer wins at the end. If copying is the stored answer overriding a formed composition, banning the stored answer's first token during decoding should turn some copies into right answers. That makes the 4B a step answerer without the 12B. It's a decoding-time intervention on the model's output, the cheapest form of the "weight space programming" leg (user: "yeah committ it and go ahead").
+
+**Items:** every item phase 28's live local system labelled "step" (315: 277 two-hop, 28 near-dup, 10 paraphrase). These are fresh and were never used to tune anything.
+
+**Arms,** all with the 4B, greedy decoding, the step prompt and the same retrieved corrections as phase 28's gated run:
+- **4B step:** plain decoding;
+- **4B step + ban:** the first token of each retrieved correction's answer is banned at every decoding step (`bad_words_ids`), with and without a leading space. A leading "The" is stripped first. This needs only what the system already has, not the bridge aliases.
+
+For reference: phase 28's 12B step answers and memory-off answers on the same items.
+
+**Measures:** accuracy; copies (two-hop: contains a bridge alias; near-dup: contains a source alias); broken answers (right with memory off, wrong with the arm).
+
+**Predictions:**
+1. **Copies drop:** on two-hop items, the ban cuts the 4B's copies by at least 70%.
+2. **Accuracy rises:** on two-hop items, 4B step + ban is at least 5 points above 4B step.
+3. **Copies were overridden compositions:** of the two-hop items the 4B copies under plain decoding, at least 30% are right under the ban.
+
+The near-dup and paraphrase step items are reported as the cost side, with no prediction (38 items). Expected: the ban helps near-dups, whose stored answer is wrong by construction, and hurts paraphrases, whose stored answer is right.
+
+## Phase 30 — results
+
+Run 11-29 15:36–16:20 (315 items; the ban held at every step, checked by assert). `runs/gemma3-4b-phase30/analysis.md`.
+
+| kind | items | arm | accuracy | copies | broke |
+|---|---|---|---|---|---|
+| two-hop | 277 | memory off | 20.6% | – | 0 |
+| | | 4B step | 40.4% | 8 | 8 |
+| | | **4B step + ban** | **39.0%** | 2 | 12 |
+| | | 12B step (phase 28) | 59.6% | 12 | 9 |
+| near-dup | 28 | memory off | 39.3% | – | 0 |
+| | | 4B step | 28.6% | 2 | 5 |
+| | | 4B step + ban | 28.6% | 1 | 5 |
+| | | 12B step (phase 28) | 60.7% | 5 | 3 |
+| paraphrase | 10 | memory off | 30.0% | – | 0 |
+| | | 4B step | 80.0% | – | 1 |
+| | | 4B step + ban | 40.0% | – | 3 |
+| | | 12B step (phase 28) | 100.0% | – | 0 |
+
+**Predictions:**
+1. **Copies drop ≥ 70%:** 8 → 2 (−75%). **Holds.**
+2. **Accuracy ≥ +5 points:** 39.0% against 40.4% (−1.4). **Fails.**
+3. **≥ 30% of copies right under the ban:** 2 / 8 (25%). **Fails.**
+
+**Findings:**
+
+**85. On the items the 12B labels "step", the 4B rarely copies, so a copy ban has almost nothing to fix.** The 4B copies the bridge answer on 8 of 277 two-hop step items (3%; phase 29's set: 35 of 509, 7%). Its errors are mostly other wrong answers, not copies. The ban removes 6 copies and turns 2 into right answers (the Jin dynasty; gametophyte), but changes only 19 of 277 answers in all. Blocking the output doesn't release a composition that wasn't forming: finding 81's "answer present at some layer" was a loose top-10 test, and here it doesn't turn into the answer.
+
+**86. The ban costs more than it gains, because it also blocks right answers that share a first token.** It loses 5 two-hop answers the 4B had right (Battle Abbey → "Whitsun Abbey", 1645 → 1651, Freyja → Frigg, Nottinghamshire → Derbyshire, 1789 → "July,"), each because another retrieved correction's answer starts with the same token (a year's leading digit, "Battle", "F", "Notting"). On paraphrases, where the stored answer is the right one, it halves accuracy (8 → 4 of 10). The 12B answering step items stays 19–20 points better than the 4B with or without the ban; the local system's design (finding 76) stands.
+
+**Caveats:** one set; only 8 copies, so P3 rests on 2 against a threshold of 2.4; a narrower ban (only the top-1 correction, or whole-answer sequences instead of first tokens) would cost less but would not fix the 4B's non-copy errors, which are the bulk.
 
 ## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
 

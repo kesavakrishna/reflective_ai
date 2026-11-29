@@ -1133,3 +1133,9 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - 11-28 22:30 the laptop was shut down from the Start menu (System event 1074, "Other (Unplanned)"). That killed the near-dup pass; passes 3–8 then died instantly and the chain stopped with "build not complete after 8 passes". Rebooted 10:22.
 - 11-29 11:17 restarted `run_phase28.ps1` (user: "yes restart it"); builders resume from their .partial files. Pass logs from 11-28 are overwritten by the new passes.
 - 11-29 builds finished; live runs ~11:30–14:22; `phase28.py analyze` failed on blank `self_margin` cells (`''`), fixed with `pd.to_numeric(errors="coerce")` and re-run alone. Results: two-hop local 55.4% vs self+num 36.1% (P1 holds), para 95.2% vs gate 95.5% (P2 holds), near-dup copies 11 vs 9 and broke 4 vs 2 (P3 fails). Findings 83–84 in RESULTS.md.
+
+## 2026-11-29 — Phase 28 committed; Phase 30 (user: "yeah committ it and go ahead")
+
+- Phase 28 committed and pushed as 7db986a.
+- Phase 30 (ban the stored answer's first token while the 4B decodes, on phase 28's 315 step-labelled items): design pre-registered in RESULTS.md; `phase30.py run` launched detached (pid 15176), log runs/phase30_run.log. keep_awake JOBS now include phase29.py and phase30.py.
+- Phase 30 done 16:20. Copies 8 → 2 (P1 holds), two-hop accuracy 40.4% → 39.0% (P2 fails), 2 / 8 copies right under the ban (P3 fails). The ban lost 5 right answers sharing a first token with another retrieved correction's answer, won 1 non-copy. Findings 85–86.
