@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–32
+# SUMMARY — reflective_ai, phases 1–33
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -61,7 +61,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 
 - **With the fact in the prompt, Gemma completes the second hop on 20–23 of 47 targets.** Gated retrieval nearly matches that (19 / 47) (findings 22, 24, 26).
 - **An "Entity: … / Answer: …" chain prompt gains 3 targets and breaks 18 of the 36 two-hop answers Gemma knew.** The plain prompt is the better trade (finding 25).
-- **Inside the 4B, copying the stored answer is usually an overridden composition** (findings 80–82, phase 29). A logit lens at the answer position on 499 step items shows the right answer in the top 10 at some layer in 60% of copies, before the stored answer wins in the last layers (from about layer 21). Composed answers form around layer 24 without the bridge ever being a top token there. Acting on this at decoding time doesn't pay (findings 85–86, phase 30): on the items the 12B labels "step", the 4B copies only 3% of the time, and banning the stored answer's first token blocks as many right answers as it frees. Steering the activations doesn't either (findings 90–91, phase 32): a copy direction predicts copies (AUC 0.71) but removing it doesn't stop them, and a composition vector moves 97 of 277 answers for −0.7 points.
+- **Inside the 4B, copying the stored answer is usually an overridden composition** (findings 80–82, phase 29). A logit lens at the answer position on 499 step items shows the right answer in the top 10 at some layer in 60% of copies, before the stored answer wins in the last layers (from about layer 21). Composed answers form around layer 24 without the bridge ever being a top token there. Acting on this at decoding time doesn't pay (findings 85–86, phase 30): on the items the 12B labels "step", the 4B copies only 3% of the time, and banning the stored answer's first token blocks as many right answers as it frees. Steering the activations doesn't either (findings 90–91, phase 32): a copy direction predicts copies (AUC 0.71) but removing it doesn't stop them, and a composition vector moves 97 of 277 answers for −0.7 points. Sparse-autoencoder features don't make "knowing" more legible (findings 92–93, phase 33): off-the-shelf SAEs fit the 8-bit model poorly (26–49% variance explained), a 50-feature probe (AUC 0.70) trails the model's confidence (0.80), and a question answered right from a retrieved correction looks less "known" inside than with memory off, so the memory is read from context, not learned.
 
 ### Near-duplicates and fit checks (phases 8, 10, 11, 13–15, 18, 19)
 
@@ -143,6 +143,7 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 30, predictions 2–3.** Banning the stored answer's first token cut the 4B's copies (8 → 2) but not its errors: accuracy fell 1.4 points, and 2 of 8 copies turned right.
 - **Phase 31, predictions 3–5.** Nine wordings per fact transferred no better than one (98% against 96%), LoRA fixed 4 / 45 two-hop targets, and it broke 38 held-out answers (16 allowed).
 - **Phase 32, predictions 2–3.** Ablating the copy direction didn't cut copies (8 → 9), and adding a composition vector didn't raise two-hop accuracy (−0.7 points).
+- **Phase 33, predictions 1, 2 and 4.** Gemma Scope 2's SAEs explained 26–49% of the 8-bit residual (70% predicted), a 50-feature probe reached AUC 0.70 (0.75 predicted), and a correction in the prompt made 2% of questions look "known" inside (70% predicted).
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 28, prediction 3.** Live on a third fresh set, the local system copied the stored near-duplicate answer 11 times against self+num's 9 (no more predicted).
 - **Phase 25, predictions 1, 4.** Paraphrase accuracy was 1.3 points under the gate's (within 1 predicted). The system broke 12.2% of two-hop answers the 4B knew (≤ 5% predicted).
@@ -247,3 +248,4 @@ No near-duplicates are broken.
 | 30 | Banning the stored answer while the 4B decodes | 85–86 | `phase30.py`, `runs/gemma3-4b-phase30/` |
 | 31 | LoRA fine-tuning on each corrected fact | 87–89 | `phase31.py`, `runs/gemma3-4b-phase31/` |
 | 32 | Steering vectors on the 4B's step answers | 90–91 | `phase32.py`, `runs/gemma3-4b-phase32/` |
+| 33 | SAE features of knowing a fact | 92–93 | `phase33.py`, `runs/gemma3-4b-phase33/` |

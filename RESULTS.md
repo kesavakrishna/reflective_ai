@@ -37,6 +37,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 30** (banning the stored answer's first token while the 4B decodes step items): copies drop 8 → 2, but accuracy falls 1.4 points. The 4B rarely copies on step items, and the ban blocks right answers sharing a first token (findings 85–86).
 - **Phase 31** (LoRA on all layers, trained on each corrected fact): fixes every corrected question and 96–98% of their paraphrases, the first weight change here to transfer. But it answers two-hop questions with the stored fact (two-hop 31.6% → 15–17%), breaks about 30% of unrelated right answers, and a placebo installs all 119 wrong facts (findings 87–89).
 - **Phase 32** (steering vectors at layer 20): a copy direction predicts copies on fresh items (AUC 0.71) but ablating it doesn't remove them; adding a composed-minus-wrong vector nets −0.7 points. Steering moves answers, not accuracy (findings 90–91).
+- **Phase 33** (Gemma Scope 2 SAEs at layers 17/22/29): the SAEs explain only 26–49% of the 8-bit residual; a 50-feature probe for "knows the answer" reaches AUC 0.70, below the model's confidence (0.80); with its correction in the prompt, a question looks *less* "known" inside (2 / 119), so retrieval is read from context, not known (findings 92–93).
 
 ## Question
 
@@ -2527,6 +2528,43 @@ Expected, given phase 30: copies are rare on these items (8 of 277), so predicti
 2. **A few features carry "knowing":** the 50-feature SAE probe reaches AUC ≥ 0.75 at its best layer.
 3. **They don't beat confidence:** the best SAE probe is no more than 0.03 above confidence's AUC (finding 10 again).
 4. **A correction makes the model "know":** with its correction in the prompt, at least 70% of the 119 corrected questions score above the mean score of known items, under the SAE probe fitted on all 500 memory-off items at the best layer.
+
+## Phase 33 — results
+
+**Run** 11-30 03:36–03:44 (capture 500 + 119 items; analysis on the CPU). `runs/gemma3-4b-phase33/analysis.md`.
+
+500 memory-off items, 245 known. Confidence (top-1 probability) AUC is 0.801.
+
+| layer | SAE variance explained | mean L0 | SAE probe AUC (50 features) | raw-residual probe AUC |
+|---|---|---|---|---|
+| 17 | 25.7% | 53 | 0.659 | 0.708 |
+| 22 | 48.8% | 59 | 0.701 | 0.703 |
+| 29 | 46.4% | 84 | 0.642 | 0.672 |
+
+**With the correction in the prompt** (best layer 22): 2 / 119 corrected questions score above the known mean, against 7 / 119 with memory off. Yet the 4B answers about 98% of these right with the correction (phase 4).
+
+**Top features** (layer 22, by known-minus-unknown frequency):
+- **Known side:** two location features stand out, US states (804; 22% against 9%) and US/UK cities (5293; 17% against 6%). Most of the rest have no readable common theme (formatting tokens, mixed scripts).
+- **Unknown side:** genre words (cyberpunk, zombie, vampire; 1494), UK place and money tokens (2592) and "various / aka" (13423).
+
+The full lists are in `analysis.md`.
+
+**Predictions:**
+1. **SAE variance explained ≥ 70% at every layer:** 25.7–48.8%. **Fails.**
+2. **50-feature SAE probe AUC ≥ 0.75:** 0.701. **Fails.**
+3. **SAE probe ≤ confidence + 0.03:** 0.701 against 0.801. **Holds.**
+4. **≥ 70% of corrected questions "known" with the correction:** 2%. **Fails.**
+
+**Findings:**
+
+**92. Off-the-shelf SAEs fit the 8-bit 4B poorly, and their features don't beat its confidence.**
+- **Fit:** Gemma Scope 2's residual SAEs, trained on the bf16 model, explain only 26–49% of our residual variance at the last prompt token. Their L0 is near nominal (53–84 against 60), so the inputs aren't wildly off-distribution; the reconstructions are just poor. The 8-bit drift and the unusual position (the chat template's model-turn token) are the likely reasons. The project can't separate them.
+- **Probes:** the best 50-feature probe (AUC 0.70) matches a raw-residual probe (0.70) and trails the model's own confidence (0.80). That's finding 10 again: what the model "knows" is no more legible inside than in its output probability.
+- **Feature names:** the readable "known" features are about the question's topic, such as US geography, rather than about knowing.
+
+**93. A retrieved correction doesn't make the model "know" in the internal sense.** With its correction in the prompt, the 4B answers the question right, but its layer-22 state looks *less* like a known fact than with memory off (2 / 119 against 7 / 119 above the known mean). The correction is read from the context; it doesn't put the model in its own "I know this" state. This fits every earlier sign that memory works as a lookup (findings 12–13). The caveat is that the probe also sees a longer, different prompt, so part of the shift may be the format rather than the knowing.
+
+**Caveats:** the poor SAE fit limits every feature-level claim; one position (the last prompt token); one split of 500 questions.
 
 ## Phase 34 design — the memory findings on another model: Gemma 3 12B as the answerer (pre-registered 2026-11-30, before any run)
 

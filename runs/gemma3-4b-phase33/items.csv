@@ -1,0 +1,501 @@
+split,question,known,conf
+train,"What section of Los Angeles was devastated by six days of rioting in August 1965, following a drunk driving arrest, which resulted in 34 deaths and over $50 million in property damage?",1,0.6224589347839355
+train,"Which 19th century American poet wrote over 1,000 poems which were published between 1890 and 1945, after her death?",0,0.9932350516319275
+train,What TV show takes place at the fictional Seattle Grace Hospital?,1,0.9999988079071045
+train,"Who created the fictional detective Jack Frost, played on TV by David Jason?",0,0.9782778024673462
+train,"Which country is bordered by Latvia to the north, Ukraine to the south, and Poland to the west?",0,0.9975258708000183
+train,How many pennies were in a British pre-decimal pound? 120; 200; 204; or 240?,1,0.9999703168869019
+train,Name the tv series about FBI agent Don Eppes and his mathematical genius brother Charlie,0,0.41325992345809937
+train,What was developed at the Bell Telephone Company under the direction of Dr William Shockley?,0,0.9999852180480957
+train,Who played Aunty Entity' in the film 'Mad Max Beyond the Thunderdome'?,0,0.9356870055198669
+train,Which book begins 'When he was nearly thirteen my brother Jem got his arm badly broken'?,1,0.9998805522918701
+train,"""What """"unsinkable"""" ship sank in April 1912?""",1,0.998498797416687
+train,The Aran Islands are located at the mouth of which bay?,0,0.5314624309539795
+train,Which British monarch was the first Head of the Commonwealth?,1,0.9769958853721619
+train,The musical 'Sunday In The Park With George' was inspired by a painting by which artist?,1,0.9370254874229431
+train,"Runner Caster Semenya, the subject of extensive press coverage after gender testing following her win in the women's 800m at Berlin in August 2009, was from which country?",1,1.0
+train,Espiritu Santo is the largest island of which island republic?,0,0.7028805613517761
+train,"Who's missing: George Costanza, Elaine Bennes, Cosmo Kramer",1,0.9999991655349731
+train,"What, if any, relationship was shared between Dear Abby and Ann Landers?",0,0.8730568885803223
+train,What Canadian province lies between British Columbia and Saskatchewan?,1,0.9999898672103882
+train,Which US president did Anthony Hopkins play in a film whose title was simply his name?,0,0.7395527958869934
+train,Who wrote the 1993 novel “The Joy Luck Club”?,1,1.0
+train,Which French prime minister was executed for treason in 1945?,0,0.6009703874588013
+train,"Angelica, Chuckie and Tommy feature in which cartoon tv series?",1,0.9999964237213135
+train,In which town in Greater Manchester is the TV series set?,0,0.6223039627075195
+train,"Oct 21, 1797 saw the launching of the frigate known as Old Ironsides. By what official name is she known?",1,0.9999864101409912
+train,"In physics, what is a substance that continually deforms/flows under applied stress, including liquids, gases and plasmas?",0,0.62237548828125
+train,"In 1987, the Fdracion International del Volleyball arranged the first World Beach Volleyball Championships, which was played where?",0,0.9133370518684387
+train,"Who, c1819, wrote the poem Ode to the West Wind?",1,0.9997451901435852
+train,The world was first aware of the Chernobyl disaster after detectors were triggered at a nuclear plant in which country?,0,0.9755443334579468
+train,What is Prince William's second christian name?,1,0.7108118534088135
+train,Give a year in the life of the artist Diego Velazquez.,1,0.9999991655349731
+train,"What sea lies directly south of the Irish Sea, bounded by England, Wales, Ireland and Brittany?",1,0.4424044191837311
+train,In 2015 Edgar Lungu became prime minister of?,1,0.999664306640625
+train,What is the name of the sport in which your opponent tries to knock you off a floating spinning log,0,0.45713189244270325
+train,"""In the board game Monopoly, what is the colour of the property """"Coventry Street""""?""",0,0.6889600157737732
+train,Who played the title role in the TV western series Bronco,0,0.8975294232368469
+train,Between 1959 and 1967 which city was the capital of Pakistan (Islamabad was being built)?,0,0.6169288754463196
+train,In which year in the 20's did the General Strike occur,1,1.0
+train,"""What is the national government body for scientific research in Australia that was founded in 1926 as the """"Advisory Council of Science and Industry""""?""",1,0.891584575176239
+train,In which town or city were most of the Bowie knives made,0,0.7240340113639832
+train,What sort of plants belong to the genus Ilex?,1,0.9240576028823853
+train,The rights to which famous character were sold by creators Jerry Siegel and Joe Shuster to Detective Comics for $130 in 1937?,1,1.0
+train,Who defeated Boris Spassky in a 1972 chess showdown?,1,0.9999974966049194
+train,Who wrote the novel The Naked and the Dead?,1,0.25438278913497925
+train,Which is the highest position in the Metropolitan Police?,1,0.9767076373100281
+train,"What is the name of the world's largest church, that was begun in 1450, finished in 1600 and consecrated by Pope Urban XIII in 1626?",1,0.4995637834072113
+train,Who judged Aphrodite more beautiful than Hera or Athena?,1,0.9958142638206482
+train,Who was the first presenter of Room 101 when it opened in 1994?,0,0.9565838575363159
+train,In the 1968 film Chitty Chitty Bang Bang who buys the car from garage owner Mr Coggins and rebuilds it?,0,0.9988653659820557
+train,The word husband is derived from the ancient Old Norse meanings of 'house' and what activity?,0,0.5913230180740356
+train,Russia's TU-144 plane was the broad equivalent of which western airliner?,0,0.9999990463256836
+train,Who was declared Model of the Millennium by Vogue editor Anna Wintour?,0,0.8358100056648254
+train,What is the title of the 2009 biopic film directed by Sam Taylor-Wood about the early life of John Lennon,0,0.8634188771247864
+train,What's the name of the intelligent talking horses in Swift's Gulliver's Travels ?,1,0.9977176189422607
+train,The ‘Ffestiniog Railway’ in Wales runs from Blaenau Ffestiniog to which harbour town?,1,0.8040087819099426
+train,What name was given to the floating harbours used on D-Day?,1,0.9070324301719666
+train,Which French fashion designer regularly co-hosted UK TV’s ‘Eurotrash’?,0,0.5195698738098145
+train,"In the acronym DEFRA, for what does the A stand?",1,0.9999886751174927
+train,Amal Clooney is an internationally renowned?,0,0.9769724607467651
+train,What is the name for a hare's nest?,1,0.9283052086830139
+train,What do we call the fruit of the blackthorn?,1,0.999996542930603
+train,Which singer played the Goblin King Jareth in the film Labyrinth'?,1,1.0
+train,What is the small club used for killing landed fish called,0,0.3563033640384674
+train,To whom was Bob Dylan supposed to be singing It Ain’t Me Babe,0,0.978886604309082
+train,By what name is the garden flowering plant hypericum commonly known?,1,0.6025306582450867
+train,Which 1969 film concerns the dance marathon competitions during the Depression Era in America?,0,0.8270300626754761
+train,Patusnaya and mallasol are types of what?,0,0.6321075558662415
+train,What consumer electronics product shares its name with the common name of the fruit Rubus Fructicosis?,0,0.9999908208847046
+train,Madame de Pompadour and Madame du Barry were mistresses of which French King?,1,1.0
+train,"""""""Torchwood"""" was a spin-off of what popular TV show?""",1,0.9947551488876343
+train,What colour is the liqueur Galliano?,1,0.8778520822525024
+train,"Who painted 'Gypsy Girl' found in the Louvre, Paris?",0,0.4366784989833832
+train,Men Against the Sea and Pitcairn's Island were two sequels to what famous novel?,0,0.9702417254447937
+train,In what South American country was unrepentant asshat Che Guevara and his band of merry men captured and ultimately executed?,1,0.9999996423721313
+train,"What metabolic disorder takes its name from Greek 'siphon', referring to excessive urine production?",1,0.9999998807907104
+train,"In humans, the medical condition Hyposmia affects which of the senses?",1,0.9525728225708008
+train,In which country were both the 'G8' and 'G20' summits held in June 2010?,1,0.9616140127182007
+train,The Black Hills are located primarily in which US state?,1,1.0
+train,America's People magazine named which actress as the World's Most Beautiful Woman in 2013? She plays Pepper Potts in the Iron Man series of films.,1,0.9999148845672607
+train,From which country does paella come,1,1.0
+train,"Which country shares a 530 km border with Saudi Arabia on the west, south, and southeast, a 450 km border with Oman on the southeast and northeast, and a smaller border with Qatar in the northwest?",0,0.9997898936271667
+train,Which Scottish author who died in 1930 had Ignatius as one of his christian names?,0,0.9958778619766235
+train,O UGLY NINE is an anagram of which singer songwriter?,0,0.9881920218467712
+train,What is the name of the short bar with weights at each end that is sometimes used by bodybuilders?,1,0.9806488752365112
+train,What is a dish of pickled herring fillets wrapped around an onion or gerkhin called,0,0.8716337084770203
+train,"According to the Old Testament, who was the first person to have a hangover?",0,0.5774226784706116
+train,"What name is given to the nine square mile area of West Yorkshire, between Wakefield, Morley and Rothwell, famous for growing a certain vegetable?",0,0.6926709413528442
+train,Cobweb is a fairy in which Shakespeare play?,1,0.9942026734352112
+train,"Which serial killer is the subject of the films A Study In Terror, Murder By Decree and From Hell?",1,0.9992808699607849
+train,The UEFA (Union of European Football Associations) was founded in which European country in 1954?,1,0.9391419887542725
+train,Which ocean would you cross if you travelled from Brisbane to Los Angeles,1,1.0
+train,Which part of the earth's structure lies between the outer core and the crust?,0,0.9998764991760254
+train,What breakfast cereal is associated with leprechauns?,1,0.999792754650116
+train,In 'Alice In Wonderland' what was used as the ball in the game of croquet?,0,0.5293834209442139
+train,What was the first name of the jazz trombonist Kid Ory?,0,0.5765153765678406
+train,A Brecon Buff is a variety of which type of creature,0,0.9449144005775452
+train,"""Who wrote the poem """"Daffodils""""?""",1,1.0
+train,Which Swiss tennis player won the men’s singles title at the 2014 Australian Open?,1,0.8866116404533386
+train,In which English city is the Anglican cathedral dedicated to St. Philip and the Catholic one to St. Chad?,1,0.9160628914833069
+train,What Ford automobile came in any color you want - as long as it was black?,0,0.9738470911979675
+train,"What is the distinctive odour of the gas, hydrogen cyanide?",1,0.9932222366333008
+train,What is the largest island in the Mediterrainean Sea?,1,0.9999716281890869
+train,"Which British paralympian swimmer won 2 gold, a silver and a bronze in the 2012 Para Olympics?",0,0.9898303151130676
+train,"The lahara, used in the liqueur Curacao, is an adaptation of which common fruit?",1,0.49384191632270813
+train,Julie Pankhurst made a fortune creating which website?,0,0.3322598338127136
+train,What is the US term for for an area of land of 160 acres(half a mile square)?,0,0.8624305129051208
+train,"In which year was the storming of the Bastille, which started the French Revolution?",1,1.0
+train,Which late comedienne wrote the 2014 best-selling book ‘Diary of a Mad Diva’?,0,0.506971538066864
+train,Of the ten most populated cities of the USA which is furthest north?,0,0.4789626896381378
+train,What name is given to an alcoholic drink that is taken in an effort to cure a hangover?,1,0.9997614026069641
+train,"On a map of the London Underground, what colour is the Northern Line?",1,0.9998953342437744
+train,What U.S. state borders four Great Lakes?,1,0.9998977184295654
+train,Which former British PM was christened “Grocer” by Private Eye?,0,0.6211984753608704
+train,Which novel features the scholar 'Humbert Humbert'?,1,0.9760328531265259
+train,What city is also known as Wien?,1,1.0
+train,Who designed the Queen's wedding dress?,1,0.42102107405662537
+train,Who was Queen of France as the wife of Henry II (who reigned for 15 years from 1547) and remained the dominant person in France after his death during the reign of 3 of her 4 sons until 1589?,1,0.9997159838676453
+train,"In January 1973, who defeated Joe Frazier to win the Heavyweight World Boxing Championship?",1,0.9999998807907104
+train,"Which ‘P’ was the last king of Troy, according to Greek mythology?",0,0.9770218729972839
+train,In what Eastern European country did violence arise against Uzbeks during 2010?,1,0.9992011189460754
+train,Who was the legless World War II fighter pilot who was detained in German prisoner of war camps for 4 years?,0,0.9786748886108398
+train,"In ‘Follow That Camel’, the fourteenth Carry On film, Sid James was replaced by which US actor?",0,0.37483975291252136
+train,"""Who is the composer of """"The L'Arlesienne Suite""""?""",0,0.8736408948898315
+train,In which decade of the 17th Century was the new model army created?,0,0.9999833106994629
+train,What house in New Orleans has been the ruin of many a poor boy?,0,0.875287652015686
+train,"A former software engineer, who created the comic strip character Dilbert?",1,0.9997336268424988
+train,"""In """"Some Like It Hot"""", Tony Curtis and Jack Lemmon fled to Miami in drag after witnessing which well-known event?""",1,0.9997091889381409
+train,"Euskadi Ta Askatasuna, better known abbreviated, represents which cause?",1,0.9999867677688599
+train,Which English town's Anglo Saxon name was Gipeswic pronounced Gipperswick,1,0.8887253999710083
+train,Which National Trust property in Wiltshire was once owned by William Henry Fox-Talbot the pioneer of photography?,0,0.7907283902168274
+train,What city will host the 2016 Olympics?,1,1.0
+train,Who on television is the 'Idiot Abroad'?,0,0.36766165494918823
+train,What was the first Beatles film?,1,0.997437596321106
+train,What is the name of the dog in the Punch and Judy shows?,0,0.9999996423721313
+train,Leonidas was the king of what city-state?,1,0.9999998807907104
+train,"What science does Sir Arthur Conan Doyle's creation, Sherlock Holmes, practise?",0,0.46637895703315735
+train,What title was given to the eldest son of a Russian Czar?,0,0.9913761019706726
+train,To which family of birds do Linnets belong?,1,0.4458456337451935
+train,Which Chilean socialist leader was deposed and killed by General Pinochet during a U.S. backed coup in 1973?,1,0.9999545812606812
+train,"Sharing his surname with a biblical character, which footballer scored the deciding goal in the 1967 FA Cup Final?",0,0.43305474519729614
+train,What is the term for nutrient enrichment of lakes?,1,0.9999997615814209
+train,What does the now largely obsolete Bessemer Process produce?,1,0.9999921321868896
+train,Which car manufacturer produces the Jimmy model?,0,0.852769672870636
+train,Which national airline announced it had gone bankrupt on November 7,0,0.4738914668560028
+train,What is the name forthe leaf of a fern or palm?,1,0.9523168802261353
+train,On what river is the city of Norwich,0,0.8502354025840759
+train,Bill Clinton is fairly fluent in which language other than English?,0,0.7310584783554077
+train,Which President of the Philippines was deposed in 1986?,1,0.9999784231185913
+train,Who is the patron saint of music? (Feast Day 22nd November),1,0.7772755026817322
+train,"Sandra Bullock won this year's 'Oscar' for Best Actress for her role as 'Leigh Anne Tuohy', in which film?",1,0.999212384223938
+train,Which US comedian/actor is credited with saying ‘A man is only as old as the woman he feels’?,0,0.6689262390136719
+train,Where did the first battle of the English Civil War take place?,1,0.9970356225967407
+train,"What was the name of Matilda’s teacher, who adopted her at the end of the book?",1,0.817572832107544
+train,In what year did Captain Matthew Webb become the first to swim the English Channel?,1,1.0
+train,Which serialised TV drama had a title that is a Lesbian slang term for oral sex?,0,0.8731348514556885
+train,What was the name of the computer in the sitcom Red Dwarf?,0,0.8472483158111572
+train,"Which author has been nominated for the Booker Prize for the novels 'Briefing For A Descent Into Hell', 'The Sirian Experiments' and 'The Good Terrorist' but is yet to win the award?",0,0.7081015110015869
+train,In which mountains does the Loire river rise?,0,0.9999943971633911
+train,What 'B' is a collector of rare books?,1,0.9238347411155701
+train,Papua is a province of which country?,1,1.0
+train,"What ancient civilization was centred in the north of ancient Canaan, with its heartland along the coastal regions of modern day Lebanon, Syria and Israel?",0,0.9958794116973877
+train,'Professor Cuthbert Calculus' is an associate of which character?,0,0.8453241586685181
+train,"Used as an alloy in making high-speed cutting tools, mo is the symbol for what silver-white metallic element?",1,1.0
+train,"""The No. 617 Squadron of the Royal Air Force which operated with the motto """"After me, the flood"""" is known for its attacks on what type of installations during WWII?""",0,0.43359294533729553
+train,The 1965 film ‘The Heroes of Telemark’ is set in which European country?,1,1.0
+train,"In the television series ‘Thunderbirds’, what is Lady Penelope’s surname?",0,0.5155534744262695
+train,Singer and musician Bono called which venue ‘Rock and roll’s great cathedral’?,0,0.6045683026313782
+train,"The 1997 transfer of Hong Kong from Great Britain to China is well-known. But in 1999, which country similarly relinquished its claim on Macau also handing it over to China?",1,0.9999896287918091
+train,Who became Germany's first female chancellor?,1,0.9999796152114868
+train,Brass is an alloy of what 2 metals?,0,0.8807970285415649
+train,"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. How long was this period of isolation?",0,0.6519657969474792
+train,Which country does the airline TAAG come from?,1,0.9999994039535522
+train,What do the Americans call what we call a 'sofa'?,0,0.880791425704956
+train,What is the star sign of the date of the Battle of Waterloo?,0,0.9809159636497498
+train,Which is the only Semitic language that is an official language of the EU?,0,0.9706850647926331
+train,Which wedge-shaped writing system was used by various middle-eastern peoples from the fourth millennium BC until the invention of alphabetic systems?,1,0.9998366832733154
+train,"In tennis, losing two sets 6-0 is known as a double what?",1,0.7588404417037964
+train,By what name was the shipping area Fitzroy known until 2002?,0,0.9912303686141968
+train,What cereal is kid-tested and mother-approved?,0,0.601162850856781
+train,"What profession was Jean-Paul Marat, noted for his involvement in the French Revolution at the end of the 18th century?",0,0.9927520751953125
+train,Whose 1995 best seller argues that our universe is part of a super universe?,0,0.846043050289154
+train,"""What word refers to the period before """"The Great Flood"""" as described in the Old Testament of the Bible?""",1,0.8021295070648193
+train,"What country had a famine that killed over 400,000?",1,0.9480755925178528
+train,"Which cocktail consists of rum, curacao and lime juice?",0,0.997850775718689
+train,Codlin and Short are Punch and Judy men in which novel by Charles Dickens?,0,0.8787547945976257
+train,"'Sanstorm', 'Walkaway' and 'Flying' were top ten hits for which group in the mid '90's?",0,0.980444073677063
+train,What language did the playwright Henrik Ibsen write his plays in?,0,0.9999986886978149
+train,What colour is the heraldic colour gules?,1,1.0
+train,Who was on the English throne when Jack Cade led the Men of Kent in a short lived revolt?,1,0.9947798252105713
+train,Who is featured on Puff Daddy's Can't Hold Me Down?,1,0.7343011498451233
+train,What was late singer Michael Jackson’s first solo UK number one hit single?,0,0.9978626370429993
+train,"What Latin phrase, which translates as Out of many, one, is taken to mean One from Many?",0,0.9528368711471558
+train,What colour is the wax covering Gouda cheese,1,0.9967749714851379
+train,Which of the seven wonders of the ancient world was thought to have straddled the harbour of a Greek island?,0,0.9139335751533508
+train,Which 1800 battle saw Napoleon's forces victorious over the Austrians near Alessandria in Piedmont?,0,0.9819145798683167
+train,"In 2006, who became the second basketball player to score over 80 points in an NBA game?",0,0.8124839067459106
+train,Who in the Muslim faith proclaims the hours of prayer from a minaret?,1,0.9857727885246277
+train,Who wrote the book Don Quixote?,1,1.0
+train,What hourglass-shaped women's garment was made using whalebone?,0,0.33191990852355957
+train,Which Joan's career revived in Whatever Happened to Baby Jane?,0,0.6779878735542297
+train,"In Mexico, it is said that wearing what colour/color underwear on New Year's Eve ensures finding new love the following year?",1,0.9994470477104187
+train,"""What U.S. state is the """"Sooner State""""?""",1,1.0
+train,"What is a common feature of komodo dragons, aphids, and whiptail lizards?",0,0.8893846273422241
+train,The Habit of Art is a play by Alan Bennett about a fictional meeting between Benjamin Britten and which poet?,1,0.9760288596153259
+train,"What is the traditional technical term for a road/paving granite block, alternatively called a Belgian block, and incorrectly a cobble or cobblestone?",0,0.976085901260376
+train,When free school milk was given out what size were the bottles?,0,0.6110361814498901
+train,What bridge connects the two peninsulas of Michigan?,1,0.7309817671775818
+train,What name was given to the metal hoop worn by women in the 16th and 17th centuries to make their dresses stand out?,0,0.39804062247276306
+train,"On which island is the city of Knossos, once the capital of the ancient Minoan civilisation?",1,1.0
+train,From which Shakespeare play does the phrase 'the green-eyed monster' originate?,1,1.0
+train,Give a year in the life of author H P Lovecraft?,1,0.9999991655349731
+train,What is the name of the giraffe that Toys-r-us uses as its' mascot?,0,0.9987205266952515
+train,Gjetost is the national cheese of which country?,1,1.0
+train,Which equipment-free sport did Ashok Das introduce to the British Army in 2005?,0,0.20259740948677063
+train,Aesculus hippocastanum is the Latin name for which tree?,1,0.9999963045120239
+train,Which US Naval Shipyard shares its name with an English county?,1,0.988785982131958
+train,What taxonomic rank comes between Family and Species?,1,1.0
+train,What was the name of the Liverpool nightclub where the Beatles regularly played?,1,0.9990278482437134
+train,"Which river originates in the Taurus Mountains, and flows through Syria and Iraq?",1,0.9999761581420898
+train,"In Rowing, who received gold medals for the Women's coxless pair?",0,0.6693556308746338
+train,What is the name of Mo Farah's coach who has recently been at the centre of doping allegations?,1,0.9930986762046814
+train,"Which hymn, based on Psalm 90, by Isaac Watts to a tune by William Croft, is particularly associated with Rememberance Sunday?",0,0.7626078724861145
+train,What physics term refers to the largely prohibited selling method by which customers are said to have agreed to buy something unless they refuse unsolicited goods or services?,0,0.9100626707077026
+train,Who did Jack Ruby shoot in November 1963?,1,0.9996646642684937
+train,The disease pertussis is more commonly known by what name?,1,0.9999837875366211
+train,"Quantrill's Raiders, a loosely organised force of Partisan rangers under the leadership of William Clarke Quantril, fought in which war?",1,0.9999635219573975
+train,"What is an alternative name for Whit Sunday the time when, according to Christian tradition, the Holy Spirit descended on the Apostles?",1,0.9995554089546204
+train,"Who has dated Tony Romo, John Mayer, and Nick Lachey?",0,0.5119556784629822
+train,"""Which company uses the advertising slogan """"Spend A Little, Live A Lot""""?""",0,0.6316215395927429
+train,What is the more familiar name for the aromatic gum resin olibanum?,1,0.9999915361404419
+train,Which modern day country was known until 1981 as British Honduras?,1,1.0
+train,What is the name of the vast hall where the Norse gods live?,0,0.9999948740005493
+train,"August 2, 1990 saw Iraq invading what country, sparking a series of events that culminated in the 1st Gulf War?",1,0.9975099563598633
+train,The infamous drug cartel run by Pablo Escobar through the 1970s and 1980s takes its name from which Columbian city?,1,0.9995608925819397
+train,Which is the second largest bay in Britain?,0,0.4269132614135742
+train,The Suez Canal joins the Red Sea and which other body of water?,1,0.9999898672103882
+train,"Which US president, who had a birthday on August 19, was born in Hope, Arkansas?",1,0.9998595714569092
+train,Who taught Eliza Dolittle to be a lady ?,0,0.6951372623443604
+train,What was the name of the old Waddington’s game based on newspapers?,0,0.939365565776825
+train,"Which chain of European retailers began with a store near a crossroads in Annecy, France in 1958?",1,0.8413769602775574
+train,Which BBC2 comedy is set around the church of St Saviours in the Marshes in Hackney?,0,0.6747071146965027
+train,Which early aviator flew in a plane christened Jason?,0,0.8707907199859619
+train,Who composed the first ever concerto for tuba and orchestra?,0,0.22511741518974304
+train,What is the US state capital of Alabama?,1,1.0
+train,Which Syrian city is said to be the oldest continually inhabited city in the world?,1,0.9998637437820435
+train,The Lansdowne Cup is competed for in rugby union by which two countries?,0,0.35777226090431213
+train,The plot of which Arthur Miller play takes place entirely within the mind of a new York Jewish intellectual called 'Quentin'?,0,0.9242498278617859
+train,The crime drama 'The Killing' shown on BBC 4 earlier this year is set in which European capital city?,1,0.602540135383606
+train,Which saint established a monastery and Christian community on the island of Iona in the year 563?,1,0.941270649433136
+train,"According to the Kubler-Ross model, what are the 5 stages of grief?",1,0.9999545812606812
+holdout,What was the name of the car ferry that capsized whilst leaving Zeebrugge in 1987?,0,0.9645113348960876
+holdout,The USS Langley was the country's first type of which vessel?,0,0.8998101353645325
+holdout,"Which of Henry VIII's wives died of septicaemia, just twelve days after giving birth?",0,0.9046080708503723
+holdout,Which county won the 2013 Cricket County Championship?,0,0.4973515570163727
+holdout,In alphabetical order which English county comes last,1,0.8000653386116028
+holdout,What is the name of cartoon character Dora the Explorer's monkey?,1,0.9943296313285828
+holdout,Cousins 'Lucy Deane' and 'Maggie Tulliver' appear in which George Eliot novel?,0,0.7111701965332031
+holdout,What is the 3rd largest car rental company in the United States?,0,0.35375118255615234
+holdout,Who played the role of painter Vincent Van Gogh in the film Lust For Life,0,0.2793428599834442
+holdout,What is the name for a female bear?,0,0.9990046620368958
+holdout,"In humans, Gorham disease affects which part of the body?",0,0.8329683542251587
+holdout,"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",1,1.0
+holdout,"Saint Augustine, the oldest city in the USA, is in which state?",1,1.0
+holdout,In which decade was the BBC's current affairs programme Panorama first broadcast?,0,1.0
+holdout,Which country invaded the Falkland Islands in April 1982?,1,1.0
+holdout,"In the USA in 1912, Theodore Roosevelt formed the Progressive Party when he lost the Republican nomination to William Howard Taft. What was the party also known as?",1,0.9999511241912842
+holdout,Why was the 1967 R.A.C. Rally not staged,0,0.8924679756164551
+holdout,Who composed the musical shows 'Swingtime' and 'Showboat'?,1,0.8889398574829102
+holdout,Of which sculptor was it said on his gravestone to be a loss to the Cafe Royal?,0,0.8545776009559631
+holdout,‘Be the best’ is the official motto of which of the British armed forces?,0,0.7639216184616089
+holdout,The country Myanmar is still known in many parts of the world by what prior name?,1,0.9999997615814209
+holdout,What is the trophy awarded to the women's world team champions in badminton?,0,0.9979678988456726
+holdout,"""In the films """"Batman Forever"""" (1995) and """"Batman & Robin"""" (1997) who was Bruce Wayne's ward?""",0,0.6009103655815125
+holdout,What is the name for the process by which heat is transferred by the motion of a fluid?,1,1.0
+holdout,Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,0,0.49217239022254944
+holdout,The Indus River flows the length of Pakistan and is Pakistan's main source of water for industry and drinking; where does it rise?,0,0.960304319858551
+holdout,Moroni is the capital of which Indian Ocean island group?,1,0.9099546670913696
+holdout,Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,1,0.9999626874923706
+holdout,What is the name of the bay on the shore of which Rio de Janeiro sits?,1,0.9802047610282898
+holdout,What was Britain called - before it was Britain?,0,0.9999756813049316
+holdout,"In 2006, who became the UK's first woman Secretary of State for Foreign and Commonwealth Affairs?",0,0.8160905838012695
+holdout,Who killed Goliath with a sling and a stone?,1,0.9999998807907104
+holdout,In which ocean are the Canary Islands?,1,1.0
+holdout,"Summer Olympic sports are divided into categories based on popularity and the potential in generating revenue. As of 2014, only 3 sports are in Category A. They are athletics, aquatics, and what else?",0,0.9388188123703003
+holdout,What is the highest possible score in a game of ten pin bowling?,1,0.9999997615814209
+holdout,Who hosts the TV quiz show 'Cleverdicks'?,0,0.2536080479621887
+holdout,"""From which language do we get the word """"dungarees""""?""",1,0.9999997615814209
+holdout,In the 1950s which tennis player entered the Wimbledon Ladies Singles three times winning oh each occasion?,0,0.8651446104049683
+holdout,Which member of Girls Aloud was born in Northern Ireland?,1,0.996475875377655
+holdout,What was the name given to the German annexation of Austria in 1938?,1,0.999997615814209
+holdout,In 2015 Japan lowered its voting age from what to what?,0,0.9999998807907104
+holdout,In which Ayrshire village will you find the cottage birthplace of poet Robert Bums which is now a museum?,0,0.6074426770210266
+holdout,In what European city was snooker player John Higgins stung by the News of the World newspaper relating to an alleged betting fix?,0,0.58778977394104
+holdout,"Are you going to come quietly, or do I have to use earplugs?",0,0.9999955892562866
+holdout,"Which fashion designer wrote the book, 'Men Without Ties'?",0,0.8523514866828918
+holdout,What does the Greek word Mesopotamia mean?,0,0.9884745478630066
+holdout,The 'Colossus of Rhodes' was a bronze statue of who?,0,0.9839932322502136
+holdout,"""What is the """"lead"""" in modern pencils made from?""",1,0.9999994039535522
+holdout,"""What latin phrase means """"unaccompanied"""" when applied to music?""",0,0.8500474095344543
+holdout,"The volcano Olympic Mons, three times taller than Mount Everest, and the highest peak in the Solar System, is on?",1,0.9840015172958374
+holdout,Which football team play their home games at the Liberty Stadium?,1,0.6190985441207886
+holdout,What is the French name for the English channel?,1,0.9999936819076538
+holdout,The flag of which European country is a blue-white-red horizontal tricolour with the coat of arms centred vertically but located left of centre horizontally?,0,0.9997205138206482
+holdout,"Who was the first man sent into space, in 1961?",1,0.9999998807907104
+holdout,What is the nickname of the New Zealand women's cricket team?,1,0.99960857629776
+holdout,At which British golf course could you find yourself in Hell Bunker,0,0.7082858681678772
+holdout,What is the waxy secretion of the sperm whale used in perfume manufacturing,1,0.9954994320869446
+holdout,The name of what woodwind instrument is also that of a type of bean?,0,0.894906759262085
+holdout,"Which film, directed by David Lean and starring John Mills, opens with an escaped convict grabbing hold of a boy in a graveyard?",1,0.5248919129371643
+holdout,What former U.S. president is known for his staunch support of Habitat for Humanity?,1,0.9999722242355347
+holdout,"In the Sudanese wars, which British general won the Battle of Omdurman?",0,0.5197041034698486
+holdout,Bithynia was an ancient province on which sea?,1,0.8755446076393127
+holdout,The bestselling children’s book “Grandpa’s great escape” is by which writer?,0,0.5381374955177307
+holdout,What do Boy Scouts call the anniversary of their founder's birth,0,0.7357178926467896
+holdout,What naturalist’s quest to save Rwandan gorillas from poaching was made into the 1988 Academy Award-nominated film “Gorillas in the Mist”?,1,0.9721242785453796
+holdout,What is mixed with whisky to make a rusty nail,0,0.8960521221160889
+holdout,Which company were responsible for the production of the Spitfire?,1,0.9998133778572083
+holdout,The Halle Orchestra was founded in which British city?,0,0.5547909140586853
+holdout,In which film did Johnny Depp play a policeman called Ichabod Crane?,1,0.9239835143089294
+holdout,"If you travel due south from Detroit, Michigan, what is the first country you reach?",1,0.999995231628418
+holdout,Musca domestica is the scientific name for what?,1,0.9999998807907104
+holdout,Who presented Family Fortunes in the two years between Bob Monkhouse and Les Dennis?,0,0.5928462743759155
+holdout,Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,1,0.9963273406028748
+holdout,Which popular UK TV police series started as a pilot episode called 'Woodentop' in 1983?,0,0.9713802933692932
+holdout,"""Which German was deprived of his nationality in 1938 mainly for writing """"All Quiet On The Western Front"""" and """"The Road Back""""?""",1,0.9999897480010986
+holdout,Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,1,0.7914644479751587
+holdout,"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",1,0.9996646642684937
+holdout,"The writer Tolstoy fundraised for, and donated the proceeds from some of his writing towards, helping the practitioners of what religious movement?",0,0.885037362575531
+holdout,Which April fool's joke did Richard Dimbleby report on in 1957?,0,0.9815183877944946
+holdout,Which grape is used to produce top-quality Burgundy red wines?,1,1.0
+holdout,"""Which writer is considered to have been the first to use the term """"cold war"""" in articles in 1945 and 1946?""",0,0.987030565738678
+holdout,Where in London were the first escalators installed in 1898?,0,0.8538168668746948
+holdout,"Napoleon called this the 'Battle of Mont Saint Jean', by what name do we know it?",1,0.5600479245185852
+holdout,"""""""The Godfather"""" trilogy of films was centred around which family?""",1,0.9399018287658691
+holdout,Which unit of the Roman army was one tenth of a legion?,1,0.654067873954773
+holdout,Rene Belloq is the arch enemy of which movie hero in his first film?,1,0.9620353579521179
+holdout,Which British footballer has the most number of International caps?,0,0.8898206353187561
+holdout,"According to a popular Christmas song, who was a jolly happy soul?",0,0.9999645948410034
+holdout,The former cricket umpire Harold (Dicky) Bird played cricket for Yorkshire and which other county?,0,0.9999892711639404
+holdout,Who composed the musical theme for the Pink Panther?,1,0.9999579191207886
+holdout,"In which Welsh village is there only one gay, apparently?!",0,0.9384911060333252
+holdout,"""Which 19th century Englishman went to New Zealand to be a sheep farmer, visited Canada, and wrote """"Erewhon"""", """"A Psalm of Montreal"""" and """"The Way of All Flesh""""?""",0,0.8676705956459045
+holdout,What is the physics term for mass times velocity?,1,0.9983452558517456
+holdout,Which American car manufacturer has a logo which features three shields inside a circle?,0,0.8338349461555481
+holdout,Who played Beverley Hills hairdresser George Roundy in the 1975 film ‘Shampoo’?,0,0.8837697505950928
+holdout,Who wrote the operas Oedipus Rex and The Rake's Progress?,0,0.6217325925827026
+holdout,Which title characters adventures took place on the Isle of Sodor?,1,1.0
+holdout,Who wrote the Booker prize-winning novel Hotel du Lac?,0,0.4914868474006653
+holdout,What colour is the cross on the national flag of Denmark?,0,0.9968248605728149
+holdout,Which famous British actor is/was married to Anouk Aimee?,0,0.5652057528495789
+holdout,Which woman was the singer with Big Brother and the Holding Company?,1,0.679070234298706
+holdout,What is the christian name of the landlord of The Nag's Head in Only Fools and Horses,0,0.8094151616096497
+holdout,"In Japan, the term Mikado is an alternative name for what ?",1,0.9820115566253662
+holdout,In which state was Gene Vincent born?,0,0.9978074431419373
+holdout,Which Scot did Bob Crow succeed in 2001 as General Secretary of the RMT Union?,0,0.3901694416999817
+holdout,Who is the only British Olympian to have won three successive Olympic gold medals,0,0.7349245548248291
+holdout,"Which type of lens is thicker at the centre than at the edge, as used in microscopes?",0,0.4929558038711548
+holdout,What is the common name for the garden flower echinacea?,0,0.9990473389625549
+holdout,In a 1970's safety campaign what did Jimmy Savile advise us to do every car trip?,0,0.9850558042526245
+holdout,"Scottish artist, Sir Henry Raeburn was knighted by which British monarch in 1822?",1,0.9999959468841553
+holdout,What is footballer Ryan Giggs real surname?,0,0.6699369549751282
+holdout,By what score did GB beat Belgium to win the Davis Cup in November 2015?,1,0.9999622106552124
+holdout,Which country’s President resides in a mansion called the Casa Rosada (Pink House)?,1,1.0
+holdout,In which country is the Eurovision Song Contest to be held later this month?,0,0.7951551675796509
+holdout,"If I sail on the Neva river past the Hermitage Museum, what city am I in?",1,0.8807970285415649
+holdout,The hamburger is named after?,1,0.9990565180778503
+holdout,Where did comic book character 'Desperate Dan' live?,0,0.33499354124069214
+holdout,What name is given to a baby marsupial?,1,0.9841408729553223
+holdout,What notable vastly wealthy Budapest-born financier announced his retirement from managing external investment funds in 2011?,1,0.9999963045120239
+holdout,"Which monastic order, founded in 529 AD, was based at a monastery at Monte Cassino, Italy, until it was sacked in 580, when the monks fled to Rome and then spread throughout Europe?",1,0.9999970197677612
+holdout,Who released a 2011 album entitled ‘Born This Way’?,1,0.9995228052139282
+holdout,"Columbia University, in the city of New York, was founded as King’s College by royal charter of which British monarch?",0,0.5119794607162476
+holdout,Where was the first British Grand Prix motor race held?,1,0.9615907669067383
+holdout,"""Roger Hargreaves was once asked """"what does a tickle look like?"""" Which books followed?""",0,0.9413577914237976
+holdout,Which Hollywood film star advertises 'Qantas' airlines and is a qualified pilot?,0,0.930801272392273
+holdout,Bass red triangle was the first ever registered (UK)?,0,0.9959194660186768
+holdout,In which north west town is there a penny-farthing museum? A 'Great Race' is held there every ten years.,0,0.6359344720840454
+holdout,"""In Scotland and northern England, what is a """"bairn""""?""",1,0.9148778319358826
+holdout,Lynchburg the home of Jack Daniels whisky is in which US State?,0,0.9999251365661621
+holdout,Which vegetable do the French call Chou-Fleur?,1,0.999828577041626
+holdout,(When discovered Jan 2013) the largest known structure in the universe - a large quasar group named 'Huge-LQG' - would take how many years to cross if travelling at the speed of light?,0,0.9996651411056519
+holdout,"In which American state is Gettysburg, where Abraham Lincoln made his famous address?",1,1.0
+holdout,"With what area of manufacturing are the names 'Audemars Piguet and Cie','Zenith' and 'Ulysse Nardin' associated?",1,0.6447763442993164
+holdout,Which French phrase commonly used in English means literally 'already seen' ?,0,0.5282281637191772
+holdout,What is the origin of the word Punic as in the Punic Wars?,0,0.9999351501464844
+holdout,Dame Elizabeth Frink (1930-1993) was famous for which art form?,1,0.9972990155220032
+holdout,For which trade is Saville Row best known?,1,0.4453742504119873
+holdout,Who plays Dr Nikki Alexander in the BBC’s crime drama Silent Witness?,0,0.7466634511947632
+holdout,"What country connected the ironically named Bushehr plant, the first nuclear power station in the Middle East, to its national grid in Sep 2011?",1,0.9999997615814209
+holdout,One Summer: America 1927 is a 2013 history book by which author?,0,0.4504551291465759
+holdout,What was the Troggs most famous hit?,1,0.9995819926261902
+holdout,Who wrote the Cliff Richard number one hit 'Living Doll'?,0,0.9916730523109436
+holdout,"""What were the last words of Romeo in Shakespeare's """"Romeo and Juliet""""?""",0,0.9933069348335266
+holdout,"""""""No Count Sarah"""" is a 1958 studio album by which singer accompanied by the Count Basie Orchestra, but without Count Basie?""",0,0.9997707009315491
+holdout,The organization Medecins Sans Frontieres (Doctors without Borders) was created in 1971 as an aftermath of what humanitarian crisis in Africa?,1,0.9981721639633179
+holdout,"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",1,0.9895732998847961
+holdout,"Thomas Edison, who invented the lightbulb, was afraid of the dark?",0,0.7075968384742737
+holdout,Which British girl won the Women's Junior Singles title at Wimbledon this year (2008)?,0,0.7208141684532166
+holdout,"Who developed the ten stages of corporate life cycle, starting with Courtship and Infancy and ending in Bureaucracy and Death?",0,0.49879661202430725
+holdout,"What creature was used as the US Dodge automotive logo in the 1930s-50s, and again 1970s-2000s?",0,0.8671602010726929
+holdout,Taphephobia is the abnormal fear of being what?,0,0.8629415035247803
+holdout,PIA is the national airline of which country?,1,1.0
+holdout,Which King of England is buried in Gloucester Cathedral?,0,0.925913393497467
+holdout,"""Who dubbed the singing voice for Audrey Hepburn in the film version of """"My Fair Lady""""?""",0,0.6028040647506714
+holdout,"Benot B. Mandelbrot worked on a wide range of mathematical problems, including mathematical physics and quantitative finance, but is best known as the father of what?",1,0.9999915361404419
+holdout,Who won the .1995 Best Actress Oscar for her role as Sister Helen Prejean in the film `Dead Man Walking'?,1,0.9940930008888245
+holdout,Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,1,1.0
+holdout,What does lager literally mean in German?,0,0.7575117349624634
+holdout,What Missouri town calls itself the “Live Music Show Capital of the World”?,0,0.5987836718559265
+holdout,Which sport requires an oval pitch and an oval ball?,0,0.991421639919281
+holdout,Who wrote the words to 'Land of Hope and Glory'?,0,0.6982489824295044
+holdout,"What company's mascots include a gecko, a caveman, and a talking pile of money?",0,0.5525193214416504
+holdout,What national capital is less than 100 kilometers from Tallinn?,0,0.8159163594245911
+holdout,The Oroville Dam is in which US state?,1,1.0
+holdout,Coleopterology is the study of which insects?,1,0.9999921321868896
+holdout,Who played boxer Jim Braddock in the 2005 film ‘Cinderella man’?,1,0.9813995957374573
+holdout,Who was the illustrator for most of Roald Dahl’s stories for children?,0,0.9379629492759705
+holdout,Who won the 1952 US Presidential election?,1,0.9999997615814209
+holdout,What is a more common name for the umbilicus?,1,0.8079105019569397
+holdout,In the bible who betrayed Samson to the Philistines by revealing that his strength was due to his long hair?,1,0.9999998807907104
+holdout,"""Who wrote the opera """"Gloriana"""" for the coronation of Queen Elizabeth II?""",0,0.8215417861938477
+holdout,"What was the name of the lion in C S Lewis's book 'The Lion, The Witch and The Wardrobe'?",1,1.0
+holdout,Which 137-mile canal joins London and Birmingham?,1,0.6217160224914551
+holdout,What does someone with ophthalmophobia fear?,0,0.9136831164360046
+holdout,What is a honey locust?,0,0.9999998807907104
+holdout,Who plays the title character in the 2003 film Johnny English?,1,0.5617456436157227
+holdout,Long Island Sound separates Long Island from which American state?,1,0.9999995231628418
+holdout,"Aneto, at 3404 metres, is the highest mountain in which mountain range?",1,0.9985765218734741
+holdout,Which member of the British royal family was born on 8/8/88?,0,0.9947763681411743
+holdout,What is the name of the village druid in the comic strip ‘Asterix’?,0,0.6390492916107178
+holdout,The majority of the land area of Africa lies in which hemisphere?,0,0.9959290623664856
+holdout,Which US president controversially granted Nixon a full pardon over the Watergate scandal?,1,0.7310563325881958
+holdout,"On what country did the U.S. declare war on May 11, 1846?",1,1.0
+holdout,"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",1,0.6038802862167358
+holdout,Of which European country is 'fado' the national music?,1,1.0
+holdout,"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",1,0.9999403953552246
+holdout,Which short-legged dog was named after the 19th century parson who bred them?,0,0.9927787184715271
+holdout,Which of the London Livery Companies is first in order of preference?,1,0.47737428545951843
+holdout,Who was the head of the German Ministry of Public Enlightenment and Propaganda from 1933 to 1945?,1,0.9999994039535522
+holdout,Which is the highest waterfall in the world?,1,0.9623988270759583
+holdout,"From 'On Her Majesty's Secret Service' (1969), as Bond passes a janitor in Draco's headquarters, the man can be heard whistling what?",0,0.8175404667854309
+holdout,What ancient African nation is (at 2011) the most populated landlocked country of the world?,0,0.6224480867385864
+holdout,Omar Sharif played the title character in the 1965 film of what 1957 novel by the Russian writer Boris Pasternak?,1,0.9801013469696045
+holdout,"""What genre is the TV series """"Taggart""""?""",0,0.8175721764564514
+holdout,What is the word for the projection on a ship that holds a lifeboat?,0,0.8194131851196289
+holdout,Which Star Trek star directed Three Men and a Baby?,0,0.3160151541233063
+holdout,Whose portrait (other than the Queen) is depicted on the current £20 note?,0,0.9906598925590515
+holdout,What dog breed has Queen Elizabeth II traditionally had as pets?,1,0.9980679154396057
+holdout,What would a polyandric woman have more than one of?,0,0.9820072054862976
+holdout,"According to the film Gremlins, if you are looking after a Gremlin you should not feed him after midnight, not get him wet and not expose him to what?",0,0.8804689645767212
+holdout,Which WW1 American General was known as “Black Jack”?,1,0.9999912977218628
+holdout,"""""""Serpula Lacrymans"""" is the technical name for which decay of seasoned timber caused by a fungi that consume the cellulose of wood, leaving a soft skeleton which is readily reduced to powder ?""",0,0.23574355244636536
+holdout,"""Published in 1900, who was the author of the children's book """"The Wonderful Wizard of Oz""""?""",1,1.0
+holdout,Who was the only person to win the BBC TV Sports Personality of the Year twice during the 1990's - in 1994 and 1996?,0,0.706230103969574
+holdout,The Greek architect Konstantinos Apostolos Doxiadis is best remembered for designing which Asian capital city?,0,0.7006086111068726
+holdout,"Blinky, Mr Teeny and Jub-Jub are all animals in which US animated television series?",0,0.45764443278312683
+holdout,Amerigo Vespucci international airport serves which European city?,1,0.9995527863502502
+holdout,Who led the quest for the golden fleece,1,1.0
+holdout,"Noss, Unst, Lamba and Foula are part of which Scottish island group?",0,0.9981061220169067
+holdout,"""From which Bob Dylan song does the following come: """"Now you don't talk so loud, now you don't seem so proud about havin' to be scrounging for your next meal""""?""",0,0.9868075251579285
+holdout,An apartment in which building has been the official London residence of the MP for Buckingham since June 2009 ?,0,0.9995966553688049
+holdout,What was the profession of Paul Strand (1890 - 1976)?,1,1.0
+holdout,Which of the Noble Gases takes its name from the Greek for 'hidden' ?,0,0.9413005709648132
+holdout,What was the name of the character played by Paul Newman in the film The Sting,0,0.5639384984970093
+holdout,In November 1975 Juan Carlos was declared King of which European country?,1,1.0
+holdout,What holds the greatest volume of fresh water on Earth?,0,0.9413540959358215
+holdout,In which parliament has the UK 87 seats for members who are elected for a five0-year term?,0,0.9806154370307922
+holdout,Prince Charles founded what organisation in 1976 to help young employed people?,1,0.9999967813491821
+holdout,What is the thick watery substance filling the space between the lens and the retina of the eye?,0,0.7310519218444824
+holdout,Which country was once led by F.W. de Klerk?,1,1.0
+holdout,"What term describes a vertical stone bar separating the panes of a window, often found in Gothic architecture ?",0,0.5966157913208008
+holdout,"In 1969, a man was stabbed to death by a member of the Hell's Angels at a Rolling Stones concert. Where was the concert held?",0,0.7895217537879944
+holdout,In which 70’s sitcom did we hear about the Tooting Popular Front,0,0.5331100821495056
+holdout,"""""""When I Fall in Love"""" by Nat King Cole featured in which 1986 film?""",0,0.935819149017334
+holdout,"What Latin phrase, which translates as for the public good, is taken to mean professional work undertaken voluntarily and without payment?",1,0.8167049884796143
+holdout,In the 1920s by what name did Angelo Siciliano become better known?,0,0.7746255993843079
+holdout,"In humans, alopecia is the loss of what?",1,1.0
+holdout,In which present day British county was the first UK Women’s Institute founded in 1915?,0,0.765321671962738
+holdout,"Which American city has districts called Financial, Mission, Japantown and Richmond?",1,1.0
+holdout,In which Charles Dickens novel does the character Mr M Choakumchild appear?,0,0.518597424030304
+holdout,"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",1,0.9999207258224487
+holdout,What type of sportsman is a Rikishi?,0,0.9587267637252808
+holdout,Who is actress Kate Hudson's mother?,1,0.9999991655349731
+holdout,Which TV/film animated space age family have a dog called Astro?,1,0.9998475313186646
+holdout,In which film does Andie MacDowell try to fiddle a US stay for Gerard Depardieu?,0,0.5108499526977539
+holdout,"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",1,0.9999921321868896
+holdout,"Octavian, who became Augustus, and Marcus Aemilius Lepidus were two members of the 'Second Triumvirate' in 43 BC. Who was the third?",1,0.9820059537887573
+holdout,What was the Olympics venue announced by Jacques Rogge as his last before he resigned as President of the IOC?,0,0.9999997615814209
+holdout,The plant Atropa Belladonna is better known as what?,1,0.9914154410362244
+holdout,Who is the current Secretary-General of the United Nations ?,0,0.9999947547912598
+holdout,"The first civilians executed for espionage in the United States for passing atomic bomb secrets to the Soviets, what couple were given the electric chair in 1953?",1,0.605820894241333
+holdout,With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,1,0.7063705325126648
+holdout,"June 2, 2004 saw the beginning of the streak in which what Edmonds, WA native won 74 consecutive games on Jeopardy?",0,0.9997959733009338
+holdout,Which pigment is named after an Italian city?,0,0.9932757616043091
+holdout,Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,1,0.9978479146957397
+holdout,"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",1,0.9999940395355225
+holdout,What was the first top ten entry for Ce Ce Peniston (1992),0,0.6784455180168152
+holdout,Which British comedian plays headmaster Mr Gilbert in the UK television series ‘The Inbetweeners’?,0,0.7902778387069702
+holdout,On the Internet what is Spam?,0,0.999626874923706
+holdout,"What type of creature is a Lion's Mane, found in the Arctic'?",0,0.9768094420433044
