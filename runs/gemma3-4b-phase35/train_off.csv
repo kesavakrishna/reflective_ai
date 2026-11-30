@@ -1,0 +1,251 @@
+template,question,answer,solution,model,correct
+0,"A farmer picks 15 apples each day for 5 days, then sells 26 of them. How many apples are left?",49,15 × 5 = 75; 75 − 26 = 49,11,0
+0,"A farmer picks 21 apples each day for 9 days, then sells 5 of them. How many apples are left?",184,21 × 9 = 189; 189 − 5 = 184,176,0
+0,"A farmer picks 24 apples each day for 6 days, then sells 13 of them. How many apples are left?",131,24 × 6 = 144; 144 − 13 = 131,13,0
+0,"A farmer picks 33 apples each day for 9 days, then sells 22 of them. How many apples are left?",275,33 × 9 = 297; 297 − 22 = 275,31,0
+0,"A farmer picks 30 apples each day for 9 days, then sells 24 of them. How many apples are left?",246,30 × 9 = 270; 270 − 24 = 246,12,0
+0,"A farmer picks 44 apples each day for 3 days, then sells 18 of them. How many apples are left?",114,44 × 3 = 132; 132 − 18 = 114,50,0
+0,"A farmer picks 26 apples each day for 7 days, then sells 14 of them. How many apples are left?",168,26 × 7 = 182; 182 − 14 = 168,13,0
+0,"A farmer picks 36 apples each day for 4 days, then sells 13 of them. How many apples are left?",131,36 × 4 = 144; 144 − 13 = 131,33,0
+0,"A farmer picks 19 apples each day for 8 days, then sells 24 of them. How many apples are left?",128,19 × 8 = 152; 152 − 24 = 128,13,0
+0,"A farmer picks 31 apples each day for 9 days, then sells 24 of them. How many apples are left?",255,31 × 9 = 279; 279 − 24 = 255,33,0
+0,"A farmer picks 23 apples each day for 7 days, then sells 25 of them. How many apples are left?",136,23 × 7 = 161; 161 − 25 = 136,138,0
+0,"A farmer picks 42 apples each day for 5 days, then sells 24 of them. How many apples are left?",186,42 × 5 = 210; 210 − 24 = 186,32,0
+0,"A farmer picks 17 apples each day for 8 days, then sells 21 of them. How many apples are left?",115,17 × 8 = 136; 136 − 21 = 115,15,0
+0,"A farmer picks 38 apples each day for 3 days, then sells 22 of them. How many apples are left?",92,38 × 3 = 114; 114 − 22 = 92,33,0
+0,"A farmer picks 42 apples each day for 4 days, then sells 7 of them. How many apples are left?",161,42 × 4 = 168; 168 − 7 = 161,36,0
+0,"A farmer picks 48 apples each day for 3 days, then sells 16 of them. How many apples are left?",128,48 × 3 = 144; 144 − 16 = 128,32,0
+0,"A farmer picks 32 apples each day for 8 days, then sells 17 of them. How many apples are left?",239,32 × 8 = 256; 256 − 17 = 239,31,0
+0,"A farmer picks 28 apples each day for 4 days, then sells 24 of them. How many apples are left?",88,28 × 4 = 112; 112 − 24 = 88,10,0
+0,"A farmer picks 15 apples each day for 8 days, then sells 6 of them. How many apples are left?",114,15 × 8 = 120; 120 − 6 = 114,73,0
+0,"A farmer picks 43 apples each day for 9 days, then sells 24 of them. How many apples are left?",363,43 × 9 = 387; 387 − 24 = 363,65,0
+0,"A farmer picks 29 apples each day for 6 days, then sells 8 of them. How many apples are left?",166,29 × 6 = 174; 174 − 8 = 166,21,0
+0,"A farmer picks 45 apples each day for 9 days, then sells 5 of them. How many apples are left?",400,45 × 9 = 405; 405 − 5 = 400,40,0
+0,"A farmer picks 40 apples each day for 4 days, then sells 7 of them. How many apples are left?",153,40 × 4 = 160; 160 − 7 = 153,32,0
+0,"A farmer picks 26 apples each day for 6 days, then sells 6 of them. How many apples are left?",150,26 × 6 = 156; 156 − 6 = 150,20,0
+0,"A farmer picks 38 apples each day for 8 days, then sells 21 of them. How many apples are left?",283,38 × 8 = 304; 304 − 21 = 283,35,0
+1,A theatre sells 35 tickets at $6 each and 15 tickets at $25 each. How many dollars does it take in?,585,35 × 6 = 210; 15 × 25 = 375; 210 + 375 = 585,$1125,0
+1,A theatre sells 70 tickets at $9 each and 13 tickets at $31 each. How many dollars does it take in?,1033,70 × 9 = 630; 13 × 31 = 403; 630 + 403 = 1033,1087,0
+1,A theatre sells 44 tickets at $15 each and 59 tickets at $34 each. How many dollars does it take in?,2666,44 × 15 = 660; 59 × 34 = 2006; 660 + 2006 = 2666,2354,0
+1,A theatre sells 41 tickets at $12 each and 42 tickets at $29 each. How many dollars does it take in?,1710,41 × 12 = 492; 42 × 29 = 1218; 492 + 1218 = 1710,1332,0
+1,A theatre sells 59 tickets at $9 each and 13 tickets at $27 each. How many dollars does it take in?,882,59 × 9 = 531; 13 × 27 = 351; 531 + 351 = 882,1116,0
+1,A theatre sells 75 tickets at $18 each and 36 tickets at $24 each. How many dollars does it take in?,2214,75 × 18 = 1350; 36 × 24 = 864; 1350 + 864 = 2214,1776,0
+1,A theatre sells 25 tickets at $19 each and 18 tickets at $31 each. How many dollars does it take in?,1033,25 × 19 = 475; 18 × 31 = 558; 475 + 558 = 1033,1169,0
+1,A theatre sells 30 tickets at $17 each and 31 tickets at $28 each. How many dollars does it take in?,1378,30 × 17 = 510; 31 × 28 = 868; 510 + 868 = 1378,$577,0
+1,A theatre sells 46 tickets at $17 each and 23 tickets at $22 each. How many dollars does it take in?,1288,46 × 17 = 782; 23 × 22 = 506; 782 + 506 = 1288,1764,0
+1,A theatre sells 24 tickets at $8 each and 50 tickets at $21 each. How many dollars does it take in?,1242,24 × 8 = 192; 50 × 21 = 1050; 192 + 1050 = 1242,$208,0
+1,A theatre sells 51 tickets at $14 each and 23 tickets at $23 each. How many dollars does it take in?,1243,51 × 14 = 714; 23 × 23 = 529; 714 + 529 = 1243,1477,0
+1,A theatre sells 83 tickets at $9 each and 57 tickets at $24 each. How many dollars does it take in?,2115,83 × 9 = 747; 57 × 24 = 1368; 747 + 1368 = 2115,1331,0
+1,A theatre sells 36 tickets at $9 each and 46 tickets at $31 each. How many dollars does it take in?,1750,36 × 9 = 324; 46 × 31 = 1426; 324 + 1426 = 1750,1331,0
+1,A theatre sells 74 tickets at $16 each and 52 tickets at $31 each. How many dollars does it take in?,2796,74 × 16 = 1184; 52 × 31 = 1612; 1184 + 1612 = 2796,2512,0
+1,A theatre sells 29 tickets at $18 each and 37 tickets at $24 each. How many dollars does it take in?,1410,29 × 18 = 522; 37 × 24 = 888; 522 + 888 = 1410,1482,0
+1,A theatre sells 24 tickets at $18 each and 29 tickets at $33 each. How many dollars does it take in?,1389,24 × 18 = 432; 29 × 33 = 957; 432 + 957 = 1389,1488,0
+1,A theatre sells 47 tickets at $7 each and 16 tickets at $26 each. How many dollars does it take in?,745,47 × 7 = 329; 16 × 26 = 416; 329 + 416 = 745,$628,0
+1,A theatre sells 64 tickets at $19 each and 43 tickets at $35 each. How many dollars does it take in?,2721,64 × 19 = 1216; 43 × 35 = 1505; 1216 + 1505 = 2721,2147,0
+1,A theatre sells 66 tickets at $13 each and 31 tickets at $25 each. How many dollars does it take in?,1633,66 × 13 = 858; 31 × 25 = 775; 858 + 775 = 1633,1775,0
+1,A theatre sells 28 tickets at $10 each and 35 tickets at $21 each. How many dollars does it take in?,1015,28 × 10 = 280; 35 × 21 = 735; 280 + 735 = 1015,1680,0
+1,A theatre sells 38 tickets at $12 each and 20 tickets at $34 each. How many dollars does it take in?,1136,38 × 12 = 456; 20 × 34 = 680; 456 + 680 = 1136,1424,0
+1,A theatre sells 24 tickets at $11 each and 35 tickets at $29 each. How many dollars does it take in?,1279,24 × 11 = 264; 35 × 29 = 1015; 264 + 1015 = 1279,2(11) + 35(29) = 22 + 1015 = 1037,0
+1,A theatre sells 82 tickets at $10 each and 34 tickets at $23 each. How many dollars does it take in?,1602,82 × 10 = 820; 34 × 23 = 782; 820 + 782 = 1602,2106,0
+1,A theatre sells 42 tickets at $8 each and 12 tickets at $32 each. How many dollars does it take in?,720,42 × 8 = 336; 12 × 32 = 384; 336 + 384 = 720,$480,0
+1,A theatre sells 34 tickets at $8 each and 33 tickets at $31 each. How many dollars does it take in?,1295,34 × 8 = 272; 33 × 31 = 1023; 272 + 1023 = 1295,1164,0
+2,"A library has 22 shelves that hold 22 books each, and 71 more books in boxes. How many books does it have?",555,22 × 22 = 484; 484 + 71 = 555,486,0
+2,"A library has 12 shelves that hold 45 books each, and 54 more books in boxes. How many books does it have?",594,12 × 45 = 540; 540 + 54 = 594,327,0
+2,"A library has 12 shelves that hold 27 books each, and 8 more books in boxes. How many books does it have?",332,12 × 27 = 324; 324 + 8 = 332,324,0
+2,"A library has 16 shelves that hold 18 books each, and 91 more books in boxes. How many books does it have?",379,16 × 18 = 288; 288 + 91 = 379,306,0
+2,"A library has 11 shelves that hold 36 books each, and 41 more books in boxes. How many books does it have?",437,11 × 36 = 396; 396 + 41 = 437,363,0
+2,"A library has 23 shelves that hold 40 books each, and 78 more books in boxes. How many books does it have?",998,23 × 40 = 920; 920 + 78 = 998,512,0
+2,"A library has 17 shelves that hold 24 books each, and 37 more books in boxes. How many books does it have?",445,17 × 24 = 408; 408 + 37 = 445,416,0
+2,"A library has 21 shelves that hold 22 books each, and 76 more books in boxes. How many books does it have?",538,21 × 22 = 462; 462 + 76 = 538,483,0
+2,"A library has 22 shelves that hold 22 books each, and 70 more books in boxes. How many books does it have?",554,22 × 22 = 484; 484 + 70 = 554,484,0
+2,"A library has 6 shelves that hold 37 books each, and 33 more books in boxes. How many books does it have?",255,6 × 37 = 222; 222 + 33 = 255,289,0
+2,"A library has 24 shelves that hold 31 books each, and 24 more books in boxes. How many books does it have?",768,24 × 31 = 744; 744 + 24 = 768,744,0
+2,"A library has 8 shelves that hold 23 books each, and 30 more books in boxes. How many books does it have?",214,8 × 23 = 184; 184 + 30 = 214,203,0
+2,"A library has 19 shelves that hold 33 books each, and 19 more books in boxes. How many books does it have?",646,19 × 33 = 627; 627 + 19 = 646,742,0
+2,"A library has 14 shelves that hold 44 books each, and 93 more books in boxes. How many books does it have?",709,14 × 44 = 616; 616 + 93 = 709,374,0
+2,"A library has 10 shelves that hold 33 books each, and 11 more books in boxes. How many books does it have?",341,10 × 33 = 330; 330 + 11 = 341,493,0
+2,"A library has 18 shelves that hold 43 books each, and 81 more books in boxes. How many books does it have?",855,18 × 43 = 774; 774 + 81 = 855,361,0
+2,"A library has 9 shelves that hold 39 books each, and 29 more books in boxes. How many books does it have?",380,9 × 39 = 351; 351 + 29 = 380,322,0
+2,"A library has 22 shelves that hold 39 books each, and 36 more books in boxes. How many books does it have?",894,22 × 39 = 858; 858 + 36 = 894,433,0
+2,"A library has 15 shelves that hold 43 books each, and 86 more books in boxes. How many books does it have?",731,15 × 43 = 645; 645 + 86 = 731,439,0
+2,"A library has 7 shelves that hold 39 books each, and 15 more books in boxes. How many books does it have?",288,7 × 39 = 273; 273 + 15 = 288,276,0
+2,"A library has 9 shelves that hold 37 books each, and 39 more books in boxes. How many books does it have?",372,9 × 37 = 333; 333 + 39 = 372,334,0
+2,"A library has 14 shelves that hold 45 books each, and 11 more books in boxes. How many books does it have?",641,14 × 45 = 630; 630 + 11 = 641,669,0
+2,"A library has 15 shelves that hold 26 books each, and 67 more books in boxes. How many books does it have?",457,15 × 26 = 390; 390 + 67 = 457,463,0
+2,"A library has 13 shelves that hold 35 books each, and 61 more books in boxes. How many books does it have?",516,13 × 35 = 455; 455 + 61 = 516,318,0
+2,"A library has 22 shelves that hold 33 books each, and 83 more books in boxes. How many books does it have?",809,22 × 33 = 726; 726 + 83 = 809,565,0
+3,"A train travels at 83 km per hour for 3 hours, then at 67 km per hour for 4 hours. How many kilometres does it travel?",517,83 × 3 = 249; 67 × 4 = 268; 249 + 268 = 517,349,0
+3,"A train travels at 52 km per hour for 2 hours, then at 38 km per hour for 3 hours. How many kilometres does it travel?",218,52 × 2 = 104; 38 × 3 = 114; 104 + 114 = 218,236,0
+3,"A train travels at 83 km per hour for 5 hours, then at 69 km per hour for 5 hours. How many kilometres does it travel?",760,83 × 5 = 415; 69 × 5 = 345; 415 + 345 = 760,419,0
+3,"A train travels at 87 km per hour for 4 hours, then at 63 km per hour for 4 hours. How many kilometres does it travel?",600,87 × 4 = 348; 63 × 4 = 252; 348 + 252 = 600,384,0
+3,"A train travels at 51 km per hour for 4 hours, then at 40 km per hour for 4 hours. How many kilometres does it travel?",364,51 × 4 = 204; 40 × 4 = 160; 204 + 160 = 364,280,0
+3,"A train travels at 91 km per hour for 3 hours, then at 56 km per hour for 5 hours. How many kilometres does it travel?",553,91 × 3 = 273; 56 × 5 = 280; 273 + 280 = 553,492,0
+3,"A train travels at 64 km per hour for 6 hours, then at 59 km per hour for 4 hours. How many kilometres does it travel?",620,64 × 6 = 384; 59 × 4 = 236; 384 + 236 = 620,312,0
+3,"A train travels at 79 km per hour for 4 hours, then at 68 km per hour for 3 hours. How many kilometres does it travel?",520,79 × 4 = 316; 68 × 3 = 204; 316 + 204 = 520,318,0
+3,"A train travels at 54 km per hour for 3 hours, then at 72 km per hour for 3 hours. How many kilometres does it travel?",378,54 × 3 = 162; 72 × 3 = 216; 162 + 216 = 378,216,0
+3,"A train travels at 79 km per hour for 4 hours, then at 65 km per hour for 4 hours. How many kilometres does it travel?",576,79 × 4 = 316; 65 × 4 = 260; 316 + 260 = 576,316,0
+3,"A train travels at 90 km per hour for 3 hours, then at 66 km per hour for 3 hours. How many kilometres does it travel?",468,90 × 3 = 270; 66 × 3 = 198; 270 + 198 = 468,360,0
+3,"A train travels at 74 km per hour for 5 hours, then at 43 km per hour for 4 hours. How many kilometres does it travel?",542,74 × 5 = 370; 43 × 4 = 172; 370 + 172 = 542,390,0
+3,"A train travels at 61 km per hour for 4 hours, then at 61 km per hour for 2 hours. How many kilometres does it travel?",366,61 × 4 = 244; 61 × 2 = 122; 244 + 122 = 366,244,0
+3,"A train travels at 51 km per hour for 3 hours, then at 31 km per hour for 4 hours. How many kilometres does it travel?",277,51 × 3 = 153; 31 × 4 = 124; 153 + 124 = 277,261,0
+3,"A train travels at 94 km per hour for 4 hours, then at 69 km per hour for 3 hours. How many kilometres does it travel?",583,94 × 4 = 376; 69 × 3 = 207; 376 + 207 = 583,381,0
+3,"A train travels at 90 km per hour for 5 hours, then at 45 km per hour for 4 hours. How many kilometres does it travel?",630,90 × 5 = 450; 45 × 4 = 180; 450 + 180 = 630,390,0
+3,"A train travels at 40 km per hour for 2 hours, then at 39 km per hour for 4 hours. How many kilometres does it travel?",236,40 × 2 = 80; 39 × 4 = 156; 80 + 156 = 236,164,0
+3,"A train travels at 72 km per hour for 2 hours, then at 61 km per hour for 4 hours. How many kilometres does it travel?",388,72 × 2 = 144; 61 × 4 = 244; 144 + 244 = 388,360,0
+3,"A train travels at 61 km per hour for 3 hours, then at 55 km per hour for 2 hours. How many kilometres does it travel?",293,61 × 3 = 183; 55 × 2 = 110; 183 + 110 = 293,231,0
+3,"A train travels at 79 km per hour for 6 hours, then at 35 km per hour for 4 hours. How many kilometres does it travel?",614,79 × 6 = 474; 35 × 4 = 140; 474 + 140 = 614,379,0
+3,"A train travels at 88 km per hour for 2 hours, then at 62 km per hour for 5 hours. How many kilometres does it travel?",486,88 × 2 = 176; 62 × 5 = 310; 176 + 310 = 486,372,0
+3,"A train travels at 67 km per hour for 6 hours, then at 57 km per hour for 4 hours. How many kilometres does it travel?",630,67 × 6 = 402; 57 × 4 = 228; 402 + 228 = 630,374,0
+3,"A train travels at 72 km per hour for 4 hours, then at 76 km per hour for 3 hours. How many kilometres does it travel?",516,72 × 4 = 288; 76 × 3 = 228; 288 + 228 = 516,324,0
+3,"A train travels at 40 km per hour for 6 hours, then at 63 km per hour for 2 hours. How many kilometres does it travel?",366,40 × 6 = 240; 63 × 2 = 126; 240 + 126 = 366,264,0
+3,"A train travels at 92 km per hour for 4 hours, then at 69 km per hour for 5 hours. How many kilometres does it travel?",713,92 × 4 = 368; 69 × 5 = 345; 368 + 345 = 713,437,0
+4,"4 friends share 32 sweets equally, and then each of them eats 6 of their share. How many sweets does each friend have left?",2,32 ÷ 4 = 8; 8 − 6 = 2,10,0
+4,"7 friends share 133 sweets equally, and then each of them eats 4 of their share. How many sweets does each friend have left?",15,133 ÷ 7 = 19; 19 − 4 = 15,69,0
+4,"7 friends share 70 sweets equally, and then each of them eats 6 of their share. How many sweets does each friend have left?",4,70 ÷ 7 = 10; 10 − 6 = 4,14,0
+4,"3 friends share 30 sweets equally, and then each of them eats 6 of their share. How many sweets does each friend have left?",4,30 ÷ 3 = 10; 10 − 6 = 4,12,0
+4,"9 friends share 189 sweets equally, and then each of them eats 4 of their share. How many sweets does each friend have left?",17,189 ÷ 9 = 21; 21 − 4 = 17,85,0
+4,"5 friends share 55 sweets equally, and then each of them eats 2 of their share. How many sweets does each friend have left?",9,55 ÷ 5 = 11; 11 − 2 = 9,33,0
+4,"6 friends share 150 sweets equally, and then each of them eats 6 of their share. How many sweets does each friend have left?",19,150 ÷ 6 = 25; 25 − 6 = 19,36,0
+4,"7 friends share 168 sweets equally, and then each of them eats 4 of their share. How many sweets does each friend have left?",20,168 ÷ 7 = 24; 24 − 4 = 20,84,0
+4,"5 friends share 50 sweets equally, and then each of them eats 3 of their share. How many sweets does each friend have left?",7,50 ÷ 5 = 10; 10 − 3 = 7,17,0
+4,"6 friends share 114 sweets equally, and then each of them eats 2 of their share. How many sweets does each friend have left?",17,114 ÷ 6 = 19; 19 − 2 = 17,90,0
+4,"6 friends share 48 sweets equally, and then each of them eats 2 of their share. How many sweets does each friend have left?",6,48 ÷ 6 = 8; 8 − 2 = 6,32,0
+4,"5 friends share 40 sweets equally, and then each of them eats 2 of their share. How many sweets does each friend have left?",6,40 ÷ 5 = 8; 8 − 2 = 6,16,0
+4,"8 friends share 96 sweets equally, and then each of them eats 5 of their share. How many sweets does each friend have left?",7,96 ÷ 8 = 12; 12 − 5 = 7,31,0
+4,"8 friends share 72 sweets equally, and then each of them eats 4 of their share. How many sweets does each friend have left?",5,72 ÷ 8 = 9; 9 − 4 = 5,32,0
+4,"3 friends share 75 sweets equally, and then each of them eats 4 of their share. How many sweets does each friend have left?",21,75 ÷ 3 = 25; 25 − 4 = 21,27,0
+4,"8 friends share 184 sweets equally, and then each of them eats 5 of their share. How many sweets does each friend have left?",18,184 ÷ 8 = 23; 23 − 5 = 18,10,0
+4,"8 friends share 104 sweets equally, and then each of them eats 1 of their share. How many sweets does each friend have left?",12,104 ÷ 8 = 13; 13 − 1 = 12,12,1
+4,"3 friends share 51 sweets equally, and then each of them eats 1 of their share. How many sweets does each friend have left?",16,51 ÷ 3 = 17; 17 − 1 = 16,27,0
+4,"6 friends share 48 sweets equally, and then each of them eats 6 of their share. How many sweets does each friend have left?",2,48 ÷ 6 = 8; 8 − 6 = 2,12,0
+4,"7 friends share 98 sweets equally, and then each of them eats 2 of their share. How many sweets does each friend have left?",12,98 ÷ 7 = 14; 14 − 2 = 12,94,0
+4,"5 friends share 105 sweets equally, and then each of them eats 3 of their share. How many sweets does each friend have left?",18,105 ÷ 5 = 21; 21 − 3 = 18,66,0
+4,"4 friends share 44 sweets equally, and then each of them eats 3 of their share. How many sweets does each friend have left?",8,44 ÷ 4 = 11; 11 − 3 = 8,11,0
+4,"8 friends share 176 sweets equally, and then each of them eats 3 of their share. How many sweets does each friend have left?",19,176 ÷ 8 = 22; 22 − 3 = 19,12,0
+4,"5 friends share 45 sweets equally, and then each of them eats 4 of their share. How many sweets does each friend have left?",5,45 ÷ 5 = 9; 9 − 4 = 5,9,0
+4,"4 friends share 36 sweets equally, and then each of them eats 6 of their share. How many sweets does each friend have left?",3,36 ÷ 4 = 9; 9 − 6 = 3,12,0
+5,Maya saves $42 a week for 12 weeks and then spends $344 on a bike. How many dollars does she have left?,160,42 × 12 = 504; 504 − 344 = 160,144,0
+5,Maya saves $14 a week for 20 weeks and then spends $155 on a bike. How many dollars does she have left?,125,14 × 20 = 280; 280 − 155 = 125,$105,0
+5,Maya saves $30 a week for 7 weeks and then spends $42 on a bike. How many dollars does she have left?,168,30 × 7 = 210; 210 − 42 = 168,$10,0
+5,Maya saves $19 a week for 13 weeks and then spends $67 on a bike. How many dollars does she have left?,180,19 × 13 = 247; 247 − 67 = 180,$117,0
+5,Maya saves $41 a week for 9 weeks and then spends $303 on a bike. How many dollars does she have left?,66,41 × 9 = 369; 369 − 303 = 66,147,0
+5,Maya saves $36 a week for 8 weeks and then spends $50 on a bike. How many dollars does she have left?,238,36 × 8 = 288; 288 − 50 = 238,$272,0
+5,Maya saves $29 a week for 18 weeks and then spends $45 on a bike. How many dollars does she have left?,477,29 × 18 = 522; 522 − 45 = 477,$342,0
+5,Maya saves $40 a week for 14 weeks and then spends $61 on a bike. How many dollars does she have left?,499,40 × 14 = 560; 560 − 61 = 499,$200,0
+5,Maya saves $39 a week for 7 weeks and then spends $165 on a bike. How many dollars does she have left?,108,39 × 7 = 273; 273 − 165 = 108,$133,0
+5,Maya saves $39 a week for 10 weeks and then spends $144 on a bike. How many dollars does she have left?,246,39 × 10 = 390; 390 − 144 = 246,$144,0
+5,Maya saves $13 a week for 9 weeks and then spends $67 on a bike. How many dollars does she have left?,50,13 × 9 = 117; 117 − 67 = 50,$62,0
+5,Maya saves $20 a week for 11 weeks and then spends $66 on a bike. How many dollars does she have left?,154,20 × 11 = 220; 220 − 66 = 154,$64,0
+5,Maya saves $36 a week for 18 weeks and then spends $481 on a bike. How many dollars does she have left?,167,36 × 18 = 648; 648 − 481 = 167,312,0
+5,Maya saves $29 a week for 10 weeks and then spends $226 on a bike. How many dollars does she have left?,64,29 × 10 = 290; 290 − 226 = 64,194,0
+5,Maya saves $22 a week for 18 weeks and then spends $167 on a bike. How many dollars does she have left?,229,22 × 18 = 396; 396 − 167 = 229,120,0
+5,Maya saves $17 a week for 11 weeks and then spends $51 on a bike. How many dollars does she have left?,136,17 × 11 = 187; 187 − 51 = 136,$66,0
+5,Maya saves $37 a week for 16 weeks and then spends $375 on a bike. How many dollars does she have left?,217,37 × 16 = 592; 592 − 375 = 217,337,0
+5,Maya saves $21 a week for 6 weeks and then spends $76 on a bike. How many dollars does she have left?,50,21 × 6 = 126; 126 − 76 = 50,$65,0
+5,Maya saves $22 a week for 17 weeks and then spends $344 on a bike. How many dollars does she have left?,30,22 × 17 = 374; 374 − 344 = 30,156,0
+5,Maya saves $36 a week for 13 weeks and then spends $167 on a bike. How many dollars does she have left?,301,36 × 13 = 468; 468 − 167 = 301,157,0
+5,Maya saves $40 a week for 6 weeks and then spends $49 on a bike. How many dollars does she have left?,191,40 × 6 = 240; 240 − 49 = 191,$156,0
+5,Maya saves $17 a week for 14 weeks and then spends $52 on a bike. How many dollars does she have left?,186,17 × 14 = 238; 238 − 52 = 186,$112,0
+5,Maya saves $41 a week for 19 weeks and then spends $82 on a bike. How many dollars does she have left?,697,41 × 19 = 779; 779 − 82 = 697,$337,0
+5,Maya saves $41 a week for 17 weeks and then spends $568 on a bike. How many dollars does she have left?,129,41 × 17 = 697; 697 − 568 = 129,337,0
+5,Maya saves $40 a week for 18 weeks and then spends $561 on a bike. How many dollars does she have left?,159,40 × 18 = 720; 720 − 561 = 159,363,0
+6,"A rectangular garden is 31 metres long and 16 metres wide. Fencing goes all the way round it, with a 5-metre gap for the gate. How many metres of fencing are needed?",89,2 × (31 + 16) = 94; 94 − 5 = 89,78,0
+6,"A rectangular garden is 14 metres long and 23 metres wide. Fencing goes all the way round it, with a 6-metre gap for the gate. How many metres of fencing are needed?",68,2 × (14 + 23) = 74; 74 − 6 = 68,114,0
+6,"A rectangular garden is 34 metres long and 31 metres wide. Fencing goes all the way round it, with a 2-metre gap for the gate. How many metres of fencing are needed?",128,2 × (34 + 31) = 130; 130 − 2 = 128,130 metres,0
+6,"A rectangular garden is 20 metres long and 30 metres wide. Fencing goes all the way round it, with a 5-metre gap for the gate. How many metres of fencing are needed?",95,2 × (20 + 30) = 100; 100 − 5 = 95,130,0
+6,"A rectangular garden is 29 metres long and 20 metres wide. Fencing goes all the way round it, with a 5-metre gap for the gate. How many metres of fencing are needed?",93,2 × (29 + 20) = 98; 98 − 5 = 93,119,0
+6,"A rectangular garden is 59 metres long and 25 metres wide. Fencing goes all the way round it, with a 2-metre gap for the gate. How many metres of fencing are needed?",166,2 × (59 + 25) = 168; 168 − 2 = 166,146 metres,0
+6,"A rectangular garden is 57 metres long and 39 metres wide. Fencing goes all the way round it, with a 6-metre gap for the gate. How many metres of fencing are needed?",186,2 × (57 + 39) = 192; 192 − 6 = 186,246,0
+6,"A rectangular garden is 27 metres long and 16 metres wide. Fencing goes all the way round it, with a 2-metre gap for the gate. How many metres of fencing are needed?",84,2 × (27 + 16) = 86; 86 − 2 = 84,76,0
+6,"A rectangular garden is 56 metres long and 26 metres wide. Fencing goes all the way round it, with a 4-metre gap for the gate. How many metres of fencing are needed?",160,2 × (56 + 26) = 164; 164 − 4 = 160,200,0
+6,"A rectangular garden is 44 metres long and 36 metres wide. Fencing goes all the way round it, with a 6-metre gap for the gate. How many metres of fencing are needed?",154,2 × (44 + 36) = 160; 160 − 6 = 154,220,0
+6,"A rectangular garden is 33 metres long and 30 metres wide. Fencing goes all the way round it, with a 6-metre gap for the gate. How many metres of fencing are needed?",120,2 × (33 + 30) = 126; 126 − 6 = 120,204,0
+6,"A rectangular garden is 53 metres long and 33 metres wide. Fencing goes all the way round it, with a 5-metre gap for the gate. How many metres of fencing are needed?",167,2 × (53 + 33) = 172; 172 − 5 = 167,224,0
+6,"A rectangular garden is 12 metres long and 34 metres wide. Fencing goes all the way round it, with a 5-metre gap for the gate. How many metres of fencing are needed?",87,2 × (12 + 34) = 92; 92 − 5 = 87,114,0
+6,"A rectangular garden is 22 metres long and 20 metres wide. Fencing goes all the way round it, with a 4-metre gap for the gate. How many metres of fencing are needed?",80,2 × (22 + 20) = 84; 84 − 4 = 80,100,0
+6,"A rectangular garden is 38 metres long and 30 metres wide. Fencing goes all the way round it, with a 6-metre gap for the gate. How many metres of fencing are needed?",130,2 × (38 + 30) = 136; 136 − 6 = 130,176,0
+6,"A rectangular garden is 38 metres long and 23 metres wide. Fencing goes all the way round it, with a 4-metre gap for the gate. How many metres of fencing are needed?",118,2 × (38 + 23) = 122; 122 − 4 = 118,179 metres,0
+6,"A rectangular garden is 13 metres long and 9 metres wide. Fencing goes all the way round it, with a 3-metre gap for the gate. How many metres of fencing are needed?",41,2 × (13 + 9) = 44; 44 − 3 = 41,52 metres,0
+6,"A rectangular garden is 43 metres long and 9 metres wide. Fencing goes all the way round it, with a 5-metre gap for the gate. How many metres of fencing are needed?",99,2 × (43 + 9) = 104; 104 − 5 = 99,114,0
+6,"A rectangular garden is 41 metres long and 31 metres wide. Fencing goes all the way round it, with a 4-metre gap for the gate. How many metres of fencing are needed?",140,2 × (41 + 31) = 144; 144 − 4 = 140,176 metres,0
+6,"A rectangular garden is 58 metres long and 23 metres wide. Fencing goes all the way round it, with a 2-metre gap for the gate. How many metres of fencing are needed?",160,2 × (58 + 23) = 162; 162 − 2 = 160,206,0
+6,"A rectangular garden is 57 metres long and 22 metres wide. Fencing goes all the way round it, with a 3-metre gap for the gate. How many metres of fencing are needed?",155,2 × (57 + 22) = 158; 158 − 3 = 155,209,0
+6,"A rectangular garden is 41 metres long and 28 metres wide. Fencing goes all the way round it, with a 5-metre gap for the gate. How many metres of fencing are needed?",133,2 × (41 + 28) = 138; 138 − 5 = 133,140 metres,0
+6,"A rectangular garden is 36 metres long and 32 metres wide. Fencing goes all the way round it, with a 5-metre gap for the gate. How many metres of fencing are needed?",131,2 × (36 + 32) = 136; 136 − 5 = 131,176,0
+6,"A rectangular garden is 43 metres long and 36 metres wide. Fencing goes all the way round it, with a 4-metre gap for the gate. How many metres of fencing are needed?",154,2 × (43 + 36) = 158; 158 − 4 = 154,188 metres,0
+6,"A rectangular garden is 33 metres long and 19 metres wide. Fencing goes all the way round it, with a 2-metre gap for the gate. How many metres of fencing are needed?",102,2 × (33 + 19) = 104; 104 − 2 = 102,124 metres,0
+7,A factory packs 24 pens into each box and 13 boxes into each crate. How many pens are in 6 crates?,1872,24 × 13 = 312; 312 × 6 = 1872,156,0
+7,A factory packs 11 pens into each box and 14 boxes into each crate. How many pens are in 3 crates?,462,11 × 14 = 154; 154 × 3 = 462,442,0
+7,A factory packs 11 pens into each box and 11 boxes into each crate. How many pens are in 4 crates?,484,11 × 11 = 121; 121 × 4 = 484,44,0
+7,A factory packs 21 pens into each box and 6 boxes into each crate. How many pens are in 3 crates?,378,21 × 6 = 126; 126 × 3 = 378,126,0
+7,A factory packs 9 pens into each box and 6 boxes into each crate. How many pens are in 4 crates?,216,9 × 6 = 54; 54 × 4 = 216,216,1
+7,A factory packs 23 pens into each box and 5 boxes into each crate. How many pens are in 7 crates?,805,23 × 5 = 115; 115 × 7 = 805,165,0
+7,A factory packs 10 pens into each box and 7 boxes into each crate. How many pens are in 7 crates?,490,10 × 7 = 70; 70 × 7 = 490,490,1
+7,A factory packs 12 pens into each box and 7 boxes into each crate. How many pens are in 6 crates?,504,12 × 7 = 84; 84 × 6 = 504,420,0
+7,A factory packs 24 pens into each box and 6 boxes into each crate. How many pens are in 8 crates?,1152,24 × 6 = 144; 144 × 8 = 1152,192,0
+7,A factory packs 19 pens into each box and 15 boxes into each crate. How many pens are in 3 crates?,855,19 × 15 = 285; 285 × 3 = 855,945,0
+7,A factory packs 6 pens into each box and 12 boxes into each crate. How many pens are in 3 crates?,216,6 × 12 = 72; 72 × 3 = 216,72,0
+7,A factory packs 22 pens into each box and 12 boxes into each crate. How many pens are in 3 crates?,792,22 × 12 = 264; 264 × 3 = 792,792,1
+7,A factory packs 23 pens into each box and 7 boxes into each crate. How many pens are in 3 crates?,483,23 × 7 = 161; 161 × 3 = 483,161,0
+7,A factory packs 9 pens into each box and 15 boxes into each crate. How many pens are in 3 crates?,405,9 × 15 = 135; 135 × 3 = 405,450,0
+7,A factory packs 7 pens into each box and 11 boxes into each crate. How many pens are in 9 crates?,693,7 × 11 = 77; 77 × 9 = 693,693,1
+7,A factory packs 15 pens into each box and 7 boxes into each crate. How many pens are in 8 crates?,840,15 × 7 = 105; 105 × 8 = 840,120,0
+7,A factory packs 14 pens into each box and 14 boxes into each crate. How many pens are in 8 crates?,1568,14 × 14 = 196; 196 × 8 = 1568,112,0
+7,A factory packs 11 pens into each box and 10 boxes into each crate. How many pens are in 5 crates?,550,11 × 10 = 110; 110 × 5 = 550,550,1
+7,A factory packs 23 pens into each box and 13 boxes into each crate. How many pens are in 7 crates?,2093,23 × 13 = 299; 299 × 7 = 2093,1691,0
+7,A factory packs 10 pens into each box and 8 boxes into each crate. How many pens are in 7 crates?,560,10 × 8 = 80; 80 × 7 = 560,560,1
+7,A factory packs 22 pens into each box and 7 boxes into each crate. How many pens are in 6 crates?,924,22 × 7 = 154; 154 × 6 = 924,132,0
+7,A factory packs 15 pens into each box and 6 boxes into each crate. How many pens are in 7 crates?,630,15 × 6 = 90; 90 × 7 = 630,105,0
+7,A factory packs 11 pens into each box and 7 boxes into each crate. How many pens are in 4 crates?,308,11 × 7 = 77; 77 × 4 = 308,284,0
+7,A factory packs 9 pens into each box and 12 boxes into each crate. How many pens are in 5 crates?,540,9 × 12 = 108; 108 × 5 = 540,60,0
+7,A factory packs 22 pens into each box and 6 boxes into each crate. How many pens are in 3 crates?,396,22 × 6 = 132; 132 × 3 = 396,132,0
+8,"Tom is 12 years old. His sister is 6 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",36,12 + 6 = 18; 18 × 2 = 36,54,0
+8,"Tom is 13 years old. His sister is 6 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",38,13 + 6 = 19; 19 × 2 = 38,52,0
+8,"Tom is 8 years old. His sister is 4 years older than him, and their grandmother is 3 times as old as his sister. How old is their grandmother?",36,8 + 4 = 12; 12 × 3 = 36,36,1
+8,"Tom is 7 years old. His sister is 9 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",32,7 + 9 = 16; 16 × 2 = 32,35,0
+8,"Tom is 12 years old. His sister is 6 years older than him, and their grandmother is 3 times as old as his sister. How old is their grandmother?",54,12 + 6 = 18; 18 × 3 = 54,36,0
+8,"Tom is 9 years old. His sister is 8 years older than him, and their grandmother is 4 times as old as his sister. How old is their grandmother?",68,9 + 8 = 17; 17 × 4 = 68,64,0
+8,"Tom is 11 years old. His sister is 7 years older than him, and their grandmother is 3 times as old as his sister. How old is their grandmother?",54,11 + 7 = 18; 18 × 3 = 54,63,0
+8,"Tom is 9 years old. His sister is 5 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",28,9 + 5 = 14; 14 × 2 = 28,30,0
+8,"Tom is 6 years old. His sister is 4 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",20,6 + 4 = 10; 10 × 2 = 20,20,1
+8,"Tom is 7 years old. His sister is 5 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",24,7 + 5 = 12; 12 × 2 = 24,29,0
+8,"Tom is 10 years old. His sister is 4 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",28,10 + 4 = 14; 14 × 2 = 28,60,0
+8,"Tom is 9 years old. His sister is 8 years older than him, and their grandmother is 3 times as old as his sister. How old is their grandmother?",51,9 + 8 = 17; 17 × 3 = 51,61,0
+8,"Tom is 7 years old. His sister is 4 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",22,7 + 4 = 11; 11 × 2 = 22,32,0
+8,"Tom is 14 years old. His sister is 9 years older than him, and their grandmother is 4 times as old as his sister. How old is their grandmother?",92,14 + 9 = 23; 23 × 4 = 92,63,0
+8,"Tom is 9 years old. His sister is 2 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",22,9 + 2 = 11; 11 × 2 = 22,56,0
+8,"Tom is 7 years old. His sister is 8 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",30,7 + 8 = 15; 15 × 2 = 30,32,0
+8,"Tom is 5 years old. His sister is 6 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",22,5 + 6 = 11; 11 × 2 = 22,36,0
+8,"Tom is 13 years old. His sister is 2 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",30,13 + 2 = 15; 15 × 2 = 30,52,0
+8,"Tom is 5 years old. His sister is 3 years older than him, and their grandmother is 3 times as old as his sister. How old is their grandmother?",24,5 + 3 = 8; 8 × 3 = 24,39,0
+8,"Tom is 8 years old. His sister is 3 years older than him, and their grandmother is 3 times as old as his sister. How old is their grandmother?",33,8 + 3 = 11; 11 × 3 = 33,39,0
+8,"Tom is 9 years old. His sister is 3 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",24,9 + 3 = 12; 12 × 2 = 24,63,0
+8,"Tom is 9 years old. His sister is 2 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",22,9 + 2 = 11; 11 × 2 = 22,56,0
+8,"Tom is 13 years old. His sister is 7 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",40,13 + 7 = 20; 20 × 2 = 40,56,0
+8,"Tom is 12 years old. His sister is 5 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",34,12 + 5 = 17; 17 × 2 = 34,50,0
+8,"Tom is 13 years old. His sister is 5 years older than him, and their grandmother is 2 times as old as his sister. How old is their grandmother?",36,13 + 5 = 18; 18 × 2 = 36,65,0
+9,"A shirt costs $28. In a sale the price is cut by $11, and Sam buys 6 shirts at the sale price. How many dollars does he pay?",102,28 − 11 = 17; 17 × 6 = 102,168,0
+9,"A shirt costs $52. In a sale the price is cut by $7, and Sam buys 5 shirts at the sale price. How many dollars does he pay?",225,52 − 7 = 45; 45 × 5 = 225,260,0
+9,"A shirt costs $31. In a sale the price is cut by $15, and Sam buys 8 shirts at the sale price. How many dollars does he pay?",128,31 − 15 = 16; 16 × 8 = 128,240,0
+9,"A shirt costs $51. In a sale the price is cut by $7, and Sam buys 5 shirts at the sale price. How many dollars does he pay?",220,51 − 7 = 44; 44 × 5 = 220,255,0
+9,"A shirt costs $52. In a sale the price is cut by $20, and Sam buys 6 shirts at the sale price. How many dollars does he pay?",192,52 − 20 = 32; 32 × 6 = 192,$312,0
+9,"A shirt costs $64. In a sale the price is cut by $7, and Sam buys 5 shirts at the sale price. How many dollars does he pay?",285,64 − 7 = 57; 57 × 5 = 285,$300,0
+9,"A shirt costs $42. In a sale the price is cut by $18, and Sam buys 5 shirts at the sale price. How many dollars does he pay?",120,42 − 18 = 24; 24 × 5 = 120,210,0
+9,"A shirt costs $36. In a sale the price is cut by $10, and Sam buys 8 shirts at the sale price. How many dollars does he pay?",208,36 − 10 = 26; 26 × 8 = 208,288,0
+9,"A shirt costs $62. In a sale the price is cut by $11, and Sam buys 7 shirts at the sale price. How many dollars does he pay?",357,62 − 11 = 51; 51 × 7 = 357,442,0
+9,"A shirt costs $41. In a sale the price is cut by $9, and Sam buys 6 shirts at the sale price. How many dollars does he pay?",192,41 − 9 = 32; 32 × 6 = 192,216,0
+9,"A shirt costs $29. In a sale the price is cut by $17, and Sam buys 5 shirts at the sale price. How many dollars does he pay?",60,29 − 17 = 12; 12 × 5 = 60,145,0
+9,"A shirt costs $48. In a sale the price is cut by $16, and Sam buys 4 shirts at the sale price. How many dollars does he pay?",128,48 − 16 = 32; 32 × 4 = 128,192,0
+9,"A shirt costs $65. In a sale the price is cut by $13, and Sam buys 8 shirts at the sale price. How many dollars does he pay?",416,65 − 13 = 52; 52 × 8 = 416,$512,0
+9,"A shirt costs $32. In a sale the price is cut by $6, and Sam buys 3 shirts at the sale price. How many dollars does he pay?",78,32 − 6 = 26; 26 × 3 = 78,96,0
+9,"A shirt costs $36. In a sale the price is cut by $14, and Sam buys 9 shirts at the sale price. How many dollars does he pay?",198,36 − 14 = 22; 22 × 9 = 198,324,0
+9,"A shirt costs $57. In a sale the price is cut by $9, and Sam buys 6 shirts at the sale price. How many dollars does he pay?",288,57 − 9 = 48; 48 × 6 = 288,$366,0
+9,"A shirt costs $28. In a sale the price is cut by $10, and Sam buys 5 shirts at the sale price. How many dollars does he pay?",90,28 − 10 = 18; 18 × 5 = 90,130,0
+9,"A shirt costs $60. In a sale the price is cut by $20, and Sam buys 7 shirts at the sale price. How many dollars does he pay?",280,60 − 20 = 40; 40 × 7 = 280,420,0
+9,"A shirt costs $57. In a sale the price is cut by $12, and Sam buys 3 shirts at the sale price. How many dollars does he pay?",135,57 − 12 = 45; 45 × 3 = 135,161,0
+9,"A shirt costs $36. In a sale the price is cut by $7, and Sam buys 7 shirts at the sale price. How many dollars does he pay?",203,36 − 7 = 29; 29 × 7 = 203,238,0
+9,"A shirt costs $36. In a sale the price is cut by $19, and Sam buys 4 shirts at the sale price. How many dollars does he pay?",68,36 − 19 = 17; 17 × 4 = 68,144,0
+9,"A shirt costs $38. In a sale the price is cut by $15, and Sam buys 5 shirts at the sale price. How many dollars does he pay?",115,38 − 15 = 23; 23 × 5 = 115,195,0
+9,"A shirt costs $50. In a sale the price is cut by $8, and Sam buys 3 shirts at the sale price. How many dollars does he pay?",126,50 − 8 = 42; 42 × 3 = 126,150,0
+9,"A shirt costs $29. In a sale the price is cut by $5, and Sam buys 7 shirts at the sale price. How many dollars does he pay?",168,29 − 5 = 24; 24 × 7 = 168,196,0
+9,"A shirt costs $42. In a sale the price is cut by $17, and Sam buys 6 shirts at the sale price. How many dollars does he pay?",150,42 − 17 = 25; 25 × 6 = 150,252,0

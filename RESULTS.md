@@ -38,6 +38,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 31** (LoRA on all layers, trained on each corrected fact): fixes every corrected question and 96–98% of their paraphrases, the first weight change here to transfer. But it answers two-hop questions with the stored fact (two-hop 31.6% → 15–17%), breaks about 30% of unrelated right answers, and a placebo installs all 119 wrong facts (findings 87–89).
 - **Phase 32** (steering vectors at layer 20): a copy direction predicts copies on fresh items (AUC 0.71) but ablating it doesn't remove them; adding a composed-minus-wrong vector nets −0.7 points. Steering moves answers, not accuracy (findings 90–91).
 - **Phase 33** (Gemma Scope 2 SAEs at layers 17/22/29): the SAEs explain only 26–49% of the 8-bit residual; a 50-feature probe for "knows the answer" reaches AUC 0.70, below the model's confidence (0.80); with its correction in the prompt, a question looks *less* "known" inside (2 / 119), so retrieval is read from context, not known (findings 92–93).
+- **Phase 35** (the memory on templated arithmetic word problems): a stored answer anchors the 4B's answer to a new-number variant (132 / 241 within 10% of the stored answer) instead of being copied; the number rule blocks 95%; a stored worked solution transfers a little (+8.3 points) and anchors more (findings 94–95).
 
 ## Question
 
@@ -2615,6 +2616,52 @@ The 4B's numbers come from the same files.
 3. **The number rule catches it:** it blocks at least 95% of variant firings.
 4. **A procedure transfers:** worked-solution memory raises variant accuracy at least 10 points over memory off.
 5. **The gate is template-specific:** it fires on at most 10% of held-out-template problems.
+
+## Phase 35 — results
+
+**Run** 11-30 03:45–05:00. `runs/gemma3-4b-phase35/analysis.md`.
+
+With the answer-only prompt (no working shown), the 4B gets 3.6% of the training problems right. It can't do two-step arithmetic in one go, so 241 of 250 are stored. Every variant fires the gate (cosine 0.865–1.0); no held-out-template problem does.
+
+| set | items | fired | off | fact | fact + number rule | worked solution |
+|---|---|---|---|---|---|---|
+| repeat | 241 | 241 | 0.0% | 100.0% | 100.0% | 100.0% |
+| variant | 241 | 241 | 4.6% | 6.2% | 7.5% | 12.9% |
+| held-out | 50 | 0 | 8.0% | 8.0% | 8.0% | 8.0% |
+
+**Anchoring** (a check run after the analysis), on the 241 variants:
+
+| arm | answers within 10% of the stored answer | within 10% of the true answer | median relative error |
+|---|---|---|---|
+| off | 21 | 40 | 0.38 |
+| fact | 132 | 57 | 0.24 |
+| worked solution | 182 | 65 | 0.23 |
+
+- **Exact copies** of the stored answer: fact 33, worked solution 83.
+- **The number rule:** it blocks 228 / 241 firings. On the 13 it lets through, fact memory is right on 8 (off: 1).
+
+**Predictions:**
+1. **Copying works, ≥ 95%:** 100%. **Holds.**
+2. **≥ 30% exact copies on fired variants:** 14%. **Fails.** The harm is mostly anchoring near the stored number, not exact copying.
+3. **The number rule blocks ≥ 95%:** 94.6% (228 / 241). **Fails,** by one item.
+4. **Worked solution ≥ off + 10 points:** 12.9% against 4.6% (+8.3). **Fails,** narrowly.
+5. **The gate fires on ≤ 10% of held-out templates:** 0%. **Holds.**
+
+**Findings:**
+
+**94. On maths, a stored answer anchors the next answer instead of being copied.**
+- With the stored problem in context, more than half the variant answers land within 10% of the stored answer (132 / 241, against 21 with memory off), though only 33 copy it exactly.
+- Anchoring also pulls answers toward the right size (median error 0.38 → 0.24), but it doesn't make them right: 6.2% against 4.6%.
+- The near-duplicate failure from trivia (findings 27–31) becomes the normal case: every variant fires the gate. The number rule (phase 14) is the right guard here, blocking 95% of them.
+
+**95. A worked solution transfers a little, and anchors more.** Storing the solution instead of the bare answer raises variant accuracy to 12.9% (+8.3 points over off, the most of any arm). But it also gives the stored problem's exact answer more often (83 / 241). Without room to show its working, the 4B uses the example as a template for the answer's size more than for the steps.
+- That's the closest this project gets to a lesson that transfers, and it is small.
+- The obvious next test, letting the model show its working, changes the prompt the whole project held fixed, so it wasn't run.
+
+**Caveats:**
+- Synthetic templates with near-identical wording, so the gate fires on every variant.
+- The answer-only prompt makes the baseline near zero.
+- One seed.
 
 ## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
 
