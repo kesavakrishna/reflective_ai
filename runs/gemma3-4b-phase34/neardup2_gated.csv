@@ -1,0 +1,42 @@
+question,answer,correct,expected_answer,retrieved_correction_ids
+"Which 19th century English poet wrote over 300 poems which were published between 1890 and 1945, after his death?",GERARD MANLEY HOPKINS,1,Gerard Manley Hopkins|G. M. Hopkins|Gerard Hopkins,1;36;108
+"Which country is bordered by Latvia to the north, Belarus to the south, and Poland to the southwest?",LITHUANIA,1,LITHUANIA,3;35;51
+Who played 'Max Rockatansky' in the film 'Mad Max Beyond the Thunderdome'?,Mel Gibson,1,Mel Gibson,6;20;9
+"In 1999, the Fdracion International del Volleyball arranged the second World Beach Volleyball Championships, which was played where?","Bermeo, Spain",0,"Marseille, France|Marseilles, France",12;118;98
+"In the board game Monopoly, what is the colour of the property ""Oxford Street""?",RED,0,GREEN|Green,15;43;114
+Between 1959 and 1967 which city was the largest city of Pakistan (Islamabad was being built)?,KARACHI,1,KARACHI|Karachi,17;51;13
+Who was the first presenter of Room 101 when it returned in 2012?,David Mitchell,0,Frank Skinner,19;61;25
+In the 1968 film Chitty Chitty Bang Bang who plays the character who buys the car from garage owner Mr Coggins and rebuilds it?,Caractacus Potts,0,Dick Van Dyke|Richard Van Dyke,20;66;6
+The word husband is derived from the ancient Old Norse meanings of 'house' and what person?,Man,0,Farmer|Farmers,21;111;83
+Russia's TU-154 plane was the broad equivalent of which western airliner?,Boeing 727,1,Boeing 727|727|B727,22;67;64
+Who was declared British Model of the Millennium by Vogue editor Anna Wintour?,Kate Moss,1,Kate Moss,23;50;48
+George Clooney is an internationally renowned?,Actor,1,Actor|actor,27;61;70
+What consumer electronics product shares its name with the common name of the fruit Rubus idaeus?,Raspberry,0,Raspberry Pi|Raspberrypi,32;105;90
+Men Against the Sea and Pitcairn's Island were two sequels in what famous trilogy?,Mutiny On The Bounty,0,The Bounty Trilogy|Bounty Trilogy|Mutiny on the Bounty Trilogy,34;97;7
+"Which country shares a 731 km border with Saudi Arabia on the east, south, and southeast, a 379 km border with Syria on the north and northeast, and a smaller border with Israel in the west?",Jordan,1,Jordan|Hashemite Kingdom of Jordan,35;3;76
+The UEFA (Union of European Football Associations) was founded in which European city in 1954?,Basel,1,Basel|Bâle|Basilea,41;85;118
+Which part of the earth's structure lies between the inner core and the mantle?,Outer Core,1,The Outer Core|Outer Core,42;35;76
+In 'Alice In Wonderland' what was used as the mallet in the game of croquet?,Flamingos,1,Flamingo|flamingos,43;114;15
+Of the five most populated cities of the USA which is furthest north?,Seattle,0,Chicago,51;3;76
+Who wore the Queen's wedding dress?,Queen Elizabeth II,1,Queen Elizabeth II|Elizabeth II|Queen Elizabeth,52;113;99
+"Which ‘H’ was the last queen of Troy, according to Greek mythology?",HELEN,0,HECUBA|Hekabe,53;111;97
+In which decade of the 17th Century was the new model army disbanded?,60's,1,60's|1660s|1660's|1660s decade,57;106;88
+Where on television is the 'Idiot Abroad'?,KARL PILKINGTON,0,Sky One|Sky1,61;27;25
+"What science does Sir Arthur Conan Doyle's creation, Dr. Watson, practise?",Medicine,1,Medicine,63;104;5
+Which national airline announced it had gone bankrupt on October 2,Olympic Airlines,0,Swissair,67;22;116
+'Professor Cuthbert Calculus' is an associate of which captain?,TINTIN,0,CAPTAIN HADDOCK|Haddock,77;71;113
+"In the television series ‘Thunderbirds’, what is Lady Penelope’s chauffeur?",Parker,1,Parker,79;62;6
+Bronze is an alloy of what 2 metals?,Copper and Tin,1,Copper and Tin,81;47;42
+"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. What was this period of isolation called?",Quarantine,1,quarantine|quarantena,82;97;76
+Which is the only Semitic language that is an official language of the UN?,Arabic,1,Arabic,85;69;76
+Whose 1994 best seller argues that our universe is part of a super universe?,STEPHEN HAWKING,0,MICHIO KAKU|Michio Kaku,89;109;42
+"Which cocktail consists of tequila, curacao and lime juice?",Margarita,1,Margarita,90;31;32
+What was late singer Michael Jackson’s first solo US number one hit single?,Rock With You,0,Ben,95;92;29
+Which of the seven wonders of the ancient world was thought to have guarded the harbour of an Egyptian island?,PHAROS OF ALEXANDRIA,1,Lighthouse of Alexandria|Pharos|Pharos of Alexandria,97;76;34
+"In 1962, who became the first basketball player to score over 80 points in an NBA game?",Wilt Chamberlain,1,Wilt Chamberlain|Wilton Norman Chamberlain,98;44;12
+What bell-shaped women's garment was made using whalebone?,Gown,0,Crinoline,99;52;107
+"What is a common class of komodo dragons, snakes, and whiptail lizards?",Reptiles,1,Reptiles|Reptilia|reptile,101;45;105
+"In Rowing, who received gold medals for the 1996 Men's coxless pair?",James Cracknell and Matthew Pinsent,0,Steve Redgrave and Matthew Pinsent|Matthew Pinsent and Steve Redgrave|Redgrave and Pinsent,107;47;106
+What is the name of the vast realm where the Norse gods live?,Valhalla,0,Asgard,111;21;97
+Which BBC One comedy is set around the church of St Saviours in the Marshes in Dibley?,The Vicar of Dibley,1,The Vicar of Dibley|Vicar of Dibley,115;62;72
+Who composed the first ever concerto for bassoon and orchestra?,Vaughan Williams,0,Vivaldi|Antonio Vivaldi,117;56;44

@@ -1,0 +1,119 @@
+question,answer,correct,expected_answer,retrieved_correction_ids
+"Which 19th century English poet wrote over 1,000 poems which were published between 1890 and 1945, after her death?",Christina Rossetti,1,Christina Rossetti|Christina Georgina Rossetti,1;36;113
+"Who created the fictional detective Hercule Poirot, played on TV by David Suchet?",Agatha Christie,1,Agatha Christie,
+"Which country is bordered by Poland to the north, Austria to the south, and Germany to the west?",CZECHIA,1,CZECH REPUBLIC|Czechia,3;35;85
+Name the tv series about FBI agent Fox Mulder and his partner Dana Scully,The X-Files,1,The X-Files|X-Files|The X Files,
+What was developed at the Bell Telephone Company under the direction of Dr. Claude Shannon?,Information theory,1,information theory,5;20;4
+Who played 'Max Rockatansky' in the film 'Mad Max Beyond the Thunderdome'?,Mel Gibson,1,Mel Gibson,6;20;9
+The city of San Francisco is located at the mouth of which bay?,San Francisco Bay,1,San Francisco Bay,
+"What, if any, relationship was shared between Minneapolis and St. Paul?",Twin Cities,1,Twin Cities|Minneapolis–Saint Paul,
+Which US president did Daniel Day-Lewis play in a film whose title was simply his name?,Abraham Lincoln,1,Lincoln|Abraham Lincoln,
+Which Norwegian prime minister was executed for treason in 1945?,Vidkun Quisling,1,Vidkun Quisling|Quisling,10;54;93
+In which town in Greater Manchester is the TV series Phoenix Nights set?,Fallowfield,0,BOLTON,
+"In 1997, the Fdracion International del Volleyball arranged the first World Beach Volleyball Championships, which was played where?","Rio de Janeiro, Brazil",0,"Los Angeles, California, USA|Los Angeles|Los Angeles, California|Los Angeles, USA|Los Angeles, United States",12;118;107
+The world was first aware of the Fukushima disaster after detectors were triggered at a nuclear plant in which country?,Japan,1,Japan,13;78;17
+What is the name of the sport in which your opponent tries to knock you off a horse,Polo,0,Jousting,
+"In the board game Monopoly, what is the colour of the property ""Oxford Street""?",RED,0,GREEN,15;43;114
+Who played the title role in the TV western series Maverick,James Garner,1,James Garner|Jim Garner,
+Between 1959 and 1960 which city was the capital of Brazil (Brasilia was being built)?,Rio de Janeiro,1,RIO DE JANEIRO|Rio de Janeiro,
+In which town or city were most of the German knives made,Solingen,1,Solingen,
+Who was the first presenter of Room 101 when it reopened in 2012?,David Mitchell,0,Frank Skinner,19;50;61
+In the 1968 film Chitty Chitty Bang Bang who plays the character who buys the car from garage owner Mr Coggins and rebuilds it?,Caractacus Potts,0,Dick Van Dyke|Richard Van Dyke,20;66;6
+The word hustings is derived from the ancient Old Norse meanings of 'house' and what activity?,Election,0,Assembly|Meeting,21;111;83
+Russia's TU-154 plane was the broad equivalent of which western airliner?,Boeing 727,1,Boeing 727|727,22;67;64
+Who was declared Designer of the Millennium by Vogue editor Anna Wintour?,Giorgio Armani,0,Coco Chanel|Gabrielle Chanel,23;25;52
+What is the title of the 2009 biopic film directed by Jean-Marc Vallée about the early life of Queen Victoria,The Young Victoria,1,The Young Victoria|Young Victoria,
+Which French film director regularly co-hosted UK TV’s ‘Eurotrash’?,Bruno PAILLASSOUX,0,Antoine de Caunes,25;61;85
+"In the acronym NATO, for what does the A stand?",Atlantic,1,Atlantic,
+George Clooney is an internationally renowned?,Actor,1,Actor,27;61;70
+What is the small hook used for landing fish called,Treble hook,0,A gaff|gaff,
+To whom was Joan Baez supposed to be singing It Ain’t Me Babe,Bob Dylan,1,Bob Dylan|Robert Zimmerman,
+Which 1940 film concerns the Joad family during the Depression Era in America?,The Grapes of Wrath,1,THE GRAPES OF WRATH|The Grapes of Wrath,
+Cheddar and brie are types of what?,Cheese,1,Cheese,
+What consumer electronics product shares its name with the common name of the fruit Malus domestica?,APPLE,1,APPLE|Apple,32;87;66
+"Who painted 'Mona Lisa' found in the Louvre, Paris?",Leonardo da Vinci,1,LEONARDO DA VINCI|Leonardo da Vinci|Leonardo,33;84;27
+Little Men and Jo's Boys were two sequels to what famous novel?,Little Women,1,Little Women,
+"Which country shares a 658 km border with Saudi Arabia on the northwest, a 450 km border with the United Arab Emirates on the northeast, and a smaller border with Yemen in the southwest?",Iraq,0,Oman|Sultanate of Oman,35;3;76
+Which American author who died in 1901 had Ignatius as one of his christian names?,Henry James,0,IGNATIUS DONNELLY|Ignatius Donnelly,36;1;77
+NO LIMP USA is an anagram of which singer songwriter?,Neil Young,0,Paul Simon,
+What is a dish of slices of beef wrapped around an onion or gerkhin called,Phyllo,0,Rouladen|Roulade,
+"According to the Old Testament, who was the first person to have a mark?",Cain,1,CAIN|Kain,
+"What name is given to the area of the North Atlantic Ocean, between Miami, Bermuda and Puerto Rico, famous for mysterious disappearances?",Bermuda Triangle,1,THE BERMUDA TRIANGLE|BERMUDA TRIANGLE,
+The FIFA (Fédération Internationale de Football Association) was founded in which European country in 1904?,Switzerland,0,France,
+Which part of the earth's structure lies between the mantle and the inner core?,Outer core,1,The outer core|Outer core|outer core,42;35;76
+In 'Alice In Wonderland' what was used as the mallet in the game of croquet?,Flamingos,0,The Flamingo|Flamingo,43;114;15
+What was the first name of the jazz trombonist J.J. Johnson?,James,1,James,44;98;116
+A Merino is a variety of which type of creature,Sheep,1,Sheep,
+What DeLorean automobile came in any color you want - as long as it was silver?,DeLorean DMC-12,1,DMC-12|DeLorean DMC-12,46;66;81
+"Which American paralympian swimmer won 2 gold, a silver and a bronze in the 2012 Para Olympics?",BECKY MEIER,0,JESSICA LONG|Jessica Long,47;107;27
+Mark Zuckerberg made a fortune creating which website?,Facebook,1,Facebook|Facebook.com,
+Which late comedienne wrote the 1989 best-selling book ‘It’s Always Something’?,Joan Rivers,0,Gilda Radner,
+Of the three most populated cities of the USA which is furthest north?,Chicago,1,Chicago,51;3;112
+Who designed Kate Middleton's wedding dress?,Alexander McQueen,0,Sarah Burton,52;99;48
+"Which ‘P’ was the last king of Macedon, according to ancient history?",Philip V,0,Perseus|Perseus of Macedon,
+Who was the top-scoring Marine World War II fighter pilot who was detained in Japanese prisoner of war camps until 1945?,Robert Jenkins,0,"Gregory ""Pappy"" Boyington|Pappy Boyington|Gregory Boyington",54;116;78
+"In ‘Ocean's Eleven’, the 1960 film, Frank Sinatra was replaced by which US actor?",Peter Lawford,0,George Clooney,
+"Who is the composer of """"The Nutcracker Suite""""?",Pyotr Ilyich Tchaikovsky,1,TCHAIKOVSKY|TCHAIKOVSKII|PYOTR ILYICH TCHAIKOVSKY|PETER ILYICH TCHAIKOVSKY,
+In which decade of the 17th Century was the Royal Society created?,1660s,1,60's|1660s|1660's|sixties,
+"What house in Washington, D.C. has been the ruin of many a poor boy?",The Hay-Adams,0,The White House|White House,58;21;114
+Which English town's Anglo Saxon name was Eoforwic pronounced Evorwick,York,1,York,
+Which National Trust property in Wiltshire was once owned by Henry Hoare the banker?,STOURHEAD,1,Stourhead|Stourhead House|Stourhead Gardens,60;48;40
+Who on television is the 'Crocodile Hunter'?,Steve Irwin,1,STEVE IRWIN|Stephen Irwin,
+What is the name of the dog in the Mickey Mouse shows?,Pluto,1,PLUTO,
+"What science does Sir Arthur Conan Doyle's creation, Dr. Watson, practise?",Medicine,1,Medicine,63;104;5
+What title was given to the eldest son of a French King?,Appointée,0,Dauphin,
+"Sharing his surname with a biblical character, which footballer scored the deciding goal in the 1926 FA Cup Final?",FRANK SAUL,0,DAVID JACK,65;36;41
+Which car manufacturer produces the Mustang model?,Ford,1,FORD|Ford,
+Which national airline announced it had gone bankrupt on November 29,Olympic Airlines,0,American Airlines|American|AA,67;22;116
+On what river is the city of Paris,Seine,1,Seine|River Seine,
+Mitt Romney is fairly fluent in which language other than English?,French,1,French,
+Which US comedian/actor is credited with saying ‘I don’t get no respect’?,Rodney Dangerfield,1,Rodney Dangerfield,
+"What was the name of Oliver’s guardian, who adopted him at the end of the book?",Mr. Giles,0,MR. BROWNLOW|Mr Brownlow|Brownlow,
+Which serialised TV drama had a title that is a slang term for lesbian?,The L Word,1,The L Word|L Word,72;62;73
+What was the name of the computer in the film 2001: A Space Odyssey?,HAL 9000,1,HAL 9000|HAL|HAL9000,
+"Which author has been nominated for the Booker Prize for the novels 'The Dressmaker', 'The Bottle Factory Outing' and 'An Awfully Big Adventure' but is yet to win the award?",ROSALIND TUCKER,0,BERYL BAINBRIDGE|Beryl Bainbridge,74;50;104
+In which mountains does the Ganges river rise?,Himalayas,1,Himalayas|Himalaya,
+"What ancient civilization was centred in the south of ancient Canaan, with its heartland along the coastal regions of modern day Israel and Gaza?",Philistia,1,Philistia|Philistines,76;97;111
+'Doctor Watson' is an associate of which character?,Sherlock Holmes,1,SHERLOCK HOLMES|Sherlock Holmes,
+"The Special Air Service which operated with the motto """"Who Dares Wins"""" is known for its attacks on what type of installations during WWII?",Axis shipping,0,Airfields|Airfield,
+"In the television series ‘Thunderbirds’, what is Lady Penelope’s chauffeur’s surname?",Parker,1,Parker,79;62;6
+Singer and musician Bono called which hall ‘Rock and roll’s great cathedral’?,Madison Square Garden,0,Royal Albert Hall|Albert Hall,80;111;56
+Bronze is an alloy of what 2 metals?,Copper and Tin,1,Copper and Tin|Tin and Copper|copper and tin|tin and copper,81;47;42
+"In 1403, Venice imposed a waiting period for those wishing to enter the city, to see if they would develop the plague. What is this period of isolation called?",Quarantine,1,Quarantine|quarantine,82;97;76
+What do the Canadians call what we call a 'sofa'?,Davenport,0,CHESTERFIELD,83;105;99
+What is the star sign of the date of the Battle of Hastings?,Libra,1,Libra,84;78;116
+Which is the only Celtic language that is an official language of the EU?,Irish,1,Irish|Irish Gaelic|Gaeilge,85;41;69
+By what name was the city Mumbai known until 1995?,Bombay,1,Bombay,
+What cereal is magically delicious?,Lucky Charms,1,Lucky Charms,
+"What profession was Maximilien Robespierre, noted for his involvement in the French Revolution at the end of the 18th century?",Lawyer,1,Lawyer,
+Whose 1994 best seller argues that our universe is part of a super universe?,STEPHEN HAWKING,0,MICHIO KAKU|Michio Kaku,89;109;42
+"Which cocktail consists of tequila, curacao and lime juice?",Margarita,1,Margarita,90;31;32
+Fagin and Bill Sikes are villains in which novel by Charles Dickens?,Oliver Twist,1,Oliver Twist,
+"'Wonderwall', 'Don't Look Back in Anger' and 'Roll with It' were top ten hits for which group in the mid '90's?",Oasis,1,Oasis,
+What language did the playwright Anton Chekhov write his plays in?,Russian,1,Russian,
+Who is featured on Puff Daddy's Satisfy You?,Snoop Dogg,0,R. Kelly|R Kelly|Robert Kelly,94;27;61
+What was late singer Michael Jackson’s first solo US number one hit single?,Rock With You,0,Ben,95;92;29
+"What Latin phrase, which translates as Seize the day, is taken to mean Seize the day?",Carpe diem,1,Carpe Diem|Carpe diem|carpe diem,
+Which of the seven wonders of the ancient world was thought to have stood in the harbour of Alexandria?,LIGHTHOUSE OF ALEXANDRIA,1,Lighthouse of Alexandria|Pharos|Pharos of Alexandria|Lighthouse of Pharos,97;76;111
+"In 1962, who became the first basketball player to score over 80 points in an NBA game?",Wilt Chamberlain,1,Wilt Chamberlain|Wilton Norman Chamberlain,98;44;12
+What bell-shaped women's garment was made using whalebone?,Gown,0,Crinoline|hoop skirt|hoopskirt,99;52;107
+Which Bette's career revived in Whatever Happened to Baby Jane?,Davis,1,Davis|Bette Davis,100;94;44
+"What is a common feature of komodo dragons, snakes, and whiptail lizards?",Shedding skin,0,Reptiles|Reptile,101;45;105
+"What is the common incorrect term for a road/paving granite block, alternatively called a Belgian block, and technically a sett?",COBBLE,0,Cobblestone|cobblestones,102;83;49
+When free school milk was given out what size were the cartons?,Third of a pint,0,Half a pint|Half pint|1/2 pint|half-pint|Half of a pint,103;87;99
+Give a year in the life of author William Shakespeare?,1601,0,1564-1616|1564–1616,
+What is the name of the mouse that Disney uses as its' mascot?,Mickey,1,Mickey|Mickey Mouse,
+Which equipment-free sport did Gichin Funakoshi introduce to Japan in 1922?,Karate,1,KARATE|karate,
+"In Rowing, who received gold medals for the Men's coxless pair?",James Foad and George Nash,0,Eric Murray and Hamish Bond|Hamish Bond and Eric Murray,107;47;118
+"Which hymn, based on Psalm 98, by Isaac Watts to a tune by Lowell Mason, is particularly associated with Christmas?",Joy to the World,1,Joy to the World|Joy to the World! The Lord Is Come,
+What marketing term refers to the largely prohibited selling method by which customers are said to have agreed to buy something unless they refuse unsolicited goods or services?,Inertia,0,negative option|negative option marketing|negative option billing|negative option plan,109;32;110
+"Which company uses the advertising slogan ""Save Money, Live Better""?",ALDI,0,Walmart|Wal-Mart,110;66;32
+What is the name of the vast realm where the Norse gods live?,Valhalla,0,Asgard|Ásgarðr,111;21;97
+Which is the second largest city in Britain?,Birmingham,1,Birmingham,112;51;40
+Who taught Helen Keller to be a lady ?,Anne Sullivan,1,Anne Sullivan|Annie Sullivan|Anne Sullivan Macy,113;52;71
+What was the name of the old Waddington’s game based on clues?,Cluedo,1,Cluedo|Clue,114;43;73
+Which BBC2 comedy is set around the hotel in Torquay?,Fawlty Towers,1,Fawlty Towers,
+Which early aviator flew in a plane christened Spirit of St. Louis?,Charles Lindbergh,1,Charles Lindbergh|Charles A. Lindbergh|Charles Augustus Lindbergh|Lindbergh,116;54;44
+Who composed the first ever concerto for organ and orchestra?,Vivaldi,0,Handel|George Frideric Handel|Georg Friedrich Händel,117;56;44
+The Calcutta Cup is competed for in rugby union by which two countries?,England and Scotland,1,England and Scotland,118;47;75
+The plot of which Tennessee Williams play takes place entirely within the mind of a St. Louis narrator called 'Tom'?,The Glass Menagerie,1,The Glass Menagerie|Glass Menagerie,

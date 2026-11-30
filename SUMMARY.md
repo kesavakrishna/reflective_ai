@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–33, 35
+# SUMMARY — reflective_ai, phases 1–35
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -62,6 +62,15 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **With the fact in the prompt, Gemma completes the second hop on 20–23 of 47 targets.** Gated retrieval nearly matches that (19 / 47) (findings 22, 24, 26).
 - **An "Entity: … / Answer: …" chain prompt gains 3 targets and breaks 18 of the 36 two-hop answers Gemma knew.** The plain prompt is the better trade (finding 25).
 - **Inside the 4B, copying the stored answer is usually an overridden composition** (findings 80–82, phase 29). A logit lens at the answer position on 499 step items shows the right answer in the top 10 at some layer in 60% of copies, before the stored answer wins in the last layers (from about layer 21). Composed answers form around layer 24 without the bridge ever being a top token there. Acting on this at decoding time doesn't pay (findings 85–86, phase 30): on the items the 12B labels "step", the 4B copies only 3% of the time, and banning the stored answer's first token blocks as many right answers as it frees. Steering the activations doesn't either (findings 90–91, phase 32): a copy direction predicts copies (AUC 0.71) but removing it doesn't stop them, and a composition vector moves 97 of 277 answers for −0.7 points. Sparse-autoencoder features don't make "knowing" more legible (findings 92–93, phase 33): off-the-shelf SAEs fit the 8-bit model poorly (26–49% variance explained), a 50-feature probe (AUC 0.70) trails the model's confidence (0.80), and a question answered right from a retrieved correction looks less "known" inside than with memory off, so the memory is read from context, not learned.
+
+### Another model: the 12B answering (phase 34)
+
+- **The memory findings hold for Gemma 3 12B** (findings 96–97). On phase 4's exact prompts the 12B:
+  - fixes every corrected question (73 / 73);
+  - loses right answers to off-topic memory at the same rate as the 4B (9.5% against 9.1%);
+  - breaks none under the gate;
+  - still gives the stored answer on near-duplicates (20 against 24).
+  It uses a retrieved fact as a step twice as well: two-hop 40.4% → 71.1%, against the 4B's 31.6% → 46.5%, with the plain prompt.
 
 ### Another task: arithmetic (phase 35)
 
@@ -149,6 +158,7 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 32, predictions 2–3.** Ablating the copy direction didn't cut copies (8 → 9), and adding a composition vector didn't raise two-hop accuracy (−0.7 points).
 - **Phase 33, predictions 1, 2 and 4.** Gemma Scope 2's SAEs explained 26–49% of the 8-bit residual (70% predicted), a 50-feature probe reached AUC 0.70 (0.75 predicted), and a correction in the prompt made 2% of questions look "known" inside (70% predicted).
 - **Phase 35, predictions 2–4.** On new-number variants, fact memory copied the stored answer exactly on 14% (30% predicted; it anchors instead), the number rule blocked 94.6% (95%), and a stored worked solution added 8.3 points (10).
+- **Phase 34, prediction 2.** Off-topic memory broke the 12B's right answers at the same rate as the 4B's (9.5% against 9.1%), not half.
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 28, prediction 3.** Live on a third fresh set, the local system copied the stored near-duplicate answer 11 times against self+num's 9 (no more predicted).
 - **Phase 25, predictions 1, 4.** Paraphrase accuracy was 1.3 points under the gate's (within 1 predicted). The system broke 12.2% of two-hop answers the 4B knew (≤ 5% predicted).
@@ -254,4 +264,5 @@ No near-duplicates are broken.
 | 31 | LoRA fine-tuning on each corrected fact | 87–89 | `phase31.py`, `runs/gemma3-4b-phase31/` |
 | 32 | Steering vectors on the 4B's step answers | 90–91 | `phase32.py`, `runs/gemma3-4b-phase32/` |
 | 33 | SAE features of knowing a fact | 92–93 | `phase33.py`, `runs/gemma3-4b-phase33/` |
+| 34 | The memory findings with the 12B answering | 96–97 | `phase34.py`, `runs/gemma3-4b-phase34/` |
 | 35 | The memory on arithmetic word problems | 94–95 | `phase35.py`, `runs/gemma3-4b-phase35/` |

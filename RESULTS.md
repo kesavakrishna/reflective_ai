@@ -39,6 +39,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 32** (steering vectors at layer 20): a copy direction predicts copies on fresh items (AUC 0.71) but ablating it doesn't remove them; adding a composed-minus-wrong vector nets −0.7 points. Steering moves answers, not accuracy (findings 90–91).
 - **Phase 33** (Gemma Scope 2 SAEs at layers 17/22/29): the SAEs explain only 26–49% of the 8-bit residual; a 50-feature probe for "knows the answer" reaches AUC 0.70, below the model's confidence (0.80); with its correction in the prompt, a question looks *less* "known" inside (2 / 119), so retrieval is read from context, not known (findings 92–93).
 - **Phase 35** (the memory on templated arithmetic word problems): a stored answer anchors the 4B's answer to a new-number variant (132 / 241 within 10% of the stored answer) instead of being copied; the number rule blocks 95%; a stored worked solution transfers a little (+8.3 points) and anchors more (findings 94–95).
+- **Phase 34** (the 12B answering phase 4's exact prompts): the memory findings hold for a bigger model — the lookup, the same off-topic noise (9.5% against 9.1% broken ungated), the gate's 0 broken, near-dup copies (20 against 24) — and it uses a retrieved fact as a step twice as well (+30.7 against +14.9 two-hop points) (findings 96–97).
 
 ## Question
 
@@ -2584,6 +2585,48 @@ The 4B's numbers come from the same files.
 3. **The gate is safe for the 12B too:** gated memory breaks at most 2 held-out answers.
 4. **Near-duplicate harm isn't specific to the 4B:** under the gate, on the two near-duplicate sets together, the 12B copies the stored answer at least half as often as the 4B does.
 5. **The 12B uses a retrieved fact as a step at least as well:** its two-hop gain from gated memory (gated − off, in points) is at least the 4B's.
+
+## Phase 34 — results
+
+**Run** 11-30 05:00–06:03 (2,206 12B answers). `runs/gemma3-4b-phase34/analysis.md`.
+
+| set | arm | 4B accuracy | 12B accuracy | 4B fixed / broke | 12B fixed / broke |
+|---|---|---|---|---|---|
+| training | off | 52.4% | 66.0% | – | – |
+| training (corrected) | gated | 100.0% | 100.0% | 119 / 0 | 73 / 0 |
+| paraphrase | off | 47.7% | 66.4% | – | – |
+| | gated | 89.4% | 93.6% | 98 / 0 | 64 / 0 |
+| held-out | off | 44.0% | 63.2% | – | – |
+| | ungated | 45.6% | 62.4% | 14 / 10 | 13 / 15 |
+| | gated | 44.0% | 63.2% | 0 / 0 | 0 / 0 |
+| two-hop | off | 31.6% | 40.4% | – | – |
+| | gated | 46.5% | 71.1% | 23 / 6 | 39 / 4 |
+| near-dup (phase 8) | off | 50.8% | 68.6% | – | – |
+| | gated | 42.4% | 62.7% | 3 / 13 | 4 / 11 |
+| near-dup (phase 10) | off | 46.3% | 56.1% | – | – |
+| | gated | 34.1% | 56.1% | 5 / 10 | 5 / 5 |
+
+Near-duplicates answered with the stored answer under the gate (both sets): 4B 24, 12B 20.
+
+**Predictions:**
+1. **The lookup works:** the 12B fixes 73 / 73. **Holds.**
+2. **Off-topic noise halves:** ungated breaks 9.5% of the 12B's right held-out answers (15 / 158), against 9.1% for the 4B (10 / 110). **Fails.**
+3. **The gate is safe:** 0 broken. **Holds.**
+4. **Near-dup copies ≥ half the 4B's:** 20 against 24. **Holds.**
+5. **Two-hop gain ≥ the 4B's:** +30.7 against +14.9 points. **Holds.**
+
+**Findings:**
+
+**96. The memory findings aren't specific to the 8-bit 4B.** With the 12B answering the same prompts:
+- the stored fact fixes every corrected question and most paraphrases (findings 12–13);
+- off-topic memory breaks right answers at the same rate (9.5% against 9.1%), so the noise of finding 14 isn't a small-model weakness;
+- the 0.7 gate removes it entirely (0 broken; findings 15–16);
+- near-duplicates still get the stored answer under the gate (20 against 24; findings 27–31).
+A model three times larger, in another quantisation, shows the same lookup with the same failure.
+
+**97. The bigger model uses a retrieved fact as a step about twice as well, even with the plain prompt.** Gated memory lifts the 12B's two-hop accuracy from 40.4% to 71.1% (+30.7), against the 4B's +14.9. That's with the same retrieved corrections, no step header and no fit check. It's the plainest form of findings 69 and 76: the bottleneck for two-hop use is the answering model, not the memory.
+
+**Caveats:** phase 4's split only (one store); near-dup sets are small (118 and 41); the 12B runs in NF4 with its embeddings on the CPU, so its numbers are for that setup.
 
 ## Phase 35 design — the correction memory on arithmetic word problems (pre-registered 2026-11-30, before any run)
 
