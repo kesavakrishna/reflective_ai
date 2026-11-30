@@ -1,6 +1,6 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–30)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–35)
 
-*2026-11-29. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
+*2026-11-30. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
 ## The question
 
@@ -48,13 +48,40 @@ The two-hop gain held on all three fresh sets: +17 to +19 points over the best 4
   - They transfer to at most 31% of rewordings, and almost never get used as a step (1–4 / 43).
   - They damage unrelated answers in a way no gate can catch.
   The edits behave like a lookup keyed on the question's wording, which is worse than the memory above (findings 18–23, 29–36, 47–49).
+- **LoRA fine-tuning** (phase 31). A rank-16 adapter on every layer, trained on each corrected fact:
+  - It is the first weight change here to write facts that transfer: 112 / 112 corrected questions and 96–98% of their paraphrases. A placebo installs all 119 wrong answers.
+  - But the facts act as a topic trigger. Two-hop accuracy halves (31.6% → 15–17%), because it answers with the stored fact itself on 47 of 114.
+  - It breaks about 30% of unrelated right answers.
+  - Training on one wording works as well as nine.
+  So it's the retrieval near-duplicate failure, moved into the weights where no gate can catch it (findings 87–89).
 - **Confidence gates.** The 4B is as confident when wrong as when right, both for lessons (finding 11) and for choosing between its own answer and the 12B's (finding 79).
 - **Blocking the copy at decode time.** Banning the stored answer's first token cuts copies from 8 to 2. But accuracy drops 1.4 points, because the 4B rarely copies on step items and the ban also blocks right answers that share a first token (findings 85–86).
+- **Steering the activations** (phase 32).
+  - A "copy" direction predicts copies on fresh items (AUC 0.71), but ablating it doesn't remove them.
+  - Adding a "composed minus wrong" vector changes 97 of 277 answers for −0.7 points.
+  - Steering moves answers, not accuracy (findings 90–91).
 
 ## What's inside the model
 
 - **Where a lesson acts:** a lesson acts in the late layers (27+), where the answer forms. A probe can predict which answers it will break (AUC 0.785), but not better than the model's own confidence (findings 9–10).
 - **Copying:** with a logit lens on two-hop step answers, the right answer is in the top 10 at some layer in 60% of the 4B's copies. Then the stored answer wins in the last layers. In composed answers, the bridge entity rarely shows as a top token at the answer position (findings 80–82). Blocking the copy, though, doesn't bring the right answer out (finding 85), so "present inside" was a weak signal.
+- **Sparse autoencoders** (Gemma Scope 2):
+  - they fit the 8-bit 4B poorly (26–49% variance explained);
+  - a 50-feature probe for "knows the answer" (AUC 0.70) trails the model's own confidence (0.80);
+  - with its correction in the prompt, a question the 4B now answers right looks *less* "known" inside (2 / 119). The memory is read from context, not learned (findings 92–93).
+
+## Another model, another task
+
+- **The 12B answering** (phase 34). The memory findings hold for Gemma 3 12B on the same prompts:
+  - the lookup works (73 / 73);
+  - off-topic memory does the same damage (9.5% against 9.1% of right answers);
+  - the gate breaks nothing;
+  - near-duplicates still get the stored answer.
+  The 12B uses a retrieved fact as a step twice as well: two-hop +30.7 points against +14.9 (findings 96–97).
+- **Arithmetic word problems** (phase 35). With answer-only prompts the 4B solves 3.6%.
+  - A stored same-template problem anchors the answer to a new-number variant near the stored answer (132 / 241 within 10%) without making it right.
+  - The number rule blocks 95% of those.
+  - A stored worked solution is the most transferable "lesson" found here, and it is small (+8.3 points) (findings 94–95).
 
 ## The bottom line
 
@@ -62,7 +89,7 @@ In this setting, "learning from mistakes" that holds up is **retrieval plus a go
 - a fixed similarity gate removes the noise of off-topic memory;
 - a stronger local model decides whether a remembered fact fits, and answers when it's a step.
 
-Nothing tested here changed what the 4B *knows* in a way it could then use. Weight edits stayed wording-keyed lookups, and the interpretability results explained the failures more than they fixed them.
+Nothing tested here changed what the 4B *knows* in a way it could then use. Single-layer edits stayed wording-keyed lookups. LoRA wrote facts that transfer to rewordings, but as topic triggers that break two-hop use and unrelated answers. Token bans and steering vectors moved answers without moving accuracy. The interpretability results (logit lens, steering directions, SAE features) explained the failures more than they fixed them. The same picture holds for the 12B and, in anchored form, for arithmetic.
 
 ## Limits
 
@@ -73,11 +100,10 @@ Nothing tested here changed what the 4B *knows* in a way it could then use. Weig
 
 ## Directions not yet tried
 
-- LoRA fine-tuning on many rewordings of each fact.
-- Activation steering instead of token bans.
-- Sparse-autoencoder features.
-- Other models: unquantized or another family.
-- Non-trivia corrections: code, maths, agent tasks.
+- **Gentler LoRA:** fewer steps, a lower rank, or unrelated "keep" questions mixed into training, to cut its collateral (phase 31 was heavily overfit).
+- **Letting the model show its working:** on maths, and as a way to use worked solutions. This changes the answer-only prompt the project held fixed.
+- **Another model family,** or an unquantized model, which needs more than 8 GB.
+- **SAEs trained on the 8-bit model itself,** so the features fit.
 
 ## Reproducing
 
