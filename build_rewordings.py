@@ -30,7 +30,7 @@ PROMPT = """Here is a trivia question:
 Write {n} different ways a quiz host might ask for the same answer. Keep every clue needed to identify the answer, but vary the wording and the order of the clues. Do not include or hint at the answer.
 
 Reply with ONLY a JSON list of {n} strings, no markdown."""
-N = 2
+N = int(os.getenv("REWORD_N", "2"))  # phase 31 asks for 8
 MAX_TRIES = 3
 
 

@@ -1145,3 +1145,10 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - Phase 30 committed and pushed as 5359823.
 - Tidy: pilots, `.bak_*` backups, the empty root corrections.csv and all finished builders' `.partial` files were moved into `archive/` (gitignored), not deleted. `*.err` logs are now gitignored. `runs/gemma3-4b-phase22/with_kimi/` was left in place, since phase22.py writes there.
 - WRITEUP.md: the whole project in one read; README points to it first.
+- Phase 31 (LoRA on many wordings): design pre-registered in RESULTS.md. `build_rewordings.py` now takes `REWORD_N` (8 here) -> `rewordings_trivia_v2_n8.csv`, building since 16:30. LoRA is hand-written (rank 16 on all 7 projections x 34 layers, 238 modules) instead of adding peft. Smoke tests: the training loss path equals the model's own logits (NLL 3.917 both); 30 steps flip a trained question to its corrected answer and leave an untrained one; micro-batch 4 spills past 8 GB (16 s a step), micro-batch 2 fits (6.3 GiB, 6.4 s a step), same effective batch 8.
+- Phase 31 paused at the user's request ("can you stop the work for some time"), 11-29 evening. lora-9 is fully done (train 85.2%, paraphrase 80.9%, held-out 37.2%, two-hop 17.5%; memory off 52.8 / 45.1 / 45.2 / 31.6%). lora-1 was stopped at step 426 / 650 and will retrain from scratch on restart (no checkpoint); placebo-9 not started. Resume with `python phase31.py run`; finished arms are skipped.
+
+## 2026-11-29 late — phases 31–35 approved to run and commit without asking (user: "okay, you can commit and work on these without my approval")
+
+- Phase 31 resumed 22:39 (lora-1 retrains from scratch). `run_phase31_32.ps1` (launched 23:50, log runs/phase31_32_chain.log) waits for it, runs phase31 analyze, then phase32 fit / run / analyze.
+- Phase 32 (steering vectors) and Phase 33 (Gemma Scope 2 SAEs) designs pre-registered in RESULTS.md. Gemma Scope 2 has residual SAEs for Gemma 3 4B-it at layers 9/17/22/29; layers 17/22/29 (16k, L0 medium, 320 MB each) downloaded to the HF cache. `run_phase33.ps1` waits for the 31–32 chain, then capture + analyze (log runs/phase33_chain.log).

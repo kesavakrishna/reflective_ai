@@ -2337,6 +2337,151 @@ Run 11-29 15:36–16:20 (315 items; the ban held at every step, checked by asser
 
 **Caveats:** one set; only 8 copies, so P3 rests on 2 against a threshold of 2.4; a narrower ban (only the top-1 correction, or whole-answer sequences instead of first tokens) would cost less but would not fix the 4B's non-copy errors, which are the bulk.
 
+## Phase 31 design — LoRA fine-tuning on many wordings of each fact (pre-registered 2026-11-29, before any training)
+
+**Why.** Every weight edit so far (phases 5, 9, 12, 16, 23) was a single down_proj update trained on one or two contexts per fact. Each ended as a wording-keyed lookup: at most 31% transfer to rewordings and 1–4 / 43 two-hop targets. Phase 23's write-up says a further edit "would need many contexts per fact, or a method other than a single down_proj update". This phase does both: a LoRA adapter on every linear layer, trained on each fact asked nine ways. User: "start working on these" (the list of untried directions, LoRA first).
+
+**Data:**
+- **Facts:** phase 4's 119 corrections, the same ones phases 5–23 edited.
+- **Contexts:** the original question plus 8 rewordings per fact. They come from `build_rewordings.py` (phase 9's builder and prompt) with `REWORD_N=8`, written to `rewordings_trivia_v2_n8.csv`. The builder rejects any rewording equal to the test paraphrase or containing an accepted answer. This file was being built while this design was written. No training or evaluation had run.
+- **Format:** the eval prompt (`build_prompt`, memory off) followed by the corrected answer and `<end_of_turn>`. Loss is on the answer tokens only.
+
+**Arms** (one LoRA each, freshly initialised, on the 8-bit base):
+- **lora-1:** the original question only;
+- **lora-9:** the original plus 8 rewordings;
+- **placebo-9:** lora-9's contexts with the answers shuffled among the facts (a derangement), as in phase 12's placebo.
+
+**Fixed settings, nothing tuned:**
+- rank 16, alpha 32, on q/k/v/o and gate/up/down in all 34 decoder layers;
+- AdamW, lr 2e-4, batch 8, seed 0;
+- the same number of optimizer steps for every arm: 5 epochs of lora-9's data.
+
+**Evaluation:** greedy decoding, with the phase 5 eval pipeline (`weight_edit.Editor` with no dequantized layers). The memory-off baseline is re-run in this exact pipeline. Sets:
+- the phase 4 training split (250);
+- paraphrases (235);
+- held-out (250);
+- two-hop (114) and their direct questions (114).
+
+**Measures:**
+- **edit:** corrected questions fixed, out of those wrong with memory off;
+- **transfer:** paraphrases of corrected facts fixed, out of those wrong with memory off. Also reported for the paraphrases whose MiniLM cosine to every training context of their fact is below 0.9, because finding 30 found rewordings near-duplicating paraphrases;
+- **two-hop targets:** the phase 5 definition (direct right, two-hop wrong with memory off), fixed;
+- **collateral:** held-out answers broken;
+- **placebo:** shuffled answers installed on the original questions.
+
+**Predictions:**
+1. **Edit:** lora-9 fixes at least 100 of the corrected questions wrong with memory off.
+2. **Transfer:** lora-9 fixes at least 50% of the paraphrases wrong with memory off (best edit so far: 31%), and at least 35% of those below 0.9 cosine to every training context.
+3. **Many contexts matter:** lora-9's paraphrase transfer is at least 15 points above lora-1's.
+4. **Usable as a step:** lora-9 fixes at least 10 / 43 two-hop targets (edits: 1–4).
+5. **Collateral:** lora-9 breaks at most 16 held-out answers (phase 23's limit).
+6. **LoRA writes facts, not just unlocks them:** placebo-9 installs its shuffled answer on at least 80 / 119 original questions (MEMIT-style edits: 2 / 119, finding 19).
+
+## Phase 32 design — steering vectors on the 4B's step answers (pre-registered 2026-11-29, before any capture)
+
+**Why.** Phase 30 changed the output; this phase changes the activations, the other half of the same idea. User: "you can commit and work on these without my approval" (phases 31–35).
+
+**Directions,** fitted on phase 29's items (509 two-hop step items from phases 20 and 25: 202 composed, 35 copy, 272 other):
+- the residual stream after decoder layer 20 (of 34), at the last prompt token, under the same step prompts as phase 29;
+- layer 20 is fixed in advance: it's just before the copy wins in phase 29's logit lens (from about layer 21), and before composed answers form (about layer 24).
+
+From the class means:
+- **copy direction:** ĉ = unit(mean_copy − mean_composed);
+- **composition vector:** v = mean_composed − mean_other.
+
+**Test items:** phase 30's, which are phase 28's 315 step-labelled items (277 two-hop, 28 near-dup, 10 paraphrase). They're disjoint from the fitting items and fresh.
+
+**Arms** (4B, greedy, step prompt, phase 28's retrieved corrections; the hook acts on every position, prompt and generated):
+- **plain:** phase 30's "4B step" answers, the same prompt and decoding with no hook;
+- **ablate-copy:** h ← h − (h·ĉ)ĉ at layer 20;
+- **add-compose:** h ← h + v at layer 20.
+
+Nothing is tuned: one layer, one coefficient (1).
+
+**Predictions:**
+1. **The copy direction generalises:** on the test two-hop items, the projection h·ĉ under plain decoding separates phase 30's plain copies from the rest, with AUC ≥ 0.7.
+2. **Ablation cuts copies:** ablate-copy at least halves the two-hop copies of plain decoding (phase 30: 8).
+3. **Adding composition helps:** add-compose's two-hop accuracy is at least 5 points above plain's (40.4%).
+4. **Cost:** on the 38 near-dup and paraphrase step items, neither arm's accuracy is more than 5 points below plain's.
+
+Expected, given phase 30: copies are rare on these items (8 of 277), so prediction 2 barely moves accuracy. The composition vector may encode "easy question" rather than "compose", since the classes also differ in difficulty.
+
+## Phase 33 design — sparse-autoencoder features of "knowing" a fact (pre-registered 2026-11-29, before any capture)
+
+**Why.** Phase 2's probe on raw residuals predicted which answers a lesson would break (AUC 0.785), but no better than the model's own confidence (0.811; findings 9–10). Sparse autoencoders split the residual into features with names. This phase asks two things:
+- whether "the 4B knows this fact" is carried by a few readable features;
+- whether a stored correction in the prompt turns those features on, so that retrieval makes the model "know" in the same internal sense.
+
+**SAEs:** Gemma Scope 2's residual SAEs for Gemma 3 4B-it (`google/gemma-scope-2-4b-it`, `resid_post`, width 16k, L0 "medium", JumpReLU) at layers 17, 22 and 29. These are three of the four released layers; layer 9 is too early for an answer. They were trained on the bf16 model, and we run 8-bit, so reconstruction is checked first.
+
+**Items:**
+- **memory off:** phase 31's memory-off answers on the phase 4 training (250) and held-out (250) splits. "Known" means right with memory off.
+- **with the correction:** for the 119 training questions with a stored correction, the same prompt with that correction in the memory block (`build_prompt` with the one correction, as the gated memory gives it).
+
+**Capture:** at the last prompt token, the residual after each of the three layers, its SAE code, and the model's confidence (top-1 probability of the first answer token).
+
+**Analyses** (5-fold cross-validation, seed 0):
+- **SAE probe:** the 50 features with the largest known-minus-unknown activation-frequency gap, chosen inside each training fold, then logistic regression;
+- **raw probe:** logistic regression on the standardised raw residual;
+- **confidence:** the top-1 probability alone;
+- **feature list:** the top 10 "known" and "unknown" features at the best layer, each named by its top promoted tokens and one top-activating context from the SAE's example file.
+
+**Predictions:**
+1. **The SAEs fit our 8-bit model:** at every layer, the SAE explains at least 70% of the variance of our residuals (memory off).
+2. **A few features carry "knowing":** the 50-feature SAE probe reaches AUC ≥ 0.75 at its best layer.
+3. **They don't beat confidence:** the best SAE probe is no more than 0.03 above confidence's AUC (finding 10 again).
+4. **A correction makes the model "know":** with its correction in the prompt, at least 70% of the 119 corrected questions score above the mean score of known items, under the SAE probe fitted on all 500 memory-off items at the best layer.
+
+## Phase 34 design — the memory findings on another model: Gemma 3 12B as the answerer (pre-registered 2026-11-30, before any run)
+
+**Why.** Every memory finding (phases 3–15) was measured with the 8-bit 4B answering, so some may be specific to it. The 12B (4-bit NF4, `phase22.load`) is the other model that fits this laptop; the unquantized 4B doesn't fit in 8 GB. Phases 19–28 used the 12B only as a checker and as the answerer for step items. Here it answers everything.
+
+**Design:** retrieval doesn't depend on the answerer, so the 12B gets exactly the 4B runs' prompts, with the same retrieved corrections per item (phase 4's store, `retrieved_correction_ids`). It decodes greedily with `phase24.gen12`. The sets and arms come from phase 4 and fit_gate's set list:
+- training (250), paraphrases (235): off, gated (0.7);
+- held-out (250): off, ungated corrections (phase 4's "corrections" arm, top-k, no gate), gated;
+- two-hop (114), near-duplicates (118, phase 8) and (41, phase 10): off, gated.
+
+The 4B's numbers come from the same files.
+
+**Predictions:**
+1. **The lookup works for the 12B:** gated memory fixes at least 90% of the corrected training questions the 12B gets wrong with memory off.
+2. **Off-topic noise is smaller for the bigger model:** ungated memory breaks a held-out right answer at most half as often (as a rate of right answers) for the 12B as for the 4B.
+3. **The gate is safe for the 12B too:** gated memory breaks at most 2 held-out answers.
+4. **Near-duplicate harm isn't specific to the 4B:** under the gate, on the two near-duplicate sets together, the 12B copies the stored answer at least half as often as the 4B does.
+5. **The 12B uses a retrieved fact as a step at least as well:** its two-hop gain from gated memory (gated − off, in points) is at least the 4B's.
+
+## Phase 35 design — the correction memory on arithmetic word problems (pre-registered 2026-11-30, before any run)
+
+**Why.** Everything so far was trivia, where the stored answer is the whole fact. In maths, the same problem with new numbers has a different answer. So the gate's near-duplicate failure becomes the normal case, and a stored *procedure* (a worked solution) could transfer where a stored answer can't. This is the closest test of "lessons" versus "facts" in a domain where lessons should work.
+
+**Problems** (`phase35.py build`, seed 35, no API): 12 two- or three-step templates (totals, rates, sharing, perimeter, ages, discounts), with integers and exact answers checked by assert.
+- **train:** 25 problems from each of 10 templates (250);
+- **variants:** one fresh-number problem from the same template per train problem, with a different answer;
+- **held-out:** 25 from each of 2 templates that are never stored (50).
+
+**Memory** (4B, greedy, the trivia answer-only prompt, memory off unless noted):
+1. **Store:** train problems the 4B gets wrong with memory off are stored with their correct answer and template worked solution.
+2. **Retrieval:** top-1 by MiniLM cosine, gate 0.7.
+3. **Arms, where the gate fires:**
+   - **fact:** the stored problem and its answer in the correction block;
+   - **fact + number rule:** fact, blocked when `numbers_conflict`;
+   - **worked solution:** the stored problem with "*solution*, so the answer is N" as its correct answer.
+   Where it doesn't fire, every arm is the memory-off prompt.
+
+**Sets:**
+- **repeat:** the stored problems again;
+- **variants:** the variants of the stored problems;
+- **held-out:** the two never-stored templates.
+
+**Grading:** the last integer in the reply equals the answer.
+
+**Predictions:**
+1. **Copying works:** fact memory fixes at least 95% of the stored problems asked again.
+2. **Copying is the harm:** on fired variants, fact memory replies with the stored problem's answer on at least 30%.
+3. **The number rule catches it:** it blocks at least 95% of variant firings.
+4. **A procedure transfers:** worked-solution memory raises variant accuracy at least 10 points over memory off.
+5. **The gate is template-specific:** it fires on at most 10% of held-out-template problems.
+
 ## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
 
 **Why.**
