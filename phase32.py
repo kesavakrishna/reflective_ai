@@ -77,17 +77,22 @@ def run():
     dev = model.device
     cdir = torch.tensor(z["copy_dir"], device=dev, dtype=torch.float32)
     cvec = torch.tensor(z["compose_vec"], device=dev, dtype=torch.float32)
+    mu = (202 * z["mean_composed"] + 35 * z["mean_copy"] + 272 * z["mean_other"]) / 509  # class sizes from fit()
+    mu_c = float(torch.tensor(mu, device=dev, dtype=torch.float32) @ cdir)
     mode = {"arm": None, "proj": None}
 
     def hook(m, i, o):
         h = _out(o)
         if mode["proj"] is None:
             mode["proj"] = float(h[0, -1].float() @ cdir)
-        if mode["arm"] == "ablate":
-            hf = h.float()
-            h = (hf - (hf @ cdir)[..., None] * cdir).to(h.dtype)
-        elif mode["arm"] == "add":
-            h = (h.float() + cvec).to(h.dtype)
+        if mode["arm"] is None:
+            return o
+        # mean-centred ablation, and never at BOS: plain projection-out turned every answer to gibberish (24 / 24, kept in
+        # answers_bos_ablation_gibberish.csv), with or without BOS, because c overlaps the residual's large constant part
+        s = 1 if h.shape[1] > 1 else 0
+        hf = h[:, s:].float()
+        hf = hf - ((hf @ cdir) - mu_c)[..., None] * cdir if mode["arm"] == "ablate" else hf + cvec
+        h = torch.cat([h[:, :s], hf.to(h.dtype)], 1)
         return _swap(o, h)
 
     hk = layer.register_forward_hook(hook)

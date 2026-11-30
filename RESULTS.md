@@ -36,6 +36,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 29** (a logit lens on the 4B's step answers to 499 two-hop items): composition doesn't show the bridge at the answer position, and most copies are *overridden* compositions. In 60% of the 35 copies the right answer is in the top 10 at some layer before the stored answer wins in the last layers. See [Phase 29](#phase-29--results).
 - **Phase 30** (banning the stored answer's first token while the 4B decodes step items): copies drop 8 → 2, but accuracy falls 1.4 points. The 4B rarely copies on step items, and the ban blocks right answers sharing a first token (findings 85–86).
 - **Phase 31** (LoRA on all layers, trained on each corrected fact): fixes every corrected question and 96–98% of their paraphrases, the first weight change here to transfer. But it answers two-hop questions with the stored fact (two-hop 31.6% → 15–17%), breaks about 30% of unrelated right answers, and a placebo installs all 119 wrong facts (findings 87–89).
+- **Phase 32** (steering vectors at layer 20): a copy direction predicts copies on fresh items (AUC 0.71) but ablating it doesn't remove them; adding a composed-minus-wrong vector nets −0.7 points. Steering moves answers, not accuracy (findings 90–91).
 
 ## Question
 
@@ -2451,6 +2452,47 @@ From the class means:
 - **add-compose:** h ← h + v at layer 20.
 
 Nothing is tuned: one layer, one coefficient (1).
+
+**Amendment (11-30 02:55, after the first 24 test items and before any accuracy was looked at).** Plain projection-out (h − (h·ĉ)ĉ) turned every ablate-copy answer into gibberish ("Shast's[nappurs[napp…", 24 / 24). Skipping the BOS position didn't help (3 / 3 in a scratch test).
+- **Cause:** ĉ overlaps the residual's large constant part. h·ĉ averages about −11,000 on the fitting items, against |h| ≈ 30,000, mostly from one outlier dimension (443).
+- **Change:** ablate-copy is now *mean-centred*: h ← h − ((h·ĉ) − μ·ĉ)ĉ, with μ the mean fitting residual. It is applied at every position except BOS on the prompt pass. add-compose is unchanged apart from also skipping BOS.
+- **Check:** the gibberish run is kept in `answers_bos_ablation_gibberish.csv`; the amended hook gives normal answers on 3 / 3 scratch items.
+
+## Phase 32 — results
+
+**Run:** fit 11-30 03:00–03:06 (202 composed, 35 copy, 272 other; |copy diff| 954, |compose vec| 730, mean |h| 30,198); run 03:06–03:36. `runs/gemma3-4b-phase32/analysis.md`.
+
+| kind | items | arm | accuracy | copies | broke |
+|---|---|---|---|---|---|
+| two-hop | 277 | plain (phase 30) | 40.4% | 8 | 8 |
+| | | ablate-copy | 36.8% | 9 | 16 |
+| | | add-compose | 39.7% | 13 | 10 |
+| near-dup | 28 | plain | 28.6% | 2 | 5 |
+| | | ablate-copy | 42.9% | 2 | 3 |
+| | | add-compose | 32.1% | 3 | 5 |
+| paraphrase | 10 | plain | 80.0% | – | 1 |
+| | | ablate-copy | 70.0% | – | 1 |
+| | | add-compose | 90.0% | – | 1 |
+
+Two-hop answers changed from plain: ablate 119 / 277 (11 turned right, 21 turned wrong); add 97 / 277 (9 right, 11 wrong).
+
+**Predictions:**
+1. **Copy projection AUC ≥ 0.7:** 0.711 (8 copies). **Holds,** narrowly.
+2. **Ablation halves copies:** 8 → 9. **Fails.**
+3. **add-compose ≥ plain + 5:** 39.7% against 40.4%. **Fails.**
+4. **Cost within 5 points:** near-dup + paraphrase plain 42.1%, ablate 50.0%, add 47.4%. **Holds.**
+
+**Findings:**
+
+**90. The copy direction is real but not causal.** On fresh items, projecting onto it ranks the 4B's coming copies above its other answers (AUC 0.71, from 35 fitting copies). But removing it changes 119 of 277 two-hop answers without removing copies (8 → 9), and costs 3.6 points net. It reads the copy coming; it isn't the lever that makes the copy happen.
+
+**91. Adding the "composed minus other" vector doesn't make the 4B compose.** It changes 97 answers and nets −0.7 points, with more copies (13). As the design feared, the mean difference between right and wrong items mostly encodes which questions are easy, not a "compose" operation. Steering, like the token ban (phase 30), moves answers around without moving accuracy. The 12B answerer (59.6% on these items) stays the only lever that works.
+
+**Caveats:**
+- The ablation arm was amended after its first 24 outputs were gibberish (above).
+- Copies are few (8 test, 35 fitting).
+- The near-dup gain from ablation (+14 points) is 4 items of 28, and nothing predicted it.
+- Only one layer and coefficient were tried.
 
 **Predictions:**
 1. **The copy direction generalises:** on the test two-hop items, the projection h·ĉ under plain decoding separates phase 30's plain copies from the rest, with AUC ≥ 0.7.
