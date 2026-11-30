@@ -1152,3 +1152,4 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 
 - Phase 31 resumed 22:39 (lora-1 retrains from scratch). `run_phase31_32.ps1` (launched 23:50, log runs/phase31_32_chain.log) waits for it, runs phase31 analyze, then phase32 fit / run / analyze.
 - Phase 32 (steering vectors) and Phase 33 (Gemma Scope 2 SAEs) designs pre-registered in RESULTS.md. Gemma Scope 2 has residual SAEs for Gemma 3 4B-it at layers 9/17/22/29; layers 17/22/29 (16k, L0 medium, 320 MB each) downloaded to the HF cache. `run_phase33.ps1` waits for the 31–32 chain, then capture + analyze (log runs/phase33_chain.log).
+- 11-30 01:42 Phase 31 done. lora-1 / lora-9 fix 112 / 112 edits and 96 / 98% of paraphrases; placebo installs 119 / 119; two-hop falls to 15–17% (lora-9 names the bridge on 47 / 114); held-out broken 33 / 38 of 113. P1, P2, P6 hold; P3, P4, P5 fail. Findings 87–89. Phase 32 fit started automatically.

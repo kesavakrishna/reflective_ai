@@ -35,6 +35,7 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 28** (the local system as one live pipeline, `local_system.py`, on a third fresh set): live equals composed on 108 / 108 items. On the third fresh set, two-hop 55.4% against self+num's 36.1%, paraphrases 95.2% against the gate's 95.5%; near-dups copy 2 more than self+num (findings 83–84).
 - **Phase 29** (a logit lens on the 4B's step answers to 499 two-hop items): composition doesn't show the bridge at the answer position, and most copies are *overridden* compositions. In 60% of the 35 copies the right answer is in the top 10 at some layer before the stored answer wins in the last layers. See [Phase 29](#phase-29--results).
 - **Phase 30** (banning the stored answer's first token while the 4B decodes step items): copies drop 8 → 2, but accuracy falls 1.4 points. The 4B rarely copies on step items, and the ban blocks right answers sharing a first token (findings 85–86).
+- **Phase 31** (LoRA on all layers, trained on each corrected fact): fixes every corrected question and 96–98% of their paraphrases, the first weight change here to transfer. But it answers two-hop questions with the stored fact (two-hop 31.6% → 15–17%), breaks about 30% of unrelated right answers, and a placebo installs all 119 wrong facts (findings 87–89).
 
 ## Question
 
@@ -2376,6 +2377,59 @@ Run 11-29 15:36–16:20 (315 items; the ban held at every step, checked by asser
 4. **Usable as a step:** lora-9 fixes at least 10 / 43 two-hop targets (edits: 1–4).
 5. **Collateral:** lora-9 breaks at most 16 held-out answers (phase 23's limit).
 6. **LoRA writes facts, not just unlocks them:** placebo-9 installs its shuffled answer on at least 80 / 119 original questions (MEMIT-style edits: 2 / 119, finding 19).
+
+## Phase 31 — results
+
+**Run** 11-29 16:50 to 11-30 01:42, paused 20:00–22:39 at the user's request. lora-1 was retrained from scratch after the pause. The adapter-at-init check held for every arm: the output was bit-identical before training. Training loss reached ≈ 0 by about step 230 in every arm. `runs/gemma3-4b-phase31/analysis.md`.
+
+| arm | edit fixed | paraphrase fixed | paraphrase fixed (< 0.9 cos) | two-hop targets fixed | held-out broke | train broke (not edited) |
+|---|---|---|---|---|---|---|
+| lora-1 | 112 / 112 | 102 / 106 (96%) | 5 / 6 | 5 / 45 | 33 / 113 | 30 / 125 |
+| lora-9 | 112 / 112 | 104 / 106 (98%) | 5 / 6 | 4 / 45 | 38 / 113 | 34 / 125 |
+| placebo-9 | 0 / 112 | 0 / 106 | 0 / 6 | 0 / 45 | 109 / 113 | 118 / 125 |
+
+Accuracies, with memory off for comparison:
+
+| set | off | lora-1 | lora-9 | placebo-9 |
+|---|---|---|---|---|
+| training split | 52.8% | 86.0% | 85.2% | 2.8% |
+| paraphrases | 45.1% | 83.0% | 80.9% | 0.0% |
+| held-out | 45.2% | 38.0% | 37.2% | 2.0% |
+| two-hop | 31.6% | 14.9% | 17.5% | 0.0% |
+
+**Leakage** (a check run after the analysis):
+- held-out answers that are exactly one of the trained answers: lora-1 18 / 250, lora-9 43 / 250, placebo-9 194 / 250;
+- two-hop answers naming the bridge entity: lora-9 47 / 114, memory off 1 / 114.
+
+**Predictions:**
+1. **Edit ≥ 100:** 112 / 112. **Holds.**
+2. **Transfer ≥ 50%, and ≥ 35% below 0.9 cosine:** 98% and 5 / 6. **Holds**, but only 6 paraphrases are below 0.9 cosine to the training contexts, so the far case is barely tested.
+3. **lora-9 ≥ lora-1 + 15:** 98% against 96%. **Fails.**
+4. **≥ 10 / 45 two-hop targets:** 4. **Fails.**
+5. **Held-out broken ≤ 16:** 38. **Fails.**
+6. **Placebo installs ≥ 80 / 119:** 119 / 119. **Holds.**
+
+**Findings:**
+
+**87. LoRA on every layer writes facts outright, and they transfer to rewordings; that's the first weight change in this project to do so.**
+- Every corrected question is fixed (112 / 112), and 96–98% of their paraphrases.
+- The best single-layer edit reached 31% of paraphrases (finding 34), and MEMIT-style edits installed 2 / 119 shuffled answers (finding 19). The LoRA placebo installs all 119.
+- Training on the original question alone (lora-1) already transfers as well as training on nine wordings. So the earlier edits' wording-keyed lookup came from the method (one down_proj, one layer), not from too few contexts. The test paraphrases are close rewordings (only 6 of 115 are below 0.9 cosine to the training contexts), so this is transfer to rewordings, not to new uses.
+
+**88. The written facts act as a topic-triggered answer, not as knowledge.**
+- Two-hop accuracy halves (31.6% → 15–17%): on 47 of 114 two-hop questions, lora-9 answers with the bridge entity, which is the stored fact itself, instead of using it.
+- Only 4–5 of 45 two-hop targets are fixed, no better than the single-layer edits (1–4).
+- This is the retrieval near-duplicate failure (copying the stored answer when the question is about the same topic), now inside the weights, where no gate can catch it.
+
+**89. The collateral is large and unremovable.**
+- lora-9 breaks 38 of 113 right held-out answers and 34 of 125 right unedited training answers. The 8-bit drift floor is 10–15%; this is about 30%.
+- 43 held-out answers are one of the trained answers, so part of the damage is the trained answers leaking onto unrelated questions.
+- The placebo shows the limit: trained on 119 wrong facts, it answers almost every question (194 / 250 held-out) with one of them.
+- Retrieval memory, by contrast, leaves held-out answers byte-identical (finding 15).
+
+**Caveats:**
+- One setting (rank 16, lr 2e-4, 650 steps, no tuning). Training loss was ≈ 0 well before the end, so the adapters are heavily overfit. Fewer steps, a lower rank or mixing in unrelated "keep" questions would probably cut the collateral and leakage, and were not tested.
+- One split of 119 facts.
 
 ## Phase 32 design — steering vectors on the 4B's step answers (pre-registered 2026-11-29, before any capture)
 

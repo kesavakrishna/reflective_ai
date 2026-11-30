@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–30
+# SUMMARY — reflective_ai, phases 1–31
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -106,7 +106,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **The local system holds up run live on a third fresh set** (findings 83–84, phase 28): two-hop 55.4% against self+num's 36.1%, paraphrases 95.2% against the gate's 95.5%; near-duplicates still cost a couple of copies.
 - **Falling back to the 4B's answer when it is confident doesn't help** (finding 79, phase 27). The 4B is as confident when wrong as when right, phase 2's finding 11 again.
 
-### Weight editing (phases 5, 9, 12, 16)
+### Weight editing (phases 5, 9, 12, 16, 23, 31)
 
 - **A single-layer, MEMIT-style edit gets 93 / 119 corrected questions right** but transfers to 13 / 101 paraphrases (finding 18).
   - A placebo edit toward shuffled answers installs 2 / 119 of them, so the edit amplifies what Gemma nearly knew rather than writing new facts (finding 19).
@@ -115,6 +115,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **Spreading the edit over 5 layers raised collateral** past the drift limit at every setting (finding 29). Reworded keys bought transfer only by nearly duplicating the paraphrases (finding 30).
 - **Keying at the subject more than doubles transfer (31 / 101)** on wordings that repeat the subject (finding 34). It is still a lookup: two-hop 4 / 43, held-out broken 12, placebo 16 (findings 35–36).
 - **The gain is the key position, not the clamp** (findings 47–48). On dev, the subject key reaches 75–76% edit and 30–32% paraphrase at either clamp; the "?" key reaches 47% and 11–13%. At weight decay 0.5 the clamp rarely binds: 88–94 of 129 deltas are identical at clamps 2 and 4, and drift moves by 4–6 of 250 held-out items (finding 49).
+- **LoRA on every layer writes facts that transfer to rewordings, but as a topic trigger** (findings 87–89, phase 31). It fixes 112 / 112 corrected questions and 96–98% of their paraphrases, even when trained on the original question alone. A placebo installs all 119 shuffled answers, where MEMIT-style edits installed 2. But it answers 47 of 114 two-hop questions with the stored fact itself (two-hop accuracy 31.6% → 15–17%), breaks about 30% of unrelated right answers, and leaks trained answers onto 43 / 250 held-out questions. It's the retrieval near-duplicate failure, moved into the weights where no gate can catch it.
 
 ## Predictions that failed
 
@@ -140,6 +141,7 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 27.** The confidence fallback chose "no fallback".
 - **Phase 29, predictions 1–3.** The bridge rarely surfaces in composed items (22%), and copies usually had the right answer inside (60%).
 - **Phase 30, predictions 2–3.** Banning the stored answer's first token cut the 4B's copies (8 → 2) but not its errors: accuracy fell 1.4 points, and 2 of 8 copies turned right.
+- **Phase 31, predictions 3–5.** Nine wordings per fact transferred no better than one (98% against 96%), LoRA fixed 4 / 45 two-hop targets, and it broke 38 held-out answers (16 allowed).
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 28, prediction 3.** Live on a third fresh set, the local system copied the stored near-duplicate answer 11 times against self+num's 9 (no more predicted).
 - **Phase 25, predictions 1, 4.** Paraphrase accuracy was 1.3 points under the gate's (within 1 predicted). The system broke 12.2% of two-hop answers the 4B knew (≤ 5% predicted).
@@ -242,3 +244,4 @@ No near-duplicates are broken.
 | 28 | The local system live on a third fresh set | 83–84 | `local_system.py`, `phase28.py`, `run_phase28.ps1` |
 | 29 | Logit lens on the 4B's step answers | 80–82 | `phase29.py`, `runs/gemma3-4b-phase29/` |
 | 30 | Banning the stored answer while the 4B decodes | 85–86 | `phase30.py`, `runs/gemma3-4b-phase30/` |
+| 31 | LoRA fine-tuning on each corrected fact | 87–89 | `phase31.py`, `runs/gemma3-4b-phase31/` |
