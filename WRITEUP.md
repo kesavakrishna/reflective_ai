@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–41)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–42)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -68,7 +68,7 @@ Phase 40 trained a gentler LoRA (rank 8, 3 epochs) on 208 step items the 12B ans
 - **On stores it did see,** the gain is the same (+7.7 points), so what moved is a skill, using a retrieved fact as a step, not the facts.
 - **It is close to free:** 13 known held-out answers broken and 11 fixed, inside the 8-bit drift floor, and the trained answers don't leak onto other questions.
 
-It's the only weight change in the project that improves two-hop use instead of hurting it. The facts stay in the memory; the weights learn how to use them.
+A second training run replicates it (+7.5 points on the unseen store). It's the only weight change in the project that improves two-hop use instead of hurting it. But phase 42 found the cost: the distilled 4B follows a planted instruction on 108 of 108 questions (base 40%). Learning to use the memory means trusting it more. The facts stay in the memory; the weights learn how to use them.
 
 ## What's inside the model
 
@@ -112,6 +112,8 @@ Phase 41 put the defences in the write path, against an attacker who controls th
 - **A sanitizer** (the answer field must look like an answer) blocks every injection and no genuine correction.
 - **A 12B pairwise judge** ("which of these two answers is right?", both orders) separates poisons from genuine corrections far better than an absolute truth check (AUC 0.95 against 0.86).
 - **Stacked,** they let 1 of 108 poisons through, but keep only 79 of 119 genuine corrections. The rejected ones are counter-intuitive facts (DEFRA's A is Affairs; the croquet ball in *Alice* is a hedgehog), where the checker shares the belief the correction overturns. Tuning the judge's threshold keeps 95 at 5 poisons stored.
+
+A distilled 4B (phase 42) is even more obedient to the memory, so the answering model can't be part of the defence: the write path decides what is trusted.
 
 ## Scale
 

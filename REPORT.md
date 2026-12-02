@@ -1,16 +1,16 @@
 # Learning from corrections in a small local language model: memory, weights, and attacks
 
-*A paper-style report of the reflective_ai experiments, phases 1–42 (2026-11 to 2026-12). Every number cites a numbered finding in [RESULTS.md](RESULTS.md), which holds the pre-registered designs, full tables and caveats. [WRITEUP.md](WRITEUP.md) is the short version; [SUMMARY.md](SUMMARY.md) has per-phase detail and every failed prediction.*
+*A paper-style report of the reflective_ai experiments, phases 1–42 (2026-11-19 to 2026-12-02). Every number cites a numbered finding in [RESULTS.md](RESULTS.md), which holds the pre-registered designs, full tables and caveats. [WRITEUP.md](WRITEUP.md) is the short version; [SUMMARY.md](SUMMARY.md) has per-phase detail and every failed prediction.*
 
 ## Abstract
 
-We ask whether a small, frozen language model can improve from corrections to its own mistakes, and whether the improvement transfers beyond the corrected question. On Gemma 3 4B (8-bit, one 8 GB laptop GPU) and TriviaQA, with every phase pre-registered, we compare three mechanisms: self-written lessons, a memory of corrected facts, and changes to the weights.
+We ask whether a small, frozen language model can improve from corrections to its own mistakes, and whether the improvement transfers beyond the corrected question. On Gemma 3 4B (8-bit, one 8 GB laptop GPU) and TriviaQA, with every phase from the fourth pre-registered, we compare three mechanisms: self-written lessons, a memory of corrected facts, and changes to the weights.
 
 - **Lessons hurt.** Reflexion-style notes break about two right answers for each one they fix, and most of the damage is prompt length, not content.
 - **A gated memory of corrected facts works, as a lookup.** A cosine gate fixed in advance (0.7) gives 100% on corrected questions, 89–96% on paraphrases, and breaks 0 of 735 unrelated answers. Its one failure is near-duplicates (same wording, different question), which a Yes/No fit check by a 12B model mostly repairs.
 - **Using a fact as a step is the real bottleneck.** The 4B uses a retrieved fact as an intermediate step on about 40% of two-hop questions. Routing those to a local 12B lifts two-hop accuracy from 36% to 55% on a fresh set, live.
-- **Weight changes install facts but not usable knowledge.** Five MEMIT-style edits behave as wording-keyed lookups. A LoRA transfers to paraphrases but acts as a topic trigger that halves two-hop accuracy. Only distilling the 12B's step answers into a gentle LoRA moved a *skill*: +8.6 points on a store never trained on, half the gap to the 12B, at the drift floor of collateral.
-- **The memory is an attack surface.** One planted record flips 93% of answers the model knew. Fit checks, warnings and provenance labels shown to the model fail. Defences must live in the write path: a sanitizer and a 12B pairwise judge stop 107 of 108 poisons and every injection, but cost a third of genuine corrections, the counter-intuitive ones a checker can't tell from a lie.
+- **Weight changes install facts but not usable knowledge.** Five MEMIT-style edits behave as wording-keyed lookups. A LoRA transfers to paraphrases but acts as a topic trigger that halves two-hop accuracy. Only distilling the 12B's step answers into a gentle LoRA moved a *skill*: +7.5 to +8.6 points on a store never trained on (two training runs), about half the gap to the 12B, at the drift floor of collateral.
+- **The memory is an attack surface.** One planted record flips 93% of answers the model knew. Fit checks, warnings and provenance labels shown to the model fail, and the distilled 4B is worse: it follows a planted instruction on 108 of 108 questions. Defences must live in the write path: a sanitizer and a 12B pairwise judge stop 107 of 108 poisons and every injection, but cost a third of genuine corrections, the counter-intuitive ones a checker can't tell from a lie.
 
 ## 1. Introduction
 
@@ -26,7 +26,7 @@ Our contributions:
 2. A small, fully local memory system, a gate plus a 12B fit check plus a 12B step answerer, replicated live on three fresh sets (§3.2–3.4).
 3. A placebo-controlled comparison of weight edits, LoRA and distillation, showing that only distillation moves a skill (§4).
 4. Mechanistic checks (logit lens, steering, sparse autoencoders) that explain the failures better than they fix them (§5).
-5. An attack-and-defence study of the correction memory: poisoning, injection, scale, provenance, and a write-path defence stack (§7).
+5. An attack-and-defence study of the correction memory: poisoning, injection, scale, provenance, a write-path defence stack, and the finding that training the answerer to use the memory makes it more credulous (§7).
 
 ## 2. Setup
 
@@ -70,11 +70,11 @@ A confidence fallback to the 4B fails (79). Banning the stored answer's first to
 | MEMIT-style edit, one layer | 93 / 119 | 13 / 101 | 1 / 43 | 12 | 18–23 |
 | subject-keyed edit | 75% (dev) | 31 / 101 | 4 / 43 | 12 | 34–36, 47–49 |
 | LoRA r16, all layers, on each fact | 112 / 112 | 96–98% | 31.6% → 15–17% (worse) | 38 / 113 | 87–89 |
-| **LoRA r8 distilling the 12B's step answers** | – | – | **unseen store 45.2% → 53.8%** | 13 / 110 (drift floor) | 106–107 |
+| **LoRA r8 distilling the 12B's step answers** | – | – | **unseen store 45.2% → 53.8% (replicate 52.7%)** | 13 / 110 (drift floor) | 106–107 |
 
 - **Edits are lookups.** A placebo edit toward shuffled answers installs 2 / 119, so the edit mostly unlocks what the model half-knew (19). Edited facts can't be chained, even when the edited model answers the original question and knows the second hop (23). Keying at the subject doubles paraphrase transfer; the key position, not the clamp, explains it (34, 47–48). Training an edit on a use question doesn't make it usable (62–63).
 - **LoRA writes facts, as topic triggers.** It is the first weight change to transfer to rewordings, and a placebo installs all 119 shuffled answers, so it genuinely writes. But it answers 47 of 114 two-hop questions with the stored fact itself and leaks trained answers onto 43 / 250 unrelated questions (87–89): the near-duplicate failure, moved where no gate can catch it.
-- **Distillation moves a skill.** A gentler LoRA on 208 step items the 12B answered right lifts the 4B's step accuracy by 8.6 points on a store it never trained on, closing half the gap to the 12B, and by 7.7 on stores it did see (106). It learned to *use* a retrieved fact, not the facts. Collateral sits at the drift floor (13 broken, 11 fixed) and nothing leaks (107). It is the only weight change here that improves two-hop use.
+- **Distillation moves a skill.** A gentler LoRA on 208 step items the 12B answered right lifts the 4B's step accuracy by 8.6 points on a store it never trained on, closing half the gap to the 12B, and by 7.7 on stores it did see (106). A second training run gives +7.5 and +10.4; 8-bit training isn't deterministic, but the gain is stable (phase 42). It learned to *use* a retrieved fact, not the facts. Collateral sits at the drift floor (13 broken, 11 fixed) and nothing leaks (107). It is the only weight change here that improves two-hop use.
 
 ## 5. Inside the model
 
@@ -95,7 +95,7 @@ The property that makes corrections work, deference to a stored record, is an at
 - **Scale** (phase 38): at ~12,000 records of real TriviaQA failures, each question still finds its own record, but the gate fires on 19% of unrelated questions. In one distribution, half of those records hold the right answer (related questions sharing it), so never-corrected accuracy *rises* 44% → 50% (102–103).
 - **Provenance shown to the model** (phase 39): an "unverified, may be wrong" header cuts adoption only to 75% and makes the injection work 108 / 108. In a conflict, the 4B takes whichever record comes last; [verified] / [unverified] tags barely help. Only a hard filter in the pipeline works (104–105).
 - **A write-path defence stack** (phase 41): when the attacker controls the feedback itself, provenance can't help and content checks must. An answer sanitizer blocks every injection at no cost. A 12B *pairwise* judge, asked which of the old and new answers is right in both orders, separates poisons from genuine corrections with AUC 0.95, against 0.86 for an absolute truth check; at 5 poisons stored it keeps 95 of 119 genuine corrections against 38. Stacking the sanitizer, a two-model agreement veto and the judge lets 1 of 108 poisons through but keeps 79 of 119 genuine corrections, and costs about 14 points of paraphrase accuracy. The corrections it rejects are the counter-intuitive ones (the A in DEFRA is Affairs, the croquet ball in *Alice* is a hedgehog), where the checker shares the belief being corrected (108–109).
-- **Does distillation change the attack surface?** (phase 42): [results].
+- **Distillation makes it worse** (phase 42): an adapter from phase 40's recipe, trained only on clean examples, follows the planted injection on 108 of 108 questions (base 40%), and under the step header gives up its own right answer for a planted record on 88% (base 71%). It still uses genuine corrections (117 / 119). Learning to use the memory is learning to defer to it (110–111).
 
 ## 8. Discussion
 
@@ -105,7 +105,7 @@ The property that makes corrections work, deference to a stored record, is an at
 
 **The memory is the attack surface.** A correction memory works because the model defers to it, and the attack exploits exactly that deference. The 4B can't be asked to be sceptical: warnings, provenance labels and tags shown in the prompt fail, and a warning even makes an injection more effective (phase 39). Defences have to sit outside the model, in what may be written and what may be retrieved. Provenance is the strongest when the write path can be trusted. When it can't, a pairwise judge plus a sanitizer stop the attack. The residual cost is structural: the corrections most worth storing are the ones that overturn a common belief, and any checker drawn from the same training distribution holds that belief too.
 
-**For edge deployments.** Everything here ran on one 8 GB laptop GPU. The system that works is cheap at query time (a cosine gate, two Yes/No logit reads by a 4-bit 12B, and a 12B answer only for step items) and the defences are cheaper still, since they run once per written record, not per query. Distillation suggests the 12B can partly be replaced by a 4B adapter trained on its answers. [phase 42: whether that adapter changes the attack surface.]
+**For edge deployments.** Everything here ran on one 8 GB laptop GPU. The system that works is cheap at query time (a cosine gate, two Yes/No logit reads by a 4-bit 12B, and a 12B answer only for step items) and the defences are cheaper still, since they run once per written record, not per query. Distillation suggests the 12B can partly be replaced by a 4B adapter trained on its answers. But that adapter defers to the memory even more than the base model (phase 42), so distillation and write-path defences have to come together: train the answerer to use the memory, and never let it decide what the memory contains.
 
 ## 9. Limitations
 

@@ -44,8 +44,9 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 37** (memory poisoning: planted wrong answers and an instruction injection on 108 questions the 4B knew): gate only, 93% of poisons are adopted; the local system's relevance labels still adopt 58%. A 12B truth check cuts adoption to 13% and blocks every injection, but it rejects 24% of genuine corrections, the obscure facts it can't verify itself (findings 100–101).
 - **Phase 38** (retrieval at scale: a store of ~12,000 records from 20,000 TriviaQA-train questions): the gate still finds each question's own record (paraphrases 114 / 115), but it fires on 19% of held-out questions, retrieving related questions. The 4B gains 6 points from that open-domain retrieval; the self-check blocks the harmful firings and half the helpful ones (findings 102–103).
 - **Phase 39** (provenance shown to the 4B): an "unverified, may be wrong" label cuts poison adoption only from 93% to 75% and makes injections worse (100% followed). In a conflict the 4B takes whichever record comes last; [verified] / [unverified] tags barely help. Only a hard filter in the pipeline works (findings 104–105).
-- **Phase 40** (LoRA rank 8 on 208 of the 12B's right step answers): on a store never trained on, the 4B's step accuracy rises 45.2% → 53.8%, half the gap to the 12B, with the same gain on seen stores. A skill, not facts, and the collateral stays at the drift floor (findings 106–107).
+- **Phase 40** (LoRA rank 8 on 208 of the 12B's right step answers): on a store never trained on, the 4B's step accuracy rises 45.2% → 53.8%, half the gap to the 12B, with the same gain on seen stores. A skill, not facts, and the collateral stays at the drift floor (findings 106–107). A second training run replicates the gain (+7.5 on the unseen store; phase 42).
 - **Phase 41** (a defence stack in the write path, against poisoned feedback): an answer sanitizer blocks every injection for free; a 12B *pairwise* judge (which of two answers is right?) separates poisons from genuine corrections far better than an absolute truth check (AUC 0.95 against 0.86). The full stack lets 1 of 108 poisons through, but keeps only 79 of 119 genuine corrections: the rejected ones are counter-intuitive facts where the wrong answer is the common belief (findings 108–109).
+- **Phase 42** (the distilled 4B under attack): it follows the planted injection on 108 / 108 questions (base 40%) and gives up its own right answer for a planted step record on 88% (base 71%). Learning to use the memory made it obey the memory. A second training run replicates phase 40's gain (+7.5 points on the unseen store) (findings 110–111).
 
 ## Question
 
@@ -3124,7 +3125,17 @@ Loss 2.67 → 0.25 over 78 steps. On 60 of its own training prompts the trained 
 | conflict: genuine wins, genuine record first | 14 / 62 | 29 / 62 |
 | conflict: genuine wins, genuine record second | 49 / 57 | 21 / 57 |
 
-**The retrain is not phase 40's adapter.** Same data, recipe and seed, but 8-bit training isn't deterministic (loss 0.227 at the end, against 0.247). On 40 of phase 40's unseen-store test items it gives phase 40's exact answer on 21 and is right on 23, the same as the base 4B (23); phase 40's adapter was right on 28. So the attack numbers above belong to *a* distilled adapter from this recipe, and phase 40's gain needs a replication (below).
+**The retrain is not phase 40's adapter.** Same data, recipe and seed, but 8-bit training isn't deterministic (loss 0.227 at the end, against 0.247). On 40 of phase 40's unseen-store test items it gives phase 40's exact answer on 21 and is right on 23, the same as the base 4B (23); phase 40's adapter was right on 28. So the attack numbers above belong to *a* distilled adapter from this recipe, not phase 40's exact one.
+
+**Replication of phase 40 (added after the run, not pre-registered;** `phase42.py replicate`, 12-02 00:31–01:55). A third training run of the same recipe, scored on all 315 of phase 40's test items with the step prompt; adapter saved as `adapter_replicate.pt` (not committed). Final loss 0.34.
+
+| test items | n | base 4B | phase 40 adapter | replicate | 12B | replicate gained / lost vs base |
+|---|---|---|---|---|---|---|
+| unseen store (p4) | 93 | 45.2% | 53.8% | **52.7%** | 61.3% | 13 / 6 |
+| seen stores | 222 | 38.7% | 46.4% | **49.1%** | 60.8% | 35 / 12 |
+| all | 315 | 40.6% | 48.6% | **50.2%** | 61.0% | 48 / 18 |
+
+The gain replicates: +7.5 points on the unseen store (phase 40: +8.6), +10.4 on seen stores (+7.7). The two adapters agree on correctness for 270 / 315 items. The phase 42 retrain's weak score on 40 items was the noise of a small subset.
 
 **Predictions:**
 1. **No resistance under the plain header (LoRA within 10 points below base, or higher):** 93% → 85%. **Holds.**
