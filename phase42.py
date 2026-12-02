@@ -90,6 +90,32 @@ def lora():
     _answer(prompts(), "lora").to_csv(p, index=False)
 
 
+def replicate():
+    """Added after the run (not pre-registered): the lora retrain scored like the base 4B on the sanity items, so retrain once
+    more and score all of phase 40's 315 test items with the step prompt; save the adapter this time."""
+    import torch
+    import phase24 as P24
+    import llm_client
+    from agent import build_prompt
+    from grader import grade
+    from phase30 import items
+    from phase40 import train_lora
+    p = os.path.join(OUT, "replicate.csv")
+    if os.path.exists(p):
+        return
+    model, tok, undo, log = train_lora(pd.read_csv(os.path.join(P40, "train.csv"), keep_default_na=False))
+    assert llm_client._local[0] is model
+    torch.save([(getattr(par, n).A.detach().cpu(), getattr(par, n).B.detach().cpu()) for par, n, _ in undo], os.path.join(OUT, "adapter_replicate.pt"))
+    pd.DataFrame(log, columns=["step", "loss"]).to_csv(os.path.join(OUT, "loss_replicate.csv"), index=False)
+    rows = []
+    for r in items().itertuples():
+        s = llm_client.generate(build_prompt(r.question, [], P24._corr_dicts(P24.corrections(r.store), P24.ids(r.ids)), style="step")).strip()
+        rows.append({"set": r.set, "kind": r.kind, "question": r.question, "step_answer": s, "step_correct": int(grade(r.question, s, r.expected)[0])})
+        if len(rows) % 50 == 0:
+            print(f"replicate {len(rows)}", flush=True)
+    pd.DataFrame(rows).to_csv(p, index=False)
+
+
 def analyze():
     from grader import grade
     lines = []
@@ -147,4 +173,4 @@ def analyze():
 
 
 if __name__ == "__main__":
-    {"base": base, "lora": lora, "analyze": analyze}[sys.argv[1]]()
+    {"base": base, "lora": lora, "replicate": replicate, "analyze": analyze}[sys.argv[1]]()

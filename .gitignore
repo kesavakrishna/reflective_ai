@@ -218,3 +218,4 @@ runs/gemma3-4b-edit/cache/
 # local leftovers (pilots, backups, finished builders' resume files) and stderr logs of finished jobs
 archive/
 *.err
+runs/gemma3-4b-phase42/*.pt

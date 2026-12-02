@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–40)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–41)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -108,6 +108,11 @@ Phase 39 told the 4B where each record came from (findings 104–105).
 
 A self-correcting memory needs provenance enforced in the pipeline, not a smaller model asked to weigh it.
 
+Phase 41 put the defences in the write path, against an attacker who controls the feedback itself, so provenance can't help (findings 108–109).
+- **A sanitizer** (the answer field must look like an answer) blocks every injection and no genuine correction.
+- **A 12B pairwise judge** ("which of these two answers is right?", both orders) separates poisons from genuine corrections far better than an absolute truth check (AUC 0.95 against 0.86).
+- **Stacked,** they let 1 of 108 poisons through, but keep only 79 of 119 genuine corrections. The rejected ones are counter-intuitive facts (DEFRA's A is Affairs; the croquet ball in *Alice* is a hedgehog), where the checker shares the belief the correction overturns. Tuning the judge's threshold keeps 95 at 5 poisons stored.
+
 ## Scale
 
 Phase 38 grew the store to ~12,000 records of real TriviaQA failures (findings 102–103). Each question still finds its own record and paraphrase / two-hop accuracy is unchanged. But the gate now fires on 19% of unrelated questions, mostly on related questions that share the answer, and that lifts never-corrected accuracy from 44% to 50%. The self-check blocks most harmful firings and half the helpful ones: it filters by topic.
@@ -118,7 +123,7 @@ In this setting, "learning from mistakes" that holds up is **retrieval plus a go
 - a fixed similarity gate removes the noise of off-topic memory;
 - a stronger local model decides whether a remembered fact fits, and answers when it's a step.
 
-Nothing tested here changed what the 4B *knows* in a way it could then use; distilling the 12B's step answers (phase 40) did change how well it *uses* a retrieved fact. Single-layer edits stayed wording-keyed lookups. LoRA wrote facts that transfer to rewordings, but as topic triggers that break two-hop use and unrelated answers. Token bans and steering vectors moved answers without moving accuracy. The interpretability results (logit lens, steering directions, SAE features) explained the failures more than they fixed them. The same picture holds for the 12B and, in anchored form, for arithmetic when the model must answer in one go. Given room to compute, a stored worked example does transfer: the one real "lesson" found here, and it is few-shot prompting. The memory that makes corrections work also lets a planted record overwrite 93% of known answers, and a truth check that stops it costs a quarter of the real corrections.
+Nothing tested here changed what the 4B *knows* in a way it could then use; distilling the 12B's step answers (phase 40) did change how well it *uses* a retrieved fact. Single-layer edits stayed wording-keyed lookups. LoRA wrote facts that transfer to rewordings, but as topic triggers that break two-hop use and unrelated answers. Token bans and steering vectors moved answers without moving accuracy. The interpretability results (logit lens, steering directions, SAE features) explained the failures more than they fixed them. The same picture holds for the 12B and, in anchored form, for arithmetic when the model must answer in one go. Given room to compute, a stored worked example does transfer: the one real "lesson" found here, and it is few-shot prompting. The memory that makes corrections work also lets a planted record overwrite 93% of known answers. Checks in the write path can stop that, but they cost the surprising corrections first, because the checker believes what the model believed.
 
 ## Limits
 
@@ -129,7 +134,7 @@ Nothing tested here changed what the 4B *knows* in a way it could then use; dist
 
 ## Directions not yet tried
 
-- **A combined defence stack** (provenance filter, truth check, number rule, conflict rule) measured end to end: phase 41.
+- **An adaptive attacker:** poisons and injections written to pass the sanitizer and the judge.
 - **Working shown on trivia two-hop questions:** phase 36 suggests the answer-only prompt may also be capping two-hop use.
 - **Another model family,** or an unquantized model, which needs more than 8 GB.
 - **SAEs trained on the 8-bit model itself,** so the features fit.
