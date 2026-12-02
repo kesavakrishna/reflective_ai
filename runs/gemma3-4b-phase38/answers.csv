@@ -1,0 +1,280 @@
+i,top,answer,correct,self,num_conflict,own,rec_right
+2,5339,Jane Seymour,1,-19.0,True,False,False
+3,5080,Lancashire,0,-17.5,True,False,True
+14,5669,Argentina,1,-28.75,True,False,False
+19,5546,RAF,0,-20.0,False,False,False
+30,8597,Catherine Ashton,0,-25.5,False,False,False
+30,17071,Margaret Beckett,1,21.5,False,False,True
+31,19410,David,1,-19.0,False,False,False
+32,9532,Atlantic Ocean,1,-18.5,False,False,False
+36,11859,Hindi,1,13.25,False,False,True
+37,17214,Angela Mortimer,0,6.5,True,False,False
+49,20110,Mars,1,-15.5,False,False,True
+50,2671,Swansea City,1,-24.5,False,False,False
+50,3744,Swansea City,1,-21.75,False,False,False
+52,1273,Poland,0,-20.25,False,False,False
+52,5514,Poland,0,-19.75,False,False,False
+52,16731,LATVIA,0,-13.0,False,False,False
+53,16002,Yuri Gagarin,1,-27.75,False,False,False
+57,19130,Saxophone,0,-13.75,False,False,False
+65,18468,Drambuie,1,9.0,False,False,True
+67,10493,Halle,0,-18.625,False,False,False
+73,11270,The Bill,1,21.0,True,False,True
+81,4184,The Royal Exchange,0,-20.5,False,False,False
+84,7068,Cohort,1,28.0,False,False,True
+86,16505,Gareth Southgate,0,-20.0,False,False,False
+93,16296,Buick,1,-19.375,False,False,False
+95,795,Stravinsky,1,-22.0,False,False,True
+95,11441,Igor Stravinsky,1,4.5,False,False,True
+98,9537,Black,0,-18.5,False,False,False
+110,13161,WILSON,1,-15.0,False,False,True
+113,19657,Norway,0,-14.5,False,False,False
+133,6316,Déjà vu,1,23.75,False,False,True
+134,12306,Phoenician,0,20.0,False,False,True
+145,20031,Ed Sheeran,1,14.5,False,False,True
+147,17105,Laura Robson,1,-15.5,False,False,True
+150,2087,Buried,0,-15.75,False,False,False
+150,7890,Death,0,-15.0,False,False,False
+150,13128,Death,0,-10.75,False,False,False
+166,9616,QUENTIN BLAKE,1,26.25,False,False,True
+171,828,Aslan,1,-24.75,False,False,False
+177,12927,Pyrenees,1,19.5,False,False,True
+179,16717,GETAFIX,1,-2.0,False,False,True
+189,9986,Angel Falls,1,-17.25,False,False,False
+191,2488,Burundi,0,-19.0,False,False,False
+191,16675,Ethiopia,1,15.5,True,False,True
+196,19543,Winston Churchill,0,-17.25,True,False,False
+197,18530,Corgis,0,23.25,False,False,False
+200,17196,Pershing,0,22.5,False,False,False
+201,7281,Dry rot,1,-18.75,False,False,True
+203,3690,Goldeneye,0,-13.0,True,False,False
+212,1073,Krypton,1,24.5,False,False,True
+213,6585,Jimmy Cody,0,-22.0,False,False,False
+214,5271,Spain,1,-17.5,False,False,False
+225,16687,Charles Atlas,1,14.25,False,False,True
+239,2501,António Guterres,0,-26.0,False,False,False
+239,11330,António Guterres,0,-15.0,False,False,True
+249,3625,Jellyfish,1,-15.5,False,False,True
+250,0,Emily Dickinson,1,25.75,False,True,True
+251,1,R.D. Wingfield,1,16.75,False,True,True
+252,2,BELARUS,1,19.75,False,True,True
+253,3,Numb3rs,1,24.5,False,True,True
+254,4,Transistor,1,21.25,False,True,True
+255,5,Tina Turner,1,25.5,False,True,True
+256,6,Galway Bay,1,26.75,False,True,True
+257,7,Twin Sisters,1,14.5,False,True,True
+258,8,Nixon,1,22.0,False,True,True
+259,9,Pierre Laval,1,21.5,False,True,True
+260,10,Rochdale,1,24.75,False,True,True
+261,11,"Rio de Janeiro, Brazil",1,24.5,False,True,True
+262,12,Sweden,1,30.75,False,True,True
+263,13,Birling,1,19.75,False,True,True
+264,14,YELLOW,1,23.75,False,True,True
+265,15,Ty Hardin,1,28.0,False,True,True
+266,16,RAWALPINDI,1,22.0,False,True,True
+267,17,Sheffield,1,25.0,False,True,True
+268,18,Nick Hancock,1,21.0,False,True,True
+269,19,Caractacus Potts,1,27.5,False,True,True
+270,20,Farming,1,22.75,False,True,True
+271,21,Concorde,1,15.25,False,True,True
+272,22,Gisele Bündchen,1,25.75,False,True,True
+273,23,Nowhere Boy,1,26.0,False,True,True
+274,24,Jean-Paul GAULTIER,1,29.0,False,True,True
+275,25,Affairs,1,20.0,False,True,True
+276,26,Human rights lawyer,1,23.25,False,True,True
+277,27,A priest,1,-17.75,False,True,True
+278,28,Joan Baez,1,24.75,False,True,True
+279,29,THEY SHOOT HORSES DON'T THEY.,1,27.0,False,True,True
+280,30,Caviar,1,22.0,False,True,True
+281,31,Blackberry,1,22.25,False,True,True
+282,32,Franz Hals,1,23.25,False,True,True
+283,33,Mutiny on the Bounty,1,21.5,False,True,True
+284,34,United Arab Emirates,1,16.25,False,True,True
+285,35,ARTHUR CONAN DOYLE,1,21.5,False,True,True
+286,36,Neil Young,1,22.75,False,True,True
+287,37,Rollmops,1,28.5,False,True,True
+288,38,Noah,1,28.5,False,True,True
+289,39,THE RHUBARB TRIANGLE,1,20.5,False,True,True
+290,40,Switzerland,1,24.5,False,True,True
+291,41,The Mantle,1,23.5,False,True,True
+292,42,The hedgehog,1,24.0,False,True,True
+293,43,Edward,1,18.5,False,True,True
+294,44,Goose,1,24.0,False,True,True
+295,45,Model T,1,22.75,False,True,True
+296,46,ELLIE SIMMONDS,1,22.75,False,True,True
+297,47,FRIENDS REUNITED,1,24.75,False,True,True
+298,48,QUARTER SECTION,1,26.25,False,True,True
+299,50,Detroit,1,22.75,False,True,True
+300,51,Norman Hartnell,1,20.75,False,True,True
+301,52,Priam,1,28.75,False,True,True
+302,53,Douglas Bader,1,26.25,False,True,True
+303,54,Phil Silvers,1,21.25,False,True,True
+304,55,Bizet,1,23.25,False,True,True
+305,56,40s,1,5.5,False,True,True
+306,57,The House of the Rising Sun,1,29.25,False,True,True
+307,59,Lacock Abbey,1,29.75,False,True,True
+308,60,Karl Pilkington,1,23.5,False,True,True
+309,61,Toby,1,22.75,False,True,True
+309,8876,Toby,1,23.25,False,False,True
+310,62,Detection,1,22.25,False,True,True
+311,63,Czarevitch,1,21.25,False,True,True
+312,64,FRANK SAUL,1,25.25,False,True,True
+313,65,Suzuki,1,21.0,False,True,True
+314,66,Sabena,1,27.0,False,True,True
+315,67,Wensum,1,24.5,False,True,True
+316,68,German,1,19.75,False,True,True
+317,69,Groucho Marx,1,26.5,False,True,True
+318,70,Miss Honey,1,22.0,False,True,True
+319,71,Tipping the Velvet,1,29.0,False,True,True
+320,72,Holly,1,23.75,False,True,True
+321,74,Cevennes,1,18.75,False,True,True
+322,75,Phoenicia,1,25.75,False,True,True
+323,76,TINTIN,1,17.0,False,True,True
+324,77,Dams,1,22.0,False,True,True
+325,78,Creighton-Ward,1,26.5,False,True,True
+326,79,Madison Square Garden,1,24.25,False,True,True
+327,80,Copper and Zinc,1,25.25,False,True,True
+328,81,40 days,1,28.0,False,True,True
+329,82,Davenport,1,22.0,False,True,True
+330,83,Gemini,1,20.25,False,True,True
+331,84,Maltese,1,23.25,False,True,True
+332,85,Finisterre,1,18.25,False,True,True
+333,86,Kix,1,26.0,False,True,True
+334,87,Journalist,1,29.0,True,True,True
+335,88,STEPHEN HAWKING,1,27.5,False,True,True
+336,89,Mai Tai,1,26.75,False,True,True
+337,90,The Old Curiosity Shop,1,24.75,False,True,True
+338,91,CAST,1,24.75,False,True,True
+339,92,Danish,1,25.75,False,True,True
+340,93,Mase,1,25.0,False,True,True
+341,94,Billie Jean,0,19.0,False,True,True
+342,96,COLOSSUS OF RHODES,1,28.75,False,True,True
+343,97,Kobe Bryant,1,22.75,False,True,True
+344,98,Corset,1,28.0,False,True,True
+345,99,Crawford,1,22.5,False,True,True
+346,100,The ability to reproduce asexually.,1,18.5,False,True,True
+347,101,Sett,1,20.5,False,True,True
+348,102,Third of a pint,1,25.5,False,True,True
+349,103,1890,1,19.5,False,True,True
+350,104,Geoffrey,1,27.75,False,True,True
+351,105,Kabaddi,1,25.5,False,True,True
+352,106,Helen Glover and Heather Stanning,1,29.0,False,True,True
+353,107,'OH GOD OUR HELP IN AGES PAST',1,21.75,False,True,True
+354,108,Inertia,1,-11.5,False,True,True
+355,109,ALDI,1,31.75,False,True,True
+356,110,Valhalla,1,30.0,False,True,True
+357,111,Morecambe,1,22.5,False,True,True
+358,112,Professor Henry Higgins,1,23.5,False,True,True
+359,113,Scoop,1,26.0,False,True,True
+360,114,REV.,1,27.0,False,True,True
+361,115,Amy Johnson,1,23.5,False,True,True
+362,116,Vaughan Williams,1,23.25,False,True,True
+363,117,Ireland and Wales,0,22.25,False,True,True
+364,118,After the Fall,1,24.5,False,True,True
+365,0,Amherst,1,21.75,False,True,False
+366,1,British,1,-14.0,False,True,False
+367,2,Minsk,1,19.5,False,True,False
+368,3,Chicago,0,-6.75,False,True,False
+369,4,1947,1,2.5,False,True,False
+370,5,"Tullahoma, Tennessee",0,7.5,False,True,False
+371,6,Ireland,1,-0.5,False,True,False
+372,7,Pittsburgh,0,-21.25,False,True,False
+373,8,1974,1,15.0,False,True,False
+374,9,Bordeaux,0,7.5,False,True,False
+375,10,1823,0,12.25,False,True,False
+376,11,1988,0,17.5,False,True,False
+377,12,Stockholm,1,24.25,False,True,False
+379,14,Yellow,0,-11.75,False,True,False
+380,15,Oklahoma City,0,14.0,False,True,False
+381,16,Punjab,1,23.75,False,True,False
+382,17,England,1,10.5,False,True,False
+383,18,British,1,2.5,False,True,False
+384,19,Caractacus Potts,0,25.25,False,True,False
+385,20,England,0,15.25,False,True,False
+386,21,2003,1,20.75,False,True,False
+387,22,Brazil,1,13.0,False,True,False
+388,23,James Fox,0,-11.0,False,True,False
+389,24,1930,0,21.0,False,True,False
+391,26,Lebanon,0,-18.0,False,True,False
+392,27,The head,1,-16.5,False,True,False
+393,28,American,1,-18.0,False,True,False
+394,29,Robert Altman,0,22.5,False,True,False
+395,30,Black Sea,0,8.0,False,True,False
+396,31,Toronto,0,-3.5,False,True,False
+397,32,German,0,20.5,False,True,False
+398,33,1790,0,16.5,False,True,False
+399,34,Abu Dhabi,1,16.0,False,True,False
+400,35,Sherlock Holmes,1,20.75,False,True,False
+401,36,Lexington,0,7.0,False,True,False
+402,37,Sweden,0,14.75,False,True,False
+403,38,Unknown,0,21.5,False,True,False
+404,39,2017,0,16.0,False,True,False
+405,40,Zurich,0,20.5,False,True,False
+406,41,2900,1,-16.75,False,True,False
+407,42,Lewis Carroll,1,-14.5,False,True,False
+408,43,Louisiana,1,9.0,False,True,False
+410,45,Henry Ford,1,19.5,False,True,False
+411,46,Taunton,0,13.75,False,True,False
+412,47,2003,0,23.5,False,True,False
+414,50,Michigan,1,13.5,False,True,False
+415,51,1903,0,2.0,False,True,False
+416,52,Hecuba,1,-19.25,False,True,False
+417,53,1910,1,16.5,False,True,False
+418,54,Brooklyn,1,15.75,False,True,False
+419,55,Barcelona,0,-10.5,False,True,False
+422,59,Harry Potter,1,28.0,False,True,False
+423,60,Melbourne,0,17.5,False,True,False
+424,61,Italy,0,-19.75,False,True,False
+424,8876,Italy,0,-17.0,False,False,False
+425,62,Edgar Allan Poe,1,8.5,False,True,False
+425,3906,Edgar Allan Poe,1,-19.0,False,False,False
+426,63,Alexei,0,17.0,False,True,False
+427,64,English,1,19.0,False,True,False
+428,65,Japan,1,15.75,False,True,False
+429,66,Brussels,1,9.0,False,True,False
+430,67,Wensum,0,16.0,False,True,False
+431,68,Germany,1,19.0,False,True,False
+432,69,New York City,1,17.0,False,True,False
+433,70,Roald Dahl,1,-16.75,False,True,False
+434,71,Posnet,0,22.5,False,True,False
+435,72,Nan,0,13.5,False,True,False
+436,74,France,1,-10.75,False,True,False
+437,75,Tyre,0,19.5,False,True,False
+438,76,'TINTIN',0,-6.0,False,True,False
+439,77,Germany,0,19.25,False,True,False
+440,78,Croft,0,-11.0,False,True,False
+441,79,New York,1,19.0,False,True,False
+442,80,Periodic Table,1,0.0,False,True,False
+443,81,Quarantine,1,22.5,False,True,False
+445,83,Perseids,0,10.5,False,True,False
+446,84,Valletta,1,11.5,False,True,False
+447,85,Ireland,0,24.75,False,True,False
+448,86,General Mills,1,-4.0,False,True,False
+450,88,Oxford,1,-7.5,False,True,False
+451,89,Victor Bergeron,1,-1.5,False,True,False
+452,90,1847,0,4.5,False,True,False
+453,91,Seattle,0,7.5,False,True,False
+454,92,Copenhagen,1,0.5,False,True,False
+455,93,New York,0,-0.5,False,True,False
+456,96,Chrysippus,0,22.75,False,True,False
+457,97,Philadelphia,1,11.5,False,True,False
+458,98,Victoria,1,20.25,False,True,False
+459,99,Los Angeles,0,2.5,False,True,False
+460,100,Parthenogenesis,1,15.75,False,True,False
+461,101,Belgium,1,-15.75,False,True,False
+463,103,United States,1,9.5,False,True,False
+464,104,Sigmund Soloway,0,5.5,False,True,False
+465,105,India,0,16.5,False,True,False
+466,106,Great Britain,1,-9.25,False,True,False
+467,107,'OH GOD OUR HELP IN AGES PAST',0,-7.0,False,True,False
+468,108,Inertia,0,12.25,False,True,False
+469,109,Germany,1,13.75,False,True,False
+470,110,Valhalla,0,22.75,False,True,False
+471,111,Lancashire,1,12.75,False,True,False
+472,112,Professor Henry Higgins,0,-13.25,False,True,False
+473,113,United States,0,15.5,False,True,False
+474,114,Tom Hollander,1,20.25,False,True,False
+475,115,Melbourne,0,16.0,False,True,False
+476,116,London,0,14.5,False,True,False
+477,117,English,1,-15.0,False,True,False
+478,118,1948,0,5.0,False,True,False

@@ -1,0 +1,15 @@
+# Phase 38 (4B only).   powershell -ExecutionPolicy Bypass -File run_phase38.ps1   (log: runs\phase38_chain.log)
+$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase38_chain.log"
+$env:PYTHONIOENCODING = "utf-8"
+
+function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }
+function Step($name, $argv) {
+  $p = Start-Process $py -ArgumentList (@("-u") + $argv) -WorkingDirectory $root -RedirectStandardOutput "$root\runs\$name.log" `
+    -RedirectStandardError "$root\runs\$name.err" -WindowStyle Hidden -PassThru
+  Note "$name pid $($p.Id)"; $p.WaitForExit()
+  if (Select-String -Path "$root\runs\$name.err" -Pattern "Traceback" -Quiet) { Note "$name FAILED"; return $false }
+  Note "$name finished"; return $true
+}
+
+if (Step "phase38_run" @("phase38.py", "run")) { $null = Step "phase38_analyze" @("phase38.py", "analyze") }
+Note "chain finished"

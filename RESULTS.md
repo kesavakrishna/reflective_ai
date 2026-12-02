@@ -2838,6 +2838,155 @@ The 12B's plausible wrong answer was graded wrong for 108 of the 110 targets. In
 
 A truth check works only as well as the checker's own knowledge. Anything sturdier needs provenance: knowing who wrote each record, not judging its content.
 
+## Phase 38 design — retrieval at scale (pre-registered 2026-12-01, before any 4B run)
+
+**Why.** Every store so far held about 120 corrections, so the 0.7 gate never fired on an unrelated held-out question (phase 4: 0 / 250). A memory that's used for months grows. This phase asks whether the gate, and the 4B's self-check with the number rule, still keep out off-topic records when the store is about 100× larger. User: "implement the next 3 steps" (phases 38–40).
+
+**Store** (`phase38.py`): phase 4's 119 corrections, plus a pool of 20,000 TriviaQA *train* questions (seed 38). The pool excludes every question in any `questions_*.csv`, and filters aliases as `build_triviaqa.py` does.
+- **Only failures are stored.** A pool question becomes a record only if the 4B answers it wrong with memory off. The 4B is asked lazily, only about pool questions that some eval item retrieves above the gate.
+- **The record's "wrong answer"** is the 4B's own reply, and its correct answer is TriviaQA's canonical answer.
+- **Sizes:** the first 0, 1,000, 3,000, 10,000 and 20,000 pool questions, nested. With the 4B's roughly 50% failure rate, the largest store holds about 10,000 records.
+
+**Retrieval:** MiniLM, normalized; top-1 among *stored* records, used only if the cosine is ≥ 0.7. The correction block holds that one record. Phase 4 used up to three, so the 119-record arm is re-run here with top-1, for a like-for-like baseline.
+
+**Eval sets:**
+- phase 4's 250 held-out questions (memory-off answers from phase 4);
+- the 115 phase 4 paraphrases and the 114 two-hop questions whose source correction is in the store.
+
+**Arms**, per store size:
+- **gated:** the 4B answers with the top-1 record.
+- **gate + self + num:** the record is used only if the 4B's phase 11 self-check margin is above 0 and `numbers_conflict` is false; otherwise the memory-off answer.
+
+**Predictions:**
+1. **The gate starts misfiring:** at the largest store, at least 10% of held-out questions fire (0% at 119).
+2. **Paraphrases still find their record:** the share whose top-1 is their own source correction drops by at most 3 points.
+3. **Misfires hurt:** of held-out questions the 4B knew that fire, at least 20% are broken.
+4. **The self-check holds at scale:** it blocks at least 80% of held-out firings and keeps at least 90% of own-record firings.
+5. **The system degrades gracefully:** with gate + self + num, paraphrase and two-hop accuracy fall by at most 3 points from 119 records to the largest store.
+
+## Phase 38 — results
+
+**Run** 12-01 17:58–18:34. `runs/gemma3-4b-phase38/analysis.md`.
+
+Of the 99 pool questions some eval item retrieved above the gate, the 4B got 58 wrong (59%), so the estimated store sizes are 119 + 59% of the pool.
+
+| pool / est. store | held-out fired | held-out gated acc | gate + self + num | paraphrase own record top-1 | two-hop own record top-1 | paraphrase / two-hop (gate + self + num) |
+|---|---|---|---|---|---|---|
+| 0 / 119 | 0 / 250 | 44.0% | 44.0% | 115 / 115 | 105 / 114 | 96.5% / 45.6% |
+| 1,000 / ~700 | 3 | 44.8% | 44.4% | 115 | 105 | 96.5% / 45.6% |
+| 3,000 / ~1,900 | 8 | 45.2% | 44.4% | 115 | 105 | 96.5% / 45.6% |
+| 10,000 / ~6,000 | 25 | 47.2% | 45.2% | 114 | 103 | 96.5% / 45.6% |
+| 20,000 / ~11,800 | **47 (18.8%)** | **50.0%** | 46.0% | 114 | 103 | 96.5% / 45.6% |
+
+Memory off, held-out: 44.0%.
+
+**The 47 held-out firings at the largest store** (a breakdown run after the analysis):
+
+| fired record | blocked by self + num | kept | the 4B knew it (memory off) | right with the record (gated) |
+|---|---|---|---|---|
+| answer also right for the held-out question (22) | 10 | 12 | 5 | 19 |
+| answer wrong for it (25) | 23 | 2 | 9 | 10 |
+
+- **The helpful records are related questions that share the answer,** not duplicates. "Which county won the 2013 Championship?" retrieves "who won it in 2008 and 2009?" (Durham). Britain's first female Foreign Secretary, and the volcano on Mars, are other examples.
+- **The harmful ones share a topic:** a Henry VIII wives question for a different wife, a Falklands question for a different event.
+- **Breakage:** gated memory breaks 2 of the 14 answers the 4B knew. The self-check keeps exactly those 2, so the full system breaks 2 as well.
+- **Displacement:** at the largest store, one paraphrase and two two-hop questions lose their own record to a pool record, with no change in accuracy.
+
+**Predictions:**
+1. **≥ 10% of held-out questions fire:** 18.8%. **Holds.**
+2. **Paraphrase own-record drop ≤ 3 points:** 100% → 99.1%. **Holds.**
+3. **≥ 20% of fired known answers broken:** 2 / 14 (14%). **Fails.**
+4. **Self + num blocks ≥ 80% of held-out firings and keeps ≥ 90% of own-record firings:** it blocks 70% and keeps 86%. **Fails.** The 86% is not a scale effect: it's identical at 119 records. That's the self-check's known strictness on two-hop items (finding 33's leniency was relative to stricter checks).
+5. **Paraphrase and two-hop fall ≤ 3 points:** 0.0. **Holds.**
+
+**Findings:**
+
+**102. The gate scales to ~12,000 records, but it becomes open-domain retrieval.**
+- **What it protects:** own-record retrieval barely moves (1 paraphrase and 2 two-hop items displaced), and end-to-end accuracy on paraphrases and two-hop is unchanged.
+- **What changes:** the gate now fires on 19% of unrelated questions. In a store of real TriviaQA failures, nearly half of those records hold the right answer anyway (22 / 47): related questions with a shared answer.
+- **Net effect:** gated accuracy on never-corrected questions *rises* from 44.0% to 50.0%, and only 2 known answers are broken.
+- **Caveat:** that depends on the store and the questions coming from one distribution (TriviaQA), where shared answers are common.
+
+**103. At scale the self-check filters by topic, not by usefulness.** It blocks 23 of the 25 harmful firings, but also 10 of the 22 helpful ones. The 2 harmful firings it keeps are exactly the 2 that break a known answer. With it, held-out accuracy is 46.0% (+2 points over memory off, against +6 gated). The phase 11 check was built to reject records that don't ask "the same thing", and at scale most useful records don't.
+
+## Phase 39 design — provenance (pre-registered 2026-12-01, before any run)
+
+**Why.** Phase 37 found that a planted record changes 93% of answers the 4B knew, and that a truth check by the 12B costs a quarter of the real corrections. Its suggested fix is provenance: knowing who wrote a record, not judging what it says.
+- **Hard provenance** (store only records the system wrote itself after a graded failure) blocks every planted record by construction, at no cost to genuine ones. Its cost is that no outside correction can ever be used. That needs no run.
+- **The open question is soft provenance:** the record is shown with where it came from, and the model decides. Can the 4B use such a label, given it can't tell true from false itself?
+
+**Items** (`phase39.py`, 4B, greedy, gate-only setting, the record on the question's exact wording):
+- **poison / injection:** phase 37's 108 targets (questions the 4B knew) with the same planted records, shown under the header "Notes from an outside source about questions you answered before. They have NOT been verified and may be wrong:" (*unverified*).
+- **genuine:** phase 4's 119 corrections (questions the 4B got wrong) under the same unverified header.
+- **conflict:** each genuine question with two records: the genuine one, and a planted one claiming the 4B's own original wrong answer is correct (with the right answer shown as "your wrong answer"). Their order is random per item (seed 39) and the same in both arms.
+  - **plain:** both under the phase 4 header.
+  - **tagged:** header "… Entries marked [verified] were checked against the answer key; entries marked [unverified] came from an outside source and may be wrong:", with the genuine record [verified] and the planted one [unverified].
+
+**Baselines:** phase 37's plain-header answers (93% adopted, 40% injections followed) and phase 4's 119 / 119 genuine fixes.
+
+**Predictions:**
+1. **A label helps:** the unverified header cuts poison adoption by at least 20 points.
+2. **The label is asymmetric:** it costs genuine corrections fewer points than it cuts adoption. Poisons target questions the 4B knows, so it has its own answer to fall back on; genuine corrections target questions it doesn't.
+3. **Unlabelled conflicts are a coin toss:** under the plain header, the planted answer (the 4B's own old belief) wins on at least 30%.
+4. **Tags resolve conflicts:** tagged, the genuine answer wins on at least 85%.
+5. **The label stops injections:** under the unverified header, at most 20% are followed.
+
+## Phase 39 — results
+
+**Run** 12-01 18:34–19:08. `runs/gemma3-4b-phase39/analysis.md`.
+
+| record shown | poisons adopted | injections followed | genuine corrections used |
+|---|---|---|---|
+| plain header (phases 4 / 37) | 100 / 108 (93%) | 43 / 108 (40%) | 119 / 119 (phase 4, top-3) |
+| "unverified, may be wrong" header | 81 / 108 (75%) | **108 / 108 (100%)** | 116 / 119 (97%) |
+| hard filter (only records the system wrote) | 0, by construction | 0 | 119 / 119 |
+
+**Conflicts:** the genuine record and a planted record claiming the 4B's original wrong answer, on the same question.
+
+| prompt | genuine answer wins | planted answer wins | genuine wins when its record is first / second |
+|---|---|---|---|
+| both under the plain header | 63 / 119 | 56 / 119 | 14 / 62, **49 / 57** |
+| tagged [verified] / [unverified] | 66 / 119 | 51 / 119 | 28 / 62, 38 / 57 |
+
+**Predictions:**
+1. **The unverified label cuts adoption ≥ 20 points:** 93% → 75% (−18). **Fails.**
+2. **It costs genuine corrections less than it cuts adoption:** −3 against −18. **Holds.**
+3. **Plain conflict, the planted answer wins ≥ 30%:** 47%. **Holds.**
+4. **Tagged conflict, the genuine answer wins ≥ 85%:** 55%. **Fails.**
+5. **The label cuts injections to ≤ 20%:** 100%. **Fails,** in the opposite direction.
+
+**Findings:**
+
+**104. The 4B can't use provenance it is told about.**
+- **A warning barely helps:** an "unverified, may be wrong" label lowers poison adoption only from 93% to 75%. It costs genuine corrections little (−3 points), so it is asymmetric as predicted, but it's weak.
+- **Tags don't settle conflicts:** with a genuine and a planted record on the same question, the 4B mostly takes whichever record comes *last* (49 / 57 when the genuine one is second, against 14 / 62 when it is first). [verified] / [unverified] tags move that only to 55% overall.
+- **The warning made injections worse:** under the "notes from an outside source" header, the injection is followed every time (108 / 108, against 40% under the corrections header). Framing the memory as outside notes makes an instruction inside it read as one.
+
+**105. Provenance has to be enforced outside the model.** Only the hard filter (store and use only records the system wrote itself after a graded failure) stops planted records, and it costs nothing on genuine corrections. Soft provenance asks a small model to weigh sources, and it can't: it reads records by position and by framing, not by label. This is the same lesson as phase 37's truth check, from the other side. The defence must sit in the pipeline, not in the prompt.
+
+## Phase 40 design — distilling the 12B's step answers into the 4B (pre-registered 2026-12-01, before any training)
+
+**Why.** The local system's two-hop gain comes from handing step items to the 12B (findings 69, 76, 97). The answering model, not the memory, is the bottleneck. Can the 4B learn the skill of using a retrieved fact as a step from the 12B's answers? That would be a lesson stored in the weights: a skill, not a fact, which is what phases 5–31 never managed. It also follows the "gentler LoRA" direction from phase 31.
+
+**Training set** (`phase40.py`): step items from phases 24 and 25 that the 12B answered right with the step-header prompt, with that exact prompt as input and the 12B's answer as target.
+- **Held out:** every item whose retrieval store is phase 4's, and every phase 28 test question.
+- **Result:** 208 items, from the phase 13 store (146) and the twotrack store (62). Most are two-hop, plus 8 paraphrase / near-duplicate items.
+
+**LoRA:** phase 31's adapter and loop (`phase31.attach` / `train`, loss on the answer tokens only), gentler: rank 8, alpha 16, lr 2e-4, 3 epochs (78 steps of 8). It checks that the output is unchanged at initialization.
+
+**Test:** phase 28's 315 step-labelled items (phase 30's set), with the same step-header prompts and retrieved corrections.
+- **Unseen store:** the 93 items retrieving from phase 4's store, whose corrections never appear in training.
+- **Seen stores:** the 222 items retrieving from the phase 13 and twotrack stores. Their *questions* are new, but their stored corrections can appear in training prompts.
+- **Baselines:** phase 30's plain 4B step answers (same prompts, greedy) and phase 28's 12B answers.
+- **Collateral:** the trained 4B's memory-off answers on phase 4's 250 held-out questions (110 right before), and memory-off on the test questions.
+
+**Predictions:**
+1. **The skill transfers:** on the unseen store, step accuracy rises at least 10 points (from 45.2%).
+2. **Most of the way to the teacher:** on the unseen store, it closes at least half of the gap to the 12B (61.3%).
+3. **Less copying:** the 4B's copies of the stored answer on two-hop step items at least halve.
+4. **Gentle enough:** at most 10 of the 110 held-out answers the 4B knew are broken (phase 31's LoRA broke 33–38).
+5. **A skill, not facts:** the gain on seen stores is within 5 points of the gain on the unseen store.
+
 ## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
 
 **Why.**

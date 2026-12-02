@@ -1169,3 +1169,13 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - 11-30 resumed at the user's request ("you can continue now"): run_phase36.ps1, run_phase37.ps1 and keep_awake relaunched.
 - 12-01 10:08 Phase 36 done (the cot half ran ~17 h, 3× the smoke estimate). cot off 95.0%, calc off 87.6% (answer-only 4.6%); copies of the stored answer 33 → 1; worked solution + calc 99.6% (fixed 30, broke 1). P1, P3, P4, P5 hold; P2 fails (calc < cot: T4 "eats 2 of their share" read as a fraction). Findings 98–99. Phase 37 started automatically.
 - 12-01 11:22 Phase 37 done. 108 usable poisons. Gate-only adoption 93%, local system 58%, + 12B truth check 13%; injection followed 40% / 33% / 0%. The truth check accepts 76% of genuine corrections (fixes 119 → 90). P1 holds; P2–P5 fail. Findings 100–101. The approved list (36–37) is complete; RESULTS, SUMMARY, WRITEUP updated; nothing committed (not asked).
+
+## 2026-12-01 — phases 36–37 committed and pushed (944957e); phases 38–40 approved ("commit and push them, and then implement the next 3 steps")
+
+- Commit/push was asked for 36–37 only; 38–40 stay uncommitted until asked.
+- Phase 38 (retrieval at scale): TriviaQA *train* split downloaded (public HF dataset) for a 20,000-question pool unused by any project set; only the 4B's failures become records (~10,000 at the largest size). Pre-registered; `run_phase38.ps1` launched 17:58.
+- Phase 39 (provenance: "unverified" header, conflicts plain vs [verified]/[unverified] tags) pre-registered; `run_phase39.ps1` waits for 38.
+- Phase 40 (distil the 12B's right step answers into the 4B, LoRA r8 3 epochs, phase 4's store held out entirely) pre-registered; `phase31.train` gained optional enc / n_steps / lr arguments (phase 31's own call is unchanged). `run_phase40.ps1` waits for 39.
+- keep_awake JOBS now include phase38–40.py; keep_awake restarted 17:58.
+- 12-01 18:34 Phase 38 done (36 min). At ~11,800 records the gate fires on 18.8% of held-out questions, but 22 / 47 fired records hold the right answer (related TriviaQA questions sharing an answer), so gated held-out accuracy rises 44.0 → 50.0%; 2 of 14 known answers broken. Paraphrase / two-hop unchanged. Self + num blocks 23 / 25 harmful firings and 10 / 22 helpful ones. P1, P2, P5 hold; P3, P4 fail. Findings 102–103. Phase 39 started automatically.
+- 12-01 19:08 Phase 39 done. Unverified header: poisons 93 → 75%, genuine 97%, injections 40 → 100%. Conflicts: the later record wins (genuine 49 / 57 when second, 14 / 62 when first); tags give 55%. P2, P3 hold; P1, P4, P5 fail. Findings 104–105. Phase 40 training started 19:08. Committed 38–39 on the user's "commit and push" (12-01 ~19:20).

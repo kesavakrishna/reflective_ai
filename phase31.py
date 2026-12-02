@@ -73,20 +73,22 @@ def detach(undo):
         setattr(parent, n, base)
 
 
-def train(E, rows, log):
+def train(E, rows, log, enc=None, n_steps=None, lr=LR):
+    """enc / n_steps / lr: phase 40 passes its own pre-encoded (prompt ids, target ids) pairs and schedule."""
     import torch
     model, tok = E.model, E.tok
     params = [p for m in model.modules() if hasattr(m, "A") and hasattr(m, "B") for p in (m.A, m.B)]
     for p in params:
         p.requires_grad_(True)
-    opt = torch.optim.AdamW(params, lr=LR, weight_decay=0.0)
+    opt = torch.optim.AdamW(params, lr=lr, weight_decay=0.0)
     head, softcap = model.lm_head, getattr(model.config.get_text_config(), "final_logit_softcapping", None)
-    enc = []
-    for q, a in rows:
-        ids, _ = E.encode(q)
-        enc.append((ids, E.target_ids(a)))
+    if enc is None:
+        enc = []
+        for q, a in rows:
+            ids, _ = E.encode(q)
+            enc.append((ids, E.target_ids(a)))
     rng = np.random.default_rng(SEED)
-    order, k, n_steps = [], 0, steps()
+    order, k, n_steps = [], 0, n_steps or steps()
     model.train(False)  # no dropout; LoRA params still get gradients
     for step in range(n_steps):
         opt.zero_grad()
