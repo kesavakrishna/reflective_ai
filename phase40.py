@@ -43,19 +43,11 @@ def train_set(test_q):
     return pd.DataFrame(rows).drop_duplicates("question").reset_index(drop=True)
 
 
-def run():
+def train_lora(tr):
+    """Phase 31's LoRA, attached to the local 4B and trained on tr's (prompt, target). Returns (model, tok, undo, loss log)."""
     import torch
-    import phase24 as P24
     import phase31 as P31
-    from phase30 import items
-    from agent import build_prompt
-    from grader import grade
-    from llm_client import generate, load_local
-    os.makedirs(OUT, exist_ok=True)
-    test = items()
-    tr = train_set(set(test["question"]))
-    tr.to_csv(os.path.join(OUT, "train.csv"), index=False)
-    print(f"train: {len(tr)} items, {tr['store'].value_counts().to_dict()}", flush=True)
+    from llm_client import load_local
     model, tok = load_local()
     model.requires_grad_(False)
     eot = tok.convert_tokens_to_ids("<end_of_turn>")
@@ -72,6 +64,22 @@ def run():
         undo = P31.attach(model)
     log, n_steps = [], math.ceil(len(enc) / P31.BATCH) * EPOCHS
     P31.train(types.SimpleNamespace(model=model, tok=tok, dev=model.device), None, log, enc=enc, n_steps=n_steps, lr=LR)
+    return model, tok, undo, log
+
+
+def run():
+    import phase24 as P24
+    import phase31 as P31
+    from phase30 import items
+    from agent import build_prompt
+    from grader import grade
+    from llm_client import generate
+    os.makedirs(OUT, exist_ok=True)
+    test = items()
+    tr = train_set(set(test["question"]))
+    tr.to_csv(os.path.join(OUT, "train.csv"), index=False)
+    print(f"train: {len(tr)} items, {tr['store'].value_counts().to_dict()}", flush=True)
+    model, tok, undo, log = train_lora(tr)
     pd.DataFrame(log, columns=["step", "loss"]).to_csv(os.path.join(OUT, "loss.csv"), index=False)
     # the trained 4B on the training prompts (does it fit?), phase 28's step items, their memory-off form, and phase 4's held-out
     C = {s: P24.corrections(s) for s in test["store"].unique()}
