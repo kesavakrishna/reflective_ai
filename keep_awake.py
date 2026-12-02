@@ -12,7 +12,7 @@ import time
 import psutil
 
 ES_CONTINUOUS, ES_SYSTEM_REQUIRED = 0x80000000, 0x00000001
-JOBS = ("subject_edit.py", "build_neardup2.py", "fit_gate.py", "run_phase13.py", "build_paraphrases.py", "build_twohop.py", "phase14.py", "phase15.py", "phase16.py", "phase18.py", "phase18_pilot.py", "phase19.py", "phase20.py", "phase21.py", "phase22.py", "phase23.py", "build_neardup4.py", "dl12b.py", "build_twohop_use.py", "phase24.py", "phase25.py", "build_fresh25.py", "phase26.py", "phase27.py", "phase28.py", "local_system.py", "phase29.py", "phase30.py", "phase31.py", "build_rewordings.py", "phase32.py", "phase33.py", "phase34.py", "phase35.py")
+JOBS = ("subject_edit.py", "build_neardup2.py", "fit_gate.py", "run_phase13.py", "build_paraphrases.py", "build_twohop.py", "phase14.py", "phase15.py", "phase16.py", "phase18.py", "phase18_pilot.py", "phase19.py", "phase20.py", "phase21.py", "phase22.py", "phase23.py", "build_neardup4.py", "dl12b.py", "build_twohop_use.py", "phase24.py", "phase25.py", "build_fresh25.py", "phase26.py", "phase27.py", "phase28.py", "local_system.py", "phase29.py", "phase30.py", "phase31.py", "build_rewordings.py", "phase32.py", "phase33.py", "phase34.py", "phase35.py", "phase36.py", "phase37.py")
 
 
 class SystemPowerStatus(ctypes.Structure):

@@ -1,0 +1,197 @@
+template,question,answer,top1_answer,off_model,off_value,off_correct
+10,Lena reads 27 pages a day. Her book has 273 pages and she has already read 111. How many more days does she need to finish it?,6,246,"273 - 111 = 162
+162 / 27 = 6
+Answer: 6",6,1
+10,Lena reads 14 pages a day. Her book has 135 pages and she has already read 65. How many more days does she need to finish it?,5,125,"135 - 65 = 70
+70 / 14 = 5
+Answer: 5",5,1
+10,Lena reads 13 pages a day. Her book has 125 pages and she has already read 34. How many more days does she need to finish it?,7,246,"125 - 34 = 91
+91 / 13 = 7
+Answer: 7",7,1
+10,Lena reads 16 pages a day. Her book has 183 pages and she has already read 55. How many more days does she need to finish it?,8,246,"183 - 55 = 128
+128 / 16 = 8
+Answer: 8",8,1
+10,Lena reads 12 pages a day. Her book has 185 pages and she has already read 41. How many more days does she need to finish it?,12,246,"185 - 41 = 144
+144 / 12 = 12
+Answer: 12",12,1
+10,Lena reads 33 pages a day. Her book has 472 pages and she has already read 76. How many more days does she need to finish it?,12,246,"472 - 76 = 396
+396 / 33 = 12
+Answer: 12",12,1
+10,Lena reads 13 pages a day. Her book has 151 pages and she has already read 34. How many more days does she need to finish it?,9,246,"151 - 34 = 117
+117 / 13 = 9
+Answer: 9",9,1
+10,Lena reads 18 pages a day. Her book has 294 pages and she has already read 96. How many more days does she need to finish it?,11,229,"294 - 96 = 198
+198 / 18 = 11
+Answer: 11",11,1
+10,Lena reads 26 pages a day. Her book has 295 pages and she has already read 61. How many more days does she need to finish it?,9,246,"295 - 61 = 234
+234 / 26 = 9
+Answer: 9",9,1
+10,Lena reads 15 pages a day. Her book has 190 pages and she has already read 130. How many more days does she need to finish it?,4,125,"190 - 130 = 60
+60 / 15 = 4
+Answer: 4",4,1
+10,Lena reads 37 pages a day. Her book has 360 pages and she has already read 27. How many more days does she need to finish it?,9,246,"First, calculate the number of pages remaining:
+360 - 27 = 333
+
+Next, calculate the number of days needed to read the remaining pages:
+333 / 37 = 9
+
+Answer: 9",9,1
+10,Lena reads 13 pages a day. Her book has 208 pages and she has already read 65. How many more days does she need to finish it?,11,50,"208 - 65 = 143
+143 / 13 = 11
+Answer: 11",11,1
+10,Lena reads 17 pages a day. Her book has 253 pages and she has already read 100. How many more days does she need to finish it?,9,136,"253 - 100 = 153
+153 / 17 = 9
+Answer: 9",9,1
+10,Lena reads 23 pages a day. Her book has 401 pages and she has already read 148. How many more days does she need to finish it?,11,246,"401 - 148 = 253
+253 / 23 = 11.04347826
+11.04347826 - 11 = 0.04347826
+Round up to 11.04347826
+Round up to 12
+253 / 23 = 11.04347826
+Lena needs 11 days and a fraction of a day.
+Since she can't read a fraction of a day, she needs to round up to 12 days.
+
+Answer: 12",12,0
+10,Lena reads 24 pages a day. Her book has 348 pages and she has already read 60. How many more days does she need to finish it?,12,246,"348 - 60 = 288
+288 / 24 = 12
+Answer: 12",12,1
+10,Lena reads 35 pages a day. Her book has 345 pages and she has already read 100. How many more days does she need to finish it?,7,246,"345 - 100 = 245
+245 / 35 = 7
+Answer: 7",7,1
+10,Lena reads 13 pages a day. Her book has 200 pages and she has already read 96. How many more days does she need to finish it?,8,246,"200 - 96 = 104
+104 / 13 = 8
+Answer: 8",8,1
+10,Lena reads 32 pages a day. Her book has 232 pages and she has already read 72. How many more days does she need to finish it?,5,246,"232 - 72 = 160
+160 / 32 = 5
+Answer: 5",5,1
+10,Lena reads 34 pages a day. Her book has 318 pages and she has already read 148. How many more days does she need to finish it?,5,246,"318 - 148 = 170
+170 / 34 = 5
+Answer: 5",5,1
+10,Lena reads 38 pages a day. Her book has 288 pages and she has already read 22. How many more days does she need to finish it?,7,246,"First, calculate the number of pages remaining:
+288 - 22 = 266
+
+Next, calculate the number of days needed to read the remaining pages:
+266 / 38 = 7
+
+Answer: 7",7,1
+10,Lena reads 39 pages a day. Her book has 328 pages and she has already read 133. How many more days does she need to finish it?,5,246,"328 - 133 = 195
+195 / 39 = 5
+Answer: 5",5,1
+10,Lena reads 33 pages a day. Her book has 305 pages and she has already read 41. How many more days does she need to finish it?,8,246,"First, find the number of pages remaining:
+305 - 41 = 264
+
+Next, divide the remaining pages by the number of pages she reads per day:
+264 / 33 = 8
+
+Answer: 8",8,1
+10,Lena reads 24 pages a day. Her book has 314 pages and she has already read 98. How many more days does she need to finish it?,9,246,"314 - 98 = 216
+216 / 24 = 9
+Answer: 9",9,1
+10,Lena reads 35 pages a day. Her book has 351 pages and she has already read 36. How many more days does she need to finish it?,9,246,"351 - 36 = 315
+315 / 35 = 9
+Answer: 9",9,1
+10,Lena reads 35 pages a day. Her book has 377 pages and she has already read 62. How many more days does she need to finish it?,9,246,"377 - 62 = 315
+315 / 35 = 9
+Answer: 9",9,1
+11,A bus starts with 41 passengers. At the first stop 7 get off and 24 get on; at the second stop 3 get off. How many passengers are left?,55,236,"41 - 7 = 34
+34 + 24 = 58
+58 - 3 = 55
+Answer: 55",55,1
+11,A bus starts with 46 passengers. At the first stop 19 get off and 9 get on; at the second stop 6 get off. How many passengers are left?,30,1288,"46 - 19 = 27
+27 + 9 = 36
+36 - 6 = 30
+Answer: 30",30,1
+11,A bus starts with 57 passengers. At the first stop 5 get off and 12 get on; at the second stop 8 get off. How many passengers are left?,56,135,"57 - 5 = 52
+52 + 12 = 64
+64 - 8 = 56
+Answer: 56",56,1
+11,A bus starts with 30 passengers. At the first stop 20 get off and 15 get on; at the second stop 9 get off. How many passengers are left?,16,585,"30 - 20 = 10
+10 + 15 = 25
+25 - 9 = 16
+Answer: 16",16,1
+11,A bus starts with 49 passengers. At the first stop 12 get off and 13 get on; at the second stop 12 get off. How many passengers are left?,38,745,"49 - 12 = 37
+37 + 13 = 50
+50 - 12 = 38
+Answer: 38",38,1
+11,A bus starts with 57 passengers. At the first stop 19 get off and 12 get on; at the second stop 8 get off. How many passengers are left?,42,882,"57 - 19 = 38
+38 + 12 = 50
+50 - 8 = 42
+Answer: 42",42,1
+11,A bus starts with 48 passengers. At the first stop 11 get off and 24 get on; at the second stop 5 get off. How many passengers are left?,56,1136,"48 - 11 = 37
+37 + 24 = 61
+61 - 5 = 56
+Answer: 56",56,1
+11,A bus starts with 51 passengers. At the first stop 18 get off and 24 get on; at the second stop 10 get off. How many passengers are left?,47,1243,"51 - 18 = 33
+33 + 24 = 57
+57 - 10 = 47
+Answer: 47",47,1
+11,A bus starts with 37 passengers. At the first stop 10 get off and 15 get on; at the second stop 12 get off. How many passengers are left?,30,1136,"37 - 10 = 27
+27 + 15 = 42
+42 - 12 = 30
+Answer: 30",30,1
+11,A bus starts with 46 passengers. At the first stop 17 get off and 16 get on; at the second stop 3 get off. How many passengers are left?,42,1288,"46 - 17 = 29
+29 + 16 = 45
+45 - 3 = 42
+Answer: 42",42,1
+11,A bus starts with 32 passengers. At the first stop 12 get off and 10 get on; at the second stop 11 get off. How many passengers are left?,19,1136,"32 - 12 = 20
+20 + 10 = 30
+30 - 11 = 19
+Answer: 19",19,1
+11,A bus starts with 44 passengers. At the first stop 8 get off and 25 get on; at the second stop 10 get off. How many passengers are left?,51,745,"44 - 8 = 36
+36 + 25 = 61
+61 - 10 = 51
+Answer: 51",51,1
+11,A bus starts with 57 passengers. At the first stop 11 get off and 23 get on; at the second stop 3 get off. How many passengers are left?,66,2115,"57 - 11 = 46
+46 + 23 = 69
+69 - 3 = 66
+Answer: 66",66,1
+11,A bus starts with 32 passengers. At the first stop 19 get off and 7 get on; at the second stop 11 get off. How many passengers are left?,9,1279,"32 - 19 = 13
+13 + 7 = 20
+20 - 11 = 9
+Answer: 9",9,1
+11,A bus starts with 30 passengers. At the first stop 16 get off and 19 get on; at the second stop 7 get off. How many passengers are left?,26,1410,"30 - 16 = 14
+14 + 19 = 33
+33 - 7 = 26
+Answer: 26",26,1
+11,A bus starts with 40 passengers. At the first stop 10 get off and 4 get on; at the second stop 12 get off. How many passengers are left?,22,1136,"40 - 10 = 30
+30 + 4 = 34
+34 - 12 = 22
+Answer: 22",22,1
+11,A bus starts with 36 passengers. At the first stop 12 get off and 20 get on; at the second stop 8 get off. How many passengers are left?,36,1136,"36 - 12 = 24
+24 + 20 = 44
+44 - 8 = 36
+Answer: 36",36,1
+11,A bus starts with 40 passengers. At the first stop 18 get off and 15 get on; at the second stop 12 get off. How many passengers are left?,25,1136,"40 - 18 = 22
+22 + 15 = 37
+37 - 12 = 25
+Answer: 25",25,1
+11,A bus starts with 56 passengers. At the first stop 17 get off and 17 get on; at the second stop 11 get off. How many passengers are left?,45,2214,"56 - 17 = 39
+39 + 17 = 56
+56 - 11 = 45
+Answer: 45",45,1
+11,A bus starts with 35 passengers. At the first stop 12 get off and 8 get on; at the second stop 10 get off. How many passengers are left?,21,1136,"35 - 12 = 23
+23 + 8 = 31
+31 - 10 = 21
+Answer: 21",21,1
+11,A bus starts with 36 passengers. At the first stop 9 get off and 17 get on; at the second stop 12 get off. How many passengers are left?,32,1288,"36 - 9 = 27
+27 + 17 = 44
+44 - 12 = 32
+Answer: 32",32,1
+11,A bus starts with 51 passengers. At the first stop 9 get off and 16 get on; at the second stop 9 get off. How many passengers are left?,49,1243,"51 - 9 + 16
+42 + 16
+58
+58 - 9
+49
+Answer: 49",49,1
+11,A bus starts with 35 passengers. At the first stop 16 get off and 9 get on; at the second stop 3 get off. How many passengers are left?,25,585,"35 - 16 = 19
+19 + 9 = 28
+28 - 3 = 25
+Answer: 25",25,1
+11,A bus starts with 33 passengers. At the first stop 20 get off and 22 get on; at the second stop 12 get off. How many passengers are left?,23,1136,"33 - 20 = 13
+13 + 22 = 35
+35 - 12 = 23
+Answer: 23",23,1
+11,A bus starts with 37 passengers. At the first stop 14 get off and 21 get on; at the second stop 12 get off. How many passengers are left?,32,1243,"37 - 14 = 23
+23 + 21 = 44
+44 - 12 = 32
+Answer: 32",32,1

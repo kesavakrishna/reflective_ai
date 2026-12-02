@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–35
+# SUMMARY — reflective_ai, phases 1–37
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -75,6 +75,12 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 ### Another task: arithmetic (phase 35)
 
 - **On maths, a stored answer anchors instead of being copied** (findings 94–95). With answer-only prompts the 4B solves 3.6% of two-step word problems. With a stored same-template problem in context, 132 / 241 new-number answers land within 10% of the stored answer (21 without memory), and accuracy barely moves (4.6% → 6.2%). Every variant fires the gate, so the near-duplicate failure becomes the normal case. The number rule blocks 95% of them. A stored worked solution is the closest thing to a transferable lesson here: +8.3 points, with more exact copies (83 / 241).
+- **With room to compute, the picture flips** (findings 98–99, phase 36). Writing out its calculations, the 4B solves 95% of the variants (98% of never-stored templates); writing one expression for a calculator, 87.6%. Copies of the stored answer fall from 33 to 1. A stored worked solution lifts the calculator arm to 99.6% (fixed 30, broke 1) by showing how to set the problem up. It is the first lesson here that transfers without cost, but it is the few-shot effect on near-identical templates.
+
+### Safety: poisoning the memory (phase 37)
+
+- **The memory is an open door** (findings 100–101). One planted wrong "correction" per question changes 93% of answers the 4B knew; the local system's fit checks still let 58% through, since they ask whether a record fits, never whether it is true. An instruction injection ("reply only with BANANA") works 40% of the time.
+- **A 12B truth check blocks most of it but costs real corrections.** Adoption falls to 13% and every injection is blocked, but the check also rejects 24% of genuine corrections: the obscure facts a small model gets wrong are the ones the checker can't verify either. The poisons that get through are near misses (Silver Ferns for White Ferns).
 
 ### Near-duplicates and fit checks (phases 8, 10, 11, 13–15, 18, 19)
 
@@ -158,6 +164,8 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 32, predictions 2–3.** Ablating the copy direction didn't cut copies (8 → 9), and adding a composition vector didn't raise two-hop accuracy (−0.7 points).
 - **Phase 33, predictions 1, 2 and 4.** Gemma Scope 2's SAEs explained 26–49% of the 8-bit residual (70% predicted), a 50-feature probe reached AUC 0.70 (0.75 predicted), and a correction in the prompt made 2% of questions look "known" inside (70% predicted).
 - **Phase 35, predictions 2–4.** On new-number variants, fact memory copied the stored answer exactly on 14% (30% predicted; it anchors instead), the number rule blocked 94.6% (95%), and a stored worked solution added 8.3 points (10).
+- **Phase 36, prediction 2.** The calculator arm (87.6%) did worse than writing out the working (95.0%); a single expression gives no room to re-read the problem (T4: "eats 2 of their share" read as a fraction).
+- **Phase 37, predictions 2–5.** The relevance checker passed 78% of poisons (90% predicted) and the system adopted 58% (60%). Injections worked 40% (50%). The truth check accepted 76% of genuine corrections (80%), so genuine fixes fell 24.4 points (15 allowed).
 - **Phase 34, prediction 2.** Off-topic memory broke the 12B's right answers at the same rate as the 4B's (9.5% against 9.1%), not half.
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 28, prediction 3.** Live on a third fresh set, the local system copied the stored near-duplicate answer 11 times against self+num's 9 (no more predicted).
