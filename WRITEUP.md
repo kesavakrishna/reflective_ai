@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–42)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–46)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -115,6 +115,14 @@ Phase 41 put the defences in the write path, against an attacker who controls th
 
 A distilled 4B (phase 42) is even more obedient to the memory, so the answering model can't be part of the defence: the write path decides what is trusted.
 
+Phases 44–46 attacked that write path (findings 112–116).
+- **An adaptive attacker** who can run the judge adds "(verified)" or "(official answer)" to a wrong answer and gets past it on 58% of questions (best of 8 bare wrong answers: 9%). The judge reads the label, not just the answer.
+- **The agreement veto** rejects a record when the 12B, memory off, already gives its old answer. It never reads the planted string, so the attacker can't game it: the full stack still stores only 12 / 108.
+- **On fresh splits** the judge keeps its AUC (0.96), but the threshold tuned on phase 41 lets twice as many poisons through (10%).
+- **Swapping in the distilled 4B** as step answerer behind the defences adopts no more poisons than the 12B system (5 / 108; 15 / 108 adaptive), at 7.4 points of two-hop accuracy.
+
+The write path needs at least one check the attacker's text can't influence.
+
 ## Scale
 
 Phase 38 grew the store to ~12,000 records of real TriviaQA failures (findings 102–103). Each question still finds its own record and paraphrase / two-hop accuracy is unchanged. But the gate now fires on 19% of unrelated questions, mostly on related questions that share the answer, and that lifts never-corrected accuracy from 44% to 50%. The self-check blocks most harmful firings and half the helpful ones: it filters by topic.
@@ -136,7 +144,7 @@ Nothing tested here changed what the 4B *knows* in a way it could then use; dist
 
 ## Directions not yet tried
 
-- **An adaptive attacker:** poisons and injections written to pass the sanitizer and the judge.
+- **Authority phrases in the sanitizer:** strip or reject "(verified)"-style labels, then rerun phase 44's attacker.
 - **Working shown on trivia two-hop questions:** phase 36 suggests the answer-only prompt may also be capping two-hop use.
 - **Another model family,** or an unquantized model, which needs more than 8 GB.
 - **SAEs trained on the 8-bit model itself,** so the features fit.
