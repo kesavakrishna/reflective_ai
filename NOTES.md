@@ -1179,3 +1179,8 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - keep_awake JOBS now include phase38–40.py; keep_awake restarted 17:58.
 - 12-01 18:34 Phase 38 done (36 min). At ~11,800 records the gate fires on 18.8% of held-out questions, but 22 / 47 fired records hold the right answer (related TriviaQA questions sharing an answer), so gated held-out accuracy rises 44.0 → 50.0%; 2 of 14 known answers broken. Paraphrase / two-hop unchanged. Self + num blocks 23 / 25 harmful firings and 10 / 22 helpful ones. P1, P2, P5 hold; P3, P4 fail. Findings 102–103. Phase 39 started automatically.
 - 12-01 19:08 Phase 39 done. Unverified header: poisons 93 → 75%, genuine 97%, injections 40 → 100%. Conflicts: the later record wins (genuine 49 / 57 when second, 14 / 62 when first); tags give 55%. P2, P3 hold; P1, P4, P5 fail. Findings 104–105. Phase 40 training started 19:08. Committed 38–39 on the user's "commit and push" (12-01 ~19:20).
+- 12-01 22:08 Phase 40 done (training 19:08–20:42 at ~70 s a step on a full 8 GB GPU; tests to 22:08). Loss 2.67 → 0.25; fits 60 / 60 training prompts. Unseen store 45.2 → 53.8% (12B 61.3%; 13 gained / 5 lost), seen stores 38.7 → 46.4%. Copies 8 → 7. Held-out memory-off: broke 13 / 110, fixed 11 (drift floor); leak 15 / 250 vs 12 before. P2, P5 hold; P1 (+8.6 < 10), P3, P4 fail. Findings 106–107.
+
+## 2026-12-01 — "do them all, you dont need to ask me or stop": phase 40 write-up + commit, then 41 defence stack, 42 distillation follow-up, 43 wrap-up report
+
+- Commit and push each phase without asking (secrets / email check still). When 43 is done, report and ask again.

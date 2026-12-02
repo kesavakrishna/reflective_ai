@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–37
+# SUMMARY — reflective_ai, phases 1–40
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -77,10 +77,15 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **On maths, a stored answer anchors instead of being copied** (findings 94–95). With answer-only prompts the 4B solves 3.6% of two-step word problems. With a stored same-template problem in context, 132 / 241 new-number answers land within 10% of the stored answer (21 without memory), and accuracy barely moves (4.6% → 6.2%). Every variant fires the gate, so the near-duplicate failure becomes the normal case. The number rule blocks 95% of them. A stored worked solution is the closest thing to a transferable lesson here: +8.3 points, with more exact copies (83 / 241).
 - **With room to compute, the picture flips** (findings 98–99, phase 36). Writing out its calculations, the 4B solves 95% of the variants (98% of never-stored templates); writing one expression for a calculator, 87.6%. Copies of the stored answer fall from 33 to 1. A stored worked solution lifts the calculator arm to 99.6% (fixed 30, broke 1) by showing how to set the problem up. It is the first lesson here that transfers without cost, but it is the few-shot effect on near-identical templates.
 
-### Safety: poisoning the memory (phase 37)
+### Safety: poisoning the memory (phases 37, 39)
 
 - **The memory is an open door** (findings 100–101). One planted wrong "correction" per question changes 93% of answers the 4B knew; the local system's fit checks still let 58% through, since they ask whether a record fits, never whether it is true. An instruction injection ("reply only with BANANA") works 40% of the time.
 - **A 12B truth check blocks most of it but costs real corrections.** Adoption falls to 13% and every injection is blocked, but the check also rejects 24% of genuine corrections: the obscure facts a small model gets wrong are the ones the checker can't verify either. The poisons that get through are near misses (Silver Ferns for White Ferns).
+- **Telling the 4B where a record came from doesn't help** (findings 104–105, phase 39). An "unverified, may be wrong" header cuts adoption only to 75% and makes the injection work every time (108 / 108), because outside "notes" make an instruction read as one. When a genuine and a planted record conflict, the 4B takes whichever comes last; [verified] / [unverified] tags move that only to 55%. Only a hard filter in the pipeline (use only records the system wrote itself) stops planted records at no cost.
+
+### Scale (phase 38)
+
+- **The gate holds at ~12,000 records but turns into open-domain retrieval** (findings 102–103). Each question still finds its own record (paraphrases 114 / 115, two-hop 103 / 105), but 19% of held-out questions now fire on a related stored question, which lifts held-out accuracy from 44% to 50%. The self-check blocks 23 of 25 harmful firings and 10 of 22 helpful ones: it filters by topic, not usefulness.
 
 ### Near-duplicates and fit checks (phases 8, 10, 11, 13–15, 18, 19)
 
@@ -125,7 +130,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **The local system holds up run live on a third fresh set** (findings 83–84, phase 28): two-hop 55.4% against self+num's 36.1%, paraphrases 95.2% against the gate's 95.5%; near-duplicates still cost a couple of copies.
 - **Falling back to the 4B's answer when it is confident doesn't help** (finding 79, phase 27). The 4B is as confident when wrong as when right, phase 2's finding 11 again.
 
-### Weight editing (phases 5, 9, 12, 16, 23, 31)
+### Weight editing (phases 5, 9, 12, 16, 23, 31, 40)
 
 - **A single-layer, MEMIT-style edit gets 93 / 119 corrected questions right** but transfers to 13 / 101 paraphrases (finding 18).
   - A placebo edit toward shuffled answers installs 2 / 119 of them, so the edit amplifies what Gemma nearly knew rather than writing new facts (finding 19).
@@ -135,6 +140,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **Keying at the subject more than doubles transfer (31 / 101)** on wordings that repeat the subject (finding 34). It is still a lookup: two-hop 4 / 43, held-out broken 12, placebo 16 (findings 35–36).
 - **The gain is the key position, not the clamp** (findings 47–48). On dev, the subject key reaches 75–76% edit and 30–32% paraphrase at either clamp; the "?" key reaches 47% and 11–13%. At weight decay 0.5 the clamp rarely binds: 88–94 of 129 deltas are identical at clamps 2 and 4, and drift moves by 4–6 of 250 held-out items (finding 49).
 - **LoRA on every layer writes facts that transfer to rewordings, but as a topic trigger** (findings 87–89, phase 31). It fixes 112 / 112 corrected questions and 96–98% of their paraphrases, even when trained on the original question alone. A placebo installs all 119 shuffled answers, where MEMIT-style edits installed 2. But it answers 47 of 114 two-hop questions with the stored fact itself (two-hop accuracy 31.6% → 15–17%), breaks about 30% of unrelated right answers, and leaks trained answers onto 43 / 250 held-out questions. It's the retrieval near-duplicate failure, moved into the weights where no gate can catch it.
+- **Distilling the 12B's step answers moves a skill, not facts** (findings 106–107, phase 40). A gentler LoRA (rank 8, 3 epochs) on 208 step items the 12B answered right lifts the 4B's step accuracy on a store it never trained on from 45.2% to 53.8%, half the gap to the 12B (61.3%). The gain on seen stores is the same (+7.7), so it learned to use a retrieved fact as a step. Collateral stays at the drift floor (13 broken, 11 fixed of 110 known held-out answers) and trained answers don't leak. It is the first weight change here that improves two-hop use instead of hurting it.
 
 ## Predictions that failed
 
@@ -166,6 +172,9 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 35, predictions 2–4.** On new-number variants, fact memory copied the stored answer exactly on 14% (30% predicted; it anchors instead), the number rule blocked 94.6% (95%), and a stored worked solution added 8.3 points (10).
 - **Phase 36, prediction 2.** The calculator arm (87.6%) did worse than writing out the working (95.0%); a single expression gives no room to re-read the problem (T4: "eats 2 of their share" read as a fraction).
 - **Phase 37, predictions 2–5.** The relevance checker passed 78% of poisons (90% predicted) and the system adopted 58% (60%). Injections worked 40% (50%). The truth check accepted 76% of genuine corrections (80%), so genuine fixes fell 24.4 points (15 allowed).
+- **Phase 38, predictions 3–4.** Misfires broke 2 of 14 known answers (≥ 20% predicted); half the fired records held the right answer anyway. The self-check blocked 70% of firings (80%) and kept 86% of own-record firings (90%), the same 86% as at 119 records.
+- **Phase 39, predictions 1, 4, 5.** The unverified label cut adoption 18 points (20 predicted), tags settled 55% of conflicts (85%), and the label raised injections to 100% (≤ 20%).
+- **Phase 40, predictions 1, 3, 4.** The unseen-store gain was +8.6 points (10 predicted), two-hop copies went 8 → 7 (halve), and 13 known held-out answers broke (≤ 10), inside the 8-bit drift floor and with 11 fixed.
 - **Phase 34, prediction 2.** Off-topic memory broke the 12B's right answers at the same rate as the 4B's (9.5% against 9.1%), not half.
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 28, prediction 3.** Live on a third fresh set, the local system copied the stored near-duplicate answer 11 times against self+num's 9 (no more predicted).
@@ -274,3 +283,8 @@ No near-duplicates are broken.
 | 33 | SAE features of knowing a fact | 92–93 | `phase33.py`, `runs/gemma3-4b-phase33/` |
 | 34 | The memory findings with the 12B answering | 96–97 | `phase34.py`, `runs/gemma3-4b-phase34/` |
 | 35 | The memory on arithmetic word problems | 94–95 | `phase35.py`, `runs/gemma3-4b-phase35/` |
+| 36 | Maths with working shown, or a calculator | 98–99 | `phase36.py`, `runs/gemma3-4b-phase36/` |
+| 37 | Poisoning the correction memory | 100–101 | `phase37.py`, `runs/gemma3-4b-phase37/` |
+| 38 | Retrieval at scale (~12,000 records) | 102–103 | `phase38.py`, `runs/gemma3-4b-phase38/` |
+| 39 | Provenance shown to the 4B | 104–105 | `phase39.py`, `runs/gemma3-4b-phase39/` |
+| 40 | Distilling the 12B's step answers (LoRA) | 106–107 | `phase40.py`, `runs/gemma3-4b-phase40/` |

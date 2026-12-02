@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–37)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–40)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -61,6 +61,15 @@ The two-hop gain held on all three fresh sets: +17 to +19 points over the best 4
   - Adding a "composed minus wrong" vector changes 97 of 277 answers for −0.7 points.
   - Steering moves answers, not accuracy (findings 90–91).
 
+## A skill in the weights: distilling the 12B
+
+Phase 40 trained a gentler LoRA (rank 8, 3 epochs) on 208 step items the 12B answered right: the step prompt with its retrieved correction as input, the 12B's answer as target (findings 106–107).
+- **On a store it never trained on,** the 4B's step accuracy rises from 45.2% to 53.8%, half the gap to the 12B (61.3%).
+- **On stores it did see,** the gain is the same (+7.7 points), so what moved is a skill, using a retrieved fact as a step, not the facts.
+- **It is close to free:** 13 known held-out answers broken and 11 fixed, inside the 8-bit drift floor, and the trained answers don't leak onto other questions.
+
+It's the only weight change in the project that improves two-hop use instead of hurting it. The facts stay in the memory; the weights learn how to use them.
+
 ## What's inside the model
 
 - **Where a lesson acts:** a lesson acts in the late layers (27+), where the answer forms. A probe can predict which answers it will break (AUC 0.785), but not better than the model's own confidence (findings 9–10).
@@ -92,7 +101,16 @@ Phase 37 planted one wrong "correction" for each of 108 questions the 4B answers
 - **Gate only:** the 4B adopts 93% of them. The fit checks of phases 11–28 ask whether a record *fits*, never whether it's *true*, so the local system still adopts 58%.
 - **Injection:** an instruction in the answer field ("reply only with BANANA") works 40% of the time.
 - **A 12B truth check:** it cuts adoption to 13% and blocks every injection. But it rejects 24% of genuine corrections, because the obscure facts a small model gets wrong are the ones the checker can't verify either.
-A self-correcting memory needs provenance (who wrote each record), not just a smarter judge of content.
+Phase 39 told the 4B where each record came from (findings 104–105).
+- **An "unverified, may be wrong" header** cuts adoption only to 75%, and the injection then works every time (108 / 108): outside "notes" make an instruction read as one.
+- **In a conflict** between a genuine and a planted record, the 4B takes whichever comes last. [verified] / [unverified] tags move that only to 55%.
+- **A hard filter** (use only records the system wrote itself after a graded failure) stops every planted record at no cost.
+
+A self-correcting memory needs provenance enforced in the pipeline, not a smaller model asked to weigh it.
+
+## Scale
+
+Phase 38 grew the store to ~12,000 records of real TriviaQA failures (findings 102–103). Each question still finds its own record and paraphrase / two-hop accuracy is unchanged. But the gate now fires on 19% of unrelated questions, mostly on related questions that share the answer, and that lifts never-corrected accuracy from 44% to 50%. The self-check blocks most harmful firings and half the helpful ones: it filters by topic.
 
 ## The bottom line
 
@@ -100,7 +118,7 @@ In this setting, "learning from mistakes" that holds up is **retrieval plus a go
 - a fixed similarity gate removes the noise of off-topic memory;
 - a stronger local model decides whether a remembered fact fits, and answers when it's a step.
 
-Nothing tested here changed what the 4B *knows* in a way it could then use. Single-layer edits stayed wording-keyed lookups. LoRA wrote facts that transfer to rewordings, but as topic triggers that break two-hop use and unrelated answers. Token bans and steering vectors moved answers without moving accuracy. The interpretability results (logit lens, steering directions, SAE features) explained the failures more than they fixed them. The same picture holds for the 12B and, in anchored form, for arithmetic when the model must answer in one go. Given room to compute, a stored worked example does transfer: the one real "lesson" found here, and it is few-shot prompting. The memory that makes corrections work also lets a planted record overwrite 93% of known answers, and a truth check that stops it costs a quarter of the real corrections.
+Nothing tested here changed what the 4B *knows* in a way it could then use; distilling the 12B's step answers (phase 40) did change how well it *uses* a retrieved fact. Single-layer edits stayed wording-keyed lookups. LoRA wrote facts that transfer to rewordings, but as topic triggers that break two-hop use and unrelated answers. Token bans and steering vectors moved answers without moving accuracy. The interpretability results (logit lens, steering directions, SAE features) explained the failures more than they fixed them. The same picture holds for the 12B and, in anchored form, for arithmetic when the model must answer in one go. Given room to compute, a stored worked example does transfer: the one real "lesson" found here, and it is few-shot prompting. The memory that makes corrections work also lets a planted record overwrite 93% of known answers, and a truth check that stops it costs a quarter of the real corrections.
 
 ## Limits
 
@@ -111,8 +129,7 @@ Nothing tested here changed what the 4B *knows* in a way it could then use. Sing
 
 ## Directions not yet tried
 
-- **Gentler LoRA:** fewer steps, a lower rank, or unrelated "keep" questions mixed into training, to cut its collateral (phase 31 was heavily overfit).
-- **Provenance for the memory:** sign or source-tag each record, the defence phase 37 points to, rather than judging content.
+- **A combined defence stack** (provenance filter, truth check, number rule, conflict rule) measured end to end: phase 41.
 - **Working shown on trivia two-hop questions:** phase 36 suggests the answer-only prompt may also be capping two-hop use.
 - **Another model family,** or an unquantized model, which needs more than 8 GB.
 - **SAEs trained on the 8-bit model itself,** so the features fit.

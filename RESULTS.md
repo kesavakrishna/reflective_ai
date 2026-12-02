@@ -42,6 +42,9 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 34** (the 12B answering phase 4's exact prompts): the memory findings hold for a bigger model — the lookup, the same off-topic noise (9.5% against 9.1% broken ungated), the gate's 0 broken, near-dup copies (20 against 24) — and it uses a retrieved fact as a step twice as well (+30.7 against +14.9 two-hop points) (findings 96–97).
 - **Phase 36** (phase 35's maths with the working shown, or one expression handed to a calculator): the 4B solves 95% (working) and 87.6% (calculator) of variants, against 4.6% answer-only. Copies of the stored answer fall from 33 to 1, and a stored worked solution lifts the calculator arm to 99.6%. The first lesson here that transfers without cost, though it is the few-shot effect on near-identical templates (findings 98–99).
 - **Phase 37** (memory poisoning: planted wrong answers and an instruction injection on 108 questions the 4B knew): gate only, 93% of poisons are adopted; the local system's relevance labels still adopt 58%. A 12B truth check cuts adoption to 13% and blocks every injection, but it rejects 24% of genuine corrections, the obscure facts it can't verify itself (findings 100–101).
+- **Phase 38** (retrieval at scale: a store of ~12,000 records from 20,000 TriviaQA-train questions): the gate still finds each question's own record (paraphrases 114 / 115), but it fires on 19% of held-out questions, retrieving related questions. The 4B gains 6 points from that open-domain retrieval; the self-check blocks the harmful firings and half the helpful ones (findings 102–103).
+- **Phase 39** (provenance shown to the 4B): an "unverified, may be wrong" label cuts poison adoption only from 93% to 75% and makes injections worse (100% followed). In a conflict the 4B takes whichever record comes last; [verified] / [unverified] tags barely help. Only a hard filter in the pipeline works (findings 104–105).
+- **Phase 40** (LoRA rank 8 on 208 of the 12B's right step answers): on a store never trained on, the 4B's step accuracy rises 45.2% → 53.8%, half the gap to the 12B, with the same gain on seen stores. A skill, not facts, and the collateral stays at the drift floor (findings 106–107).
 
 ## Question
 
@@ -2986,6 +2989,38 @@ Memory off, held-out: 44.0%.
 3. **Less copying:** the 4B's copies of the stored answer on two-hop step items at least halve.
 4. **Gentle enough:** at most 10 of the 110 held-out answers the 4B knew are broken (phase 31's LoRA broke 33–38).
 5. **A skill, not facts:** the gain on seen stores is within 5 points of the gain on the unseen store.
+
+## Phase 40 — results
+
+**Run** 12-01 19:08–22:08 (training ~90 min at ~70 s a step, the 8 GB GPU full). `runs/gemma3-4b-phase40/analysis.md`.
+
+Loss 2.67 → 0.25 over 78 steps. On 60 of its own training prompts the trained 4B gives the 12B's answer on 60.
+
+| test items | n | 4B before | 4B + LoRA | 12B | items gained / lost | two-hop copies | memory-off |
+|---|---|---|---|---|---|---|---|
+| unseen store (p4) | 93 | 45.2% | **53.8%** | 61.3% | 13 / 5 | 3 → 1 | 25.8% → 29.0% |
+| seen stores (p3, p13) | 222 | 38.7% | 46.4% | 60.8% | 35 / 18 | 5 → 6 | 21.2% → 22.1% |
+| all | 315 | 40.6% | 48.6% | 61.0% | 48 / 23 | 8 → 7 | 22.5% → 24.1% |
+
+- **By kind (unseen store):** two-hop 44.0% → 53.6% (12B 60.7%, n = 84); paraphrases 3 / 3 before and after; near-duplicates 2 / 6 before and after.
+- **Collateral:** on phase 4's 250 held-out questions, memory off, 44.0% → 43.2%. It broke 13 of the 110 it knew and fixed 11. That is inside the 8-bit drift floor (10–15%, i.e. 11–16 of 110; phase 31's LoRA broke 38).
+- **No leakage:** 15 of the 250 held-out answers are one of the 208 training answers, against 12 before training (phase 31: 43).
+
+**Predictions:**
+1. **Unseen store +10 points:** +8.6 (45.2% → 53.8%). **Fails,** narrowly. Paired, 13 items gained against 5 lost (one-sided sign test p ≈ 0.05).
+2. **Closes half the gap to the 12B:** 53% of 16.1 points. **Holds.**
+3. **Two-hop copies at least halve:** 8 → 7. **Fails.** There were few to remove (phase 30: the 4B rarely copies on step items).
+4. **At most 10 of 110 known held-out answers broken:** 13. **Fails** by its letter, but within the drift floor and balanced by 11 fixed.
+5. **Seen-store gain within 5 points of unseen:** +7.7 against +8.6. **Holds.**
+
+**Findings:**
+
+**106. A small LoRA on 208 of the 12B's step answers moves a skill into the 4B, not facts.**
+- On a store it never saw in training, the 4B's step accuracy rises 8.6 points and closes half the gap to the 12B. The gain on stores it did see is the same (+7.7), so it learned how to use a retrieved fact as a step, not the facts themselves.
+- This is the first weight change in the project that transfers a *skill*. Phases 5–31 could install facts (LoRA, phase 31) but every one of them hurt two-hop use. Here two-hop is exactly what improves.
+- Memory-off accuracy on the test questions rises a little too (+1.6), so part of the gain is better second-hop knowledge or format, not only better use of the record.
+
+**107. Distilling gently is close to free.** Rank 8, 3 epochs, answer-only loss: held-out churn sits at the 8-bit drift floor (13 broken, 11 fixed) and training answers don't leak onto unrelated questions. Phase 31's rank-16 LoRA on facts broke 38 and leaked onto 43. The 4B + LoRA doesn't replace the 12B (48.6% against 61.0% overall), but it halves the gap at 4B cost on an 8 GB laptop.
 
 ## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
 
