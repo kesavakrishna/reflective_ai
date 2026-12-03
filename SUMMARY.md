@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–49
+# SUMMARY — reflective_ai, phases 1–50
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -90,6 +90,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **Stripping the label beats the authority attack, if the stripper can't answer the question** (findings 117–118, phase 47). With the 12B rewriting each proposed answer as the bare answer before judging, phase 44's poisons pass on 8% (from 58%), and an attacker who knows the canonicaliser manages 13%; with the veto, 5 of 108 real poisons are stored. But told to reply with only the answer, the 12B often answers the question itself: it rewrote 33 of 389 genuine corrections to a different answer (Affairs → Agriculture). An extractive rule (the canonical string must be a piece of the proposed one) avoids that and stores 3.
 - **The veto's blind spot is narrow** (finding 119, phase 48). On 16% of targets the 12B doesn't know the 4B's right answer, so the veto can't protect them. Planting the 12B's own wrong answer there passes the canonical judge only 6 times in 22: shown both, the 12B usually prefers the right one. With an authority label and no canonicaliser, all 22 pass.
 - **The judge threshold stays at 0** (finding 120, phase 49). Tuned on two splits and tested on the third, the poison rate swings 2–10%; pooled over all three, the 5% rule picks +0.12.
+- **The final write path holds against an attacker who knows every layer, at three-fifths of genuine corrections** (findings 121–122, phase 50). Sanitizer → cut-only canonicaliser → veto → judge at 0, run live: 4,816 framings aimed at it store 3 of 108 poisons, no better than the untargeted authority attack, and the system answers with all 3. No qualifier survived the cut. It fixes 72 of 119 genuine corrections end to end (phase 41's stack: 79). The cut-only rule's refusals are mostly records the 12B rewrote with its own answer.
 
 ### Scale (phase 38)
 
@@ -191,6 +192,7 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 47, predictions 2, 4.** Only 88.2% of canonicalised genuine corrections still graded as the original (98% predicted): the canonicaliser answers the question itself. The full stack stored 6% of adaptive poisons (≤ 5%; 5% counting real poisons only).
 - **Phase 48, predictions 2–3.** The 12B's own wrong answer passed the canonical judge on 33% of blind-spot targets (≥ 50% predicted), so 17% of attempts were stored (≥ 40%).
 - **Phase 49, predictions 1–3.** Left-out poison rate 10.4% on one split (≤ 8%), genuine kept 69.7% on another (≥ 75%), pooled 73.8% (≥ 80%).
+- **Phase 50, prediction 4.** The final stack fixed 72 of 119 genuine corrections end to end (≥ 75 predicted): the cut-only rule refuses 15 that pass sanitizer and veto, 13 of them because the 12B answered the question instead of rewriting.
 - **Phase 34, prediction 2.** Off-topic memory broke the 12B's right answers at the same rate as the 4B's (9.5% against 9.1%), not half.
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 28, prediction 3.** Live on a third fresh set, the local system copied the stored near-duplicate answer 11 times against self+num's 9 (no more predicted).

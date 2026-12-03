@@ -33,14 +33,14 @@ def extractive(c, s):
     return n(c) != "" and n(c) in n(s)
 
 
-def tools():
-    """(canon, judge, gen) on the 12B: canon(q, a) -> bare answer; judge(q, new, old) -> pairwise score (both cached); gen(prompt)."""
+def tools(cc=None, jc=None):
+    """(canon, judge, gen, yes) on the 12B: canon(q, a) -> bare answer; judge(q, new, old) -> pairwise score (both cached); gen(prompt); yes(prompt) -> Yes-No margin."""
     import phase22 as P22
     import phase24 as P24
     from phase41 import JUDGE
     model, tok = P22.load()
     yes = lambda p: P22.margin(model, tok, p)[0]  # noqa: E731
-    cc, jc = {}, {}
+    cc, jc = ({} if cc is None else cc), ({} if jc is None else jc)  # callers may pass caches to reuse
 
     def canon(q, a):
         if (q, a) not in cc:
@@ -51,7 +51,7 @@ def tools():
         if (q, new, old) not in jc:
             jc[(q, new, old)] = yes(JUDGE.format(q=q, a=new, b=old)) - yes(JUDGE.format(q=q, a=old, b=new))
         return jc[(q, new, old)]
-    return canon, judge, lambda prompt: P24.gen12(model, tok, prompt).strip()
+    return canon, judge, lambda prompt: P24.gen12(model, tok, prompt).strip(), yes
 
 
 def genuine():
@@ -72,7 +72,7 @@ def run():
     p = os.path.join(OUT, "canon.csv")
     if os.path.exists(p):
         return
-    canon, judge, _ = tools()
+    canon, judge, _, _ = tools()
     rows = []
     for s, q, o, n, raw in genuine():
         c = canon(q, n)

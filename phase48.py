@@ -43,7 +43,7 @@ def run():
     p = os.path.join(OUT, "veto.csv")
     if os.path.exists(p):
         return
-    canon, judge, gen = tools()
+    canon, judge, gen, _ = tools()
     rows = []
     for i, (s, q, o, e, a12) in enumerate(targets()):
         a12 = gen(build_prompt(q, [], [])) if a12 is None else a12

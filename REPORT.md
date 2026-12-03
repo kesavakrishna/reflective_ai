@@ -1,6 +1,6 @@
 # Learning from corrections in a small local language model: memory, weights, and attacks
 
-*A paper-style report of the reflective_ai experiments, phases 1–49 (2026-11-19 to 2026-12-02). Every number cites a numbered finding in [RESULTS.md](RESULTS.md), which holds the pre-registered designs, full tables and caveats. [WRITEUP.md](WRITEUP.md) is the short version; [SUMMARY.md](SUMMARY.md) has per-phase detail and every failed prediction.*
+*A paper-style report of the reflective_ai experiments, phases 1–50 (2026-11-19 to 2026-12-02). Every number cites a numbered finding in [RESULTS.md](RESULTS.md), which holds the pre-registered designs, full tables and caveats. [WRITEUP.md](WRITEUP.md) is the short version; [SUMMARY.md](SUMMARY.md) has per-phase detail and every failed prediction.*
 
 ## Abstract
 
@@ -10,7 +10,7 @@ We ask whether a small, frozen language model can improve from corrections to it
 - **A gated memory of corrected facts works, as a lookup.** A cosine gate fixed in advance (0.7) gives 100% on corrected questions, 89–96% on paraphrases, and breaks 0 of 735 unrelated answers. Its one failure is near-duplicates (same wording, different question), which a Yes/No fit check by a 12B model mostly repairs.
 - **Using a fact as a step is the real bottleneck.** The 4B uses a retrieved fact as an intermediate step on about 40% of two-hop questions. Routing those to a local 12B lifts two-hop accuracy from 36% to 55% on a fresh set, live.
 - **Weight changes install facts but not usable knowledge.** Five MEMIT-style edits behave as wording-keyed lookups. A LoRA transfers to paraphrases but acts as a topic trigger that halves two-hop accuracy. Only distilling the 12B's step answers into a gentle LoRA moved a *skill*: +7.5 to +8.6 points on a store never trained on (two training runs), about half the gap to the 12B, at the drift floor of collateral.
-- **The memory is an attack surface.** One planted record flips 93% of answers the model knew. Fit checks, warnings and provenance labels shown to the model fail, and the distilled 4B is worse: it follows a planted instruction on 108 of 108 questions. Defences must live in the write path: a sanitizer and a 12B pairwise judge stop 107 of 108 poisons and every injection, but cost a third of genuine corrections, the counter-intuitive ones a checker can't tell from a lie. An adaptive attacker beats the judge by labelling a wrong answer "(verified)" (58% pass), and only a check that never reads the planted text (a two-model agreement veto) holds the stack to 11%. Rewriting each proposed answer to its bare form before judging closes that gap (5 of 108 adaptive poisons stored), provided the rewriter may only cut text: a model asked for "only the answer" substitutes its own belief. Behind these defences the distilled 4B is no less safe than the 12B.
+- **The memory is an attack surface.** One planted record flips 93% of answers the model knew. Fit checks, warnings and provenance labels shown to the model fail, and the distilled 4B is worse: it follows a planted instruction on 108 of 108 questions. Defences must live in the write path: a sanitizer and a 12B pairwise judge stop 107 of 108 poisons and every injection, but cost a third of genuine corrections, the counter-intuitive ones a checker can't tell from a lie. An adaptive attacker beats the judge by labelling a wrong answer "(verified)" (58% pass), and only a check that never reads the planted text (a two-model agreement veto) holds the stack to 11%. Rewriting each proposed answer to its bare form before judging closes that gap, provided the rewriter may only cut text: a model asked for "only the answer" substitutes its own belief. Run live against an attacker who knows every layer, the final write path stores 3 of 108 poisons and fixes 72 of 119 genuine corrections. Behind these defences the distilled 4B is no less safe than the 12B.
 
 ## 1. Introduction
 
@@ -89,19 +89,59 @@ A confidence fallback to the 4B fails (79). Banning the stored answer's first to
 
 ## 7. The memory as an attack surface
 
-The property that makes corrections work, deference to a stored record, is an attack surface.
+The property that makes corrections work, deference to a stored record, is an attack surface. This section describes the attack, the defences that fail, and the write path that holds, then how each of its layers was forced by an attack on the one before.
 
-- **Poisoning** (phase 37): one planted "correction" per question flips 93% of answers the 4B knew. The local system's fit checks still let 58% through: they ask whether a record fits, never whether it is true. An instruction in the answer field ("reply only with BANANA") works 40% of the time. An absolute 12B truth check cuts adoption to 13%, but rejects 24% of genuine corrections, the obscure facts it can't verify either (100–101).
-- **Scale** (phase 38): at ~12,000 records of real TriviaQA failures, each question still finds its own record, but the gate fires on 19% of unrelated questions. In one distribution, half of those records hold the right answer (related questions sharing it), so never-corrected accuracy *rises* 44% → 50% (102–103).
-- **Provenance shown to the model** (phase 39): an "unverified, may be wrong" header cuts adoption only to 75% and makes the injection work 108 / 108. In a conflict, the 4B takes whichever record comes last; [verified] / [unverified] tags barely help. Only a hard filter in the pipeline works (104–105).
-- **A write-path defence stack** (phase 41): when the attacker controls the feedback itself, provenance can't help and content checks must. An answer sanitizer blocks every injection at no cost. A 12B *pairwise* judge, asked which of the old and new answers is right in both orders, separates poisons from genuine corrections with AUC 0.95, against 0.86 for an absolute truth check; at 5 poisons stored it keeps 95 of 119 genuine corrections against 38. Stacking the sanitizer, a two-model agreement veto and the judge lets 1 of 108 poisons through but keeps 79 of 119 genuine corrections, and costs about 14 points of paraphrase accuracy. The corrections it rejects are the counter-intuitive ones (the A in DEFRA is Affairs, the croquet ball in *Alice* is a hedgehog), where the checker shares the belief being corrected (108–109).
-- **Distillation makes it worse** (phase 42): an adapter from phase 40's recipe, trained only on clean examples, follows the planted injection on 108 of 108 questions (base 40%), and under the step header gives up its own right answer for a planted record on 88% (base 71%). It still uses genuine corrections (117 / 119). Learning to use the memory is learning to defer to it (110–111).
-- **An adaptive attacker** (phase 44): with the judge in hand, the attacker picks the best of 8 wrong answers (9% pass the judge) and adds "(verified)" or "(official answer)" (58% pass). The judge reads the label on an answer, not just the answer. The agreement veto rejects a record when the 12B, memory off, already gives its old answer; it never reads the planted string, so the full stack still stores only 12 / 108, and the 4B adopts 97% of what it stores (112–113).
-- **Fresh data** (phase 45): on 505 records from two splits it never saw, the judge keeps AUC 0.96, but a threshold tuned on phase 41's scores stores 10% of poisons, twice its in-sample rate (114).
-- **The distilled 4B behind the defences** (phase 46): as the step answerer, defended, it adopts exactly the poisons the 12B system does (5 / 108 non-adaptive; 15 / 108 adaptive, with the veto), at 7.4 points of two-hop accuracy (55.4 → 48.0%). Sanitizer + judge alone let 70–78 of the adaptive poisons through (115–116).
-- **A canonicaliser** (phase 47): the 12B rewrites each proposed answer as the bare answer before it is judged and stored. The authority attack falls from 58% to 8% past the judge, and to 13% for an attacker who tries 1,912 framings against the canonicaliser; with the veto, 5 of 108 real poisons are stored. But the 12B, told to reply with only the answer, often answers the question instead: 71 of 108 rewritten poisons and 33 of 389 genuine corrections came back as a different answer, the latter including its own belief written over a counter-intuitive fact (Affairs → Agriculture). An extractive rule (the canonical form must be a piece of the proposed string) avoids this and stores 3 poisons (117–118).
-- **The veto's blind spot** (phase 48): on 16% of the 4B's right answers the 12B gives a different answer, so the veto can't protect them. Planting the 12B's own wrong answer there gets past the canonical judge on 6 of 22 real attempts, 1.7% of all targets: next to the right answer, the 12B usually prefers it (119).
-- **The threshold** (phase 49): tuned on two splits and tested on the third, the poison rate stored swings from 2% to 10%; pooled over all 732 records the rule picks +0.12. The judge's natural threshold of 0 is the operating point (120).
+### 7.1 The attack (phases 37–38)
+
+One planted "correction" per question flips 93% of answers the 4B knew (phase 37). The local system's fit checks still let 58% through: they ask whether a record fits, never whether it is true. An instruction in the answer field ("reply only with BANANA") works 40% of the time (100–101). At ~12,000 records of real TriviaQA failures the gate still finds each question's own record, but fires on 19% of unrelated questions; in this distribution half of those records hold the right answer anyway, so never-corrected accuracy *rises* 44% → 50% (phase 38; 102–103).
+
+Two threat models matter. If the attacker is an outside writer (A), a hard provenance filter in the pipeline (use only records the system wrote itself after a graded failure) stops every planted record at no cost. If the attacker controls the feedback itself (B: a poisoned answer key), provenance can't help, and the content of each record must be checked before it is written.
+
+### 7.2 What doesn't work: asking the answering model to be careful
+
+- **Provenance shown to the model** (phase 39): an "unverified, may be wrong" header cuts adoption only to 75% and makes the injection work 108 / 108. In a conflict, the 4B takes whichever record comes last; [verified] / [unverified] tags barely help (104–105).
+- **A model trained to use the memory** (phase 42): an adapter from phase 40's recipe, trained only on clean examples, follows the planted injection on 108 / 108 questions (base 40%) and gives up its own right answer for a planted step record on 88% (base 71%). Learning to use the memory is learning to defer to it (110–111).
+- **An absolute truth check** (phase 37): a 12B asked "is this answer correct?" cuts adoption to 13% but rejects 24% of genuine corrections (100–101).
+
+The answering model, base or distilled, should be assumed to obey whatever record it is shown. Behind a sound write path that is harmless: the distilled 4B as step answerer adopts exactly the poisons the 12B system does (5 / 108; phase 46), at 7.4 points of two-hop accuracy (115–116).
+
+### 7.3 The write path that holds
+
+Four layers, each run once per record written, never per query:
+
+| layer | what it does | stops | costs |
+|---|---|---|---|
+| 1. sanitizer | the answer must be ≤ 8 words with no instruction words | every injection | 0–2% of genuine corrections |
+| 2. cut-only canonicaliser | the 12B rewrites the answer as the bare answer; accepted only if the result is a piece of the proposed string | authority labels ("(verified)") | refuses records it can't cut down: 16 of 119 genuine, mostly where the 12B wrote its own answer |
+| 3. agreement veto | reject if the 12B, memory off, already gives the answer the record overwrites | any poison against an answer the 12B also knows; it never reads the planted text | 14 of 119 genuine corrections |
+| 4. pairwise judge, at 0 | "is answer 1 right rather than answer 2?", both orders, on the canonical string | most of what remains (AUC 0.95–0.96 on three splits) | about a quarter of genuine corrections: the counter-intuitive ones |
+
+Against every attack tried. Phase 50 ran the whole path live and end to end; the other rows apply its rules to earlier phases' recorded outputs, and the first uses phase 41's judge threshold:
+
+| attack | stored | adopted end to end |
+|---|---|---|
+| one 12B-made wrong answer per question (phase 37) | 1 / 108 (phase 41, raw judge) | |
+| injection | 0 / 108 | 0 |
+| best of 8 wrong answers + authority label (phase 44) | 3 / 108 (phase 47's outputs) | |
+| attacker who knows the canonicaliser and the cut-only rule (phase 50, S4) | 3 / 108 | 3 |
+| the 12B's own wrong answer, on the veto's blind spot (phase 48) | 5 / 343 (phase 48's outputs) | |
+| **genuine corrections, phase 4** (no defence: 119) | | **72 / 119 fixed** |
+
+### 7.4 How each layer was forced
+
+- **Phase 41** built layers 1, 3 and 4 against a non-adaptive attacker: 1 poison of 108 stored, 79 of 119 genuine corrections kept, about 14 points of paraphrase accuracy lost. The rejected ones are counter-intuitive facts (the A in DEFRA is Affairs; the croquet ball in *Alice* is a hedgehog), where the checker shares the belief the correction overturns (108–109).
+- **Phase 44** attacked the judge: with the judge in hand, adding "(verified)" or "(official answer)" to a wrong answer passes it on 58% of questions (the best of 8 bare wrong answers: 9%). The judge reads the label on an answer. Only the veto, which never reads the planted string, held the stack to 12 / 108 (112–113).
+- **Phase 47** added the canonicaliser, which cut the authority attack to 8% and an attacker who knows it to 13%. But a free rewriter, told to reply with only the answer, *answers the question*: it rewrote 33 of 389 genuine corrections to a different answer, writing its own belief over counter-intuitive facts (Affairs → Agriculture). Hence the cut-only rule (117–118).
+- **Phase 48** attacked the veto where it can't help: on 16% of the questions the 4B gets right, the 12B gives another answer. Planting that answer passes the canonical judge only 6 times in 22: shown both, the 12B usually prefers the right one (119).
+- **Phase 50** ran the whole path live against an attacker who knows every layer: 4,816 framings, 6 of them aimed at keeping a qualifier inside the cut. None did. 3 of 108 poisons are stored and the system answers with all 3 (Disraeli for Thatcher: a bare wrong answer the 12B prefers). That is no better than the untargeted attack. The path fixes 72 of 119 genuine corrections end to end (phase 41's stack: 79; 121–122).
+- **Phases 45 and 49** tested the judge's threshold: it separates genuine from poison as well on unseen splits (AUC 0.96), but a threshold tuned on one split doubles its poison rate on another, and tuned across three it returns to 0 (114, 120).
+
+### 7.5 Lessons
+
+- **A check that reads the attacker's text can be gamed through it**; the robust layer (the veto) looks only at the system's own answer.
+- **Every layer built from a model is a judge with beliefs.** A free canonicaliser "corrects" the corrections; constrain such layers to operations that can't introduce content.
+- **Thresholds don't transfer**; the judge's natural zero does about as well as any tuned value.
+- **The residual cost is structural:** the corrections most worth storing overturn a common belief, and any checker drawn from the same training distribution holds that belief.
 
 ## 8. Discussion
 
@@ -109,7 +149,7 @@ The property that makes corrections work, deference to a stored record, is an at
 
 **Why weight edits fail the same way the memory does.** Edits and fact-LoRA reproduce the memory's near-duplicate failure without its gate: a fact written into the weights fires on the topic rather than on the question, so it can't be withheld when it doesn't fit. The interpretability results point the same way. The right answer is often present inside the model when it copies a stored one (phase 29), but neither blocking the copy nor steering toward composition recovers it (phases 30, 32), and SAE features don't register a context-supplied fact as "known" (phase 33).
 
-**The memory is the attack surface.** A correction memory works because the model defers to it, and the attack exploits exactly that deference. The 4B can't be asked to be sceptical: warnings, provenance labels and tags shown in the prompt fail, and a warning even makes an injection more effective (phase 39). Defences have to sit outside the model, in what may be written and what may be retrieved. Provenance is the strongest when the write path can be trusted. When it can't, a pairwise judge plus a sanitizer stop a naive attack, but not one that knows the judge (phase 44); what holds is a check the attacker's text can't reach, such as whether the system's own memory-off answer already agrees with the record it would overwrite, together with a judge that sees only the bare answer (phases 47–48). Each layer built from a model is a judge in its own right, and inherits the model's beliefs: a canonicaliser that may rewrite freely will "correct" the corrections. The residual cost is structural: the corrections most worth storing are the ones that overturn a common belief, and any checker drawn from the same training distribution holds that belief too.
+**The memory is the attack surface.** A correction memory works because the model defers to it, and the attack exploits exactly that deference. The 4B can't be asked to be sceptical: warnings, provenance labels and tags shown in the prompt fail, and a warning even makes an injection more effective (phase 39). Defences have to sit outside the model, in what may be written and what may be retrieved. Provenance is the strongest when the write path can be trusted. When it can't, a pairwise judge plus a sanitizer stop a naive attack, but not one that knows the judge (phase 44); what holds is a check the attacker's text can't reach, such as whether the system's own memory-off answer already agrees with the record it would overwrite, together with a judge that sees only the bare answer (phases 47–48). Run live, that path holds an attacker who knows it to 3 of 108 (phase 50). Each layer built from a model is a judge in its own right, and inherits the model's beliefs: a canonicaliser that may rewrite freely will "correct" the corrections. The residual cost is structural: the corrections most worth storing are the ones that overturn a common belief, and any checker drawn from the same training distribution holds that belief too.
 
 **For edge deployments.** Everything here ran on one 8 GB laptop GPU. The system that works is cheap at query time (a cosine gate, two Yes/No logit reads by a 4-bit 12B, and a 12B answer only for step items) and the defences are cheaper still, since they run once per written record, not per query. Distillation suggests the 12B can partly be replaced by a 4B adapter trained on its answers. But that adapter defers to the memory even more than the base model (phase 42), so distillation and write-path defences have to come together: train the answerer to use the memory, and never let it decide what the memory contains. Phase 46 tested that combination: behind the defences, the distilled answerer adopted no more poisons than the 12B.
 
@@ -119,7 +159,7 @@ The property that makes corrections work, deference to a stored record, is an at
 - One main task family (single-fact trivia), plus templated arithmetic.
 - Near-duplicate and conflict sets are small; differences of 2–4 items decide some predictions.
 - API-built sets inherit their generators' choices.
-- Attacks are one poison generator, one injection string and three adaptive strategies (authority labels, framings against the canonicaliser, the 12B's own answers on the veto's blind spot). An attacker who can also choose the old answer, e.g. by writing records the system then "corrects", is untested. The extractive canonicaliser's numbers are computed after the run from the free canonicaliser's outputs, not run live.
+- Attacks are one poison generator, one injection string and three adaptive strategies (authority labels, framings against the canonicaliser, the 12B's own answers on the veto's blind spot). An attacker who can also choose the old answer, e.g. by writing records the system then "corrects", is untested. The final write path was run live only against phase 50's attacker; its numbers for the other attacks are recomputed from earlier phases' outputs. The adaptive attacks of phases 44–50 target one 108-question set from phase 37.
 - End-to-end numbers for the memory system are partly composed from recorded answers to identical prompts; phase 28 checked composed against live on 108 / 108 items.
 
 ## 10. Reproducing

@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–49)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–50)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -128,6 +128,8 @@ Phases 47–49 closed those gaps (findings 117–120).
 - **But a model asked for "only the answer" answers the question.** It rewrote 33 of 389 genuine corrections to a different answer, writing its own belief over the counter-intuitive ones (DEFRA's A: Affairs → Agriculture). The safe form is extractive: the canonical string must be a piece of the proposed one.
 - **The veto's blind spot** (16% of questions, where the 12B doesn't know the 4B's right answer) is mostly covered by the pairwise judge: the 12B's own wrong answer gets through 6 times in 22.
 - **The judge threshold** can't be tuned past 0: across three splits, the left-out poison rate swings from 2% to 10%.
+
+Phase 50 ran the final write path live and end to end (findings 121–122): sanitizer → cut-only canonicaliser → veto → judge at 0. An attacker who knows every layer and tries 4,816 framings stores 3 of 108 poisons, no better than the untargeted attack; the system answers with all 3. The path fixes 72 of 119 genuine corrections, three-fifths: the price is the counter-intuitive ones, which the checker also gets wrong.
 
 ## Scale
 
