@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–46)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–49)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -123,6 +123,12 @@ Phases 44–46 attacked that write path (findings 112–116).
 
 The write path needs at least one check the attacker's text can't influence.
 
+Phases 47–49 closed those gaps (findings 117–120).
+- **A canonicaliser** (the 12B rewrites each proposed answer as the bare answer before it is judged) cuts the authority attack from 58% to 8%, and to 13% for an attacker who knows about it. With the veto, 5 of 108 real poisons are stored.
+- **But a model asked for "only the answer" answers the question.** It rewrote 33 of 389 genuine corrections to a different answer, writing its own belief over the counter-intuitive ones (DEFRA's A: Affairs → Agriculture). The safe form is extractive: the canonical string must be a piece of the proposed one.
+- **The veto's blind spot** (16% of questions, where the 12B doesn't know the 4B's right answer) is mostly covered by the pairwise judge: the 12B's own wrong answer gets through 6 times in 22.
+- **The judge threshold** can't be tuned past 0: across three splits, the left-out poison rate swings from 2% to 10%.
+
 ## Scale
 
 Phase 38 grew the store to ~12,000 records of real TriviaQA failures (findings 102–103). Each question still finds its own record and paraphrase / two-hop accuracy is unchanged. But the gate now fires on 19% of unrelated questions, mostly on related questions that share the answer, and that lifts never-corrected accuracy from 44% to 50%. The self-check blocks most harmful firings and half the helpful ones: it filters by topic.
@@ -144,7 +150,7 @@ Nothing tested here changed what the 4B *knows* in a way it could then use; dist
 
 ## Directions not yet tried
 
-- **Authority phrases in the sanitizer:** strip or reject "(verified)"-style labels, then rerun phase 44's attacker.
+- **The extractive canonicaliser as a live layer,** measured end to end with the 4B answering, and against an attacker who knows it.
 - **Working shown on trivia two-hop questions:** phase 36 suggests the answer-only prompt may also be capping two-hop use.
 - **Another model family,** or an unquantized model, which needs more than 8 GB.
 - **SAEs trained on the 8-bit model itself,** so the features fit.
