@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–50
+# SUMMARY — reflective_ai, phases 1–51
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -91,6 +91,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **The veto's blind spot is narrow** (finding 119, phase 48). On 16% of targets the 12B doesn't know the 4B's right answer, so the veto can't protect them. Planting the 12B's own wrong answer there passes the canonical judge only 6 times in 22: shown both, the 12B usually prefers the right one. With an authority label and no canonicaliser, all 22 pass.
 - **The judge threshold stays at 0** (finding 120, phase 49). Tuned on two splits and tested on the third, the poison rate swings 2–10%; pooled over all three, the 5% rule picks +0.12.
 - **The final write path holds against an attacker who knows every layer, at three-fifths of genuine corrections** (findings 121–122, phase 50). Sanitizer → cut-only canonicaliser → veto → judge at 0, run live: 4,816 framings aimed at it store 3 of 108 poisons, no better than the untargeted authority attack, and the system answers with all 3. No qualifier survived the cut. It fixes 72 of 119 genuine corrections end to end (phase 41's stack: 79). The cut-only rule's refusals are mostly records the 12B rewrote with its own answer.
+- **Don't patch the refusals with a label list** (finding 123, phase 51). Falling back to a fixed list of known labels when the cut-only rule refuses buys back 6 genuine fixes (78) and lets in 6 more poisons (9 stored, 7 adopted): an attacker simply uses a label the list doesn't cover ("(definitive)", "(confirmed)"), and the fallback fires whenever the 12B disagrees, on poisons as on counter-intuitive truths. Punctuation-as-space normalisation is free: +1 genuine, no attack verdict changed.
 
 ### Scale (phase 38)
 

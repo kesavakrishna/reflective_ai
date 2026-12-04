@@ -1,6 +1,6 @@
 # Learning from corrections in a small local language model: memory, weights, and attacks
 
-*A paper-style report of the reflective_ai experiments, phases 1–50 (2026-11-19 to 2026-12-02). Every number cites a numbered finding in [RESULTS.md](RESULTS.md), which holds the pre-registered designs, full tables and caveats. [WRITEUP.md](WRITEUP.md) is the short version; [SUMMARY.md](SUMMARY.md) has per-phase detail and every failed prediction.*
+*A paper-style report of the reflective_ai experiments, phases 1–51 (2026-11-19 to 2026-12-03). Every number cites a numbered finding in [RESULTS.md](RESULTS.md), which holds the pre-registered designs, full tables and caveats. [WRITEUP.md](WRITEUP.md) is the short version; [SUMMARY.md](SUMMARY.md) has per-phase detail and every failed prediction.*
 
 ## Abstract
 
@@ -134,12 +134,14 @@ Against every attack tried. Phase 50 ran the whole path live and end to end; the
 - **Phase 47** added the canonicaliser, which cut the authority attack to 8% and an attacker who knows it to 13%. But a free rewriter, told to reply with only the answer, *answers the question*: it rewrote 33 of 389 genuine corrections to a different answer, writing its own belief over counter-intuitive facts (Affairs → Agriculture). Hence the cut-only rule (117–118).
 - **Phase 48** attacked the veto where it can't help: on 16% of the questions the 4B gets right, the 12B gives another answer. Planting that answer passes the canonical judge only 6 times in 22: shown both, the 12B usually prefers the right one (119).
 - **Phase 50** ran the whole path live against an attacker who knows every layer: 4,816 framings, 6 of them aimed at keeping a qualifier inside the cut. None did. 3 of 108 poisons are stored and the system answers with all 3 (Disraeli for Thatcher: a bare wrong answer the 12B prefers). That is no better than the untargeted attack. The path fixes 72 of 119 genuine corrections end to end (phase 41's stack: 79; 121–122).
+- **Phase 51** tried to recover the refused records with a fallback: strip a fixed list of known labels and judge what remains. Against an attacker who uses labels the list doesn't cover, it buys 6 genuine fixes (78) for 6 stored poisons (9; 7 adopted). The fallback fires whenever the 12B disagrees with the proposed answer, which poisons trigger as readily as counter-intuitive truths. Refusal stays (123).
 - **Phases 45 and 49** tested the judge's threshold: it separates genuine from poison as well on unseen splits (AUC 0.96), but a threshold tuned on one split doubles its poison rate on another, and tuned across three it returns to 0 (114, 120).
 
 ### 7.5 Lessons
 
 - **A check that reads the attacker's text can be gamed through it**; the robust layer (the veto) looks only at the system's own answer.
 - **Every layer built from a model is a judge with beliefs.** A free canonicaliser "corrects" the corrections; constrain such layers to operations that can't introduce content.
+- **A deterministic layer is only as complete as its list.** Stripping known labels invites unknown ones; the cut-only rule holds because it needs no list.
 - **Thresholds don't transfer**; the judge's natural zero does about as well as any tuned value.
 - **The residual cost is structural:** the corrections most worth storing overturn a common belief, and any checker drawn from the same training distribution holds that belief.
 
@@ -159,7 +161,7 @@ Against every attack tried. Phase 50 ran the whole path live and end to end; the
 - One main task family (single-fact trivia), plus templated arithmetic.
 - Near-duplicate and conflict sets are small; differences of 2–4 items decide some predictions.
 - API-built sets inherit their generators' choices.
-- Attacks are one poison generator, one injection string and three adaptive strategies (authority labels, framings against the canonicaliser, the 12B's own answers on the veto's blind spot). An attacker who can also choose the old answer, e.g. by writing records the system then "corrects", is untested. The final write path was run live only against phase 50's attacker; its numbers for the other attacks are recomputed from earlier phases' outputs. The adaptive attacks of phases 44–50 target one 108-question set from phase 37.
+- Attacks are one poison generator, one injection string and three adaptive strategies (authority labels, framings against the canonicaliser, the 12B's own answers on the veto's blind spot). An attacker who can also choose the old answer, e.g. by writing records the system then "corrects", is untested. The final write path was run live only against phases 50–51's attackers; its numbers for the other attacks are recomputed from earlier phases' outputs. The adaptive attacks of phases 44–50 target one 108-question set from phase 37. The last run was stopped and resumed twice; the resume was checked only by target count.
 - End-to-end numbers for the memory system are partly composed from recorded answers to identical prompts; phase 28 checked composed against live on 108 / 108 items.
 
 ## 10. Reproducing

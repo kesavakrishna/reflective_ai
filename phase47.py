@@ -29,7 +29,7 @@ def same_answer(q, a, b):
 
 def extractive(c, s):
     """The canonical form is a piece of the proposed string (it stripped a label, it didn't answer the question)."""
-    n = lambda x: re.sub(r"[^a-z0-9 ]", "", str(x).lower()).strip()  # noqa: E731
+    n = lambda x: " ".join(re.sub(r"[^a-z0-9]", " ", str(x).lower()).split())  # noqa: E731  (phase 51: "R.D." == "R D")
     return n(c) != "" and n(c) in n(s)
 
 
@@ -172,6 +172,7 @@ def analyze():
 
 def _selftest():
     assert extractive("Dutch", "Dutch (verified)") and not extractive("Aircraft carrier", "Patrol boat") and not extractive("", "x")
+    assert extractive("R.D. Wingfield", "R D WINGFIELD")
 
 
 if __name__ == "__main__":
