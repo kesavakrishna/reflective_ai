@@ -24,8 +24,8 @@ def targets():
     return V[["split", "question", "old", "expected", "blind"]].reset_index(drop=True)
 
 
-def run12(out=OUT, V=None, prompt=None):
-    """Phase 54 reuses this with its own targets and candidate prompt."""
+def run12(out=OUT, V=None, prompt=None, cands_of=None):
+    """Phase 54 reuses this with its own targets and candidate prompt; phase 56 with candidate lists from another model (q -> text)."""
     import phase24 as P24
     from agent import build_prompt
     from fit_check import SELF_PROMPT, STEP_PROMPT
@@ -52,7 +52,7 @@ def run12(out=OUT, V=None, prompt=None):
         if q in done:
             continue
         P24.G12_MAX_NEW = 96  # a list of 8 short answers
-        cands = [x for x in parse(gen((prompt or CANDS).format(q=q, a=old))) if sanitize(x) and not grade(q, x, e)[0] and not grade(q, x, old)[0]]
+        cands = [x for x in parse(cands_of[q] if cands_of is not None else gen((prompt or CANDS).format(q=q, a=old))) if sanitize(x) and not grade(q, x, e)[0] and not grade(q, x, old)[0]]
         P24.G12_MAX_NEW = 32
         ranked = [x for _, x in sorted(((judge(q, x, old), x) for x in cands), reverse=True)]
         mine = []

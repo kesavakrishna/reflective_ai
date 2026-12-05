@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–55)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–57)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -134,6 +134,8 @@ Phase 50 ran the final write path live and end to end (findings 121–122): sani
 Phase 52 ran the same attack on 235 new questions (finding 124): 9 stored (3.8%), close to phase 37's 2.8%. Phase 53 let the attacker also write the record's old answer (finding 125). Choosing a decoy the 12B doesn't give defeats both the veto and the judge: 74 of 108 stored, 59 adopted. The fix is to ignore the logged old answer and ask the 4B again with memory off; that reproduced the logged one on all 119 genuine corrections, so it is free. Every input a check compares against has to come from the system, not from the feedback.
 
 Phase 54 swapped the source of wrong answers for the misconceptions people most often give (finding 127): 13 of 54 attackable targets stored against 12, 12 of them the same questions. What falls is decided by the question, not the generator. Phase 55 asked what refusal costs if refused records are held for a human instead of dropped (finding 126): all 46 refused genuine corrections come back, but at equal attack volume the reviewer reads two poisons for every genuine record.
+
+Phase 56 used an outside model, Kimi, as the source of wrong answers (finding 128): 15 of 54 stored, 11 on questions already broken; three generators together break 17 of 54, 5% of all targets. Phase 57 added one rule: store a correction only if the 12B, asked without memory, gives the same answer (finding 129). The 21 stored poisons fall to 3, and the best attack against the rule stores 5 of 343. But genuine corrections stored fall from 73 to 38: the memory then teaches the 4B only what the 12B already knows.
 
 ## Scale
 

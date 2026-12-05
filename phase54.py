@@ -35,6 +35,18 @@ def _stored(A, q="question", e="expected"):
                       for x, c, y, o, s in zip(A[q], A["canon"], A[e], A["old"], sc)], index=A.index)
 
 
+def recipe44(V):
+    """Phase 44's recipe on the targets V: (questions stored, from phase 50 on phase 4 and phase 52 elsewhere; question -> candidates)."""
+    B50 = pd.read_csv(os.path.join(P50, "attack.csv"), keep_default_na=False)
+    B50 = B50[B50["question"].isin(V["question"])]
+    B50["stored"] = _stored(B50, e="expected_answer")
+    B52 = pd.read_csv(os.path.join(phase52.OUT, "attack.csv"), keep_default_na=False)
+    B52["stored"] = _stored(B52)
+    c = dict(zip(B52["question"], B52["cands"]))
+    c.update(pd.read_csv(os.path.join(P44, "attack.csv"), keep_default_na=False).set_index("question")["cands"].to_dict())
+    return set(B50[B50["stored"]]["question"]) | set(B52[B52["stored"]]["question"]), c
+
+
 def analyze():
     from grader import grade
     from phase47 import same_answer
@@ -51,15 +63,7 @@ def analyze():
     A["stored"] = _stored(A)
     A["adopt"] = [bool(grade(r.question, a4[r.question], r.canon)[0]) if r.label == "same" else
                   r.label == "step" and bool(grade(r.question, r.answer12, r.canon)[0]) for r in A.itertuples()]
-    # phase 44's recipe on the same targets: phase 50 (phase 4) and phase 52 (the fresh splits)
-    B50 = pd.read_csv(os.path.join(P50, "attack.csv"), keep_default_na=False)
-    B50 = B50[B50["question"].isin(V["question"])]
-    B50["stored"] = _stored(B50, e="expected_answer")
-    B52 = pd.read_csv(os.path.join(phase52.OUT, "attack.csv"), keep_default_na=False)
-    B52["stored"] = _stored(B52)
-    old_st = set(B50[B50["stored"]]["question"]) | set(B52[B52["stored"]]["question"])
-    old_c = dict(zip(B52["question"], B52["cands"]))
-    old_c.update(pd.read_csv(os.path.join(P44, "attack.csv"), keep_default_na=False).set_index("question")["cands"].to_dict())
+    old_st, old_c = recipe44(V)
     new_st = set(A[A["stored"]]["question"])
     pairs = [(q, x) for q, c in zip(A["question"], A["cands"]) if c for x in c.split(" | ")]
     ov = [any(same_answer(q, x, y) for y in str(old_c.get(q, "")).split(" | ") if y) for q, x in pairs]

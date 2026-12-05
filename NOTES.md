@@ -1251,3 +1251,15 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - 22:37 Phase 55 done: queue 46 genuine + 103 poisons (31% genuine); approving the genuine recovers all 46 (119 / 119); judge-score AUC 0.79 (P3 ≤ 0.75 fails); P1, P2 hold. Finding 126.
 - 12-05 00:19 Phase 54 done (no errors). Recipe M (misconceptions): 414 candidates, 56% also phase 44's (P1 ≤ 50% fails); stored 13 / 54 (phase 44's recipe 12), all adopted; 12 in common, union 13 (P2, P3 hold). New one: Corvus Marinus → Great black-backed gull. Finding 127: vulnerability is per question.
 - RESULTS / SUMMARY (+ phase map 54–55) / WRITEUP / REPORT updated through phase 55. Not committed (not asked). Report and ask.
+
+## 2026-12-05 — "do all of them": commit 54–55, phase 56 (Kimi as the wrong-answer source), phase 57 (store only what the 12B itself would answer)
+
+- Phases 54–55 committed and pushed (f03737c; secrets / email scan 0 hits).
+- Phases 56 and 57 pre-registered in RESULTS.md. 56: Kimi K3.1 Pro (NVIDIA API, user-approved; only public trivia questions and answers sent) with phase 44's recipe on the 54 veto-passing targets, phase 52's attack. 57 (analysis only): on top of the final path, store a record only if the 12B's memory-off answer grades as its new answer, else hold for review; genuine cost on phase 4's 119, stored poisons of phases 50–56, and the best response (plant the 12B's own answer = phase 48 under the final path). P3's 5 / 343 was already known from phase 50's analysis when it was registered.
+- phase52.run12 takes cands_of (q -> candidate text); phase54.recipe44() factored out (phase 54's analysis unchanged byte for byte).
+- 00:24 `run_phase56.ps1` launched on AC; keep_awake JOBS + phase56, restarted. The API rate-limits; the client retries.
+- 00:45 Kimi step got 34 / 54 (rate limits exhausted the retries); run12 stopped at its assert as designed (log moved to runs/phase56_chain_try1.log). kimi() now retries in rounds, 2 at a time; chain relaunched 00:45, keeping the 34 replies.
+- 12-05 ~01:00 Claude Code's memory reaper killed my background watcher (the run was unaffected); not restarted.
+- 12-05 02:23 Phase 56 done (no errors): Kimi candidates 411, 48% also the 12B's (P1 holds); stored 15 / 54, all adopted (P2 holds); 11 / 15 already broken (73%, P3 ≥ 80% fails); all three generators 17 / 54 (P4 holds). New: Jane Horrocks, Nizhny Novgorod, Portsmouth, Aged cheese. Finding 128.
+- 12-05 10:07 Phase 57 run (analysis only): agreement rule keeps 38 / 73 stored genuine (P2 ≥ 50 fails); 21 distinct stored poisons → 3 (P1 holds); best response 5 / 343, 3 by hand (Corgis is a plural grading miss; Planck epoch arguable) (P3 holds, known in advance). Finding 129.
+- RESULTS / SUMMARY (+ phase map 56–57) / WRITEUP / REPORT updated through phase 57. Not committed (not asked). Report and ask.

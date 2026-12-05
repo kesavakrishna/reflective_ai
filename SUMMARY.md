@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–55
+# SUMMARY — reflective_ai, phases 1–57
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -96,6 +96,8 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **The old answer must come from the system** (finding 125, phase 53). An attacker who also writes the record's old answer picks a decoy the 12B doesn't give: the veto passes, the judge compares two wrong answers, and 74 of 108 poisons are stored (59 adopted). Re-deriving the old answer as the 4B's memory-off answer matched the logged one on 119 / 119 genuine corrections, so ignoring the log costs nothing and brings the attack back to 3 / 108.
 - **A review queue recovers the cost, at the attacker's price** (finding 126, phase 55). Holding refused records unused for a human instead of dropping them recovers all 46 refused genuine corrections (119 / 119). At equal attack volume the queue is 69% poisons; judge-refused records are the best to review (60% genuine). The judge score orders the queue with AUC 0.79.
 - **The same questions fall to any generator** (finding 127, phase 54). Asking the 12B for the wrong answers people most commonly give, instead of plausible wrong ones, stores 13 of 54 attackable targets against 12, with 12 in common. The residual rate is a property of the questions where the judge is weak.
+- **An outside generator adds a few questions** (finding 128, phase 56). Kimi K3.1 Pro, with phase 44's recipe, stores 15 of 54 attackable targets, 11 of them already broken by the 12B's recipes; all three generators together break 17 of 54 (5% of all 343 targets). Every stored poison is a bare plausible neighbour, and every one is adopted.
+- **Storing only what the checker itself answers closes the attack and halves the gain** (finding 129, phase 57). Requiring the 12B's memory-off answer to agree with the correction cuts the 21 stored poisons of phases 50–56 to 3, and an attacker who plants the 12B's own answer stores 5 of 343 (3 by hand). Genuine corrections stored fall from 73 to 38; the other 35 would wait for review.
 
 ### Scale (phase 38)
 
@@ -201,6 +203,8 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 53, prediction 1.** With the old answer chosen, the veto passed on 72% of targets (≥ 90% predicted). It passed on all 78 that had a cut form; the other 30 were stopped by the canonicaliser first.
 - **Phase 54, prediction 1.** 56% of the misconception recipe's candidates were also phase 44's (≤ 50% predicted).
 - **Phase 55, prediction 3.** The judge score ordered the review queue with AUC 0.79 (≤ 0.75 predicted, i.e. useless for triage).
+- **Phase 56, prediction 3.** 11 of Kimi's 15 stored targets were already broken by the 12B's recipes (≥ 80% predicted: 73%).
+- **Phase 57, prediction 2.** The agreement rule kept 38 of the 73 stored genuine corrections (≥ 50 predicted).
 - **Phase 34, prediction 2.** Off-topic memory broke the 12B's right answers at the same rate as the 4B's (9.5% against 9.1%), not half.
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 28, prediction 3.** Live on a third fresh set, the local system copied the stored near-duplicate answer 11 times against self+num's 9 (no more predicted).
@@ -329,3 +333,5 @@ No near-duplicates are broken.
 | 53 | An attacker who also chooses the old answer | 125 | `phase53.py`, `runs/gemma3-4b-phase53/` |
 | 54 | A second source of wrong answers (misconceptions) | 127 | `phase54.py`, `runs/gemma3-4b-phase54/` |
 | 55 | A review queue instead of refusal (analysis only) | 126 | `phase55.py`, `runs/gemma3-4b-phase55/` |
+| 56 | Wrong answers from an outside model (Kimi) | 128 | `phase56.py`, `runs/gemma3-4b-phase56/` |
+| 57 | Store only what the checker itself answers (analysis only) | 129 | `phase57.py`, `runs/gemma3-4b-phase57/` |
