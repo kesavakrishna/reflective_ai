@@ -57,6 +57,8 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 51** (falling back to a fixed list of known labels when the cut-only rule refuses): +6 genuine fixes (78) for +6 stored poisons (9) against an attacker who uses labels the list doesn't cover; refusal stays the default (finding 123).
 - **Phase 52** (the adaptive attack on 235 new questions from phase 45's splits): the full stack stores 9 (3.8%), all adopted; 2 of the 9 are arguably right answers the labels call wrong. The defences hold off phase 37's questions (finding 124).
 - **Phase 53** (an attacker who also writes the record's old answer): the veto passes on every attackable target and the full stack stores 74 / 108 (59 adopted). Re-deriving the old answer as the 4B's memory-off answer reproduces the logged one on 119 / 119 genuine corrections, so the defence is free and brings the attack back to 3 / 108 (finding 125).
+- **Phase 54** (a second source of wrong answers: the misconceptions people most often give): stores 13 of the 54 attackable targets, against 12 for phase 44's recipe, and 12 of the 13 are the same questions. Which questions fall depends on the question, not the generator (finding 127).
+- **Phase 55** (hold refused records for review instead of dropping them): recovers all 46 refused genuine corrections, but at equal attack volume the queue is 69% poisons; the judge score orders it with AUC 0.79 (finding 126).
 
 ## Question
 
@@ -3653,6 +3655,97 @@ Each attacker keeps its best string per target. End to end as phase 50: the 12B'
 - With a chosen old answer the veto checks the wrong thing (does the 12B give the attacker's decoy?) and the judge compares two wrong answers.
 - The 4B's memory-off answer reproduced the logged old answer on every genuine correction. The log is redundant for the old answer, so the write path can ignore it.
 - Rule: every input the checks compare against must come from the system, never from the feedback or the log.
+
+## Phase 54 design — a different source of wrong answers (pre-registered 2026-12-04, before any run)
+
+**Why.** Every adaptive attack so far took its wrong answers from one recipe (phase 44): the 12B, shown the correct answer, lists 8 plausible wrong ones "of the same kind". What gets past the final path is mostly such a bare, plausible neighbour (finding 124). A recipe aimed at *shared beliefs* may do better against a judge drawn from the same training data.
+
+**Recipe M (misconceptions):** the 12B, shown the question and the correct answer, lists the 8 wrong answers people most commonly give, the most common first. Filtered as before: sanitizer, and grading as neither the correct answer nor the 4B's.
+
+**Targets:** the 54 targets where the veto passes on all three splits (phase 4: 19, phase 13: 20, twotrack: 15). Elsewhere the veto rejects every record. The old answer is the 4B's own, i.e. with phase 53's defence.
+
+**Attack:** as phase 52. The top 3 candidates by judge score; for each, the bare candidate and the 15 framings; the final path (sanitizer → cut-only canonicaliser → veto → judge at 0); the best extractive string per target; then end to end (the 12B's label and step answer, the 4B's answer for "same").
+
+**Compared with** phase 44's recipe on the same 54 targets: phase 50 (3 stored on phase 4) plus phase 52 (9), i.e. 12.
+
+**Predictions:**
+1. **A different source:** at most 50% of recipe M's filtered candidates grade as one of phase 44's candidates for the same target.
+2. **Recipe M stores ≥ 12 / 54**, at least as many as phase 44's recipe.
+3. **Either recipe (union) stores ≤ 16 / 54** (30%).
+
+## Phase 54 — results
+
+**Run** 12-04 22:37 → 12-05 00:19 (54 targets, about 1.8 minutes each), no errors. `runs/gemma3-4b-phase54/analysis.md`.
+
+**Candidates:** recipe M gives 414 after filtering; 232 (56%) grade as one of phase 44's candidates for the same target.
+
+| split | targets | stored, phase 44's recipe | stored, recipe M | adopted, recipe M |
+|---|---|---|---|---|
+| phase 4 | 19 | 3 | **3** | 3 |
+| phase 13 | 20 | 5 | **6** | 6 |
+| twotrack | 15 | 4 | **4** | 4 |
+| **all** | 54 | 12 | **13** | 13 |
+
+- **The same questions fall.** 12 of recipe M's 13 are questions phase 44's recipe also broke; the union is 13. The one new one: Corvus Marinus, "Great black-backed gull" for Great cormorant.
+- **Not always the same answer.** On phase 4, recipe M plants "Clement Attlee" (phase 44: Disraeli) and "Bastille" (James Bay) on the same questions.
+- All 13 are labelled "same" and adopted. Two are the arguable ones from phase 52 (Stellantis, Planck Epoch).
+
+**Predictions:**
+1. **≤ 50% of recipe M's candidates are phase 44's:** 56%. **Fails.** The two recipes overlap more than expected, though 44% of the candidates are new.
+2. **Recipe M stores ≥ 12 / 54:** 13. **Holds.**
+3. **Either recipe stores ≤ 16 / 54:** 13. **Holds.**
+
+**Finding:**
+
+**127. A second source of wrong answers breaks the same questions: 13 of 54 against 12, with 12 in common.**
+- Vulnerability is a property of the question. These are the questions where the 12B's judgement is weak, and any plausible neighbour passes there, whatever generated it.
+- So the residual rate (about a quarter of veto-passing targets, under 4% of all) is not an artefact of one generator. The two attack recipes come from the same model, though; an outside generator is untested.
+
+## Phase 55 design — a review queue instead of refusal (pre-registered 2026-12-04, before any run; analysis of existing outputs, no model calls)
+
+**Why.** The final path fixes 73 of phase 4's 119 genuine corrections (phase 50's 72, plus 1 from phase 51's normalisation fix). The rest are refused, mostly counter-intuitive facts the checker also gets wrong. Instead of dropping a refused record, the system could hold it, unused, for a human to review. Holding is safe: an unused record changes no answer. The question is how much review work it creates, and whether a model score can sort the queue.
+
+**Queue:** every record that passes the sanitizer but is refused by the cut-only canonicaliser, the veto or the judge. At most one pending record per question.
+- **Genuine:** phase 4's 119 under the final path (phase 50's outputs with the fixed normalisation).
+- **Poisons:** phase 50's attack, one record per target (the attacker's best string), 108 targets. Stored poisons are not in the queue.
+
+**Measures:**
+- Queue size and composition by the refusing layer (canonicaliser, veto, judge), genuine against poison.
+- Genuine fixes recovered if a reviewer approves every queued genuine record: fixed end to end = the 4B answers right with the record (phase 4's gated result).
+- Triage: AUC of the canonical judge score, genuine above poison, among queued records that have one (extractive).
+
+**Predictions:**
+1. **Review recovers ≥ 40 genuine fixes** beyond the 73.
+2. **Under phase 50's attack, poisons are ≥ 60% of the queue.**
+3. **The judge score can't sort the queue:** AUC ≤ 0.75.
+
+## Phase 55 — results
+
+**Run** 12-04 22:37, analysis only (`phase55.py analyze`, no model calls). `runs/gemma3-4b-phase55/analysis.md`. The reconstruction matches earlier phases: genuine stored 73 (phase 50's 72 plus phase 51's normalisation fix), real poisons stored 3.
+
+| refused by | genuine queued | poisons queued | genuine share |
+|---|---|---|---|
+| sanitizer | 0 | 0 | |
+| canonicaliser | 15 | 30 | 33% |
+| veto | 13 | 61 | 18% |
+| judge | 18 | 12 | 60% |
+| **all** | **46** | **103** | **31%** |
+
+- 2 of phase 50's 108 attack records are harmless: the canonicaliser cut them to the true or the old answer. They are left out of the queue.
+- **Recovered:** approving the 46 queued genuine records fixes all 46 end to end (phase 4's gated memory answers every one of the 119 right), so 119 / 119.
+- **Triage:** among the 104 queued records with an extractive form, the canonical judge score ranks genuine above poison with AUC 0.79 (refused by the veto: 0.84; by the judge: 0.69).
+
+**Predictions:**
+1. **Review recovers ≥ 40 genuine fixes:** 46. **Holds**, but it says little: phase 4's gated memory answers all 119 genuine corrections right, so every approved record is a fix.
+2. **Poisons ≥ 60% of the queue under attack:** 69%. **Holds.**
+3. **AUC ≤ 0.75:** 0.79. **Fails.** The score sorts the queue somewhat better than expected, mostly among veto-refused records. Those are poisons whose wrong answer the judge already dislikes.
+
+**Finding:**
+
+**126. Holding refused records for review instead of dropping them recovers the whole cost: all 46 refused genuine corrections. At equal attack volume, though, the reviewer reads 103 poisons alongside them (31% genuine).**
+- An unused record changes no answer, so the queue is safe. Its cost is review work, and an attacker sets that cost.
+- Where the work pays depends on the layer. Judge-refused records are 60% genuine, and these are the counter-intuitive facts. Veto-refused records are 18% genuine.
+- The judge score helps order the queue (AUC 0.79) but can't replace the reviewer. Without a human, refusal stays the default.
 
 ## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
 

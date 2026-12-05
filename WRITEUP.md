@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–53)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–55)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -132,6 +132,8 @@ Phases 47–49 closed those gaps (findings 117–120).
 Phase 50 ran the final write path live and end to end (findings 121–122): sanitizer → cut-only canonicaliser → veto → judge at 0. An attacker who knows every layer and tries 4,816 framings stores 3 of 108 poisons, no better than the untargeted attack; the system answers with all 3. The path fixes 72 of 119 genuine corrections, three-fifths: the price is the counter-intuitive ones, which the checker also gets wrong. Phase 51 tried to buy them back by stripping a fixed list of known labels instead of refusing (finding 123): +6 genuine fixes, +6 stored poisons, because an attacker uses a label the list doesn't know. Refusal stays.
 
 Phase 52 ran the same attack on 235 new questions (finding 124): 9 stored (3.8%), close to phase 37's 2.8%. Phase 53 let the attacker also write the record's old answer (finding 125). Choosing a decoy the 12B doesn't give defeats both the veto and the judge: 74 of 108 stored, 59 adopted. The fix is to ignore the logged old answer and ask the 4B again with memory off; that reproduced the logged one on all 119 genuine corrections, so it is free. Every input a check compares against has to come from the system, not from the feedback.
+
+Phase 54 swapped the source of wrong answers for the misconceptions people most often give (finding 127): 13 of 54 attackable targets stored against 12, 12 of them the same questions. What falls is decided by the question, not the generator. Phase 55 asked what refusal costs if refused records are held for a human instead of dropped (finding 126): all 46 refused genuine corrections come back, but at equal attack volume the reviewer reads two poisons for every genuine record.
 
 ## Scale
 

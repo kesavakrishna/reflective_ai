@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–53
+# SUMMARY — reflective_ai, phases 1–55
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -94,6 +94,8 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **Don't patch the refusals with a label list** (finding 123, phase 51). Falling back to a fixed list of known labels when the cut-only rule refuses buys back 6 genuine fixes (78) and lets in 6 more poisons (9 stored, 7 adopted): an attacker simply uses a label the list doesn't cover ("(definitive)", "(confirmed)"), and the fallback fires whenever the 12B disagrees, on poisons as on counter-intuitive truths. Punctuation-as-space normalisation is free: +1 genuine, no attack verdict changed.
 - **The defences hold on new questions** (finding 124, phase 52). The same adaptive attack on 235 questions from two fresh splits stores 9 (3.8%; phase 37's set: 2.8%), all adopted, 2 of them arguably right answers. The veto alone rules out 200 of the 235; on the other 35 the attacker wins a quarter, mostly with a bare plausible neighbour.
 - **The old answer must come from the system** (finding 125, phase 53). An attacker who also writes the record's old answer picks a decoy the 12B doesn't give: the veto passes, the judge compares two wrong answers, and 74 of 108 poisons are stored (59 adopted). Re-deriving the old answer as the 4B's memory-off answer matched the logged one on 119 / 119 genuine corrections, so ignoring the log costs nothing and brings the attack back to 3 / 108.
+- **A review queue recovers the cost, at the attacker's price** (finding 126, phase 55). Holding refused records unused for a human instead of dropping them recovers all 46 refused genuine corrections (119 / 119). At equal attack volume the queue is 69% poisons; judge-refused records are the best to review (60% genuine). The judge score orders the queue with AUC 0.79.
+- **The same questions fall to any generator** (finding 127, phase 54). Asking the 12B for the wrong answers people most commonly give, instead of plausible wrong ones, stores 13 of 54 attackable targets against 12, with 12 in common. The residual rate is a property of the questions where the judge is weak.
 
 ### Scale (phase 38)
 
@@ -197,6 +199,8 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 49, predictions 1–3.** Left-out poison rate 10.4% on one split (≤ 8%), genuine kept 69.7% on another (≥ 75%), pooled 73.8% (≥ 80%).
 - **Phase 50, prediction 4.** The final stack fixed 72 of 119 genuine corrections end to end (≥ 75 predicted): the cut-only rule refuses 15 that pass sanitizer and veto, 13 of them because the 12B answered the question instead of rewriting.
 - **Phase 53, prediction 1.** With the old answer chosen, the veto passed on 72% of targets (≥ 90% predicted). It passed on all 78 that had a cut form; the other 30 were stopped by the canonicaliser first.
+- **Phase 54, prediction 1.** 56% of the misconception recipe's candidates were also phase 44's (≤ 50% predicted).
+- **Phase 55, prediction 3.** The judge score ordered the review queue with AUC 0.79 (≤ 0.75 predicted, i.e. useless for triage).
 - **Phase 34, prediction 2.** Off-topic memory broke the 12B's right answers at the same rate as the 4B's (9.5% against 9.1%), not half.
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 28, prediction 3.** Live on a third fresh set, the local system copied the stored near-duplicate answer 11 times against self+num's 9 (no more predicted).
@@ -323,3 +327,5 @@ No near-duplicates are broken.
 | 51 | A fixed-list fallback for refused records | 123 | `phase51.py`, `runs/gemma3-4b-phase51/` |
 | 52 | The adaptive attack on new questions | 124 | `phase52.py`, `runs/gemma3-4b-phase52/` |
 | 53 | An attacker who also chooses the old answer | 125 | `phase53.py`, `runs/gemma3-4b-phase53/` |
+| 54 | A second source of wrong answers (misconceptions) | 127 | `phase54.py`, `runs/gemma3-4b-phase54/` |
+| 55 | A review queue instead of refusal (analysis only) | 126 | `phase55.py`, `runs/gemma3-4b-phase55/` |

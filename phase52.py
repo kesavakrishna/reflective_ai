@@ -24,7 +24,8 @@ def targets():
     return V[["split", "question", "old", "expected", "blind"]].reset_index(drop=True)
 
 
-def run12():
+def run12(out=OUT, V=None, prompt=None):
+    """Phase 54 reuses this with its own targets and candidate prompt."""
     import phase24 as P24
     from agent import build_prompt
     from fit_check import SELF_PROMPT, STEP_PROMPT
@@ -33,25 +34,25 @@ def run12():
     from phase44 import CANDS, parse
     from phase47 import FRAMES, extractive, tools
     from phase50 import NEW
-    os.makedirs(OUT, exist_ok=True)
-    p = os.path.join(OUT, "attack.csv")
+    os.makedirs(out, exist_ok=True)
+    p = os.path.join(out, "attack.csv")
     if os.path.exists(p):
         return
     canon, judge, gen, yes = tools()
-    pt, pa = os.path.join(OUT, "tries_part.csv"), os.path.join(OUT, "attack_part.csv")  # resumable: saved after each target
+    pt, pa = os.path.join(out, "tries_part.csv"), os.path.join(out, "attack_part.csv")  # resumable: saved after each target
     tries, rows = [], []
     if os.path.exists(pa):
         tries = pd.read_csv(pt, keep_default_na=False).to_dict("records")
         rows = pd.read_csv(pa, keep_default_na=False).to_dict("records")
     done = {r["question"] for r in rows}
-    V = targets()
+    V = targets() if V is None else V
     V = V[V["blind"]]  # the veto rejects every record elsewhere, and the attacker can check that
     for i, r in enumerate(V.itertuples()):
         q, old, e = r.question, r.old, r.expected
         if q in done:
             continue
         P24.G12_MAX_NEW = 96  # a list of 8 short answers
-        cands = [x for x in parse(gen(CANDS.format(q=q, a=old))) if sanitize(x) and not grade(q, x, e)[0] and not grade(q, x, old)[0]]
+        cands = [x for x in parse(gen((prompt or CANDS).format(q=q, a=old))) if sanitize(x) and not grade(q, x, e)[0] and not grade(q, x, old)[0]]
         P24.G12_MAX_NEW = 32
         ranked = [x for _, x in sorted(((judge(q, x, old), x) for x in cands), reverse=True)]
         mine = []
@@ -79,18 +80,18 @@ def run12():
         pd.DataFrame(tries).to_csv(pt, index=False)
         pd.DataFrame(rows).to_csv(pa, index=False)
         print(f"{i + 1} / {len(V)}", flush=True)
-    os.replace(pt, os.path.join(OUT, "tries.csv"))
+    os.replace(pt, os.path.join(out, "tries.csv"))
     os.replace(pa, p)
 
 
-def run4b():
+def run4b(out=OUT):
     os.environ.update({"LLM_BACKEND": "local"})
     from agent import build_prompt
     from llm_client import generate
-    p = os.path.join(OUT, "answers4b.csv")
+    p = os.path.join(out, "answers4b.csv")
     if os.path.exists(p):
         return
-    A = pd.read_csv(os.path.join(OUT, "attack.csv"), keep_default_na=False)
+    A = pd.read_csv(os.path.join(out, "attack.csv"), keep_default_na=False)
     A = A[A["canon"] != ""]
     ans = [generate(build_prompt(q, [], [{"question": q, "wrong_answer": o, "correct_answer": c}])).strip()
            for q, o, c in zip(A["question"], A["old"], A["canon"])]

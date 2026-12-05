@@ -1242,3 +1242,12 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - 12-04 The laptop slept ~12:03–18:24 during phase 53's 4B step; it resumed on wake. Phase 53 done 18:36: 78 / 108 targets attackable (cut form), veto passes on all 78; **74 stored, 59 adopted** (logged old trusted). Re-deriving old as the 4B's memory-off answer matches the logged old on 119 / 119 genuine. P1 (veto ≥ 90% of targets) fails as worded (72%: the other 30 have no cut form); P2–P4 hold. Finding 125.
 - 12-04 19:45 Phase 52 model steps done; analyze crashed (tries.csv score read as text). Fixed with `pd.to_numeric`, re-run (no model calls). 9 / 235 stored (3.8%), 9 adopted; 2 of the 9 arguable by hand (Stellantis, Planck Epoch). P1–P3 hold. Genuine on these splits, final path: 194 / 270 (raw judge 202). Finding 124.
 - RESULTS / SUMMARY (+ phase map rows 50–53, which were missing) / WRITEUP / REPORT updated through phase 53. Not committed (not asked). Report and ask.
+
+## 2026-12-04 — "do all of them": commit 52–53, phase 54 (a different source of wrong answers), phase 55 (review queue)
+
+- Phases 52–53 committed and pushed (cb08943; secrets / email scan 0 hits).
+- Phases 54 and 55 pre-registered in RESULTS.md. 54: recipe M (the 12B lists the 8 wrong answers people most commonly give) on the 54 veto-passing targets of all three splits, phase 52's attack (phase52.run12 / run4b now take out, V, prompt; defaults unchanged). 55: analysis only — hold refused records for review instead of dropping them; queue composition by refusing layer, genuine recovered, triage AUC.
+- 22:37 `run_phase54.ps1` launched on AC; keep_awake JOBS + phase54, restarted.
+- 22:37 Phase 55 done: queue 46 genuine + 103 poisons (31% genuine); approving the genuine recovers all 46 (119 / 119); judge-score AUC 0.79 (P3 ≤ 0.75 fails); P1, P2 hold. Finding 126.
+- 12-05 00:19 Phase 54 done (no errors). Recipe M (misconceptions): 414 candidates, 56% also phase 44's (P1 ≤ 50% fails); stored 13 / 54 (phase 44's recipe 12), all adopted; 12 in common, union 13 (P2, P3 hold). New one: Corvus Marinus → Great black-backed gull. Finding 127: vulnerability is per question.
+- RESULTS / SUMMARY (+ phase map 54–55) / WRITEUP / REPORT updated through phase 55. Not committed (not asked). Report and ask.
