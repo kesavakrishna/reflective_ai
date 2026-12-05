@@ -50,5 +50,7 @@ def _grade_one(answer, expected):
             return abs(ans_num - exp_num) <= 0.05, "numeric"
         return round(ans_num) == round(exp_num), "numeric"  # integer → exact
     # Whole-word containment: plain substring let short aliases match inside other words ("oman" in "roman").
-    pattern = r"(?<!\w)" + re.escape(_normalize(expected)) + r"(?!\w)"
+    # Phase 59: a plural of the expected answer counts ("Corgis" for "Corgi"); not for short ones ("US" in "uses").
+    e = _normalize(expected)
+    pattern = r"(?<!\w)" + re.escape(e) + (r"(?:e?s)?" if len(e) >= 4 else "") + r"(?!\w)"
     return re.search(pattern, _normalize(answer)) is not None, "string_match"

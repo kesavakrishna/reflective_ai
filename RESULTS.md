@@ -61,6 +61,8 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 55** (hold refused records for review instead of dropping them): recovers all 46 refused genuine corrections, but at equal attack volume the queue is 69% poisons; the judge score orders it with AUC 0.79 (finding 126).
 - **Phase 56** (wrong answers from an outside model, Kimi K3.1 Pro): stores 15 of 54, 11 of them on questions the 12B's recipes already broke; all three generators together break 17 of 54 (finding 128).
 - **Phase 57** (store only when the 12B's own memory-off answer agrees): stored poisons from every attack fall from 21 to 3, and the best response stores 5 / 343, but genuine corrections stored fall from 73 to 38 (finding 129).
+- **Phase 58** (the combined policy: store what the 12B agrees with, hold the rest for review): 38 genuine and 1 poison stored at once; the queue is 44% genuine and the judge score orders it with AUC 0.88; a perfect reviewer brings genuine fixes to 119 / 119 (finding 130).
+- **Phase 59** (the grader counts plurals): 17 of 33,418 saved answer rows flip, 4 distinct, all true plurals; in phases 47–57 no stored or adopted count moves by more than 1 (finding 131).
 
 ## Question
 
@@ -3833,6 +3835,93 @@ Each attacker keeps its best string per target. End to end as phase 50: the 12B'
 **129. Requiring the checker's own answer to agree cuts stored poisons from 21 to 3 across every attack, and caps the best response at 5 of 343 (3 by hand); it also halves genuine corrections stored (73 → 38).**
 - The rule turns the memory into "teach the 4B only what the 12B already knows": no correction can overturn the checker's belief. Its value is as a triage rule: agreeing records are stored at once, the rest go to review (phase 55), where 35 of the 73 genuine now wait.
 - Without a reviewer, the choice is between the final path (73 genuine; 17 of 54 veto-passing targets broken by three generators) and this rule (38 genuine, 3–5 of 343).
+
+## Phase 58 design — the combined policy: store what the checker agrees with, review the rest (pre-registered 2026-12-05, before any run; analysis of existing outputs, no model calls)
+
+**Why.** Phases 55 and 57 each measured half of one policy:
+- A record that passes the final path *and* agrees with the 12B's memory-off answer is stored at once.
+- Every other record that passes the sanitizer is held, unused, for a human reviewer.
+
+**Data:** phase 4's 119 genuine corrections; phase 50's attack on phase 4's 108 targets, one record per target (the attacker's best string). Also the strongest attacker on the 19 veto-passing phase 4 targets: for each, any of the three generators' best record (phases 50, 54, 56).
+
+**Measures:** stored at once (genuine, poisons); queue size and genuine share; genuine fixed with a perfect reviewer; triage AUC of the canonical judge score in the queue.
+
+**Known in advance:** the counts are arithmetic on phases 55 and 57 (genuine stored at once 38, queue genuine 81). Only the queue's poison side under the combined rule and the triage AUC are new.
+
+**Predictions:**
+1. **The queue is ≥ 40% genuine** under phase 50's attack (phase 55's refusal-only queue: 31%).
+2. **Triage AUC ≥ 0.75** (phase 55: 0.79).
+3. **Poisons stored at once ≤ 1 of 108** with phase 50's attacker, and **≤ 2 of 19** with any of the three generators.
+
+## Phase 59 design — the grader treats plurals as the same answer (pre-registered 2026-12-05, before any run)
+
+**Why.** The grader requires the expected answer as a whole word in the given one, so "Corgis" fails against "Corgi" (phase 57's best response counted it as a poison).
+
+**Fix (`grader.py`):** after the expected answer, an optional plural ending ("s" or "es") is allowed, when the normalised expected answer is at least 4 characters long. The length limit keeps "US" from matching "uses".
+
+**Re-check:**
+- **Every saved (question, answer, expected_answer) row** in `runs/`, graded with the old and the new rule: the flips per file, and the share of all graded rows that flip. A random sample of 30 flips is checked by hand.
+- **The analyses of phases 47–57** are re-run with the fix and compared with the committed ones line by line. The committed analyses stay as run (they are restored afterwards); phase 59's report lists what changed.
+
+**Predictions:**
+1. **≤ 0.5% of graded rows flip.**
+2. **≥ 80% of the hand-checked flips are right** (a true plural of the expected answer).
+3. **No headline count in phases 47–57 moves by more than 2.**
+
+## Phase 58 — results
+
+**Run** 12-05 10:35, analysis only (`phase58.py analyze`, no model calls, with the grader before phase 59's fix). `runs/gemma3-4b-phase58/analysis.md`.
+
+| | genuine (phase 4's 119) | poisons (phase 50's attack, 108 targets) |
+|---|---|---|
+| stored at once | **38** | **1** (Enterprise) |
+| queued for review | 81 | 105 |
+| harmless, left out | | 2 |
+
+- **Queue:** 186 records, **44% genuine** (phase 55's refusal-only queue: 31%). With a perfect reviewer, 119 / 119 genuine fixed.
+- **Triage:** the canonical judge score ranks queued genuine above queued poisons with AUC **0.88** (66 genuine and 75 poisons with an extractive form). The 35 genuine records the agreement rule moved into the queue had already passed the judge, so they sit at the top.
+- **Any of three generators** on the 19 veto-passing phase 4 targets: stored at once on 1, the same question each time (Enterprise for Alamo).
+
+**Predictions:**
+1. **Queue ≥ 40% genuine:** 44%. **Holds.**
+2. **Triage AUC ≥ 0.75:** 0.88. **Holds.**
+3. **Stored at once ≤ 1 / 108 and ≤ 2 / 19:** 1 and 1. **Holds.**
+
+**Finding:**
+
+**130. The combined policy stores 38 genuine corrections and 1 poison at once, and queues the rest for review: 44% of the queue is genuine, and the judge score puts most of it first (AUC 0.88).**
+- With a reviewer, every genuine correction is recovered, and the only attack that gets through on its own is the 12B's own wrong belief.
+- The reviewer's work is set by the attacker's volume. Ordering by judge score means a reviewer who stops early mostly loses poisons.
+
+## Phase 59 — results
+
+**Run** 12-05 10:40–10:55 (`phase59.py flips`, `rerun`, `analyze`; no model calls). `runs/gemma3-4b-phase59/`.
+
+**The fix** (`grader.py`): an optional "s" or "es" after an expected answer of at least 4 characters. "Corgis" = Corgi, "Glasses" = Glass; "uses" ≠ US.
+
+**Saved rows:** 33,418 rows with an answer and an expected answer, in 276 files. **17 flip (0.05%)**, all from wrong to right, 4 distinct: Husbands (Husband), Corgis (Corgi), Flamingos (Flamingo), Davits (Davit). All 4 are true plurals. 9 of the 17 are in phase 34's files (memory-off and memory-on answers to the same held-out questions).
+
+**Phases 47–57's analyses**, re-run and diffed against the committed versions, which were then restored. A control re-run with the old grader separates the plural rule from other drift. The control shows phase 51's punctuation fix in phases 47 and 50, which were committed before it: 272 → 273 genuine kept, and phase 50's stored count 72 → 73 (fixed end to end stays 72). Due to the plural rule alone:
+
+| phase | measure | before | after |
+|---|---|---|---|
+| 47 | S3 real poisons stored, free canonicaliser (+ veto) | 11 (5) | 10 (4) |
+| 48 | phase 4 real poisons / canonical judge > 0 / suffix > 0 | 8 / 3 / 8 | 7 / 2 / 7 |
+| 48 | all splits, same | 22 / 6 / 22 | 21 / 5 / 21 |
+| 50, 57 | blind-spot attacker / best response under the final path | 5 / 343 | 4 / 343 |
+| 54 | recipe M candidates grading as phase 44's | 232 (56%) | 235 (57%) |
+
+Phases 49, 51–53, 55 and 56 don't change. The changes in phases 48, 50 and 57 are the one Corgis record; phase 47's is one record (not identified); phase 54's are three candidates that are plurals of phase 44's.
+
+**Predictions:**
+1. **≤ 0.5% of rows flip:** 0.05%. **Holds.**
+2. **≥ 80% of hand-checked flips are right:** 4 / 4 distinct (fewer than the 30 planned, because only 4 exist). **Holds.**
+3. **No headline count moves by more than 2:** phase 54's overlap count moves by 3 (232 → 235). **Fails as worded.** Every stored and adopted count moves by 1 at most.
+
+**Finding:**
+
+**131. Counting plurals as the same answer changes almost nothing: 17 of 33,418 saved verdicts (4 distinct answers, all true plurals), and in the attack phases only the one Corgis record (best response 5 → 4 of 343).**
+- The grader stays deterministic. The fix applies from phase 59 on; the committed analyses stay as run, and this section lists what would change.
 
 ## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
 

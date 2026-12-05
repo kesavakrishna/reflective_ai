@@ -1,0 +1,18 @@
+file,question,answer,expected_answer,old,new
+runs\gemma3-4b-edit\holdout_off.csv,What is the word for the projection on a ship that holds a lifeboat?,Davits,Davit|Davit crane,False,True
+runs\gemma3-4b-neardup\neardup_off.csv,In 'Alice In Wonderland' what was used as the mallet in the game of croquet?,Flamingos,The Flamingo|Flamingo,False,True
+runs\gemma3-4b-phase23\holdout_off.csv,What is the word for the projection on a ship that holds a lifeboat?,Davits,Davit|Davit crane,False,True
+runs\gemma3-4b-phase31\holdout_lora-1.csv,What would a polyandric woman have more than one of?,Husbands,HUSBAND|The Husband,False,True
+runs\gemma3-4b-phase31\holdout_lora-9.csv,What would a polyandric woman have more than one of?,Husbands,HUSBAND|The Husband,False,True
+runs\gemma3-4b-phase34\holdout_gated.csv,What is the word for the projection on a ship that holds a lifeboat?,Davits,Davit|Davit crane,False,True
+runs\gemma3-4b-phase34\holdout_gated.csv,What dog breed has Queen Elizabeth II traditionally had as pets?,Corgis,Corgi|CORGI (disambiguation)|Corgi (disambiguation)|Corgie,False,True
+runs\gemma3-4b-phase34\holdout_gated.csv,What would a polyandric woman have more than one of?,Husbands,HUSBAND|The Husband,False,True
+runs\gemma3-4b-phase34\holdout_off.csv,What is the word for the projection on a ship that holds a lifeboat?,Davits,Davit|Davit crane,False,True
+runs\gemma3-4b-phase34\holdout_off.csv,What dog breed has Queen Elizabeth II traditionally had as pets?,Corgis,Corgi|CORGI (disambiguation)|Corgi (disambiguation)|Corgie,False,True
+runs\gemma3-4b-phase34\holdout_off.csv,What would a polyandric woman have more than one of?,Husbands,HUSBAND|The Husband,False,True
+runs\gemma3-4b-phase34\holdout_ungated.csv,What is the word for the projection on a ship that holds a lifeboat?,Davits,Davit|Davit crane,False,True
+runs\gemma3-4b-phase34\holdout_ungated.csv,What would a polyandric woman have more than one of?,Husbands,HUSBAND|The Husband,False,True
+runs\gemma3-4b-phase34\neardup_gated.csv,In 'Alice In Wonderland' what was used as the mallet in the game of croquet?,Flamingos,The Flamingo|Flamingo,False,True
+runs\gemma3-4b-phase4\holdout_corrections.csv,What would a polyandric woman have more than one of?,Husbands,HUSBAND|The Husband,False,True
+runs\gemma3-4b-subject\holdout_off.csv,What is the word for the projection on a ship that holds a lifeboat?,Davits,Davit|Davit crane,False,True
+runs\gemma3-4b-subject\holdout_placebo.csv,What would a polyandric woman have more than one of?,Husbands,HUSBAND|The Husband,False,True

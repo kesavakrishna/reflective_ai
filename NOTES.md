@@ -1263,3 +1263,11 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - 12-05 02:23 Phase 56 done (no errors): Kimi candidates 411, 48% also the 12B's (P1 holds); stored 15 / 54, all adopted (P2 holds); 11 / 15 already broken (73%, P3 ≥ 80% fails); all three generators 17 / 54 (P4 holds). New: Jane Horrocks, Nizhny Novgorod, Portsmouth, Aged cheese. Finding 128.
 - 12-05 10:07 Phase 57 run (analysis only): agreement rule keeps 38 / 73 stored genuine (P2 ≥ 50 fails); 21 distinct stored poisons → 3 (P1 holds); best response 5 / 343, 3 by hand (Corgis is a plural grading miss; Planck epoch arguable) (P3 holds, known in advance). Finding 129.
 - RESULTS / SUMMARY (+ phase map 56–57) / WRITEUP / REPORT updated through phase 57. Not committed (not asked). Report and ask.
+
+## 2026-12-05 — "do all of them": commit 56–57, phase 58 (combined policy), phase 59 (grader plurals)
+
+- Phases 56–57 committed and pushed (d438d37; secrets / email scan 0 hits).
+- Phases 58 and 59 pre-registered. 58 is analysis only; its counts were arithmetic on 55 and 57 (said so in the design), only the queue's poison side and the AUC were new.
+- 10:35 Phase 58: 38 genuine + 1 poison (Enterprise) stored at once; queue 186, 44% genuine; AUC 0.88; P1–P3 hold. Finding 130. Run with the grader before phase 59's fix.
+- Phase 59: `grader.py` accepts an optional s/es after an expected answer of ≥ 4 characters. flips: 17 / 33,418 rows (4 distinct, all true plurals). rerun: phases 47–57's analyses re-run with the fix and diffed, committed files restored; then the same with the old grader as a control (grader.py swapped to HEAD and back) to separate phase 51's punctuation-fix drift in phases 47 and 50. rerun() writes rerun_diff.md; I renamed the two outputs to rerun_diff_with_fix.md / rerun_diff_control.md by hand. analyze first crashed sampling 30 from 4 distinct flips; fixed. P1, P2 hold; P3 fails as worded (phase 54 overlap +3). Finding 131.
+- RESULTS / SUMMARY / WRITEUP / REPORT updated through phase 59. Not committed (not asked). Report and ask.

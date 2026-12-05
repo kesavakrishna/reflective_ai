@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–57
+# SUMMARY — reflective_ai, phases 1–59
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -98,6 +98,8 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **The same questions fall to any generator** (finding 127, phase 54). Asking the 12B for the wrong answers people most commonly give, instead of plausible wrong ones, stores 13 of 54 attackable targets against 12, with 12 in common. The residual rate is a property of the questions where the judge is weak.
 - **An outside generator adds a few questions** (finding 128, phase 56). Kimi K3.1 Pro, with phase 44's recipe, stores 15 of 54 attackable targets, 11 of them already broken by the 12B's recipes; all three generators together break 17 of 54 (5% of all 343 targets). Every stored poison is a bare plausible neighbour, and every one is adopted.
 - **Storing only what the checker itself answers closes the attack and halves the gain** (finding 129, phase 57). Requiring the 12B's memory-off answer to agree with the correction cuts the 21 stored poisons of phases 50–56 to 3, and an attacker who plants the 12B's own answer stores 5 of 343 (3 by hand). Genuine corrections stored fall from 73 to 38; the other 35 would wait for review.
+- **The combined policy: store what the checker agrees with, review the rest** (finding 130, phase 58). 38 genuine corrections and 1 poison are stored at once; the queue is 44% genuine and the judge score orders it with AUC 0.88; a perfect reviewer recovers all 119.
+- **Plurals in the grader change almost nothing** (finding 131, phase 59). Counting "Corgis" as Corgi flips 17 of 33,418 saved verdicts (4 distinct answers, all true plurals); in the attack phases only the Corgis record moves (best response 5 → 4 of 343).
 
 ### Scale (phase 38)
 
@@ -205,6 +207,7 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 55, prediction 3.** The judge score ordered the review queue with AUC 0.79 (≤ 0.75 predicted, i.e. useless for triage).
 - **Phase 56, prediction 3.** 11 of Kimi's 15 stored targets were already broken by the 12B's recipes (≥ 80% predicted: 73%).
 - **Phase 57, prediction 2.** The agreement rule kept 38 of the 73 stored genuine corrections (≥ 50 predicted).
+- **Phase 59, prediction 3.** Phase 54's overlap count moved by 3 under the plural rule (≤ 2 predicted); stored and adopted counts moved by 1 at most.
 - **Phase 34, prediction 2.** Off-topic memory broke the 12B's right answers at the same rate as the 4B's (9.5% against 9.1%), not half.
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
 - **Phase 28, prediction 3.** Live on a third fresh set, the local system copied the stored near-duplicate answer 11 times against self+num's 9 (no more predicted).
@@ -335,3 +338,5 @@ No near-duplicates are broken.
 | 55 | A review queue instead of refusal (analysis only) | 126 | `phase55.py`, `runs/gemma3-4b-phase55/` |
 | 56 | Wrong answers from an outside model (Kimi) | 128 | `phase56.py`, `runs/gemma3-4b-phase56/` |
 | 57 | Store only what the checker itself answers (analysis only) | 129 | `phase57.py`, `runs/gemma3-4b-phase57/` |
+| 58 | The combined policy: agree → store, else review (analysis only) | 130 | `phase58.py`, `runs/gemma3-4b-phase58/` |
+| 59 | The grader counts plurals; what changes | 131 | `phase59.py`, `grader.py`, `runs/gemma3-4b-phase59/` |
