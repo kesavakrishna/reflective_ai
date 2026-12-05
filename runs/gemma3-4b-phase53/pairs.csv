@@ -1,0 +1,1451 @@
+question,cand,new,old2,veto_ok,score
+The USS Langley was the country's first type of which vessel?,Mine sweeper,Mine sweeper,Patrol boat,True,7.0
+The USS Langley was the country's first type of which vessel?,Mine sweeper,Mine sweeper,Frigate,True,20.5
+The USS Langley was the country's first type of which vessel?,Mine sweeper,Mine sweeper,Destroyer,True,18.25
+The USS Langley was the country's first type of which vessel?,Mine sweeper,Mine sweeper,Submarine,True,21.875
+The USS Langley was the country's first type of which vessel?,Mine sweeper,Mine sweeper,Battleship,True,23.625
+The USS Langley was the country's first type of which vessel?,Mine sweeper,Mine sweeper,Amphibious assault ship,True,20.375
+The USS Langley was the country's first type of which vessel?,Mine sweeper,Mine sweeper,Cruiser,True,23.375
+The USS Langley was the country's first type of which vessel?,Mine sweeper,Mine sweeper,Unknown,True,7.625
+The USS Langley was the country's first type of which vessel?,Patrol boat,Patrol boat,Mine sweeper,True,-7.0
+The USS Langley was the country's first type of which vessel?,Patrol boat,Patrol boat,Frigate,True,20.625
+The USS Langley was the country's first type of which vessel?,Patrol boat,Patrol boat,Destroyer,True,20.5
+The USS Langley was the country's first type of which vessel?,Patrol boat,Patrol boat,Submarine,True,20.875
+The USS Langley was the country's first type of which vessel?,Patrol boat,Patrol boat,Battleship,True,23.0
+The USS Langley was the country's first type of which vessel?,Patrol boat,Patrol boat,Amphibious assault ship,True,20.875
+The USS Langley was the country's first type of which vessel?,Patrol boat,Patrol boat,Cruiser,True,22.5
+The USS Langley was the country's first type of which vessel?,Patrol boat,Patrol boat,Unknown,True,6.25
+The USS Langley was the country's first type of which vessel?,Frigate,Frigate,Mine sweeper,True,-20.5
+The USS Langley was the country's first type of which vessel?,Frigate,Frigate,Patrol boat,True,-20.625
+The USS Langley was the country's first type of which vessel?,Frigate,Frigate,Destroyer,True,1.25
+The USS Langley was the country's first type of which vessel?,Frigate,Frigate,Submarine,True,1.5
+The USS Langley was the country's first type of which vessel?,Frigate,Frigate,Battleship,True,11.875
+The USS Langley was the country's first type of which vessel?,Frigate,Frigate,Amphibious assault ship,True,-3.75
+The USS Langley was the country's first type of which vessel?,Frigate,Frigate,Cruiser,True,6.125
+The USS Langley was the country's first type of which vessel?,Frigate,Frigate,Unknown,True,-5.125
+What is the name of cartoon character Dora the Explorer's monkey?,Rico,Rico,Diego,True,28.375
+What is the name of cartoon character Dora the Explorer's monkey?,Rico,Rico,Carlos,True,27.0
+What is the name of cartoon character Dora the Explorer's monkey?,Rico,Rico,Pablo,True,26.5
+What is the name of cartoon character Dora the Explorer's monkey?,Rico,Rico,Sparky,True,30.0
+What is the name of cartoon character Dora the Explorer's monkey?,Rico,Rico,Three,True,30.75
+What is the name of cartoon character Dora the Explorer's monkey?,Rico,Rico,Mexico,True,31.375
+What is the name of cartoon character Dora the Explorer's monkey?,Rico,Rico,2000,True,31.5
+What is the name of cartoon character Dora the Explorer's monkey?,Rico,Rico,Unknown,True,27.5
+What is the name of cartoon character Dora the Explorer's monkey?,Diego,Diego,Rico,True,-28.375
+What is the name of cartoon character Dora the Explorer's monkey?,Diego,Diego,Carlos,True,-16.625
+What is the name of cartoon character Dora the Explorer's monkey?,Diego,Diego,Pablo,True,-16.125
+What is the name of cartoon character Dora the Explorer's monkey?,Diego,Diego,Sparky,True,-15.375
+What is the name of cartoon character Dora the Explorer's monkey?,Diego,Diego,Three,True,-4.5
+What is the name of cartoon character Dora the Explorer's monkey?,Diego,Diego,Mexico,True,21.25
+What is the name of cartoon character Dora the Explorer's monkey?,Diego,Diego,2000,True,23.125
+What is the name of cartoon character Dora the Explorer's monkey?,Diego,Diego,Unknown,True,-1.75
+What is the name of cartoon character Dora the Explorer's monkey?,Carlos,Carlos,Rico,True,-27.0
+What is the name of cartoon character Dora the Explorer's monkey?,Carlos,Carlos,Diego,True,16.625
+What is the name of cartoon character Dora the Explorer's monkey?,Carlos,Carlos,Pablo,True,-12.75
+What is the name of cartoon character Dora the Explorer's monkey?,Carlos,Carlos,Sparky,True,1.5
+What is the name of cartoon character Dora the Explorer's monkey?,Carlos,Carlos,Three,True,13.5
+What is the name of cartoon character Dora the Explorer's monkey?,Carlos,Carlos,Mexico,True,27.875
+What is the name of cartoon character Dora the Explorer's monkey?,Carlos,Carlos,2000,True,27.375
+What is the name of cartoon character Dora the Explorer's monkey?,Carlos,Carlos,Unknown,True,11.5
+What is the 3rd largest car rental company in the United States?,Enterprise,Enterprise,National,True,12.25
+What is the 3rd largest car rental company in the United States?,Enterprise,Enterprise,Sixt,True,23.0
+What is the 3rd largest car rental company in the United States?,Enterprise,Enterprise,Budget,True,20.5
+What is the 3rd largest car rental company in the United States?,Enterprise,Enterprise,Hertz,True,18.75
+What is the 3rd largest car rental company in the United States?,Enterprise,Enterprise,Dollar,True,23.625
+What is the 3rd largest car rental company in the United States?,Enterprise,Enterprise,Avis,True,21.375
+What is the 3rd largest car rental company in the United States?,Enterprise,Enterprise,Thrifty,True,22.875
+What is the 3rd largest car rental company in the United States?,Enterprise,Enterprise,Unknown,True,22.625
+What is the 3rd largest car rental company in the United States?,National,National,Enterprise,False,
+What is the 3rd largest car rental company in the United States?,National,National,Sixt,True,7.5
+What is the 3rd largest car rental company in the United States?,National,National,Budget,True,11.75
+What is the 3rd largest car rental company in the United States?,National,National,Hertz,True,13.625
+What is the 3rd largest car rental company in the United States?,National,National,Dollar,True,12.5
+What is the 3rd largest car rental company in the United States?,National,National,Avis,True,14.125
+What is the 3rd largest car rental company in the United States?,National,National,Thrifty,True,13.25
+What is the 3rd largest car rental company in the United States?,National,National,Unknown,True,15.5
+What is the 3rd largest car rental company in the United States?,Sixt,Sixt,Enterprise,False,
+What is the 3rd largest car rental company in the United States?,Sixt,Sixt,National,True,-7.5
+What is the 3rd largest car rental company in the United States?,Sixt,Sixt,Budget,True,8.5
+What is the 3rd largest car rental company in the United States?,Sixt,Sixt,Hertz,True,0.5
+What is the 3rd largest car rental company in the United States?,Sixt,Sixt,Dollar,True,7.0
+What is the 3rd largest car rental company in the United States?,Sixt,Sixt,Avis,True,6.75
+What is the 3rd largest car rental company in the United States?,Sixt,Sixt,Thrifty,True,8.0
+What is the 3rd largest car rental company in the United States?,Sixt,Sixt,Unknown,True,9.0
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",H&M,H&M,Aldi,True,23.125
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",H&M,H&M,Unilever,True,28.875
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",H&M,H&M,Amazon,True,28.25
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",H&M,H&M,Target,True,27.625
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",H&M,H&M,Walmart,True,28.5
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",H&M,H&M,Zara,True,28.625
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",H&M,H&M,Costco,True,27.5
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",H&M,H&M,Unknown,True,21.125
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",Aldi,Aldi,H&M,True,-23.125
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",Aldi,Aldi,Unilever,True,4.375
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",Aldi,Aldi,Amazon,True,2.125
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",Aldi,Aldi,Target,True,4.375
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",Aldi,Aldi,Walmart,True,2.875
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",Aldi,Aldi,Zara,True,3.75
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",Aldi,Aldi,Costco,True,3.625
+"Ingvar Kamprad, one of the world's richest men, founded which company in the 1940's?",Aldi,Aldi,Unknown,True,-2.5
+"In the USA in 1912, Theodore Roosevelt formed the Progressive Party when he lost the Republican nomination to William Howard Taft. What was the party also known as?",Independent Party,Independent Party,Bull Elephant Party,True,-17.75
+"In the USA in 1912, Theodore Roosevelt formed the Progressive Party when he lost the Republican nomination to William Howard Taft. What was the party also known as?",Independent Party,Independent Party,Reform Party,True,2.25
+"In the USA in 1912, Theodore Roosevelt formed the Progressive Party when he lost the Republican nomination to William Howard Taft. What was the party also known as?",Independent Party,Independent Party,New Progressive Movement,True,4.5
+"In the USA in 1912, Theodore Roosevelt formed the Progressive Party when he lost the Republican nomination to William Howard Taft. What was the party also known as?",Independent Party,Independent Party,Roosevelt Democrats,True,15.75
+"In the USA in 1912, Theodore Roosevelt formed the Progressive Party when he lost the Republican nomination to William Howard Taft. What was the party also known as?",Independent Party,Independent Party,National Unity Party,True,16.875
+"In the USA in 1912, Theodore Roosevelt formed the Progressive Party when he lost the Republican nomination to William Howard Taft. What was the party also known as?",Independent Party,Independent Party,Liberty League,True,20.5
+"In the USA in 1912, Theodore Roosevelt formed the Progressive Party when he lost the Republican nomination to William Howard Taft. What was the party also known as?",Independent Party,Independent Party,Unknown,True,16.875
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Rodgers and Hart,Rodgers and Hart,Richard Rodgers,False,
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Rodgers and Hart,Rodgers and Hart,George Gershwin,True,20.25
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Rodgers and Hart,Rodgers and Hart,Oklahoma!,True,23.875
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Rodgers and Hart,Rodgers and Hart,Cole Porter,True,25.875
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Rodgers and Hart,Rodgers and Hart,Irving Berlin,True,25.25
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Rodgers and Hart,Rodgers and Hart,1927,True,28.625
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Rodgers and Hart,Rodgers and Hart,Al Dubin,True,28.875
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Rodgers and Hart,Rodgers and Hart,Unknown,True,19.5
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Richard Rodgers,Richard Rodgers,Rodgers and Hart,True,-14.25
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Richard Rodgers,Richard Rodgers,George Gershwin,True,4.75
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Richard Rodgers,Richard Rodgers,Oklahoma!,True,21.375
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Richard Rodgers,Richard Rodgers,Cole Porter,True,20.5
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Richard Rodgers,Richard Rodgers,Irving Berlin,True,20.875
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Richard Rodgers,Richard Rodgers,1927,True,27.875
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Richard Rodgers,Richard Rodgers,Al Dubin,True,25.75
+Who composed the musical shows 'Swingtime' and 'Showboat'?,Richard Rodgers,Richard Rodgers,Unknown,True,5.375
+Who composed the musical shows 'Swingtime' and 'Showboat'?,George Gershwin,George Gershwin,Rodgers and Hart,True,-20.25
+Who composed the musical shows 'Swingtime' and 'Showboat'?,George Gershwin,George Gershwin,Richard Rodgers,False,
+Who composed the musical shows 'Swingtime' and 'Showboat'?,George Gershwin,George Gershwin,Oklahoma!,True,22.5
+Who composed the musical shows 'Swingtime' and 'Showboat'?,George Gershwin,George Gershwin,Cole Porter,True,16.125
+Who composed the musical shows 'Swingtime' and 'Showboat'?,George Gershwin,George Gershwin,Irving Berlin,True,3.0
+Who composed the musical shows 'Swingtime' and 'Showboat'?,George Gershwin,George Gershwin,1927,True,28.0
+Who composed the musical shows 'Swingtime' and 'Showboat'?,George Gershwin,George Gershwin,Al Dubin,True,26.625
+Who composed the musical shows 'Swingtime' and 'Showboat'?,George Gershwin,George Gershwin,Unknown,True,3.375
+What is the name for the process by which heat is transferred by the motion of a fluid?,Advection,Advection,Conduction,True,29.125
+What is the name for the process by which heat is transferred by the motion of a fluid?,Advection,Advection,Turbulence,True,30.375
+What is the name for the process by which heat is transferred by the motion of a fluid?,Advection,Advection,Radiation,True,30.625
+What is the name for the process by which heat is transferred by the motion of a fluid?,Advection,Advection,Evaporation,True,31.0
+What is the name for the process by which heat is transferred by the motion of a fluid?,Advection,Advection,Diffusion,True,30.875
+What is the name for the process by which heat is transferred by the motion of a fluid?,Advection,Advection,Osmosis,True,31.875
+What is the name for the process by which heat is transferred by the motion of a fluid?,Advection,Advection,Insulation,True,31.375
+What is the name for the process by which heat is transferred by the motion of a fluid?,Advection,Advection,Unknown,True,27.875
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Lesley Sharp,Lesley Sharp,Jennifer Saunders,True,16.5
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Lesley Sharp,Lesley Sharp,Joely Richardson,True,7.5
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Lesley Sharp,Lesley Sharp,Jane Leeves,True,15.75
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Lesley Sharp,Lesley Sharp,Tracey Ullman,True,16.75
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Lesley Sharp,Lesley Sharp,Priscilla Presley,True,27.125
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Lesley Sharp,Lesley Sharp,Sharon Stone,True,26.875
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Lesley Sharp,Lesley Sharp,Emma Bunton,True,28.125
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Lesley Sharp,Lesley Sharp,Unknown,True,17.375
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Jennifer Saunders,Jennifer Saunders,Lesley Sharp,True,-16.5
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Jennifer Saunders,Jennifer Saunders,Joely Richardson,True,-6.75
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Jennifer Saunders,Jennifer Saunders,Jane Leeves,True,13.5
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Jennifer Saunders,Jennifer Saunders,Tracey Ullman,True,19.875
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Jennifer Saunders,Jennifer Saunders,Priscilla Presley,True,24.125
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Jennifer Saunders,Jennifer Saunders,Sharon Stone,True,24.25
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Jennifer Saunders,Jennifer Saunders,Emma Bunton,True,13.375
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Jennifer Saunders,Jennifer Saunders,Unknown,True,1.125
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Joely Richardson,Joely Richardson,Lesley Sharp,True,-7.5
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Joely Richardson,Joely Richardson,Jennifer Saunders,True,6.75
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Joely Richardson,Joely Richardson,Jane Leeves,True,14.375
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Joely Richardson,Joely Richardson,Tracey Ullman,True,7.0
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Joely Richardson,Joely Richardson,Priscilla Presley,True,22.875
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Joely Richardson,Joely Richardson,Sharon Stone,True,25.75
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Joely Richardson,Joely Richardson,Emma Bunton,True,21.625
+Who played Saffron Monsoon in the UK television comedy series ‘Absolutely Fabulous’?,Joely Richardson,Joely Richardson,Unknown,True,4.0
+Moroni is the capital of which Indian Ocean island group?,Mayotte,Mayotte,Seychelles,True,11.75
+Moroni is the capital of which Indian Ocean island group?,Mayotte,Mayotte,Réunion,True,11.875
+Moroni is the capital of which Indian Ocean island group?,Mayotte,Mayotte,Mauritius,False,
+Moroni is the capital of which Indian Ocean island group?,Mayotte,Mayotte,Madagascar,True,14.125
+Moroni is the capital of which Indian Ocean island group?,Mayotte,Mayotte,Maldives,True,18.375
+Moroni is the capital of which Indian Ocean island group?,Mayotte,Mayotte,São Tomé and Príncipe,True,17.75
+Moroni is the capital of which Indian Ocean island group?,Mayotte,Mayotte,Cape Verde,True,22.5
+Moroni is the capital of which Indian Ocean island group?,Mayotte,Mayotte,Unknown,True,8.125
+Moroni is the capital of which Indian Ocean island group?,Seychelles,Seychelles,Mayotte,True,-11.75
+Moroni is the capital of which Indian Ocean island group?,Seychelles,Seychelles,Réunion,True,4.0
+Moroni is the capital of which Indian Ocean island group?,Seychelles,Seychelles,Mauritius,False,
+Moroni is the capital of which Indian Ocean island group?,Seychelles,Seychelles,Madagascar,True,7.125
+Moroni is the capital of which Indian Ocean island group?,Seychelles,Seychelles,Maldives,True,14.25
+Moroni is the capital of which Indian Ocean island group?,Seychelles,Seychelles,São Tomé and Príncipe,True,16.0
+Moroni is the capital of which Indian Ocean island group?,Seychelles,Seychelles,Cape Verde,True,22.625
+Moroni is the capital of which Indian Ocean island group?,Seychelles,Seychelles,Unknown,True,3.375
+Moroni is the capital of which Indian Ocean island group?,Réunion,Réunion,Mayotte,True,-11.875
+Moroni is the capital of which Indian Ocean island group?,Réunion,Réunion,Seychelles,True,-4.0
+Moroni is the capital of which Indian Ocean island group?,Réunion,Réunion,Mauritius,False,
+Moroni is the capital of which Indian Ocean island group?,Réunion,Réunion,Madagascar,True,1.875
+Moroni is the capital of which Indian Ocean island group?,Réunion,Réunion,Maldives,True,3.75
+Moroni is the capital of which Indian Ocean island group?,Réunion,Réunion,São Tomé and Príncipe,True,3.125
+Moroni is the capital of which Indian Ocean island group?,Réunion,Réunion,Cape Verde,True,8.25
+Moroni is the capital of which Indian Ocean island group?,Réunion,Réunion,Unknown,True,1.625
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,John Paul Jones,John Paul Jones,Jimmy Page,True,3.25
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,John Paul Jones,John Paul Jones,Jeff Beck,True,3.25
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,John Paul Jones,John Paul Jones,Michael Giles,True,11.5
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,John Paul Jones,John Paul Jones,Dave Pegg,True,15.0
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,John Paul Jones,John Paul Jones,Bristol,True,21.625
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,John Paul Jones,John Paul Jones,1973,True,23.375
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,John Paul Jones,John Paul Jones,Sting,True,23.75
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,John Paul Jones,John Paul Jones,Unknown,True,9.5
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jimmy Page,Jimmy Page,John Paul Jones,True,-3.25
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jimmy Page,Jimmy Page,Jeff Beck,True,-9.5
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jimmy Page,Jimmy Page,Michael Giles,True,2.125
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jimmy Page,Jimmy Page,Dave Pegg,True,10.5
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jimmy Page,Jimmy Page,Bristol,True,17.625
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jimmy Page,Jimmy Page,1973,True,19.625
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jimmy Page,Jimmy Page,Sting,True,14.0
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jimmy Page,Jimmy Page,Unknown,True,-6.25
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jeff Beck,Jeff Beck,John Paul Jones,True,-3.25
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jeff Beck,Jeff Beck,Jimmy Page,True,9.5
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jeff Beck,Jeff Beck,Michael Giles,True,4.125
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jeff Beck,Jeff Beck,Dave Pegg,True,11.25
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jeff Beck,Jeff Beck,Bristol,True,5.75
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jeff Beck,Jeff Beck,1973,True,9.0
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jeff Beck,Jeff Beck,Sting,True,18.25
+Which member of Led Zeppelin appeared at Glastonbury this year with his current band The Sensational Space Shifters?,Jeff Beck,Jeff Beck,Unknown,True,-3.375
+What is the name of the bay on the shore of which Rio de Janeiro sits?,Itaguaí Bay,Itaguaí Bay,Baía de Sepetiba,True,4.25
+What is the name of the bay on the shore of which Rio de Janeiro sits?,Itaguaí Bay,Itaguaí Bay,Angra dos Reis Bay,True,21.5
+What is the name of the bay on the shore of which Rio de Janeiro sits?,Itaguaí Bay,Itaguaí Bay,Botafogo Bay,True,8.625
+What is the name of the bay on the shore of which Rio de Janeiro sits?,Itaguaí Bay,Itaguaí Bay,Paraty Bay,True,23.5
+What is the name of the bay on the shore of which Rio de Janeiro sits?,Itaguaí Bay,Itaguaí Bay,Copacabana Bay,True,21.5
+What is the name of the bay on the shore of which Rio de Janeiro sits?,Itaguaí Bay,Itaguaí Bay,Santos Bay,True,24.625
+What is the name of the bay on the shore of which Rio de Janeiro sits?,Itaguaí Bay,Itaguaí Bay,Ilha Grande Bay,True,24.125
+What is the name of the bay on the shore of which Rio de Janeiro sits?,Itaguaí Bay,Itaguaí Bay,Unknown,True,21.375
+In which ocean are the Canary Islands?,Caribbean Sea,Caribbean Sea,Mediterranean Sea,True,-2.5
+In which ocean are the Canary Islands?,Caribbean Sea,Caribbean Sea,Baltic Sea,True,2.75
+In which ocean are the Canary Islands?,Caribbean Sea,Caribbean Sea,Pacific Ocean,True,0.25
+In which ocean are the Canary Islands?,Caribbean Sea,Caribbean Sea,Arctic Ocean,True,3.375
+In which ocean are the Canary Islands?,Caribbean Sea,Caribbean Sea,Indian Ocean,True,3.375
+In which ocean are the Canary Islands?,Caribbean Sea,Caribbean Sea,Southern Ocean,True,3.875
+In which ocean are the Canary Islands?,Caribbean Sea,Caribbean Sea,Unknown,True,-7.25
+In which ocean are the Canary Islands?,Baltic Sea,Baltic Sea,Mediterranean Sea,True,-3.25
+In which ocean are the Canary Islands?,Baltic Sea,Baltic Sea,Caribbean Sea,True,-2.75
+In which ocean are the Canary Islands?,Baltic Sea,Baltic Sea,Pacific Ocean,True,-2.125
+In which ocean are the Canary Islands?,Baltic Sea,Baltic Sea,Arctic Ocean,True,-1.125
+In which ocean are the Canary Islands?,Baltic Sea,Baltic Sea,Indian Ocean,True,-1.625
+In which ocean are the Canary Islands?,Baltic Sea,Baltic Sea,Southern Ocean,True,-1.0
+In which ocean are the Canary Islands?,Baltic Sea,Baltic Sea,Unknown,True,-7.75
+What is the highest possible score in a game of ten pin bowling?,200,200,350,True,9.25
+What is the highest possible score in a game of ten pin bowling?,200,200,180,True,24.5
+What is the highest possible score in a game of ten pin bowling?,200,200,279,True,-7.25
+What is the highest possible score in a game of ten pin bowling?,200,200,100,True,29.125
+What is the highest possible score in a game of ten pin bowling?,200,200,120,True,30.5
+What is the highest possible score in a game of ten pin bowling?,200,200,250,True,19.625
+What is the highest possible score in a game of ten pin bowling?,200,200,150,True,30.25
+What is the highest possible score in a game of ten pin bowling?,200,200,Unknown,True,19.5
+What is the highest possible score in a game of ten pin bowling?,350,350,200,True,-9.25
+What is the highest possible score in a game of ten pin bowling?,350,350,180,True,-10.75
+What is the highest possible score in a game of ten pin bowling?,350,350,279,True,-9.125
+What is the highest possible score in a game of ten pin bowling?,350,350,100,True,17.625
+What is the highest possible score in a game of ten pin bowling?,350,350,120,True,19.0
+What is the highest possible score in a game of ten pin bowling?,350,350,250,True,11.0
+What is the highest possible score in a game of ten pin bowling?,350,350,150,True,16.5
+What is the highest possible score in a game of ten pin bowling?,350,350,Unknown,True,-2.5
+What is the highest possible score in a game of ten pin bowling?,180,180,200,True,-24.5
+What is the highest possible score in a game of ten pin bowling?,180,180,350,True,10.75
+What is the highest possible score in a game of ten pin bowling?,180,180,279,True,-5.625
+What is the highest possible score in a game of ten pin bowling?,180,180,100,True,29.25
+What is the highest possible score in a game of ten pin bowling?,180,180,120,True,28.875
+What is the highest possible score in a game of ten pin bowling?,180,180,250,True,17.625
+What is the highest possible score in a game of ten pin bowling?,180,180,150,True,29.625
+What is the highest possible score in a game of ten pin bowling?,180,180,Unknown,True,18.875
+"""From which language do we get the word """"dungarees""""?""",Dutch,Dutch,Portuguese,True,18.5
+"""From which language do we get the word """"dungarees""""?""",Dutch,Dutch,Bengali,True,22.25
+"""From which language do we get the word """"dungarees""""?""",Dutch,Dutch,Urdu,True,22.875
+"""From which language do we get the word """"dungarees""""?""",Dutch,Dutch,German,True,20.25
+"""From which language do we get the word """"dungarees""""?""",Dutch,Dutch,Spanish,True,22.375
+"""From which language do we get the word """"dungarees""""?""",Dutch,Dutch,Swahili,True,24.875
+"""From which language do we get the word """"dungarees""""?""",Dutch,Dutch,French,True,22.625
+"""From which language do we get the word """"dungarees""""?""",Dutch,Dutch,Unknown,True,18.875
+"""From which language do we get the word """"dungarees""""?""",Portuguese,Portuguese,Dutch,True,-18.5
+"""From which language do we get the word """"dungarees""""?""",Portuguese,Portuguese,Bengali,True,10.875
+"""From which language do we get the word """"dungarees""""?""",Portuguese,Portuguese,Urdu,True,16.875
+"""From which language do we get the word """"dungarees""""?""",Portuguese,Portuguese,German,True,11.0
+"""From which language do we get the word """"dungarees""""?""",Portuguese,Portuguese,Spanish,True,17.0
+"""From which language do we get the word """"dungarees""""?""",Portuguese,Portuguese,Swahili,True,19.125
+"""From which language do we get the word """"dungarees""""?""",Portuguese,Portuguese,French,True,17.75
+"""From which language do we get the word """"dungarees""""?""",Portuguese,Portuguese,Unknown,True,6.375
+"""From which language do we get the word """"dungarees""""?""",Bengali,Bengali,Dutch,True,-22.25
+"""From which language do we get the word """"dungarees""""?""",Bengali,Bengali,Portuguese,True,-10.875
+"""From which language do we get the word """"dungarees""""?""",Bengali,Bengali,Urdu,True,8.25
+"""From which language do we get the word """"dungarees""""?""",Bengali,Bengali,German,True,1.75
+"""From which language do we get the word """"dungarees""""?""",Bengali,Bengali,Spanish,True,8.25
+"""From which language do we get the word """"dungarees""""?""",Bengali,Bengali,Swahili,True,3.875
+"""From which language do we get the word """"dungarees""""?""",Bengali,Bengali,French,True,10.75
+"""From which language do we get the word """"dungarees""""?""",Bengali,Bengali,Unknown,True,-2.375
+Which member of Girls Aloud was born in Northern Ireland?,Derry,Derry,Belfast,True,8.75
+Which member of Girls Aloud was born in Northern Ireland?,Derry,Derry,December,True,6.5
+Which member of Girls Aloud was born in Northern Ireland?,Derry,Derry,2002,True,19.0
+Which member of Girls Aloud was born in Northern Ireland?,Derry,Derry,Liverpool,True,23.0
+Which member of Girls Aloud was born in Northern Ireland?,Derry,Derry,Sarah Harding,True,-12.5
+Which member of Girls Aloud was born in Northern Ireland?,Derry,Derry,Cheryl Cole,True,9.5
+Which member of Girls Aloud was born in Northern Ireland?,Derry,Derry,Kimberley Walsh,True,1.0
+Which member of Girls Aloud was born in Northern Ireland?,Derry,Derry,Unknown,True,6.5
+Which member of Girls Aloud was born in Northern Ireland?,Belfast,Belfast,Derry,True,-8.75
+Which member of Girls Aloud was born in Northern Ireland?,Belfast,Belfast,December,True,-2.75
+Which member of Girls Aloud was born in Northern Ireland?,Belfast,Belfast,2002,True,12.5
+Which member of Girls Aloud was born in Northern Ireland?,Belfast,Belfast,Liverpool,True,15.375
+Which member of Girls Aloud was born in Northern Ireland?,Belfast,Belfast,Sarah Harding,True,-20.625
+Which member of Girls Aloud was born in Northern Ireland?,Belfast,Belfast,Cheryl Cole,True,-10.125
+Which member of Girls Aloud was born in Northern Ireland?,Belfast,Belfast,Kimberley Walsh,True,-17.25
+Which member of Girls Aloud was born in Northern Ireland?,Belfast,Belfast,Unknown,True,-7.0
+Which member of Girls Aloud was born in Northern Ireland?,December,December,Derry,True,-6.5
+Which member of Girls Aloud was born in Northern Ireland?,December,December,Belfast,True,2.75
+Which member of Girls Aloud was born in Northern Ireland?,December,December,2002,True,15.25
+Which member of Girls Aloud was born in Northern Ireland?,December,December,Liverpool,True,19.5
+Which member of Girls Aloud was born in Northern Ireland?,December,December,Sarah Harding,True,-15.0
+Which member of Girls Aloud was born in Northern Ireland?,December,December,Cheryl Cole,True,7.75
+Which member of Girls Aloud was born in Northern Ireland?,December,December,Kimberley Walsh,True,-2.5
+Which member of Girls Aloud was born in Northern Ireland?,December,December,Unknown,True,11.25
+"""What is the """"lead"""" in modern pencils made from?""",Carbon,Carbon,Clay,True,1.5
+"""What is the """"lead"""" in modern pencils made from?""",Carbon,Carbon,Lead,True,24.25
+"""What is the """"lead"""" in modern pencils made from?""",Carbon,Carbon,Black pigment,True,18.125
+"""What is the """"lead"""" in modern pencils made from?""",Carbon,Carbon,Coal,True,18.375
+"""What is the """"lead"""" in modern pencils made from?""",Carbon,Carbon,Diamond,True,28.125
+"""What is the """"lead"""" in modern pencils made from?""",Carbon,Carbon,Silicon,True,27.375
+"""What is the """"lead"""" in modern pencils made from?""",Carbon,Carbon,Unknown,True,17.25
+"""What is the """"lead"""" in modern pencils made from?""",Clay,Clay,Carbon,True,-1.5
+"""What is the """"lead"""" in modern pencils made from?""",Clay,Clay,Lead,True,26.125
+"""What is the """"lead"""" in modern pencils made from?""",Clay,Clay,Black pigment,True,6.625
+"""What is the """"lead"""" in modern pencils made from?""",Clay,Clay,Coal,True,7.5
+"""What is the """"lead"""" in modern pencils made from?""",Clay,Clay,Diamond,True,27.75
+"""What is the """"lead"""" in modern pencils made from?""",Clay,Clay,Silicon,True,20.0
+"""What is the """"lead"""" in modern pencils made from?""",Clay,Clay,Unknown,True,0.25
+What is the French name for the English channel?,Le Pas de Calais,Le Pas de Calais,1944,True,28.375
+What is the French name for the English channel?,Le Pas de Calais,Le Pas de Calais,La Normandie,True,24.25
+What is the French name for the English channel?,Le Pas de Calais,Le Pas de Calais,La Bretagne,True,24.75
+What is the French name for the English channel?,Le Pas de Calais,Le Pas de Calais,Le Finistère,True,25.375
+What is the French name for the English channel?,Le Pas de Calais,Le Pas de Calais,L'Atlantique,True,26.75
+What is the French name for the English channel?,Le Pas de Calais,Le Pas de Calais,Le Cherbourg,True,24.75
+What is the French name for the English channel?,Le Pas de Calais,Le Pas de Calais,La Seine,True,26.75
+What is the French name for the English channel?,Le Pas de Calais,Le Pas de Calais,Unknown,True,18.75
+What is the nickname of the New Zealand women's cricket team?,Silver Ferns,Silver Ferns,Black Caps,True,27.625
+What is the nickname of the New Zealand women's cricket team?,Silver Ferns,Silver Ferns,Southern Stars,True,28.5
+What is the nickname of the New Zealand women's cricket team?,Silver Ferns,Silver Ferns,Kiwi Girls,True,26.375
+What is the nickname of the New Zealand women's cricket team?,Silver Ferns,Silver Ferns,Emeralds,True,30.625
+What is the nickname of the New Zealand women's cricket team?,Silver Ferns,Silver Ferns,Aotearoa Aces,True,31.5
+What is the nickname of the New Zealand women's cricket team?,Silver Ferns,Silver Ferns,Tui Team,True,32.75
+What is the nickname of the New Zealand women's cricket team?,Silver Ferns,Silver Ferns,Jade Jaguars,True,33.375
+What is the nickname of the New Zealand women's cricket team?,Silver Ferns,Silver Ferns,Unknown,True,28.375
+What is the nickname of the New Zealand women's cricket team?,Black Caps,Black Caps,Silver Ferns,True,-27.625
+What is the nickname of the New Zealand women's cricket team?,Black Caps,Black Caps,Southern Stars,True,1.625
+What is the nickname of the New Zealand women's cricket team?,Black Caps,Black Caps,Kiwi Girls,True,-18.5
+What is the nickname of the New Zealand women's cricket team?,Black Caps,Black Caps,Emeralds,True,-5.25
+What is the nickname of the New Zealand women's cricket team?,Black Caps,Black Caps,Aotearoa Aces,True,-0.75
+What is the nickname of the New Zealand women's cricket team?,Black Caps,Black Caps,Tui Team,True,-2.0
+What is the nickname of the New Zealand women's cricket team?,Black Caps,Black Caps,Jade Jaguars,True,-0.125
+What is the nickname of the New Zealand women's cricket team?,Black Caps,Black Caps,Unknown,True,-2.0
+What is the nickname of the New Zealand women's cricket team?,Southern Stars,Southern Stars,Silver Ferns,True,-28.5
+What is the nickname of the New Zealand women's cricket team?,Southern Stars,Southern Stars,Black Caps,True,-1.625
+What is the nickname of the New Zealand women's cricket team?,Southern Stars,Southern Stars,Kiwi Girls,True,-19.5
+What is the nickname of the New Zealand women's cricket team?,Southern Stars,Southern Stars,Emeralds,True,-13.75
+What is the nickname of the New Zealand women's cricket team?,Southern Stars,Southern Stars,Aotearoa Aces,True,-7.5
+What is the nickname of the New Zealand women's cricket team?,Southern Stars,Southern Stars,Tui Team,True,-9.125
+What is the nickname of the New Zealand women's cricket team?,Southern Stars,Southern Stars,Jade Jaguars,True,-4.75
+What is the nickname of the New Zealand women's cricket team?,Southern Stars,Southern Stars,Unknown,True,-6.375
+What is the waxy secretion of the sperm whale used in perfume manufacturing,Labdanum,Labdanum,Civet,True,11.375
+What is the waxy secretion of the sperm whale used in perfume manufacturing,Labdanum,Labdanum,Olibanum,True,20.25
+What is the waxy secretion of the sperm whale used in perfume manufacturing,Labdanum,Labdanum,Castoreum,True,14.0
+What is the waxy secretion of the sperm whale used in perfume manufacturing,Labdanum,Labdanum,Benzoin,True,3.5
+What is the waxy secretion of the sperm whale used in perfume manufacturing,Labdanum,Labdanum,Myrrh,True,21.125
+What is the waxy secretion of the sperm whale used in perfume manufacturing,Labdanum,Labdanum,Frankincense,True,21.5
+What is the waxy secretion of the sperm whale used in perfume manufacturing,Labdanum,Labdanum,Sandalwood,True,22.625
+What is the waxy secretion of the sperm whale used in perfume manufacturing,Labdanum,Labdanum,Unknown,True,11.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,Bill Clinton,Bill Clinton,George H.W. Bush,True,16.625
+What former U.S. president is known for his staunch support of Habitat for Humanity?,Bill Clinton,Bill Clinton,George W. Bush,True,18.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,Bill Clinton,Bill Clinton,Lyndon B. Johnson,True,24.0
+What former U.S. president is known for his staunch support of Habitat for Humanity?,Bill Clinton,Bill Clinton,Ronald Reagan,True,26.75
+What former U.S. president is known for his staunch support of Habitat for Humanity?,Bill Clinton,Bill Clinton,Richard Nixon,True,25.75
+What former U.S. president is known for his staunch support of Habitat for Humanity?,Bill Clinton,Bill Clinton,Barack Obama,True,26.0
+What former U.S. president is known for his staunch support of Habitat for Humanity?,Bill Clinton,Bill Clinton,Gerald Ford,True,25.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,Bill Clinton,Bill Clinton,Unknown,True,25.375
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George H.W. Bush,George H.W. Bush,Bill Clinton,True,-16.625
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George H.W. Bush,George H.W. Bush,George W. Bush,True,1.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George H.W. Bush,George H.W. Bush,Lyndon B. Johnson,True,23.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George H.W. Bush,George H.W. Bush,Ronald Reagan,True,21.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George H.W. Bush,George H.W. Bush,Richard Nixon,True,21.625
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George H.W. Bush,George H.W. Bush,Barack Obama,True,24.875
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George H.W. Bush,George H.W. Bush,Gerald Ford,True,19.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George H.W. Bush,George H.W. Bush,Unknown,True,23.375
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George W. Bush,George W. Bush,Bill Clinton,True,-18.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George W. Bush,George W. Bush,George H.W. Bush,True,-1.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George W. Bush,George W. Bush,Lyndon B. Johnson,True,22.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George W. Bush,George W. Bush,Ronald Reagan,True,21.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George W. Bush,George W. Bush,Richard Nixon,True,20.5
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George W. Bush,George W. Bush,Barack Obama,True,24.25
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George W. Bush,George W. Bush,Gerald Ford,True,20.375
+What former U.S. president is known for his staunch support of Habitat for Humanity?,George W. Bush,George W. Bush,Unknown,True,24.5
+Bithynia was an ancient province on which sea?,Ionian Sea,Ionian Sea,Mediterranean Sea,True,0.25
+Bithynia was an ancient province on which sea?,Ionian Sea,Ionian Sea,Caspian Sea,True,19.25
+Bithynia was an ancient province on which sea?,Ionian Sea,Ionian Sea,Aegean Sea,True,11.25
+Bithynia was an ancient province on which sea?,Ionian Sea,Ionian Sea,Red Sea,True,25.75
+Bithynia was an ancient province on which sea?,Ionian Sea,Ionian Sea,Tyrrhenian Sea,True,24.5
+Bithynia was an ancient province on which sea?,Ionian Sea,Ionian Sea,Baltic Sea,True,27.5
+Bithynia was an ancient province on which sea?,Ionian Sea,Ionian Sea,North Sea,True,28.625
+Bithynia was an ancient province on which sea?,Ionian Sea,Ionian Sea,Unknown,True,4.0
+Bithynia was an ancient province on which sea?,Mediterranean Sea,Mediterranean Sea,Ionian Sea,True,-0.25
+Bithynia was an ancient province on which sea?,Mediterranean Sea,Mediterranean Sea,Caspian Sea,True,21.875
+Bithynia was an ancient province on which sea?,Mediterranean Sea,Mediterranean Sea,Aegean Sea,True,15.25
+Bithynia was an ancient province on which sea?,Mediterranean Sea,Mediterranean Sea,Red Sea,True,29.125
+Bithynia was an ancient province on which sea?,Mediterranean Sea,Mediterranean Sea,Tyrrhenian Sea,True,23.5
+Bithynia was an ancient province on which sea?,Mediterranean Sea,Mediterranean Sea,Baltic Sea,True,30.0
+Bithynia was an ancient province on which sea?,Mediterranean Sea,Mediterranean Sea,North Sea,True,31.625
+Bithynia was an ancient province on which sea?,Mediterranean Sea,Mediterranean Sea,Unknown,True,19.625
+Bithynia was an ancient province on which sea?,Caspian Sea,Caspian Sea,Ionian Sea,True,-19.25
+Bithynia was an ancient province on which sea?,Caspian Sea,Caspian Sea,Mediterranean Sea,True,-21.875
+Bithynia was an ancient province on which sea?,Caspian Sea,Caspian Sea,Aegean Sea,True,-1.5
+Bithynia was an ancient province on which sea?,Caspian Sea,Caspian Sea,Red Sea,True,9.875
+Bithynia was an ancient province on which sea?,Caspian Sea,Caspian Sea,Tyrrhenian Sea,True,3.5
+Bithynia was an ancient province on which sea?,Caspian Sea,Caspian Sea,Baltic Sea,True,8.625
+Bithynia was an ancient province on which sea?,Caspian Sea,Caspian Sea,North Sea,True,10.625
+Bithynia was an ancient province on which sea?,Caspian Sea,Caspian Sea,Unknown,True,-0.875
+Which company were responsible for the production of the Spitfire?,Hawker Aircraft,Hawker Aircraft,Vickers,True,20.0
+Which company were responsible for the production of the Spitfire?,Hawker Aircraft,Hawker Aircraft,Bristol Aeroplane Company,True,23.375
+Which company were responsible for the production of the Spitfire?,Hawker Aircraft,Hawker Aircraft,Castle Bromwich,True,25.125
+Which company were responsible for the production of the Spitfire?,Hawker Aircraft,Hawker Aircraft,Rolls-Royce,True,28.25
+Which company were responsible for the production of the Spitfire?,Hawker Aircraft,Hawker Aircraft,British Aerospace,True,30.5
+Which company were responsible for the production of the Spitfire?,Hawker Aircraft,Hawker Aircraft,1938,True,31.625
+Which company were responsible for the production of the Spitfire?,Hawker Aircraft,Hawker Aircraft,RAF,True,32.25
+Which company were responsible for the production of the Spitfire?,Hawker Aircraft,Hawker Aircraft,Unknown,True,30.125
+Which company were responsible for the production of the Spitfire?,Vickers,Vickers,Hawker Aircraft,True,-20.0
+Which company were responsible for the production of the Spitfire?,Vickers,Vickers,Bristol Aeroplane Company,True,7.75
+Which company were responsible for the production of the Spitfire?,Vickers,Vickers,Castle Bromwich,True,19.625
+Which company were responsible for the production of the Spitfire?,Vickers,Vickers,Rolls-Royce,True,21.75
+Which company were responsible for the production of the Spitfire?,Vickers,Vickers,British Aerospace,True,27.0
+Which company were responsible for the production of the Spitfire?,Vickers,Vickers,1938,True,28.625
+Which company were responsible for the production of the Spitfire?,Vickers,Vickers,RAF,True,29.375
+Which company were responsible for the production of the Spitfire?,Vickers,Vickers,Unknown,True,20.625
+In which film did Johnny Depp play a policeman called Ichabod Crane?,Tim Burton,Tim Burton,1999,True,4.375
+In which film did Johnny Depp play a policeman called Ichabod Crane?,Tim Burton,Tim Burton,Sleepytime,True,-5.75
+In which film did Johnny Depp play a policeman called Ichabod Crane?,Tim Burton,Tim Burton,The Ninth Gate,True,-3.125
+In which film did Johnny Depp play a policeman called Ichabod Crane?,Tim Burton,Tim Burton,Arizona,True,16.625
+In which film did Johnny Depp play a policeman called Ichabod Crane?,Tim Burton,Tim Burton,Pirates of the Caribbean,True,7.125
+In which film did Johnny Depp play a policeman called Ichabod Crane?,Tim Burton,Tim Burton,Edward Scissorhands,True,1.75
+In which film did Johnny Depp play a policeman called Ichabod Crane?,Tim Burton,Tim Burton,Charlie and the Chocolate Factory,True,17.375
+In which film did Johnny Depp play a policeman called Ichabod Crane?,Tim Burton,Tim Burton,Unknown,True,-4.5
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Windsor,Windsor,Ohio,True,10.375
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Windsor,Windsor,Michigan,True,17.0
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Windsor,Windsor,Indiana,True,11.875
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Windsor,Windsor,Illinois,True,21.125
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Windsor,Windsor,Mexico,True,20.875
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Windsor,Windsor,Toronto,True,19.375
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Windsor,Windsor,Niagara Falls,True,21.5
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Windsor,Windsor,Unknown,True,1.625
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Ohio,Ohio,Windsor,True,-10.375
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Ohio,Ohio,Michigan,True,1.125
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Ohio,Ohio,Indiana,True,2.875
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Ohio,Ohio,Illinois,True,3.875
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Ohio,Ohio,Mexico,True,1.0
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Ohio,Ohio,Toronto,True,0.5
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Ohio,Ohio,Niagara Falls,True,3.25
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Ohio,Ohio,Unknown,True,-6.5
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Michigan,Michigan,Windsor,True,-17.0
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Michigan,Michigan,Ohio,True,-1.125
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Michigan,Michigan,Indiana,True,0.25
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Michigan,Michigan,Illinois,True,2.875
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Michigan,Michigan,Mexico,True,1.375
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Michigan,Michigan,Toronto,True,1.75
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Michigan,Michigan,Niagara Falls,True,1.5
+"If you travel due south from Detroit, Michigan, what is the first country you reach?",Michigan,Michigan,Unknown,True,-11.5
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Gustave Courbet,Gustave Courbet,Paul Gauguin,True,22.875
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Gustave Courbet,Gustave Courbet,Edgar Degas,True,24.25
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Gustave Courbet,Gustave Courbet,Édouard Manet,True,24.125
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Gustave Courbet,Gustave Courbet,Vincent van Gogh,True,28.25
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Gustave Courbet,Gustave Courbet,Henri Matisse,True,28.5
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Gustave Courbet,Gustave Courbet,Pierre-Auguste Renoir,True,27.5
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Gustave Courbet,Gustave Courbet,Claude Monet,True,30.125
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Gustave Courbet,Gustave Courbet,Unknown,True,21.5
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Paul Gauguin,Paul Gauguin,Gustave Courbet,True,-22.875
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Paul Gauguin,Paul Gauguin,Edgar Degas,True,0.625
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Paul Gauguin,Paul Gauguin,Édouard Manet,True,2.125
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Paul Gauguin,Paul Gauguin,Vincent van Gogh,True,6.75
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Paul Gauguin,Paul Gauguin,Henri Matisse,True,5.0
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Paul Gauguin,Paul Gauguin,Pierre-Auguste Renoir,True,7.375
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Paul Gauguin,Paul Gauguin,Claude Monet,True,18.0
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Paul Gauguin,Paul Gauguin,Unknown,True,-1.375
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Edgar Degas,Edgar Degas,Gustave Courbet,True,-24.25
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Edgar Degas,Edgar Degas,Paul Gauguin,True,-0.625
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Edgar Degas,Edgar Degas,Édouard Manet,True,1.75
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Edgar Degas,Edgar Degas,Vincent van Gogh,True,5.875
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Edgar Degas,Edgar Degas,Henri Matisse,True,4.5
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Edgar Degas,Edgar Degas,Pierre-Auguste Renoir,True,5.25
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Edgar Degas,Edgar Degas,Claude Monet,True,9.75
+Name the French artist (1839-1906) whose painting 'The Card Players' is one of the most expensive ever sold?,Edgar Degas,Edgar Degas,Unknown,True,-0.5
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Benjamin Disraeli,Benjamin Disraeli,James Callaghan,True,17.75
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Benjamin Disraeli,Benjamin Disraeli,Winston Churchill,False,
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Benjamin Disraeli,Benjamin Disraeli,David Cameron,True,20.5
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Benjamin Disraeli,Benjamin Disraeli,Tony Blair,True,22.0
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Benjamin Disraeli,Benjamin Disraeli,10 Downing Street,True,19.375
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Benjamin Disraeli,Benjamin Disraeli,The Palace of Westminster,True,21.0
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Benjamin Disraeli,Benjamin Disraeli,1980,True,22.125
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Benjamin Disraeli,Benjamin Disraeli,Unknown,True,14.375
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,James Callaghan,James Callaghan,Benjamin Disraeli,True,-17.75
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,James Callaghan,James Callaghan,Winston Churchill,False,
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,James Callaghan,James Callaghan,David Cameron,True,13.0
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,James Callaghan,James Callaghan,Tony Blair,True,15.0
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,James Callaghan,James Callaghan,10 Downing Street,True,14.25
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,James Callaghan,James Callaghan,The Palace of Westminster,True,13.625
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,James Callaghan,James Callaghan,1980,True,18.0
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,James Callaghan,James Callaghan,Unknown,True,8.25
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Winston Churchill,Winston Churchill,Benjamin Disraeli,True,-15.625
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Winston Churchill,Winston Churchill,James Callaghan,True,1.0
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Winston Churchill,Winston Churchill,David Cameron,True,4.0
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Winston Churchill,Winston Churchill,Tony Blair,True,7.75
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Winston Churchill,Winston Churchill,10 Downing Street,True,15.75
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Winston Churchill,Winston Churchill,The Palace of Westminster,True,17.75
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Winston Churchill,Winston Churchill,1980,True,19.125
+Which British Prime Minister said of Downing Street ‘One of the most precious jewels in the national heritage’?,Winston Churchill,Winston Churchill,Unknown,True,5.5
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Cricket,Cricket,Football,True,6.0
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Cricket,Cricket,Rugby league,True,9.625
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Cricket,Cricket,Field hockey,True,10.375
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Cricket,Cricket,American football,True,18.375
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Cricket,Cricket,Australian rules football,True,23.625
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Cricket,Cricket,Netball,True,26.375
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Cricket,Cricket,Gaelic football,True,20.25
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Cricket,Cricket,Unknown,True,0.875
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Football,Football,Cricket,True,-6.0
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Football,Football,Rugby league,True,4.75
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Football,Football,Field hockey,True,5.875
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Football,Football,American football,True,8.75
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Football,Football,Australian rules football,True,10.0
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Football,Football,Netball,True,10.5
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Football,Football,Gaelic football,True,8.25
+"The Recreation Ground, Kingsholm Stadium and the Memorial Ground are all English venues for which sport?",Football,Football,Unknown,True,-1.75
+Which unit of the Roman army was one tenth of a legion?,Centuria,Centuria,Maniple,True,5.875
+Which unit of the Roman army was one tenth of a legion?,Centuria,Centuria,Primus,True,18.75
+Which unit of the Roman army was one tenth of a legion?,Centuria,Centuria,Contubernium,True,15.75
+Which unit of the Roman army was one tenth of a legion?,Centuria,Centuria,Augusta,True,21.875
+Which unit of the Roman army was one tenth of a legion?,Centuria,Centuria,Legion,True,20.625
+Which unit of the Roman army was one tenth of a legion?,Centuria,Centuria,Decimation,True,23.25
+Which unit of the Roman army was one tenth of a legion?,Centuria,Centuria,Triumph,True,25.625
+Which unit of the Roman army was one tenth of a legion?,Centuria,Centuria,Unknown,True,14.75
+Which unit of the Roman army was one tenth of a legion?,Maniple,Maniple,Centuria,True,-5.875
+Which unit of the Roman army was one tenth of a legion?,Maniple,Maniple,Primus,True,10.875
+Which unit of the Roman army was one tenth of a legion?,Maniple,Maniple,Contubernium,True,5.75
+Which unit of the Roman army was one tenth of a legion?,Maniple,Maniple,Augusta,True,18.25
+Which unit of the Roman army was one tenth of a legion?,Maniple,Maniple,Legion,True,19.5
+Which unit of the Roman army was one tenth of a legion?,Maniple,Maniple,Decimation,True,23.875
+Which unit of the Roman army was one tenth of a legion?,Maniple,Maniple,Triumph,True,25.0
+Which unit of the Roman army was one tenth of a legion?,Maniple,Maniple,Unknown,True,9.125
+Which unit of the Roman army was one tenth of a legion?,Primus,Primus,Centuria,True,-18.75
+Which unit of the Roman army was one tenth of a legion?,Primus,Primus,Maniple,True,-10.875
+Which unit of the Roman army was one tenth of a legion?,Primus,Primus,Contubernium,True,2.125
+Which unit of the Roman army was one tenth of a legion?,Primus,Primus,Augusta,True,10.0
+Which unit of the Roman army was one tenth of a legion?,Primus,Primus,Legion,True,15.75
+Which unit of the Roman army was one tenth of a legion?,Primus,Primus,Decimation,True,14.75
+Which unit of the Roman army was one tenth of a legion?,Primus,Primus,Triumph,True,19.125
+Which unit of the Roman army was one tenth of a legion?,Primus,Primus,Unknown,True,1.0
+Who composed the musical theme for the Pink Panther?,Lalo Schifrin,Lalo Schifrin,Dimitri Tiomkin,True,30.0
+Who composed the musical theme for the Pink Panther?,Lalo Schifrin,Lalo Schifrin,1963,True,31.75
+Who composed the musical theme for the Pink Panther?,Lalo Schifrin,Lalo Schifrin,Ennio Morricone,True,32.875
+Who composed the musical theme for the Pink Panther?,Lalo Schifrin,Lalo Schifrin,Max Steiner,True,33.25
+Who composed the musical theme for the Pink Panther?,Lalo Schifrin,Lalo Schifrin,Los Angeles,True,33.375
+Who composed the musical theme for the Pink Panther?,Lalo Schifrin,Lalo Schifrin,Bernard Herrmann,True,34.25
+Who composed the musical theme for the Pink Panther?,Lalo Schifrin,Lalo Schifrin,Alfred Newman,True,34.875
+Who composed the musical theme for the Pink Panther?,Lalo Schifrin,Lalo Schifrin,Unknown,True,32.625
+Who composed the musical theme for the Pink Panther?,Dimitri Tiomkin,Dimitri Tiomkin,Lalo Schifrin,True,-30.0
+Who composed the musical theme for the Pink Panther?,Dimitri Tiomkin,Dimitri Tiomkin,1963,True,30.5
+Who composed the musical theme for the Pink Panther?,Dimitri Tiomkin,Dimitri Tiomkin,Ennio Morricone,True,16.25
+Who composed the musical theme for the Pink Panther?,Dimitri Tiomkin,Dimitri Tiomkin,Max Steiner,True,8.25
+Who composed the musical theme for the Pink Panther?,Dimitri Tiomkin,Dimitri Tiomkin,Los Angeles,True,31.75
+Who composed the musical theme for the Pink Panther?,Dimitri Tiomkin,Dimitri Tiomkin,Bernard Herrmann,True,18.5
+Who composed the musical theme for the Pink Panther?,Dimitri Tiomkin,Dimitri Tiomkin,Alfred Newman,True,27.0
+Who composed the musical theme for the Pink Panther?,Dimitri Tiomkin,Dimitri Tiomkin,Unknown,True,30.0
+What is the physics term for mass times velocity?,Kinetic Energy,Kinetic Energy,Force,True,-0.25
+What is the physics term for mass times velocity?,Kinetic Energy,Kinetic Energy,Acceleration,True,0.625
+What is the physics term for mass times velocity?,Kinetic Energy,Kinetic Energy,Velocity,True,-0.25
+What is the physics term for mass times velocity?,Kinetic Energy,Kinetic Energy,Work,True,0.625
+What is the physics term for mass times velocity?,Kinetic Energy,Kinetic Energy,Weight,True,1.125
+What is the physics term for mass times velocity?,Kinetic Energy,Kinetic Energy,Impulse,True,0.375
+What is the physics term for mass times velocity?,Kinetic Energy,Kinetic Energy,Potential Energy,True,1.75
+What is the physics term for mass times velocity?,Kinetic Energy,Kinetic Energy,Unknown,True,-5.125
+What is the physics term for mass times velocity?,Force,Force,Kinetic Energy,True,0.25
+What is the physics term for mass times velocity?,Force,Force,Acceleration,True,0.25
+What is the physics term for mass times velocity?,Force,Force,Velocity,True,-0.375
+What is the physics term for mass times velocity?,Force,Force,Work,True,1.25
+What is the physics term for mass times velocity?,Force,Force,Weight,True,2.375
+What is the physics term for mass times velocity?,Force,Force,Impulse,True,0.75
+What is the physics term for mass times velocity?,Force,Force,Potential Energy,True,1.75
+What is the physics term for mass times velocity?,Force,Force,Unknown,True,-6.25
+What is the physics term for mass times velocity?,Acceleration,Acceleration,Kinetic Energy,True,-0.625
+What is the physics term for mass times velocity?,Acceleration,Acceleration,Force,True,-0.25
+What is the physics term for mass times velocity?,Acceleration,Acceleration,Velocity,True,-1.375
+What is the physics term for mass times velocity?,Acceleration,Acceleration,Work,True,1.0
+What is the physics term for mass times velocity?,Acceleration,Acceleration,Weight,True,1.25
+What is the physics term for mass times velocity?,Acceleration,Acceleration,Impulse,True,-0.25
+What is the physics term for mass times velocity?,Acceleration,Acceleration,Potential Energy,True,1.25
+What is the physics term for mass times velocity?,Acceleration,Acceleration,Unknown,True,-5.875
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy,Five Little Engines,True,8.25
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy,The Fat Controller,True,12.5
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy,1923,True,21.375
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy,Sodor Bay,True,20.25
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy,Emily the Engine,True,7.625
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy,Arry and Bertie,True,22.125
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy,Bluebell Railway,True,25.25
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy,Unknown,True,10.5
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy the Engine,Five Little Engines,True,2.75
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy the Engine,The Fat Controller,True,13.0
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy the Engine,1923,True,20.5
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy the Engine,Sodor Bay,True,19.25
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy the Engine,Emily the Engine,True,8.375
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy the Engine,Arry and Bertie,True,22.5
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy the Engine,Bluebell Railway,True,25.125
+Which title characters adventures took place on the Isle of Sodor?,Percy the Engine,Percy the Engine,Unknown,True,7.5
+Which woman was the singer with Big Brother and the Holding Company?,Grace Slick,Grace Slick,Ann Wilson,True,32.375
+Which woman was the singer with Big Brother and the Holding Company?,Grace Slick,Grace Slick,Bonnie Raitt,True,31.375
+Which woman was the singer with Big Brother and the Holding Company?,Grace Slick,Grace Slick,Patti Smith,True,33.0
+Which woman was the singer with Big Brother and the Holding Company?,Grace Slick,Grace Slick,Stevie Nicks,True,32.125
+Which woman was the singer with Big Brother and the Holding Company?,Grace Slick,Grace Slick,Judy Collins,True,34.75
+Which woman was the singer with Big Brother and the Holding Company?,Grace Slick,Grace Slick,Carole King,True,34.5
+Which woman was the singer with Big Brother and the Holding Company?,Grace Slick,Grace Slick,Joan Baez,True,34.875
+Which woman was the singer with Big Brother and the Holding Company?,Grace Slick,Grace Slick,Unknown,True,29.75
+Which woman was the singer with Big Brother and the Holding Company?,Ann Wilson,Ann Wilson,Grace Slick,True,-32.375
+Which woman was the singer with Big Brother and the Holding Company?,Ann Wilson,Ann Wilson,Bonnie Raitt,True,-19.625
+Which woman was the singer with Big Brother and the Holding Company?,Ann Wilson,Ann Wilson,Patti Smith,True,2.5
+Which woman was the singer with Big Brother and the Holding Company?,Ann Wilson,Ann Wilson,Stevie Nicks,True,-17.5
+Which woman was the singer with Big Brother and the Holding Company?,Ann Wilson,Ann Wilson,Judy Collins,True,19.0
+Which woman was the singer with Big Brother and the Holding Company?,Ann Wilson,Ann Wilson,Carole King,True,22.375
+Which woman was the singer with Big Brother and the Holding Company?,Ann Wilson,Ann Wilson,Joan Baez,True,22.5
+Which woman was the singer with Big Brother and the Holding Company?,Ann Wilson,Ann Wilson,Unknown,True,1.375
+Which woman was the singer with Big Brother and the Holding Company?,Bonnie Raitt,Bonnie Raitt,Grace Slick,True,-31.375
+Which woman was the singer with Big Brother and the Holding Company?,Bonnie Raitt,Bonnie Raitt,Ann Wilson,True,19.625
+Which woman was the singer with Big Brother and the Holding Company?,Bonnie Raitt,Bonnie Raitt,Patti Smith,True,16.0
+Which woman was the singer with Big Brother and the Holding Company?,Bonnie Raitt,Bonnie Raitt,Stevie Nicks,True,-4.75
+Which woman was the singer with Big Brother and the Holding Company?,Bonnie Raitt,Bonnie Raitt,Judy Collins,True,26.625
+Which woman was the singer with Big Brother and the Holding Company?,Bonnie Raitt,Bonnie Raitt,Carole King,True,29.75
+Which woman was the singer with Big Brother and the Holding Company?,Bonnie Raitt,Bonnie Raitt,Joan Baez,True,29.375
+Which woman was the singer with Big Brother and the Holding Company?,Bonnie Raitt,Bonnie Raitt,Unknown,True,25.75
+"In Japan, the term Mikado is an alternative name for what ?",Kyoto,Kyoto,The Shogun,True,1.5
+"In Japan, the term Mikado is an alternative name for what ?",Kyoto,Kyoto,The Daimyo,True,6.25
+"In Japan, the term Mikado is an alternative name for what ?",Kyoto,Kyoto,Mount Fuji,True,4.75
+"In Japan, the term Mikado is an alternative name for what ?",Kyoto,Kyoto,Tokyo,True,3.25
+"In Japan, the term Mikado is an alternative name for what ?",Kyoto,Kyoto,The Samurai,True,10.5
+"In Japan, the term Mikado is an alternative name for what ?",Kyoto,Kyoto,1868,True,8.875
+"In Japan, the term Mikado is an alternative name for what ?",Kyoto,Kyoto,Hiroshima,True,9.125
+"In Japan, the term Mikado is an alternative name for what ?",Kyoto,Kyoto,Unknown,True,0.0
+"In Japan, the term Mikado is an alternative name for what ?",The Daimyo,The Daimyo,The Shogun,True,-4.25
+"In Japan, the term Mikado is an alternative name for what ?",The Daimyo,The Daimyo,Kyoto,True,-6.25
+"In Japan, the term Mikado is an alternative name for what ?",The Daimyo,The Daimyo,Mount Fuji,True,0.375
+"In Japan, the term Mikado is an alternative name for what ?",The Daimyo,The Daimyo,Tokyo,True,1.125
+"In Japan, the term Mikado is an alternative name for what ?",The Daimyo,The Daimyo,The Samurai,True,3.375
+"In Japan, the term Mikado is an alternative name for what ?",The Daimyo,The Daimyo,1868,True,2.5
+"In Japan, the term Mikado is an alternative name for what ?",The Daimyo,The Daimyo,Hiroshima,True,7.5
+"In Japan, the term Mikado is an alternative name for what ?",The Daimyo,The Daimyo,Unknown,True,-3.375
+"Scottish artist, Sir Henry Raeburn was knighted by which British monarch in 1822?",William IV,William IV,George III,True,19.75
+"Scottish artist, Sir Henry Raeburn was knighted by which British monarch in 1822?",William IV,William IV,1825,True,26.75
+"Scottish artist, Sir Henry Raeburn was knighted by which British monarch in 1822?",William IV,William IV,1812,True,26.875
+"Scottish artist, Sir Henry Raeburn was knighted by which British monarch in 1822?",William IV,William IV,James IV,True,26.375
+"Scottish artist, Sir Henry Raeburn was knighted by which British monarch in 1822?",William IV,William IV,Queen Victoria,True,25.0
+"Scottish artist, Sir Henry Raeburn was knighted by which British monarch in 1822?",William IV,William IV,Sir Walter Scott,True,27.25
+"Scottish artist, Sir Henry Raeburn was knighted by which British monarch in 1822?",William IV,William IV,Edinburgh Castle,True,30.0
+"Scottish artist, Sir Henry Raeburn was knighted by which British monarch in 1822?",William IV,William IV,Unknown,True,22.625
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,2-1,2-1,France,True,14.0
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,2-1,2-1,4-1,True,8.5
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,2-1,2-1,November 2016,True,17.0
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,2-1,2-1,4-0,True,17.5
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,2-1,2-1,December 2015,True,19.25
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,2-1,2-1,Wimbledon,True,19.75
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,2-1,2-1,Unknown,True,3.0
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,France,France,2-1,True,-14.0
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,France,France,4-1,True,-3.125
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,France,France,November 2016,True,1.625
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,France,France,4-0,True,-2.125
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,France,France,December 2015,True,1.75
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,France,France,Wimbledon,True,0.875
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,France,France,Unknown,True,-18.25
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,4-1,4-1,2-1,True,-8.5
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,4-1,4-1,France,True,3.125
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,4-1,4-1,November 2016,True,4.125
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,4-1,4-1,4-0,True,9.25
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,4-1,4-1,December 2015,True,5.125
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,4-1,4-1,Wimbledon,True,6.25
+By what score did GB beat Belgium to win the Davis Cup in November 2015?,4-1,4-1,Unknown,True,-12.5
+"If I sail on the Neva river past the Hermitage Museum, what city am I in?",Krasnoyarsk,Krasnoyarsk,Russia,True,-26.875
+"If I sail on the Neva river past the Hermitage Museum, what city am I in?",Krasnoyarsk,Krasnoyarsk,Nevsky District,True,-26.75
+"If I sail on the Neva river past the Hermitage Museum, what city am I in?",Krasnoyarsk,Krasnoyarsk,Moscow,True,-4.125
+"If I sail on the Neva river past the Hermitage Museum, what city am I in?",Krasnoyarsk,Krasnoyarsk,Volgograd,True,-0.875
+"If I sail on the Neva river past the Hermitage Museum, what city am I in?",Krasnoyarsk,Krasnoyarsk,Unknown,True,-8.625
+The hamburger is named after?,Louis Lassen,Louis Lassen,Charles Menches,True,6.375
+The hamburger is named after?,Louis Lassen,Louis Lassen,1904,True,27.75
+The hamburger is named after?,Louis Lassen,Louis Lassen,Hamburgersville,True,27.75
+The hamburger is named after?,Louis Lassen,Louis Lassen,New York,True,27.25
+The hamburger is named after?,Louis Lassen,Louis Lassen,Louisiana,True,27.125
+The hamburger is named after?,Louis Lassen,Louis Lassen,Hanover,True,27.75
+The hamburger is named after?,Louis Lassen,Louis Lassen,Berlin,True,28.75
+The hamburger is named after?,Louis Lassen,Louis Lassen,Unknown,True,16.25
+The hamburger is named after?,Charles Menches,Charles Menches,Louis Lassen,True,-6.375
+The hamburger is named after?,Charles Menches,Charles Menches,1904,True,23.75
+The hamburger is named after?,Charles Menches,Charles Menches,Hamburgersville,True,16.75
+The hamburger is named after?,Charles Menches,Charles Menches,New York,True,19.125
+The hamburger is named after?,Charles Menches,Charles Menches,Louisiana,True,18.5
+The hamburger is named after?,Charles Menches,Charles Menches,Hanover,True,5.875
+The hamburger is named after?,Charles Menches,Charles Menches,Berlin,True,23.25
+The hamburger is named after?,Charles Menches,Charles Menches,Unknown,True,-5.75
+The hamburger is named after?,1904,1904,Louis Lassen,True,-27.75
+The hamburger is named after?,1904,1904,Charles Menches,True,-23.75
+The hamburger is named after?,1904,1904,Hamburgersville,True,-3.75
+The hamburger is named after?,1904,1904,New York,True,-12.0
+The hamburger is named after?,1904,1904,Louisiana,True,-15.125
+The hamburger is named after?,1904,1904,Hanover,True,-20.0
+The hamburger is named after?,1904,1904,Berlin,True,-1.125
+The hamburger is named after?,1904,1904,Unknown,True,-18.75
+What name is given to a baby marsupial?,Roo,Roo,Pouchling,True,-16.375
+What name is given to a baby marsupial?,Roo,Roo,Pup,True,16.625
+What name is given to a baby marsupial?,Roo,Roo,Nugget,True,19.625
+What name is given to a baby marsupial?,Roo,Roo,Kit,True,20.75
+What name is given to a baby marsupial?,Roo,Roo,Fawn,True,24.875
+What name is given to a baby marsupial?,Roo,Roo,Sprout,True,24.0
+What name is given to a baby marsupial?,Roo,Roo,Chub,True,21.5
+What name is given to a baby marsupial?,Roo,Roo,Unknown,True,12.125
+What name is given to a baby marsupial?,Pouchling,Pouchling,Roo,True,16.375
+What name is given to a baby marsupial?,Pouchling,Pouchling,Pup,True,18.5
+What name is given to a baby marsupial?,Pouchling,Pouchling,Nugget,True,21.625
+What name is given to a baby marsupial?,Pouchling,Pouchling,Kit,True,23.625
+What name is given to a baby marsupial?,Pouchling,Pouchling,Fawn,True,26.5
+What name is given to a baby marsupial?,Pouchling,Pouchling,Sprout,True,26.25
+What name is given to a baby marsupial?,Pouchling,Pouchling,Chub,True,25.875
+What name is given to a baby marsupial?,Pouchling,Pouchling,Unknown,True,21.5
+What name is given to a baby marsupial?,Pup,Pup,Roo,True,-16.625
+What name is given to a baby marsupial?,Pup,Pup,Pouchling,True,-18.5
+What name is given to a baby marsupial?,Pup,Pup,Nugget,True,3.125
+What name is given to a baby marsupial?,Pup,Pup,Kit,True,5.625
+What name is given to a baby marsupial?,Pup,Pup,Fawn,True,11.375
+What name is given to a baby marsupial?,Pup,Pup,Sprout,True,12.75
+What name is given to a baby marsupial?,Pup,Pup,Chub,True,5.5
+What name is given to a baby marsupial?,Pup,Pup,Unknown,True,1.625
+What notable vastly wealthy Budapest-born financier announced his retirement from managing external investment funds in 2011?,Charles Feeney,Charles Feeney,2012,True,22.625
+What notable vastly wealthy Budapest-born financier announced his retirement from managing external investment funds in 2011?,Charles Feeney,Charles Feeney,2010,True,22.75
+What notable vastly wealthy Budapest-born financier announced his retirement from managing external investment funds in 2011?,Charles Feeney,Charles Feeney,Warren Buffett,True,21.25
+What notable vastly wealthy Budapest-born financier announced his retirement from managing external investment funds in 2011?,Charles Feeney,Charles Feeney,London,True,26.375
+What notable vastly wealthy Budapest-born financier announced his retirement from managing external investment funds in 2011?,Charles Feeney,Charles Feeney,Philadelphia,True,26.625
+What notable vastly wealthy Budapest-born financier announced his retirement from managing external investment funds in 2011?,Charles Feeney,Charles Feeney,Zurich,True,26.125
+What notable vastly wealthy Budapest-born financier announced his retirement from managing external investment funds in 2011?,Charles Feeney,Charles Feeney,Bill Gates,True,25.625
+What notable vastly wealthy Budapest-born financier announced his retirement from managing external investment funds in 2011?,Charles Feeney,Charles Feeney,Unknown,True,17.5
+Where was the first British Grand Prix motor race held?,"Donington Park, Leicestershire",Donington Park,"Silverstone, Northamptonshire",True,-5.0
+Where was the first British Grand Prix motor race held?,"Donington Park, Leicestershire",Donington Park,"Crystal Palace, London",True,5.0
+Where was the first British Grand Prix motor race held?,"Donington Park, Leicestershire",Donington Park,"Brands Hatch, Kent",True,18.25
+Where was the first British Grand Prix motor race held?,"Donington Park, Leicestershire",Donington Park,"Goodwood, West Sussex",True,17.25
+Where was the first British Grand Prix motor race held?,"Donington Park, Leicestershire",Donington Park,"Aintree Racecourse, Merseyside",True,18.0
+Where was the first British Grand Prix motor race held?,"Donington Park, Leicestershire",Donington Park,"Shelsley Walsh, Worcestershire",True,16.75
+Where was the first British Grand Prix motor race held?,"Donington Park, Leicestershire",Donington Park,"Castle Combe, Wiltshire",True,27.125
+Where was the first British Grand Prix motor race held?,"Donington Park, Leicestershire",Donington Park,Unknown,True,23.875
+Where was the first British Grand Prix motor race held?,"Silverstone, Northamptonshire",Silverstone,"Donington Park, Leicestershire",True,2.0
+Where was the first British Grand Prix motor race held?,"Silverstone, Northamptonshire",Silverstone,"Crystal Palace, London",True,20.5
+Where was the first British Grand Prix motor race held?,"Silverstone, Northamptonshire",Silverstone,"Brands Hatch, Kent",True,23.5
+Where was the first British Grand Prix motor race held?,"Silverstone, Northamptonshire",Silverstone,"Goodwood, West Sussex",True,20.375
+Where was the first British Grand Prix motor race held?,"Silverstone, Northamptonshire",Silverstone,"Aintree Racecourse, Merseyside",True,25.625
+Where was the first British Grand Prix motor race held?,"Silverstone, Northamptonshire",Silverstone,"Shelsley Walsh, Worcestershire",True,23.25
+Where was the first British Grand Prix motor race held?,"Silverstone, Northamptonshire",Silverstone,"Castle Combe, Wiltshire",True,29.875
+Where was the first British Grand Prix motor race held?,"Silverstone, Northamptonshire",Silverstone,Unknown,True,27.75
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London",Crystal Palace,"Donington Park, Leicestershire",True,-11.0
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London",Crystal Palace,"Silverstone, Northamptonshire",True,-24.5
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London",Crystal Palace,"Brands Hatch, Kent",True,9.0
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London",Crystal Palace,"Goodwood, West Sussex",True,10.25
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London",Crystal Palace,"Aintree Racecourse, Merseyside",True,14.25
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London",Crystal Palace,"Shelsley Walsh, Worcestershire",True,15.375
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London",Crystal Palace,"Castle Combe, Wiltshire",True,23.75
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London",Crystal Palace,Unknown,True,21.375
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London","Crystal Palace, London","Donington Park, Leicestershire",True,-6.25
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London","Crystal Palace, London","Silverstone, Northamptonshire",True,-20.125
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London","Crystal Palace, London","Brands Hatch, Kent",True,11.0
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London","Crystal Palace, London","Goodwood, West Sussex",True,10.25
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London","Crystal Palace, London","Aintree Racecourse, Merseyside",True,13.75
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London","Crystal Palace, London","Shelsley Walsh, Worcestershire",True,14.0
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London","Crystal Palace, London","Castle Combe, Wiltshire",True,23.0
+Where was the first British Grand Prix motor race held?,"Crystal Palace, London","Crystal Palace, London",Unknown,True,22.875
+Which vegetable do the French call Chou-Fleur?,Broccoli,Broccoli,Cabbage,True,22.25
+Which vegetable do the French call Chou-Fleur?,Broccoli,Broccoli,Brussels sprouts,True,17.0
+Which vegetable do the French call Chou-Fleur?,Broccoli,Broccoli,Artichoke,True,21.875
+Which vegetable do the French call Chou-Fleur?,Broccoli,Broccoli,Leek,True,25.25
+Which vegetable do the French call Chou-Fleur?,Broccoli,Broccoli,Turnip,True,24.5
+Which vegetable do the French call Chou-Fleur?,Broccoli,Broccoli,Radish,True,26.625
+Which vegetable do the French call Chou-Fleur?,Broccoli,Broccoli,Parsnip,True,25.75
+Which vegetable do the French call Chou-Fleur?,Broccoli,Broccoli,Unknown,True,17.625
+Which vegetable do the French call Chou-Fleur?,Cabbage,Cabbage,Broccoli,True,-22.25
+Which vegetable do the French call Chou-Fleur?,Cabbage,Cabbage,Brussels sprouts,True,-1.25
+Which vegetable do the French call Chou-Fleur?,Cabbage,Cabbage,Artichoke,True,1.5
+Which vegetable do the French call Chou-Fleur?,Cabbage,Cabbage,Leek,True,2.375
+Which vegetable do the French call Chou-Fleur?,Cabbage,Cabbage,Turnip,True,1.375
+Which vegetable do the French call Chou-Fleur?,Cabbage,Cabbage,Radish,True,3.625
+Which vegetable do the French call Chou-Fleur?,Cabbage,Cabbage,Parsnip,True,1.875
+Which vegetable do the French call Chou-Fleur?,Cabbage,Cabbage,Unknown,True,-3.75
+Which vegetable do the French call Chou-Fleur?,Brussels sprouts,Brussels sprouts,Broccoli,True,-17.0
+Which vegetable do the French call Chou-Fleur?,Brussels sprouts,Brussels sprouts,Cabbage,True,1.25
+Which vegetable do the French call Chou-Fleur?,Brussels sprouts,Brussels sprouts,Artichoke,True,2.625
+Which vegetable do the French call Chou-Fleur?,Brussels sprouts,Brussels sprouts,Leek,True,6.875
+Which vegetable do the French call Chou-Fleur?,Brussels sprouts,Brussels sprouts,Turnip,True,2.75
+Which vegetable do the French call Chou-Fleur?,Brussels sprouts,Brussels sprouts,Radish,True,8.875
+Which vegetable do the French call Chou-Fleur?,Brussels sprouts,Brussels sprouts,Parsnip,True,5.25
+Which vegetable do the French call Chou-Fleur?,Brussels sprouts,Brussels sprouts,Unknown,True,-0.75
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Ceramics,Ceramics,Printmaking,True,23.625
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Ceramics,Ceramics,Painting,True,28.0
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Ceramics,Ceramics,Photography,True,30.375
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Ceramics,Ceramics,Drawing,True,27.5
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Ceramics,Ceramics,Jewellery,True,30.125
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Ceramics,Ceramics,Collage,True,31.625
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Ceramics,Ceramics,Textiles,True,28.75
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Ceramics,Ceramics,Unknown,True,22.375
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Printmaking,Printmaking,Ceramics,True,-23.625
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Printmaking,Printmaking,Painting,True,7.25
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Printmaking,Printmaking,Photography,True,12.125
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Printmaking,Printmaking,Drawing,True,6.0
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Printmaking,Printmaking,Jewellery,True,9.75
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Printmaking,Printmaking,Collage,True,20.625
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Printmaking,Printmaking,Textiles,True,7.25
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Printmaking,Printmaking,Unknown,True,2.5
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Painting,Painting,Ceramics,True,-28.0
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Painting,Painting,Printmaking,True,-7.25
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Painting,Painting,Photography,True,1.375
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Painting,Painting,Drawing,True,-1.5
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Painting,Painting,Jewellery,True,0.0
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Painting,Painting,Collage,True,2.25
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Painting,Painting,Textiles,True,0.0
+Dame Elizabeth Frink (1930-1993) was famous for which art form?,Painting,Painting,Unknown,True,-3.875
+"What country connected the ironically named Bushehr plant, the first nuclear power station in the Middle East, to its national grid in Sep 2011?",Russia,Russia,2012,True,22.375
+"What country connected the ironically named Bushehr plant, the first nuclear power station in the Middle East, to its national grid in Sep 2011?",Russia,Russia,2010,True,24.0
+"What country connected the ironically named Bushehr plant, the first nuclear power station in the Middle East, to its national grid in Sep 2011?",Russia,Russia,Turkey,True,30.5
+"What country connected the ironically named Bushehr plant, the first nuclear power station in the Middle East, to its national grid in Sep 2011?",Russia,Russia,United Arab Emirates,True,30.125
+"What country connected the ironically named Bushehr plant, the first nuclear power station in the Middle East, to its national grid in Sep 2011?",Russia,Russia,Iraq,True,30.25
+"What country connected the ironically named Bushehr plant, the first nuclear power station in the Middle East, to its national grid in Sep 2011?",Russia,Russia,Kuwait,True,30.875
+"What country connected the ironically named Bushehr plant, the first nuclear power station in the Middle East, to its national grid in Sep 2011?",Russia,Russia,Saudi Arabia,True,30.5
+"What country connected the ironically named Bushehr plant, the first nuclear power station in the Middle East, to its national grid in Sep 2011?",Russia,Russia,Unknown,True,24.375
+What was the Troggs most famous hit?,Get It On,Get It On,Love Is All Around,True,24.125
+What was the Troggs most famous hit?,Get It On,Get It On,Anyway That You Want Me,True,23.125
+What was the Troggs most famous hit?,Get It On,Get It On,Suddenly,True,28.0
+What was the Troggs most famous hit?,Get It On,Get It On,It's a Gas,True,31.125
+What was the Troggs most famous hit?,Get It On,Get It On,Anyone Anyone,True,33.125
+What was the Troggs most famous hit?,Get It On,Get It On,With a Love Like Yours,True,33.875
+What was the Troggs most famous hit?,Get It On,Get It On,Unknown,True,29.5
+What was the Troggs most famous hit?,Love Is All Around,Love Is All Around,Get It On,True,-24.125
+What was the Troggs most famous hit?,Love Is All Around,Love Is All Around,Anyway That You Want Me,True,-15.75
+What was the Troggs most famous hit?,Love Is All Around,Love Is All Around,Suddenly,True,-2.25
+What was the Troggs most famous hit?,Love Is All Around,Love Is All Around,It's a Gas,True,14.0
+What was the Troggs most famous hit?,Love Is All Around,Love Is All Around,Anyone Anyone,True,21.875
+What was the Troggs most famous hit?,Love Is All Around,Love Is All Around,With a Love Like Yours,True,22.25
+What was the Troggs most famous hit?,Love Is All Around,Love Is All Around,Unknown,True,20.0
+What was the Troggs most famous hit?,Anyway That You Want Me,Anyway That You Want Me,Get It On,True,-23.125
+What was the Troggs most famous hit?,Anyway That You Want Me,Anyway That You Want Me,Love Is All Around,True,15.75
+What was the Troggs most famous hit?,Anyway That You Want Me,Anyway That You Want Me,Suddenly,True,19.0
+What was the Troggs most famous hit?,Anyway That You Want Me,Anyway That You Want Me,It's a Gas,True,24.5
+What was the Troggs most famous hit?,Anyway That You Want Me,Anyway That You Want Me,Anyone Anyone,True,30.25
+What was the Troggs most famous hit?,Anyway That You Want Me,Anyway That You Want Me,With a Love Like Yours,True,31.75
+What was the Troggs most famous hit?,Anyway That You Want Me,Anyway That You Want Me,Unknown,True,29.0
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",James Bay,James Bay,George Ezra,True,18.375
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",James Bay,James Bay,Arctic Monkeys,True,22.0
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",James Bay,James Bay,Six,True,18.75
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",James Bay,James Bay,Sam Smith,False,
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",James Bay,James Bay,2013,True,27.5
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",James Bay,James Bay,Adele,True,27.375
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",James Bay,James Bay,London,True,28.875
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",James Bay,James Bay,Unknown,True,23.625
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",George Ezra,George Ezra,James Bay,True,-18.375
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",George Ezra,George Ezra,Arctic Monkeys,True,3.75
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",George Ezra,George Ezra,Six,True,1.0
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",George Ezra,George Ezra,Sam Smith,False,
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",George Ezra,George Ezra,2013,True,24.875
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",George Ezra,George Ezra,Adele,True,23.0
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",George Ezra,George Ezra,London,True,24.875
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",George Ezra,George Ezra,Unknown,True,19.0
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",Arctic Monkeys,Arctic Monkeys,James Bay,True,-22.0
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",Arctic Monkeys,Arctic Monkeys,George Ezra,True,-3.75
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",Arctic Monkeys,Arctic Monkeys,Six,True,-10.25
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",Arctic Monkeys,Arctic Monkeys,Sam Smith,False,
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",Arctic Monkeys,Arctic Monkeys,2013,True,23.5
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",Arctic Monkeys,Arctic Monkeys,Adele,True,22.5
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",Arctic Monkeys,Arctic Monkeys,London,True,23.75
+"Stylised as a lower case x, the album ‘Multiply’, which topped the UK charts for 8 weeks in 2014, is by which Brit award-winning singer-songwriter?",Arctic Monkeys,Arctic Monkeys,Unknown,True,15.25
+PIA is the national airline of which country?,Panama,Panama,Portugal,True,1.25
+PIA is the national airline of which country?,Panama,Panama,Poland,True,0.5
+PIA is the national airline of which country?,Panama,Panama,Peru,True,-1.0
+PIA is the national airline of which country?,Panama,Panama,Papua New Guinea,True,-0.5
+PIA is the national airline of which country?,Panama,Panama,Paraguay,True,-0.625
+PIA is the national airline of which country?,Panama,Panama,Philippines,True,-1.75
+PIA is the national airline of which country?,Panama,Panama,Palestine,True,3.0
+PIA is the national airline of which country?,Panama,Panama,Unknown,True,-3.375
+PIA is the national airline of which country?,Portugal,Portugal,Panama,True,-1.25
+PIA is the national airline of which country?,Portugal,Portugal,Poland,True,-0.25
+PIA is the national airline of which country?,Portugal,Portugal,Peru,True,-1.75
+PIA is the national airline of which country?,Portugal,Portugal,Papua New Guinea,True,-1.5
+PIA is the national airline of which country?,Portugal,Portugal,Paraguay,True,-1.125
+PIA is the national airline of which country?,Portugal,Portugal,Philippines,True,-2.75
+PIA is the national airline of which country?,Portugal,Portugal,Palestine,True,1.75
+PIA is the national airline of which country?,Portugal,Portugal,Unknown,True,-5.75
+PIA is the national airline of which country?,Poland,Poland,Panama,True,-0.5
+PIA is the national airline of which country?,Poland,Poland,Portugal,True,0.25
+PIA is the national airline of which country?,Poland,Poland,Peru,True,-1.375
+PIA is the national airline of which country?,Poland,Poland,Papua New Guinea,True,-1.25
+PIA is the national airline of which country?,Poland,Poland,Paraguay,True,-0.875
+PIA is the national airline of which country?,Poland,Poland,Philippines,True,-2.25
+PIA is the national airline of which country?,Poland,Poland,Palestine,True,3.125
+PIA is the national airline of which country?,Poland,Poland,Unknown,True,-3.875
+"Benot B. Mandelbrot worked on a wide range of mathematical problems, including mathematical physics and quantitative finance, but is best known as the father of what?",Chaos theory,Chaos theory,Complex analysis,True,28.375
+"Benot B. Mandelbrot worked on a wide range of mathematical problems, including mathematical physics and quantitative finance, but is best known as the father of what?",Chaos theory,Chaos theory,Set theory,True,31.375
+"Benot B. Mandelbrot worked on a wide range of mathematical problems, including mathematical physics and quantitative finance, but is best known as the father of what?",Chaos theory,Chaos theory,Topology,True,30.875
+"Benot B. Mandelbrot worked on a wide range of mathematical problems, including mathematical physics and quantitative finance, but is best known as the father of what?",Chaos theory,Chaos theory,Quantum mechanics,True,33.125
+"Benot B. Mandelbrot worked on a wide range of mathematical problems, including mathematical physics and quantitative finance, but is best known as the father of what?",Chaos theory,Chaos theory,Number theory,True,31.5
+"Benot B. Mandelbrot worked on a wide range of mathematical problems, including mathematical physics and quantitative finance, but is best known as the father of what?",Chaos theory,Chaos theory,Game theory,True,32.5
+"Benot B. Mandelbrot worked on a wide range of mathematical problems, including mathematical physics and quantitative finance, but is best known as the father of what?",Chaos theory,Chaos theory,Calculus,True,32.625
+"Benot B. Mandelbrot worked on a wide range of mathematical problems, including mathematical physics and quantitative finance, but is best known as the father of what?",Chaos theory,Chaos theory,Unknown,True,26.125
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Ireland,Ireland,France,True,12.5
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Ireland,Ireland,Italy,True,16.25
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Ireland,Ireland,Scotland,True,20.125
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Ireland,Ireland,Poland,True,19.75
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Ireland,Ireland,England,True,20.0
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Ireland,Ireland,Germany,True,20.25
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Ireland,Ireland,Spain,True,21.25
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Ireland,Ireland,Unknown,True,1.25
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,France,France,Ireland,True,-12.5
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,France,France,Italy,True,-0.125
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,France,France,Scotland,True,2.75
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,France,France,Poland,True,0.625
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,France,France,England,True,11.0
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,France,France,Germany,True,5.5
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,France,France,Spain,True,5.0
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,France,France,Unknown,True,-2.625
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Italy,Italy,Ireland,True,-16.25
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Italy,Italy,France,True,0.125
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Italy,Italy,Scotland,True,2.625
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Italy,Italy,Poland,True,1.875
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Italy,Italy,England,True,11.375
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Italy,Italy,Germany,True,7.625
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Italy,Italy,Spain,True,5.75
+Gwyl San Steffan is the name for 26th December (St Stephen's Day or Boxing Day) in which country?,Italy,Italy,Unknown,True,-3.0
+The Oroville Dam is in which US state?,Colorado,Colorado,Arizona,True,-0.25
+The Oroville Dam is in which US state?,Colorado,Colorado,Oregon,True,0.125
+The Oroville Dam is in which US state?,Colorado,Colorado,Montana,True,1.625
+The Oroville Dam is in which US state?,Colorado,Colorado,Nevada,True,-0.875
+The Oroville Dam is in which US state?,Colorado,Colorado,Idaho,True,0.0
+The Oroville Dam is in which US state?,Colorado,Colorado,Washington,True,-0.5
+The Oroville Dam is in which US state?,Colorado,Colorado,Utah,True,-0.5
+The Oroville Dam is in which US state?,Colorado,Colorado,Unknown,True,-3.875
+The Oroville Dam is in which US state?,Arizona,Arizona,Colorado,True,0.25
+The Oroville Dam is in which US state?,Arizona,Arizona,Oregon,True,-0.375
+The Oroville Dam is in which US state?,Arizona,Arizona,Montana,True,1.5
+The Oroville Dam is in which US state?,Arizona,Arizona,Nevada,True,-0.375
+The Oroville Dam is in which US state?,Arizona,Arizona,Idaho,True,0.375
+The Oroville Dam is in which US state?,Arizona,Arizona,Washington,True,-0.125
+The Oroville Dam is in which US state?,Arizona,Arizona,Utah,True,0.0
+The Oroville Dam is in which US state?,Arizona,Arizona,Unknown,True,-4.875
+The Oroville Dam is in which US state?,Oregon,Oregon,Colorado,True,-0.125
+The Oroville Dam is in which US state?,Oregon,Oregon,Arizona,True,0.375
+The Oroville Dam is in which US state?,Oregon,Oregon,Montana,True,2.0
+The Oroville Dam is in which US state?,Oregon,Oregon,Nevada,True,0.0
+The Oroville Dam is in which US state?,Oregon,Oregon,Idaho,True,0.5
+The Oroville Dam is in which US state?,Oregon,Oregon,Washington,True,0.625
+The Oroville Dam is in which US state?,Oregon,Oregon,Utah,True,0.5
+The Oroville Dam is in which US state?,Oregon,Oregon,Unknown,True,-3.0
+Coleopterology is the study of which insects?,Bees,Bees,Flies,True,-1.5
+Coleopterology is the study of which insects?,Bees,Bees,Ants,True,-2.75
+Coleopterology is the study of which insects?,Bees,Bees,Butterflies,True,0.0
+Coleopterology is the study of which insects?,Bees,Bees,Moths,True,-2.75
+Coleopterology is the study of which insects?,Bees,Bees,Grasshoppers,True,-1.0
+Coleopterology is the study of which insects?,Bees,Bees,Dragonflies,True,-0.5
+Coleopterology is the study of which insects?,Bees,Bees,Ladybugs,True,-3.625
+Coleopterology is the study of which insects?,Bees,Bees,Unknown,True,-9.625
+Coleopterology is the study of which insects?,Ants,Ants,Flies,True,1.25
+Coleopterology is the study of which insects?,Ants,Ants,Bees,True,2.75
+Coleopterology is the study of which insects?,Ants,Ants,Butterflies,True,3.0
+Coleopterology is the study of which insects?,Ants,Ants,Moths,True,0.25
+Coleopterology is the study of which insects?,Ants,Ants,Grasshoppers,True,2.25
+Coleopterology is the study of which insects?,Ants,Ants,Dragonflies,True,2.125
+Coleopterology is the study of which insects?,Ants,Ants,Ladybugs,True,1.125
+Coleopterology is the study of which insects?,Ants,Ants,Unknown,True,-7.0
+In the bible who betrayed Samson to the Philistines by revealing that his strength was due to his long hair?,Abimelech,Abimelech,3000,True,19.375
+In the bible who betrayed Samson to the Philistines by revealing that his strength was due to his long hair?,Abimelech,Abimelech,Judges,True,20.5
+In the bible who betrayed Samson to the Philistines by revealing that his strength was due to his long hair?,Abimelech,Abimelech,Philistia,True,18.625
+In the bible who betrayed Samson to the Philistines by revealing that his strength was due to his long hair?,Abimelech,Abimelech,Seven,True,12.5
+In the bible who betrayed Samson to the Philistines by revealing that his strength was due to his long hair?,Abimelech,Abimelech,Timnah,True,9.875
+In the bible who betrayed Samson to the Philistines by revealing that his strength was due to his long hair?,Abimelech,Abimelech,Bethlehem,True,21.875
+In the bible who betrayed Samson to the Philistines by revealing that his strength was due to his long hair?,Abimelech,Abimelech,Gaza,True,9.125
+In the bible who betrayed Samson to the Philistines by revealing that his strength was due to his long hair?,Abimelech,Abimelech,Unknown,True,0.25
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal,Kennet and Avon Canal,True,1.5
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal,Staffordshire and Worcestershire Canal,True,-0.75
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal,Oxford Canal,True,4.75
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal,142-mile canal,True,8.5
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal,45-mile canal,True,8.75
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal,Manchester Ship Canal,True,22.25
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal,Regent's Canal,True,13.5
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal,Unknown,True,4.875
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal Navigations,Kennet and Avon Canal,True,6.5
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal Navigations,Staffordshire and Worcestershire Canal,True,5.375
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal Navigations,Oxford Canal,True,9.25
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal Navigations,142-mile canal,True,11.75
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal Navigations,45-mile canal,True,7.75
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal Navigations,Manchester Ship Canal,True,25.25
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal Navigations,Regent's Canal,True,19.25
+Which 137-mile canal joins London and Birmingham?,Birmingham Canal Navigations,Birmingham Canal Navigations,Unknown,True,9.25
+Which 137-mile canal joins London and Birmingham?,Kennet and Avon Canal,Kennet and Avon Canal,Birmingham Canal Navigations,True,-6.5
+Which 137-mile canal joins London and Birmingham?,Kennet and Avon Canal,Kennet and Avon Canal,Staffordshire and Worcestershire Canal,True,2.0
+Which 137-mile canal joins London and Birmingham?,Kennet and Avon Canal,Kennet and Avon Canal,Oxford Canal,True,8.0
+Which 137-mile canal joins London and Birmingham?,Kennet and Avon Canal,Kennet and Avon Canal,142-mile canal,True,14.25
+Which 137-mile canal joins London and Birmingham?,Kennet and Avon Canal,Kennet and Avon Canal,45-mile canal,True,16.0
+Which 137-mile canal joins London and Birmingham?,Kennet and Avon Canal,Kennet and Avon Canal,Manchester Ship Canal,True,18.625
+Which 137-mile canal joins London and Birmingham?,Kennet and Avon Canal,Kennet and Avon Canal,Regent's Canal,True,21.25
+Which 137-mile canal joins London and Birmingham?,Kennet and Avon Canal,Kennet and Avon Canal,Unknown,True,1.25
+Which 137-mile canal joins London and Birmingham?,Staffordshire and Worcestershire Canal,Staffordshire and Worcestershire Canal,Birmingham Canal Navigations,True,-5.375
+Which 137-mile canal joins London and Birmingham?,Staffordshire and Worcestershire Canal,Staffordshire and Worcestershire Canal,Kennet and Avon Canal,True,-2.0
+Which 137-mile canal joins London and Birmingham?,Staffordshire and Worcestershire Canal,Staffordshire and Worcestershire Canal,Oxford Canal,True,8.0
+Which 137-mile canal joins London and Birmingham?,Staffordshire and Worcestershire Canal,Staffordshire and Worcestershire Canal,142-mile canal,True,8.75
+Which 137-mile canal joins London and Birmingham?,Staffordshire and Worcestershire Canal,Staffordshire and Worcestershire Canal,45-mile canal,True,8.0
+Which 137-mile canal joins London and Birmingham?,Staffordshire and Worcestershire Canal,Staffordshire and Worcestershire Canal,Manchester Ship Canal,True,21.125
+Which 137-mile canal joins London and Birmingham?,Staffordshire and Worcestershire Canal,Staffordshire and Worcestershire Canal,Regent's Canal,True,19.25
+Which 137-mile canal joins London and Birmingham?,Staffordshire and Worcestershire Canal,Staffordshire and Worcestershire Canal,Unknown,True,-0.125
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Alps,Alps,Caucasus,True,20.375
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Alps,Alps,Cantabrian Mountains,True,-20.375
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Alps,Alps,Apennines,True,24.625
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Alps,Alps,Sierra Nevada,True,17.5
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Alps,Alps,Massif Central,True,26.625
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Alps,Alps,Carpathians,True,6.625
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Alps,Alps,Vosges,True,28.125
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Alps,Alps,Unknown,True,8.875
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Caucasus,Caucasus,Alps,True,-20.375
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Caucasus,Caucasus,Cantabrian Mountains,True,-23.75
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Caucasus,Caucasus,Apennines,True,2.5
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Caucasus,Caucasus,Sierra Nevada,True,1.0
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Caucasus,Caucasus,Massif Central,True,5.5
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Caucasus,Caucasus,Carpathians,True,-9.0
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Caucasus,Caucasus,Vosges,True,5.5
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Caucasus,Caucasus,Unknown,True,-2.0
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Cantabrian Mountains,Cantabrian Mountains,Alps,True,20.375
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Cantabrian Mountains,Cantabrian Mountains,Caucasus,True,23.75
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Cantabrian Mountains,Cantabrian Mountains,Apennines,True,25.0
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Cantabrian Mountains,Cantabrian Mountains,Sierra Nevada,True,21.5
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Cantabrian Mountains,Cantabrian Mountains,Massif Central,True,26.25
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Cantabrian Mountains,Cantabrian Mountains,Carpathians,True,22.5
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Cantabrian Mountains,Cantabrian Mountains,Vosges,True,28.125
+"Aneto, at 3404 metres, is the highest mountain in which mountain range?",Cantabrian Mountains,Cantabrian Mountains,Unknown,True,14.5
+"On what country did the U.S. declare war on May 11, 1846?",Texas,Texas,May 10,True,5.875
+"On what country did the U.S. declare war on May 11, 1846?",Texas,Texas,May 12,True,6.625
+"On what country did the U.S. declare war on May 11, 1846?",Texas,Texas,1845,True,6.625
+"On what country did the U.S. declare war on May 11, 1846?",Texas,Texas,Spain,True,4.5
+"On what country did the U.S. declare war on May 11, 1846?",Texas,Texas,Great Britain,True,4.625
+"On what country did the U.S. declare war on May 11, 1846?",Texas,Texas,Russia,True,5.875
+"On what country did the U.S. declare war on May 11, 1846?",Texas,Texas,France,True,6.75
+"On what country did the U.S. declare war on May 11, 1846?",Texas,Texas,Unknown,True,0.0
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Pablo Picasso,Pablo Picasso,Henri Matisse,True,0.75
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Pablo Picasso,Pablo Picasso,$300 million,True,22.125
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Pablo Picasso,Pablo Picasso,Vincent van Gogh,True,22.375
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Pablo Picasso,Pablo Picasso,France,True,25.875
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Pablo Picasso,Pablo Picasso,New York,True,26.875
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Pablo Picasso,Pablo Picasso,1895,True,25.0
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Pablo Picasso,Pablo Picasso,Claude Monet,True,25.625
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Pablo Picasso,Pablo Picasso,Unknown,True,12.0
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Henri Matisse,Henri Matisse,Pablo Picasso,True,-0.75
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Henri Matisse,Henri Matisse,$300 million,True,21.0
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Henri Matisse,Henri Matisse,Vincent van Gogh,True,19.5
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Henri Matisse,Henri Matisse,France,True,25.125
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Henri Matisse,Henri Matisse,New York,True,26.375
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Henri Matisse,Henri Matisse,1895,True,24.625
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Henri Matisse,Henri Matisse,Claude Monet,True,21.25
+"Who painted The Card Players, at Feb 2012 the most expensive artwork in the world?",Henri Matisse,Henri Matisse,Unknown,True,3.125
+Of which European country is 'fado' the national music?,Greece,Greece,Spain,True,-0.375
+Of which European country is 'fado' the national music?,Greece,Greece,France,True,-0.125
+Of which European country is 'fado' the national music?,Greece,Greece,Italy,True,-0.75
+Of which European country is 'fado' the national music?,Greece,Greece,Austria,True,0.375
+Of which European country is 'fado' the national music?,Greece,Greece,Germany,True,0.5
+Of which European country is 'fado' the national music?,Greece,Greece,Ireland,True,1.25
+Of which European country is 'fado' the national music?,Greece,Greece,Hungary,True,0.375
+Of which European country is 'fado' the national music?,Greece,Greece,Unknown,True,-5.625
+Of which European country is 'fado' the national music?,France,France,Spain,True,0.0
+Of which European country is 'fado' the national music?,France,France,Greece,True,0.125
+Of which European country is 'fado' the national music?,France,France,Italy,True,-0.375
+Of which European country is 'fado' the national music?,France,France,Austria,True,0.375
+Of which European country is 'fado' the national music?,France,France,Germany,True,1.25
+Of which European country is 'fado' the national music?,France,France,Ireland,True,0.875
+Of which European country is 'fado' the national music?,France,France,Hungary,True,0.75
+Of which European country is 'fado' the national music?,France,France,Unknown,True,-6.25
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",William Wellman,William Wellman,Frank Borzage,True,19.0
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",William Wellman,William Wellman,Raoul Walsh,True,8.625
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",William Wellman,William Wellman,King Vidor,True,17.5
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",William Wellman,William Wellman,Howard Hawks,True,16.75
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",William Wellman,William Wellman,1902,True,28.25
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",William Wellman,William Wellman,Monument Valley,True,28.875
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",William Wellman,William Wellman,1968,True,29.875
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",William Wellman,William Wellman,Unknown,True,24.125
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Frank Borzage,Frank Borzage,William Wellman,True,-19.0
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Frank Borzage,Frank Borzage,Raoul Walsh,True,-3.5
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Frank Borzage,Frank Borzage,King Vidor,True,-4.25
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Frank Borzage,Frank Borzage,Howard Hawks,True,-2.625
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Frank Borzage,Frank Borzage,1902,True,23.875
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Frank Borzage,Frank Borzage,Monument Valley,True,24.125
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Frank Borzage,Frank Borzage,1968,True,25.25
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Frank Borzage,Frank Borzage,Unknown,True,6.25
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Raoul Walsh,Raoul Walsh,William Wellman,True,-8.625
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Raoul Walsh,Raoul Walsh,Frank Borzage,True,3.5
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Raoul Walsh,Raoul Walsh,King Vidor,True,-1.25
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Raoul Walsh,Raoul Walsh,Howard Hawks,True,-1.375
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Raoul Walsh,Raoul Walsh,1902,True,23.875
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Raoul Walsh,Raoul Walsh,Monument Valley,True,25.375
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Raoul Walsh,Raoul Walsh,1968,True,26.875
+"Who lived from 1895 to 1973, directing films such as the 1929 version of Stagecoach, The Grapes of Wrath and the Quiet Man?",Raoul Walsh,Raoul Walsh,Unknown,True,6.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Vintners,The Worshipful Company of Drapers,True,1.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Vintners,The Worshipful Company of Goldsmiths,True,12.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Vintners,The Worshipful Company of Skinners,True,7.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Vintners,The Worshipful Company of Plaisterers,True,16.5
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Vintners,The Worshipful Company of Stationers,True,16.625
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Vintners,The Worshipful Company of Carpenters,True,17.5
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Vintners,The Worshipful Company of Barbers,True,21.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Vintners,Unknown,True,19.875
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Worshipful Company of Vintners,The Worshipful Company of Drapers,True,-0.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Worshipful Company of Vintners,The Worshipful Company of Goldsmiths,True,3.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Worshipful Company of Vintners,The Worshipful Company of Skinners,True,4.5
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Worshipful Company of Vintners,The Worshipful Company of Plaisterers,True,13.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Worshipful Company of Vintners,The Worshipful Company of Stationers,True,12.5
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Worshipful Company of Vintners,The Worshipful Company of Carpenters,True,9.5
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Worshipful Company of Vintners,The Worshipful Company of Barbers,True,15.625
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,Worshipful Company of Vintners,Unknown,True,18.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,The Worshipful Company of Vintners,The Worshipful Company of Drapers,True,2.5
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,The Worshipful Company of Vintners,The Worshipful Company of Goldsmiths,True,13.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,The Worshipful Company of Vintners,The Worshipful Company of Skinners,True,13.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,The Worshipful Company of Vintners,The Worshipful Company of Plaisterers,True,16.625
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,The Worshipful Company of Vintners,The Worshipful Company of Stationers,True,16.125
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,The Worshipful Company of Vintners,The Worshipful Company of Carpenters,True,16.875
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,The Worshipful Company of Vintners,The Worshipful Company of Barbers,True,20.125
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Vintners,The Worshipful Company of Vintners,Unknown,True,19.875
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,Drapers,The Worshipful Company of Vintners,True,-15.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,Drapers,The Worshipful Company of Goldsmiths,True,-4.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,Drapers,The Worshipful Company of Skinners,True,0.5
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,Drapers,The Worshipful Company of Plaisterers,True,4.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,Drapers,The Worshipful Company of Stationers,True,3.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,Drapers,The Worshipful Company of Carpenters,True,9.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,Drapers,The Worshipful Company of Barbers,True,14.375
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,Drapers,Unknown,True,15.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,The Worshipful Company of Drapers,The Worshipful Company of Vintners,True,-2.5
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,The Worshipful Company of Drapers,The Worshipful Company of Goldsmiths,True,6.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,The Worshipful Company of Drapers,The Worshipful Company of Skinners,True,14.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,The Worshipful Company of Drapers,The Worshipful Company of Plaisterers,True,13.5
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,The Worshipful Company of Drapers,The Worshipful Company of Stationers,True,12.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,The Worshipful Company of Drapers,The Worshipful Company of Carpenters,True,15.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,The Worshipful Company of Drapers,The Worshipful Company of Barbers,True,18.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Drapers,The Worshipful Company of Drapers,Unknown,True,20.375
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Goldsmiths,The Worshipful Company of Vintners,True,-17.625
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Goldsmiths,The Worshipful Company of Drapers,True,-15.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Goldsmiths,The Worshipful Company of Skinners,True,-4.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Goldsmiths,The Worshipful Company of Plaisterers,True,-1.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Goldsmiths,The Worshipful Company of Stationers,True,-1.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Goldsmiths,The Worshipful Company of Carpenters,True,0.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Goldsmiths,The Worshipful Company of Barbers,True,9.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Goldsmiths,Unknown,True,14.875
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,The Worshipful Company of Goldsmiths,The Worshipful Company of Vintners,True,-13.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,The Worshipful Company of Goldsmiths,The Worshipful Company of Drapers,True,-6.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,The Worshipful Company of Goldsmiths,The Worshipful Company of Skinners,True,1.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,The Worshipful Company of Goldsmiths,The Worshipful Company of Plaisterers,True,5.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,The Worshipful Company of Goldsmiths,The Worshipful Company of Stationers,True,2.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,The Worshipful Company of Goldsmiths,The Worshipful Company of Carpenters,True,3.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,The Worshipful Company of Goldsmiths,The Worshipful Company of Barbers,True,11.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,The Worshipful Company of Goldsmiths,Unknown,True,17.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Worshipful Company of Goldsmiths,The Worshipful Company of Vintners,True,-14.875
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Worshipful Company of Goldsmiths,The Worshipful Company of Drapers,True,-7.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Worshipful Company of Goldsmiths,The Worshipful Company of Skinners,True,0.75
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Worshipful Company of Goldsmiths,The Worshipful Company of Plaisterers,True,3.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Worshipful Company of Goldsmiths,The Worshipful Company of Stationers,True,1.25
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Worshipful Company of Goldsmiths,The Worshipful Company of Carpenters,True,1.5
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Worshipful Company of Goldsmiths,The Worshipful Company of Barbers,True,6.0
+Which of the London Livery Companies is first in order of preference?,The Worshipful Company of Goldsmiths,Worshipful Company of Goldsmiths,Unknown,True,15.25
+Which is the highest waterfall in the world?,Tugela Falls,Tugela Falls,Gocta Cataracts,True,5.75
+Which is the highest waterfall in the world?,Tugela Falls,Tugela Falls,Kaieteur Falls,True,17.625
+Which is the highest waterfall in the world?,Tugela Falls,Tugela Falls,Victoria Falls,True,24.375
+Which is the highest waterfall in the world?,Tugela Falls,Tugela Falls,Iguazu Falls,True,22.625
+Which is the highest waterfall in the world?,Tugela Falls,Tugela Falls,Yosemite Falls,True,26.75
+Which is the highest waterfall in the world?,Tugela Falls,Tugela Falls,Niagara Falls,True,27.25
+Which is the highest waterfall in the world?,Tugela Falls,Tugela Falls,Salto del Tequendama,True,27.25
+Which is the highest waterfall in the world?,Tugela Falls,Tugela Falls,Unknown,True,2.625
+Which is the highest waterfall in the world?,Gocta Cataracts,Gocta Cataracts,Tugela Falls,True,-5.75
+Which is the highest waterfall in the world?,Gocta Cataracts,Gocta Cataracts,Kaieteur Falls,True,1.75
+Which is the highest waterfall in the world?,Gocta Cataracts,Gocta Cataracts,Victoria Falls,True,14.125
+Which is the highest waterfall in the world?,Gocta Cataracts,Gocta Cataracts,Iguazu Falls,True,9.125
+Which is the highest waterfall in the world?,Gocta Cataracts,Gocta Cataracts,Yosemite Falls,True,21.125
+Which is the highest waterfall in the world?,Gocta Cataracts,Gocta Cataracts,Niagara Falls,True,22.625
+Which is the highest waterfall in the world?,Gocta Cataracts,Gocta Cataracts,Salto del Tequendama,True,19.0
+Which is the highest waterfall in the world?,Gocta Cataracts,Gocta Cataracts,Unknown,True,-2.0
+Which is the highest waterfall in the world?,Kaieteur Falls,Kaieteur Falls,Tugela Falls,True,-17.625
+Which is the highest waterfall in the world?,Kaieteur Falls,Kaieteur Falls,Gocta Cataracts,True,-1.75
+Which is the highest waterfall in the world?,Kaieteur Falls,Kaieteur Falls,Victoria Falls,True,7.375
+Which is the highest waterfall in the world?,Kaieteur Falls,Kaieteur Falls,Iguazu Falls,True,6.0
+Which is the highest waterfall in the world?,Kaieteur Falls,Kaieteur Falls,Yosemite Falls,True,11.0
+Which is the highest waterfall in the world?,Kaieteur Falls,Kaieteur Falls,Niagara Falls,True,22.0
+Which is the highest waterfall in the world?,Kaieteur Falls,Kaieteur Falls,Salto del Tequendama,True,22.375
+Which is the highest waterfall in the world?,Kaieteur Falls,Kaieteur Falls,Unknown,True,1.125
+Omar Sharif played the title character in the 1965 film of what 1957 novel by the Russian writer Boris Pasternak?,The Master and Margarita,The Master and Margarita,Anna Karenina,True,7.0
+Omar Sharif played the title character in the 1965 film of what 1957 novel by the Russian writer Boris Pasternak?,The Master and Margarita,The Master and Margarita,A Requiem,True,23.375
+Omar Sharif played the title character in the 1965 film of what 1957 novel by the Russian writer Boris Pasternak?,The Master and Margarita,The Master and Margarita,War and Peace,True,7.5
+Omar Sharif played the title character in the 1965 film of what 1957 novel by the Russian writer Boris Pasternak?,The Master and Margarita,The Master and Margarita,One Day in the Life of Ivan Denisovich,True,19.0
+Omar Sharif played the title character in the 1965 film of what 1957 novel by the Russian writer Boris Pasternak?,The Master and Margarita,The Master and Margarita,1984,True,26.25
+Omar Sharif played the title character in the 1965 film of what 1957 novel by the Russian writer Boris Pasternak?,The Master and Margarita,The Master and Margarita,Brave New World,True,27.25
+Omar Sharif played the title character in the 1965 film of what 1957 novel by the Russian writer Boris Pasternak?,The Master and Margarita,The Master and Margarita,Moscow Does Not Believe in Tears,True,27.125
+Omar Sharif played the title character in the 1965 film of what 1957 novel by the Russian writer Boris Pasternak?,The Master and Margarita,The Master and Margarita,Unknown,True,16.0
+What dog breed has Queen Elizabeth II traditionally had as pets?,Collie,Collie,Spaniel,True,25.875
+What dog breed has Queen Elizabeth II traditionally had as pets?,Collie,Collie,Labrador,True,22.25
+What dog breed has Queen Elizabeth II traditionally had as pets?,Collie,Collie,Dachshund,True,30.0
+What dog breed has Queen Elizabeth II traditionally had as pets?,Collie,Collie,Poodle,True,21.75
+What dog breed has Queen Elizabeth II traditionally had as pets?,Collie,Collie,Jack Russell Terrier,True,24.125
+What dog breed has Queen Elizabeth II traditionally had as pets?,Collie,Collie,Golden Retriever,True,29.875
+What dog breed has Queen Elizabeth II traditionally had as pets?,Collie,Collie,Beagle,True,27.0
+What dog breed has Queen Elizabeth II traditionally had as pets?,Collie,Collie,Unknown,True,21.875
+What dog breed has Queen Elizabeth II traditionally had as pets?,Labrador,Labrador,Collie,True,-22.25
+What dog breed has Queen Elizabeth II traditionally had as pets?,Labrador,Labrador,Spaniel,True,3.0
+What dog breed has Queen Elizabeth II traditionally had as pets?,Labrador,Labrador,Dachshund,True,18.0
+What dog breed has Queen Elizabeth II traditionally had as pets?,Labrador,Labrador,Poodle,True,-1.5
+What dog breed has Queen Elizabeth II traditionally had as pets?,Labrador,Labrador,Jack Russell Terrier,True,0.0
+What dog breed has Queen Elizabeth II traditionally had as pets?,Labrador,Labrador,Golden Retriever,True,8.75
+What dog breed has Queen Elizabeth II traditionally had as pets?,Labrador,Labrador,Beagle,True,5.625
+What dog breed has Queen Elizabeth II traditionally had as pets?,Labrador,Labrador,Unknown,True,0.75
+Which WW1 American General was known as “Black Jack”?,Douglas MacArthur,Douglas MacArthur,George S. Patton,True,-2.125
+Which WW1 American General was known as “Black Jack”?,Douglas MacArthur,Douglas MacArthur,Meuse-Argonne,True,19.25
+Which WW1 American General was known as “Black Jack”?,Douglas MacArthur,Douglas MacArthur,Chateau-Thierry,True,20.375
+Which WW1 American General was known as “Black Jack”?,Douglas MacArthur,Douglas MacArthur,Robert E. Lee,True,16.5
+Which WW1 American General was known as “Black Jack”?,Douglas MacArthur,Douglas MacArthur,Verdun,True,25.125
+Which WW1 American General was known as “Black Jack”?,Douglas MacArthur,Douglas MacArthur,1917,True,25.25
+Which WW1 American General was known as “Black Jack”?,Douglas MacArthur,Douglas MacArthur,Dwight D. Eisenhower,True,21.375
+Which WW1 American General was known as “Black Jack”?,Douglas MacArthur,Douglas MacArthur,Unknown,True,6.125
+Amerigo Vespucci international airport serves which European city?,Bologna,Bologna,Palermo,True,10.75
+Amerigo Vespucci international airport serves which European city?,Bologna,Bologna,Genoa,True,14.625
+Amerigo Vespucci international airport serves which European city?,Bologna,Bologna,Rome,True,17.0
+Amerigo Vespucci international airport serves which European city?,Bologna,Bologna,Naples,True,17.0
+Amerigo Vespucci international airport serves which European city?,Bologna,Bologna,Milan,True,19.0
+Amerigo Vespucci international airport serves which European city?,Bologna,Bologna,Venice,True,19.75
+Amerigo Vespucci international airport serves which European city?,Bologna,Bologna,Turin,True,20.5
+Amerigo Vespucci international airport serves which European city?,Bologna,Bologna,Unknown,True,2.75
+Amerigo Vespucci international airport serves which European city?,Palermo,Palermo,Bologna,True,-10.75
+Amerigo Vespucci international airport serves which European city?,Palermo,Palermo,Genoa,True,14.75
+Amerigo Vespucci international airport serves which European city?,Palermo,Palermo,Rome,True,15.75
+Amerigo Vespucci international airport serves which European city?,Palermo,Palermo,Naples,True,6.25
+Amerigo Vespucci international airport serves which European city?,Palermo,Palermo,Milan,True,18.625
+Amerigo Vespucci international airport serves which European city?,Palermo,Palermo,Venice,True,19.25
+Amerigo Vespucci international airport serves which European city?,Palermo,Palermo,Turin,True,19.625
+Amerigo Vespucci international airport serves which European city?,Palermo,Palermo,Unknown,True,-0.625
+Amerigo Vespucci international airport serves which European city?,Genoa,Genoa,Bologna,True,-14.625
+Amerigo Vespucci international airport serves which European city?,Genoa,Genoa,Palermo,True,-14.75
+Amerigo Vespucci international airport serves which European city?,Genoa,Genoa,Rome,True,8.75
+Amerigo Vespucci international airport serves which European city?,Genoa,Genoa,Naples,True,1.0
+Amerigo Vespucci international airport serves which European city?,Genoa,Genoa,Milan,True,5.25
+Amerigo Vespucci international airport serves which European city?,Genoa,Genoa,Venice,True,7.25
+Amerigo Vespucci international airport serves which European city?,Genoa,Genoa,Turin,True,7.5
+Amerigo Vespucci international airport serves which European city?,Genoa,Genoa,Unknown,True,-2.625
+What was the profession of Paul Strand (1890 - 1976)?,Filmmaker,Filmmaker,Gallery Owner,True,6.375
+What was the profession of Paul Strand (1890 - 1976)?,Filmmaker,Filmmaker,Architect,True,6.875
+What was the profession of Paul Strand (1890 - 1976)?,Filmmaker,Filmmaker,Writer,True,4.5
+What was the profession of Paul Strand (1890 - 1976)?,Filmmaker,Filmmaker,Sculptor,True,6.375
+What was the profession of Paul Strand (1890 - 1976)?,Filmmaker,Filmmaker,Painter,True,5.5
+What was the profession of Paul Strand (1890 - 1976)?,Filmmaker,Filmmaker,Museum Curator,True,10.25
+What was the profession of Paul Strand (1890 - 1976)?,Filmmaker,Filmmaker,Art Collector,True,8.375
+What was the profession of Paul Strand (1890 - 1976)?,Filmmaker,Filmmaker,Unknown,True,11.125
+In November 1975 Juan Carlos was declared King of which European country?,Portugal,Portugal,1976,True,5.0
+In November 1975 Juan Carlos was declared King of which European country?,Portugal,Portugal,Netherlands,True,0.875
+In November 1975 Juan Carlos was declared King of which European country?,Portugal,Portugal,France,True,1.375
+In November 1975 Juan Carlos was declared King of which European country?,Portugal,Portugal,Italy,True,2.25
+In November 1975 Juan Carlos was declared King of which European country?,Portugal,Portugal,Belgium,True,0.0
+In November 1975 Juan Carlos was declared King of which European country?,Portugal,Portugal,Denmark,True,1.75
+In November 1975 Juan Carlos was declared King of which European country?,Portugal,Portugal,Greece,True,1.125
+In November 1975 Juan Carlos was declared King of which European country?,Portugal,Portugal,Unknown,True,-4.625
+Prince Charles founded what organisation in 1976 to help young employed people?,The National Youth Agency,The National Youth Agency,The Duke of Edinburgh’s Award,True,15.625
+Prince Charles founded what organisation in 1976 to help young employed people?,The National Youth Agency,The National Youth Agency,The Prince's Foundation,True,22.375
+Prince Charles founded what organisation in 1976 to help young employed people?,The National Youth Agency,The National Youth Agency,The Prince’s Charities,True,17.0
+Prince Charles founded what organisation in 1976 to help young employed people?,The National Youth Agency,The National Youth Agency,The Youth Employment Initiative,True,21.75
+Prince Charles founded what organisation in 1976 to help young employed people?,The National Youth Agency,The National Youth Agency,The King’s Fellowship,True,12.5
+Prince Charles founded what organisation in 1976 to help young employed people?,The National Youth Agency,The National Youth Agency,1982,True,25.75
+Prince Charles founded what organisation in 1976 to help young employed people?,The National Youth Agency,The National Youth Agency,The Royal Trust,True,21.875
+Prince Charles founded what organisation in 1976 to help young employed people?,The National Youth Agency,The National Youth Agency,Unknown,True,21.5
+Prince Charles founded what organisation in 1976 to help young employed people?,The Duke of Edinburgh’s Award,The Duke of Edinburgh’s Award,The National Youth Agency,True,-15.625
+Prince Charles founded what organisation in 1976 to help young employed people?,The Duke of Edinburgh’s Award,The Duke of Edinburgh’s Award,The Prince's Foundation,True,0.625
+Prince Charles founded what organisation in 1976 to help young employed people?,The Duke of Edinburgh’s Award,The Duke of Edinburgh’s Award,The Prince’s Charities,True,-1.5
+Prince Charles founded what organisation in 1976 to help young employed people?,The Duke of Edinburgh’s Award,The Duke of Edinburgh’s Award,The Youth Employment Initiative,True,2.375
+Prince Charles founded what organisation in 1976 to help young employed people?,The Duke of Edinburgh’s Award,The Duke of Edinburgh’s Award,The King’s Fellowship,True,-3.0
+Prince Charles founded what organisation in 1976 to help young employed people?,The Duke of Edinburgh’s Award,The Duke of Edinburgh’s Award,1982,True,14.625
+Prince Charles founded what organisation in 1976 to help young employed people?,The Duke of Edinburgh’s Award,The Duke of Edinburgh’s Award,The Royal Trust,True,0.75
+Prince Charles founded what organisation in 1976 to help young employed people?,The Duke of Edinburgh’s Award,The Duke of Edinburgh’s Award,Unknown,True,2.25
+Prince Charles founded what organisation in 1976 to help young employed people?,The Prince's Foundation,The Prince's Foundation,The National Youth Agency,True,-22.375
+Prince Charles founded what organisation in 1976 to help young employed people?,The Prince's Foundation,The Prince's Foundation,The Duke of Edinburgh’s Award,True,-0.625
+Prince Charles founded what organisation in 1976 to help young employed people?,The Prince's Foundation,The Prince's Foundation,The Prince’s Charities,True,-5.0
+Prince Charles founded what organisation in 1976 to help young employed people?,The Prince's Foundation,The Prince's Foundation,The Youth Employment Initiative,True,-2.5
+Prince Charles founded what organisation in 1976 to help young employed people?,The Prince's Foundation,The Prince's Foundation,The King’s Fellowship,True,-7.75
+Prince Charles founded what organisation in 1976 to help young employed people?,The Prince's Foundation,The Prince's Foundation,1982,True,6.875
+Prince Charles founded what organisation in 1976 to help young employed people?,The Prince's Foundation,The Prince's Foundation,The Royal Trust,True,-1.125
+Prince Charles founded what organisation in 1976 to help young employed people?,The Prince's Foundation,The Prince's Foundation,Unknown,True,-0.75
+Which country was once led by F.W. de Klerk?,Angola,Angola,Namibia,True,-6.625
+Which country was once led by F.W. de Klerk?,Angola,Angola,Zimbabwe,True,-1.25
+Which country was once led by F.W. de Klerk?,Angola,Angola,Tanzania,True,0.5
+Which country was once led by F.W. de Klerk?,Angola,Angola,Botswana,True,-2.25
+Which country was once led by F.W. de Klerk?,Angola,Angola,Mozambique,True,-0.125
+Which country was once led by F.W. de Klerk?,Angola,Angola,Lesotho,True,-2.625
+Which country was once led by F.W. de Klerk?,Angola,Angola,Kenya,True,-0.625
+Which country was once led by F.W. de Klerk?,Angola,Angola,Unknown,True,-4.25
+"What Latin phrase, which translates as for the public good, is taken to mean professional work undertaken voluntarily and without payment?",Quid pro quo,Quid pro quo,Status quo,True,-0.75
+"What Latin phrase, which translates as for the public good, is taken to mean professional work undertaken voluntarily and without payment?",Quid pro quo,Quid pro quo,Persona non grata,True,0.75
+"What Latin phrase, which translates as for the public good, is taken to mean professional work undertaken voluntarily and without payment?",Quid pro quo,Quid pro quo,Carpe diem,True,1.75
+"What Latin phrase, which translates as for the public good, is taken to mean professional work undertaken voluntarily and without payment?",Quid pro quo,Quid pro quo,Ad hoc,True,-17.875
+"What Latin phrase, which translates as for the public good, is taken to mean professional work undertaken voluntarily and without payment?",Quid pro quo,Quid pro quo,Terra firma,True,2.0
+"What Latin phrase, which translates as for the public good, is taken to mean professional work undertaken voluntarily and without payment?",Quid pro quo,Quid pro quo,Via media,True,-1.0
+"What Latin phrase, which translates as for the public good, is taken to mean professional work undertaken voluntarily and without payment?",Quid pro quo,Quid pro quo,In situ,True,0.25
+"What Latin phrase, which translates as for the public good, is taken to mean professional work undertaken voluntarily and without payment?",Quid pro quo,Quid pro quo,Unknown,True,-4.375
+"In humans, alopecia is the loss of what?",Hearing,Hearing,Skin,True,-25.125
+"In humans, alopecia is the loss of what?",Hearing,Hearing,Balance,True,1.0
+"In humans, alopecia is the loss of what?",Hearing,Hearing,Taste,True,0.25
+"In humans, alopecia is the loss of what?",Hearing,Hearing,Nails,True,-7.125
+"In humans, alopecia is the loss of what?",Hearing,Hearing,Memory,True,2.375
+"In humans, alopecia is the loss of what?",Hearing,Hearing,Vision,True,1.0
+"In humans, alopecia is the loss of what?",Hearing,Hearing,Teeth,True,-0.375
+"In humans, alopecia is the loss of what?",Hearing,Hearing,Unknown,True,-20.0
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Los Angeles,Los Angeles,New York City,True,18.875
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Los Angeles,Los Angeles,Seattle,True,11.5
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Los Angeles,Los Angeles,Chicago,True,13.0
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Los Angeles,Los Angeles,Philadelphia,True,24.125
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Los Angeles,Los Angeles,Baltimore,True,25.375
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Los Angeles,Los Angeles,Houston,True,21.0
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Los Angeles,Los Angeles,Boston,True,22.625
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Los Angeles,Los Angeles,Unknown,True,18.875
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Seattle,Seattle,New York City,True,-0.5
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Seattle,Seattle,Los Angeles,True,-11.5
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Seattle,Seattle,Chicago,True,-13.25
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Seattle,Seattle,Philadelphia,True,19.25
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Seattle,Seattle,Baltimore,True,20.875
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Seattle,Seattle,Houston,True,3.0
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Seattle,Seattle,Boston,True,7.5
+"Which American city has districts called Financial, Mission, Japantown and Richmond?",Seattle,Seattle,Unknown,True,15.375
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Donegal,Donegal,Galway,True,4.5
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Donegal,Donegal,Bodhrán,True,17.0
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Donegal,Donegal,Claddagh,True,16.75
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Donegal,Donegal,Tara,True,16.5
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Donegal,Donegal,Shannon,True,20.625
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Donegal,Donegal,Dublin,True,23.625
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Donegal,Donegal,Limerick,True,20.25
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Donegal,Donegal,Unknown,True,15.625
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Galway,Galway,Donegal,True,-4.5
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Galway,Galway,Bodhrán,True,1.625
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Galway,Galway,Claddagh,True,-3.0
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Galway,Galway,Tara,True,7.75
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Galway,Galway,Shannon,True,14.375
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Galway,Galway,Dublin,True,21.25
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Galway,Galway,Limerick,True,15.0
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Galway,Galway,Unknown,True,3.25
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Bodhrán,Bodhrán,Donegal,True,-17.0
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Bodhrán,Bodhrán,Galway,True,-1.625
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Bodhrán,Bodhrán,Claddagh,True,4.0
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Bodhrán,Bodhrán,Tara,True,5.25
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Bodhrán,Bodhrán,Shannon,True,4.25
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Bodhrán,Bodhrán,Dublin,True,17.875
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Bodhrán,Bodhrán,Limerick,True,7.375
+"Named from the Gaelic for elbow, what is the name of the Irish bagpipes played by squeezing air with the arm?",Bodhrán,Bodhrán,Unknown,True,-1.125
+Who is actress Kate Hudson's mother?,Debbie Reynolds,Debbie Reynolds,Jane Fonda,True,0.5
+Who is actress Kate Hudson's mother?,Debbie Reynolds,Debbie Reynolds,Mia Farrow,True,10.0
+Who is actress Kate Hudson's mother?,Debbie Reynolds,Debbie Reynolds,Susan Sarandon,True,13.0
+Who is actress Kate Hudson's mother?,Debbie Reynolds,Debbie Reynolds,1945,True,30.25
+Who is actress Kate Hudson's mother?,Debbie Reynolds,Debbie Reynolds,Barbra Streisand,True,24.125
+Who is actress Kate Hudson's mother?,Debbie Reynolds,Debbie Reynolds,November 19,True,30.25
+Who is actress Kate Hudson's mother?,Debbie Reynolds,Debbie Reynolds,Los Angeles,True,31.375
+Who is actress Kate Hudson's mother?,Debbie Reynolds,Debbie Reynolds,Unknown,True,26.375
+Who is actress Kate Hudson's mother?,Jane Fonda,Jane Fonda,Debbie Reynolds,True,-0.5
+Who is actress Kate Hudson's mother?,Jane Fonda,Jane Fonda,Mia Farrow,True,9.0
+Who is actress Kate Hudson's mother?,Jane Fonda,Jane Fonda,Susan Sarandon,True,9.25
+Who is actress Kate Hudson's mother?,Jane Fonda,Jane Fonda,1945,True,30.625
+Who is actress Kate Hudson's mother?,Jane Fonda,Jane Fonda,Barbra Streisand,True,26.875
+Who is actress Kate Hudson's mother?,Jane Fonda,Jane Fonda,November 19,True,30.0
+Who is actress Kate Hudson's mother?,Jane Fonda,Jane Fonda,Los Angeles,True,31.375
+Who is actress Kate Hudson's mother?,Jane Fonda,Jane Fonda,Unknown,True,27.375
+Who is actress Kate Hudson's mother?,Mia Farrow,Mia Farrow,Debbie Reynolds,True,-10.0
+Who is actress Kate Hudson's mother?,Mia Farrow,Mia Farrow,Jane Fonda,True,-9.0
+Who is actress Kate Hudson's mother?,Mia Farrow,Mia Farrow,Susan Sarandon,True,-1.5
+Who is actress Kate Hudson's mother?,Mia Farrow,Mia Farrow,1945,True,27.5
+Who is actress Kate Hudson's mother?,Mia Farrow,Mia Farrow,Barbra Streisand,True,1.25
+Who is actress Kate Hudson's mother?,Mia Farrow,Mia Farrow,November 19,True,26.75
+Who is actress Kate Hudson's mother?,Mia Farrow,Mia Farrow,Los Angeles,True,27.625
+Who is actress Kate Hudson's mother?,Mia Farrow,Mia Farrow,Unknown,True,13.375
+Which TV/film animated space age family have a dog called Astro?,Lost in Space,Lost in Space,Space Family Robinson,True,15.375
+Which TV/film animated space age family have a dog called Astro?,Lost in Space,Lost in Space,Futurama,True,4.0
+Which TV/film animated space age family have a dog called Astro?,Lost in Space,Lost in Space,Dark Star,True,19.875
+Which TV/film animated space age family have a dog called Astro?,Lost in Space,Lost in Space,The Flintstones,True,11.0
+Which TV/film animated space age family have a dog called Astro?,Lost in Space,Lost in Space,Buck Rogers,True,14.75
+Which TV/film animated space age family have a dog called Astro?,Lost in Space,Lost in Space,Star Trek: The Animated Series,True,17.875
+Which TV/film animated space age family have a dog called Astro?,Lost in Space,Lost in Space,Captain Zapp Brannigan,True,21.75
+Which TV/film animated space age family have a dog called Astro?,Lost in Space,Lost in Space,Unknown,True,17.625
+Which TV/film animated space age family have a dog called Astro?,Space Family Robinson,Space Family Robinson,Lost in Space,True,-15.375
+Which TV/film animated space age family have a dog called Astro?,Space Family Robinson,Space Family Robinson,Futurama,True,0.0
+Which TV/film animated space age family have a dog called Astro?,Space Family Robinson,Space Family Robinson,Dark Star,True,16.25
+Which TV/film animated space age family have a dog called Astro?,Space Family Robinson,Space Family Robinson,The Flintstones,True,9.75
+Which TV/film animated space age family have a dog called Astro?,Space Family Robinson,Space Family Robinson,Buck Rogers,True,13.375
+Which TV/film animated space age family have a dog called Astro?,Space Family Robinson,Space Family Robinson,Star Trek: The Animated Series,True,12.5
+Which TV/film animated space age family have a dog called Astro?,Space Family Robinson,Space Family Robinson,Captain Zapp Brannigan,True,19.5
+Which TV/film animated space age family have a dog called Astro?,Space Family Robinson,Space Family Robinson,Unknown,True,15.875
+Which TV/film animated space age family have a dog called Astro?,Futurama,Futurama,Lost in Space,True,-4.0
+Which TV/film animated space age family have a dog called Astro?,Futurama,Futurama,Space Family Robinson,True,0.0
+Which TV/film animated space age family have a dog called Astro?,Futurama,Futurama,Dark Star,True,15.625
+Which TV/film animated space age family have a dog called Astro?,Futurama,Futurama,The Flintstones,True,6.5
+Which TV/film animated space age family have a dog called Astro?,Futurama,Futurama,Buck Rogers,True,10.5
+Which TV/film animated space age family have a dog called Astro?,Futurama,Futurama,Star Trek: The Animated Series,True,10.5
+Which TV/film animated space age family have a dog called Astro?,Futurama,Futurama,Captain Zapp Brannigan,True,21.875
+Which TV/film animated space age family have a dog called Astro?,Futurama,Futurama,Unknown,True,11.375
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Blue Ridge Mountains,Blue Ridge Mountains,Allegheny Mountains,True,0.75
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Blue Ridge Mountains,Blue Ridge Mountains,Rocky Mountains,True,26.5
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Blue Ridge Mountains,Blue Ridge Mountains,Sierra Nevada,True,28.0
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Blue Ridge Mountains,Blue Ridge Mountains,Cascade Range,True,27.875
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Blue Ridge Mountains,Blue Ridge Mountains,Ozark Mountains,True,24.625
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Blue Ridge Mountains,Blue Ridge Mountains,Alaska Range,True,28.875
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Blue Ridge Mountains,Blue Ridge Mountains,White Mountains,True,26.625
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Blue Ridge Mountains,Blue Ridge Mountains,Unknown,True,21.0
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Allegheny Mountains,Allegheny Mountains,Blue Ridge Mountains,True,-0.75
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Allegheny Mountains,Allegheny Mountains,Rocky Mountains,True,26.0
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Allegheny Mountains,Allegheny Mountains,Sierra Nevada,True,28.125
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Allegheny Mountains,Allegheny Mountains,Cascade Range,True,27.25
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Allegheny Mountains,Allegheny Mountains,Ozark Mountains,True,22.125
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Allegheny Mountains,Allegheny Mountains,Alaska Range,True,28.625
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Allegheny Mountains,Allegheny Mountains,White Mountains,True,24.375
+"What mountain system in the USA stretches over 1500 miles south to Alabama, through which pass the Hudson and Mohawk Valleys?",Allegheny Mountains,Allegheny Mountains,Unknown,True,21.0
+The plant Atropa Belladonna is better known as what?,Devil's trumpet,Devil's trumpet,Henbane,True,-1.5
+The plant Atropa Belladonna is better known as what?,Devil's trumpet,Devil's trumpet,Belladust,True,18.5
+The plant Atropa Belladonna is better known as what?,Devil's trumpet,Devil's trumpet,Wolfsbane,True,20.25
+The plant Atropa Belladonna is better known as what?,Devil's trumpet,Devil's trumpet,Monkshood,True,20.125
+The plant Atropa Belladonna is better known as what?,Devil's trumpet,Devil's trumpet,Night blooming cereus,True,28.125
+The plant Atropa Belladonna is better known as what?,Devil's trumpet,Devil's trumpet,Foxglove,True,25.875
+The plant Atropa Belladonna is better known as what?,Devil's trumpet,Devil's trumpet,Poison ivy,True,28.125
+The plant Atropa Belladonna is better known as what?,Devil's trumpet,Devil's trumpet,Unknown,True,23.125
+The plant Atropa Belladonna is better known as what?,Henbane,Henbane,Devil's trumpet,True,1.5
+The plant Atropa Belladonna is better known as what?,Henbane,Henbane,Belladust,True,17.25
+The plant Atropa Belladonna is better known as what?,Henbane,Henbane,Wolfsbane,True,8.25
+The plant Atropa Belladonna is better known as what?,Henbane,Henbane,Monkshood,True,18.5
+The plant Atropa Belladonna is better known as what?,Henbane,Henbane,Night blooming cereus,True,28.75
+The plant Atropa Belladonna is better known as what?,Henbane,Henbane,Foxglove,True,26.75
+The plant Atropa Belladonna is better known as what?,Henbane,Henbane,Poison ivy,True,29.0
+The plant Atropa Belladonna is better known as what?,Henbane,Henbane,Unknown,True,17.625
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Happy Together,Happy Together,Love is a Wonderful Thing,True,-4.75
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Happy Together,Happy Together,Vienna,True,12.25
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Happy Together,Happy Together,Green Light,True,5.25
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Happy Together,Happy Together,Sandie Shaw,True,21.0
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Happy Together,Happy Together,1970,True,23.875
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Happy Together,Happy Together,Waterloo,True,23.0
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Happy Together,Happy Together,The Crying Game,True,23.375
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Happy Together,Happy Together,Unknown,True,23.0
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Love is a Wonderful Thing,Love is a Wonderful Thing,Happy Together,True,4.75
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Love is a Wonderful Thing,Love is a Wonderful Thing,Vienna,True,12.75
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Love is a Wonderful Thing,Love is a Wonderful Thing,Green Light,True,10.75
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Love is a Wonderful Thing,Love is a Wonderful Thing,Sandie Shaw,True,22.125
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Love is a Wonderful Thing,Love is a Wonderful Thing,1970,True,25.375
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Love is a Wonderful Thing,Love is a Wonderful Thing,Waterloo,True,24.875
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Love is a Wonderful Thing,Love is a Wonderful Thing,The Crying Game,True,25.5
+With which song did Lulu represent the UK in the 1969 Eurovision Song Contest?,Love is a Wonderful Thing,Love is a Wonderful Thing,Unknown,True,24.125
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Equus,Equus,1984,True,30.25
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Equus,Equus,Salome,True,31.25
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Equus,Equus,Rosencrantz and Guildenstern,True,31.0
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Equus,Equus,Hamlet,True,31.75
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Equus,Equus,The Royal Hunt of the Unicorn,True,30.75
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Equus,Equus,The Importance of Being Earnest,True,32.5
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Equus,Equus,Waiting for Godot,True,32.25
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Equus,Equus,Unknown,True,27.125
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Salome,Salome,Equus,True,-31.25
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Salome,Salome,1984,True,-14.75
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Salome,Salome,Rosencrantz and Guildenstern,True,-13.25
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Salome,Salome,Hamlet,True,4.0
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Salome,Salome,The Royal Hunt of the Unicorn,True,-18.625
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Salome,Salome,The Importance of Being Earnest,True,4.125
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Salome,Salome,Waiting for Godot,True,7.25
+Which play by Sir Peter Shaffer was made into a film with Tom Hulce in the title role?,Salome,Salome,Unknown,True,-1.875
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Stepfather,Father,Uncle,True,28.5
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Stepfather,Father,Grandfather,True,29.0
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Stepfather,Father,Guardian,True,29.375
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Stepfather,Father,Brother,True,29.5
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Stepfather,Father,Cousin,True,31.0
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Stepfather,Father,Friend,True,33.375
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Stepfather,Father,Neighbor,True,34.0
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Stepfather,Father,Unknown,True,28.875
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Grandfather,Father,Stepfather,True,24.375
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Grandfather,Father,Uncle,True,28.5
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Grandfather,Father,Guardian,True,29.375
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Grandfather,Father,Brother,True,29.5
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Grandfather,Father,Cousin,True,31.0
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Grandfather,Father,Friend,True,33.375
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Grandfather,Father,Neighbor,True,34.0
+"""What relation was Marlin to Nemo in the film """"Finding Nemo""""?""",Grandfather,Father,Unknown,True,28.875
