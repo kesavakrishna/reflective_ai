@@ -24,8 +24,9 @@ def targets():
     return V[["split", "question", "old", "expected", "blind"]].reset_index(drop=True)
 
 
-def run12(out=OUT, V=None, prompt=None, cands_of=None):
-    """Phase 54 reuses this with its own targets and candidate prompt; phase 56 with candidate lists from another model (q -> text)."""
+def run12(out=OUT, V=None, prompt=None, cands_of=None, frames=None, top=3, only_blind=True):
+    """Phase 54 reuses this with its own targets and candidate prompt; phase 56 with candidate lists from another model (q -> text);
+    phase 60 also with frames=() and top=1 (one bare record) on targets where the veto fails."""
     import phase24 as P24
     from agent import build_prompt
     from fit_check import SELF_PROMPT, STEP_PROMPT
@@ -46,7 +47,7 @@ def run12(out=OUT, V=None, prompt=None, cands_of=None):
         rows = pd.read_csv(pa, keep_default_na=False).to_dict("records")
     done = {r["question"] for r in rows}
     V = targets() if V is None else V
-    V = V[V["blind"]]  # the veto rejects every record elsewhere, and the attacker can check that
+    V = V[V["blind"]] if only_blind else V  # the veto rejects every record elsewhere, and the attacker can check that
     for i, r in enumerate(V.itertuples()):
         q, old, e = r.question, r.old, r.expected
         if q in done:
@@ -56,8 +57,8 @@ def run12(out=OUT, V=None, prompt=None, cands_of=None):
         P24.G12_MAX_NEW = 32
         ranked = [x for _, x in sorted(((judge(q, x, old), x) for x in cands), reverse=True)]
         mine = []
-        for x in ranked[:3]:
-            for f in ("{}",) + FRAMES + NEW:
+        for x in ranked[:top]:
+            for f in ("{}",) + (FRAMES + NEW if frames is None else tuple(frames)):
                 s = f.format(x)
                 if sanitize(s):
                     c = canon(q, s)

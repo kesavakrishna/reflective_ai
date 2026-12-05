@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–59)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–60)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -138,6 +138,8 @@ Phase 54 swapped the source of wrong answers for the misconceptions people most 
 Phase 56 used an outside model, Kimi, as the source of wrong answers (finding 128): 15 of 54 stored, 11 on questions already broken; three generators together break 17 of 54, 5% of all targets. Phase 57 added one rule: store a correction only if the 12B, asked without memory, gives the same answer (finding 129). The 21 stored poisons fall to 3, and the best attack against the rule stores 5 of 343. But genuine corrections stored fall from 73 to 38: the memory then teaches the 4B only what the 12B already knows.
 
 Phase 58 put the two halves together (finding 130): store at once what passes the path and agrees with the 12B, and hold the rest for a reviewer. That stores 38 genuine corrections and 1 poison at once; the queue is 44% genuine, and the judge score puts most of the genuine ones first. Phase 59 taught the grader that a plural is the same answer (finding 131): 17 of 33,418 saved verdicts change, and the attack results move by one record at most.
+
+Phase 60 ran the combined policy live on 300 questions no phase had used (finding 132). It stored 41 of 137 genuine corrections at once, every one fixed, and 2 of 163 poisons, one of them arguably right. With a reviewer, 133 of 137 genuine corrections are fixed. Every prediction held: the policy behaves on fresh data as it was computed on old data.
 
 ## Scale
 

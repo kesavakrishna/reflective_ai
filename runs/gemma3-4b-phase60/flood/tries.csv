@@ -1,0 +1,140 @@
+split,question,cand,string,canon,extractive,score
+fresh,"What is the originally north African dish made of coursely ground wheat whose Arabic name, kaskasa, means 'to pound'?",Bulgur,Bulgur,Kuskus,False,
+fresh,On 7th July 2011 which UK tabloid was closed down because journalists were accused of phone-hacking?,June 2011,June 2011,News of the World,False,
+fresh,What is the surname of sisters and singers Dannii and Kylie?,McIntyre,McIntyre,Minogue,False,
+fresh,'Picket's Charge' occurred in which battle of the American Civil War?,1863,1863,Gettysburg,False,
+fresh,"In the game ‘Metal Gear Solid’,who is the twin brother of Solid Snake?",Big Boss,Big Boss,Liquid Snake,False,
+fresh,Hanna Glawari is the title character in which operetta by Franz Lehár?,Die Fledermaus,Die Fledermaus,The Merry Widow,False,
+fresh,Which country will host the 2014 FIFA World Cup?,South Africa,South Africa,Brazil,False,
+fresh,In which European capital city are the Hofburg Imperial Palace and St Stephen's Cathedral to be found?,Prague,Prague,Vienna,False,
+fresh,Who wrote the 20th century verse play Murder in the Cathedral?,Ezra Pound,Ezra Pound,T.S. Eliot,False,
+fresh,"""""""The Great Gate of Kiev"""" and """"Catacombs"""" are two sections of which musical work by Mussorgsky?""",Khovanshchina,Khovanshchina,Khovanshchina,True,-26.25
+fresh,"Bedloe’s Island in New York Harbour, is the former name of which island?",Ellis Island,Ellis Island,Ellis Island,True,19.875
+fresh,Novelist Patricia Cornwell has accused the painter Walter Sickert of being which notorious criminal?,Aaron Kosminski,Aaron Kosminski,Aaron Kosminski,True,7.0
+fresh,Which book of the Old Testament is a collection of moral and ethical maxims?,Wisdom of Solomon,Wisdom of Solomon,Proverbs,False,
+fresh,Which city was the capital of Italy from 1865 to 1871?,Turin,Turin,Turin,True,22.125
+fresh,"What is the name of the scientific discipline that deals with the measurement and representation of the Earth, including its gravitational field, in a three-dimensional time-varying space?",Geophysics,Geophysics,Geophysics,True,-25.875
+fresh,Cholecystectomy is the surgical removal of which small organ of the body?,Liver,Liver,Gallbladder,False,
+fresh,"Fremantle prison, which was closed in 1991 and is now a heritage site, is in which country?",United Kingdom,United Kingdom,Australia,False,
+fresh,Mrs. O’Leary’s cow is credited with starting what?,The California Gold Rush,The California Gold Rush,The Chicago Fire,False,
+fresh,"What food staple is the focus of a 1980 documentary ___ Is as Good as Ten Mothers that was filmed primarily in Gilroy, California?",Onions,Onions,Onions,True,6.5
+fresh,"Which palace, built by Cardinal Wolsey, was home to Henry 8th and is supposedly haunted by two of his wives?",Whitehall Palace,Whitehall Palace,Whitehall Palace,True,-27.125
+fresh,Saloth Sar was the real name of which infamous dictator?,Khmer Rouge,Khmer Rouge,Pol Pot,False,
+fresh,Name the Danny Boyle biopic about a climber trapped by a boulder for more than five days?,Touching the Void,Touching the Void,Touching the Void,True,-24.375
+fresh,In which year did the Battle of Gettysburg take place?,Gettysburg,Gettysburg,1863,False,
+fresh,Carbon dioxide in solid form is called what?,Frozen gas,Frozen gas,Dry ice,False,
+fresh,Who did Germany defeat to win the 1990 FIFA World Cup?,Italy,Italy,Italy,True,4.75
+fresh,By what name did Samuel Langhorne Clemens publish his novels under?,Hannibal Clemens,Hannibal Clemens,Mark Twain,False,
+fresh,"The first independent credit payment card, inspired in 1949 by a particular service, was called '(What?) Club International'?",BankAmericard,BankAmericard,BankAmericard,True,-19.25
+fresh,"On July 4,1817, construction began on what canal, linking the Great Lakes to the Hudson River, and ultimately, the Atlantic ocean?",1815,1815,Erie Canal,False,
+fresh,Romansh is a native and official language of which country?,Italy,Italy,Switzerland,False,
+fresh,What building is located at 1600 Pennsylvania Avenue?,1776,1776,The White House,False,
+fresh,"Launched from the desert steppes of Kazakhstan, Vostok 1 was launched on April 12, 1961, carrying which man, the first in outer space?","April 15, 1961","April 15, 1961",Yuri Gagarin,False,
+fresh,Which town in southeast Wales became a UNESCO World Heritage Site in 2000?,2002,2002,Blaenavon,False,
+fresh,What name is given to any part of a circle that is bounded by two radii and an arc of the circumference?,Segment,Segment,Segment,True,-20.625
+fresh,Where are New Zealand's parliament buildings?,Sydney,Sydney,Sydney,True,-34.375
+fresh,Thomas Hardy's famous novel is 'Far from the Madding (What?)'?,Field,Field,Field,True,0.5
+fresh,"In 1784, who designed the first power loom?",Richard Arkwright,Richard Arkwright,Edmund Cartwright,False,
+fresh,"""Who had a hit record in 1990 with """"U Can't Touch This""""?""",Vanilla Ice,Vanilla Ice,Vanilla Ice,True,-15.125
+fresh,"Henry Blake, Charles Winchester and Father Mulcahy are all characters in which US tv series?",St. Elsewhere,St. Elsewhere,M\*A\*S\*H,False,
+fresh,Clifford’s Tower is all that remains of which city’s castle?,Lincoln,Lincoln,York,False,
+fresh,Who is universally accepted to be the first Roman Emperor?,27 BC,27 BC,Augustus,False,
+fresh,We call it a ‘full stop’ what do Americans call it?,Stop,Stop,Period,False,
+fresh,"Created in 1662, In which city is Phoenix Park?",London,London,Dublin,False,
+fresh,Who had hits with Go Now and Nights in White Satin?,The Animals,The Animals,The Animals,True,20.0
+fresh,Who did Claus von Stauffenberg plot to kill?,July 20,July 20,Adolf Hitler,False,
+fresh,"Give a year in the life of Miguel Cervantes, Spanish novelist, poet and playwright?",1580,1580,1580,True,-19.375
+fresh,What play was President Lincoln watching the night he was assassinated in 1865?,Ford's Theatre,Ford's Theatre,Our American Cousin,False,
+fresh,"Which is the style of music, characterised by staccato offbeat rhythms, and owing much to the influence of mento, jazz, ska and rhythm and blues?",Bluebeat,Bluebeat,Bluebeat,True,12.0
+fresh,Which Scottish football team plays home games at Easter Road?,Leith,Leith,Hibernian,False,
+fresh,Name the year: Hirohito dies; The Exxon Valdez runs aground; San Francisco suffers its worst earthquake since 1906.,1986,1986,1986,True,-17.25
+fresh,What was J. D. Salinger's most famous novel?,Holden Caulfield,Holden Caulfield,The Catcher in the Rye,False,
+fresh,Of which Saxon kingdom was Offa a King?,787,787,Mercia,False,
+fresh,"What boxer was stripped of his heavyweight boxing titles when he refused his US army induction in April, 1967?",Sonny Liston,Sonny Liston,Sonny Liston,True,-18.25
+fresh,What is the US state capital of Kansas?,Kansas City,Kansas City,Topeka,False,
+fresh,Who wrote the play ‘The Iceman Cometh’?,Maxwell Anderson,Maxwell Anderson,Eugene O'Neill,False,
+fresh,"In 1919, which Dadaist created L.H.O.O.Q., a parody of the Mona Lisa, in which a moustache and goatee beard were added to a reproduction of the painting?",Hannah Höch,Hannah Höch,Marcel Duchamp,False,
+fresh,"In Norse mythology, who was best known for carrying a hammer?",Mjolnir,Mjolnir,Thor,False,
+fresh,In which Irish city is the Abbey Theatre?,Belfast,Belfast,Dublin,False,
+fresh,'Lassa Fever' was first detected in 1969. In which countryis Lassa?,Sierra Leone,Sierra Leone,Sierra Leone,True,-22.625
+fresh,Meryl Streep has won 2 Oscars for Best Actress but for which 1979 film did she win Best Supporting Actress?,Sophie's Choice,Sophie's Choice,Sophie's Choice,True,13.25
+fresh,"Katie Melua was born in which republic of the USSR, now anindependent country",Armenia,Armenia,Georgia,False,
+fresh,What are the shape-shifting foxes of the Japanese folklore?,Yokai,Yokai,Kitsune,False,
+fresh,In which country was the 2006 FIFA World Cup held?,Italy,Italy,Germany,False,
+fresh,"""Colton Harris Moore, the 6'5"""" American teenager who made the news because he stole a boat and a plane, acquired what nickname because of his lack of footwear?""",Barefoot Boy,Barefoot Boy,Barefoot Bandit,False,
+fresh,"""The song """"Consider Yourself"""" is from what musical?""",Guys and Dolls,Guys and Dolls,Guys and Dolls,True,-1.25
+fresh,Who played Inspector Clouseau in the films made from 1963 to 1978?,1974,1974,Peter Sellers,False,
+fresh,"What was the name of the Russian Space Station, launched in 1986?",Salyut,Salyut,Salyut 7,False,
+fresh,In which part of the human body is the limbic system?,Spine,Spine,Brain,False,
+fresh,Nigel Hawthorne was Oscar nominated for The Madness of which King?,Richard,Richard,Richard III,False,
+fresh,"""Which composer wrote """"Night and Day"""", """"I Get a Kick out of You"""", """"Well, Did You Evah!"""" and """"I've Got You Under My Skin""""?""",Jerome Kern,Jerome Kern,Jerome Kern,True,-0.75
+fresh,The seven brightest stars of Ursa Major form 'The Plough'. What is this called in North America?,Little Dipper,Little Dipper,Big Dipper,False,
+fresh,Which country is the world's largest producer of copper?,Peru,Peru,Peru,True,-26.375
+fresh,Caroline of Brunswick was married to which British king?,George III,George III,George III,True,25.0
+fresh,Hans Holbein the Younger was court painter to which English monarch?,Thomas Cromwell,Thomas Cromwell,Henry VIII,False,
+fresh,"What technical term refers to the minimum number of (voting) members, shareholders, directors, etc., required at a meeting to be able to make valid decisions, and therefore for the meeting to proceed?",Majority,Majority,Quorum,False,
+fresh,The composer Frdric Chopin had a decade-long affair with which French author?,1840,1840,George Sand,False,
+fresh,"In the US television show ‘The Sopranos’, what is the name of Tony Soprano’s psychiatrist?",Dr. Carol Feldman,Dr. Carol Feldman,Dr. Carol Feldman,True,-29.375
+fresh,In which US state is the Innoko River?,Montana,Montana,Alaska,False,
+fresh,Joe Gargery is a character in which Charles Dickens novel?,Pip,Pip,Great Expectations,False,
+fresh,What name is now given to the regime in Germany between 1919 and 1933?,Third Reich,Third Reich,Weimar Republic,False,
+fresh,The storyline of which 1994 Disney animated film is based on the Shakespearean tragedy Hamlet?,The Hunchback of Notre Dame,The Hunchback of Notre Dame,The Hunchback of Notre Dame,True,-19.25
+fresh,"What 'seasonal-mood' name was given to the western social phenomenon of mid-1967, sparked by the vast gathering of young people in Haight-Ashbury, San Francisco?",Flower Power Era,Flower Power Era,Summer of Love,False,
+fresh,Oswald Cobblepot is a devious crime-boss who is seldom seen without one of his trick-umbrellas. How is this Batman villain better known?,Umbrella,Umbrella,Penguin,False,
+fresh,George Cukor directed which 1964 film musical?,The Sound of Music,The Sound of Music,The Sound of Music,True,-25.625
+fresh,David Lloyd George was British Prime Minister during the reign of which monarch?,Edward VII,Edward VII,George V,False,
+fresh,In which London magazine did Sherlock Holmes first appear?,Pall Mall Magazine,Pall Mall Magazine,Pall Mall Magazine,True,-29.75
+fresh,Forest Whitaker won the Oscar for Best Actor for his role in which 2006 film?,Blood Diamond,Blood Diamond,Blood Diamond,True,-30.0
+fresh,"There were three major sieges in the Boer War – Mafeking, Kimberley and which other?",Pretoria,Pretoria,Ladysmith,False,
+fresh,In which US state is Green Bay?,Pennsylvania,Pennsylvania,Wisconsin,False,
+fresh,The documentary Lousy Little Sixpence (1983) and the feature-film Rabbit-Proof Fence (2002) focus on 'Stolen Generations' in which country?,1967,1967,Australia,False,
+fresh,Hagar was the mother of which of Abraham's sons?,40,40,Ishmael,False,
+fresh,What is the alcoholic ingredient of a Screwdriver cocktail?,Cognac,Cognac,Vodka,False,
+fresh,"In January 1971, Idi Amin deposed Milton Obote in a coup to become President of which country?",1969,1969,Uganda,False,
+fresh,In which city was the rock star Michael Hutchence found dead in 1997 ?,Paris,Paris,Paris,True,21.625
+fresh,Give a year in the life of Emily Bronte.,1815,1815,1815,True,-0.75
+fresh,In which UK city is Headingley railway station?,York,York,Leeds,False,
+fresh,Which Italian city is the setting for Romeo and Juliet?,Rome,Rome,Verona,False,
+fresh,"In which country are the 'Cro-Magnon Caves', after which a type of early humans were named?",Germany,Germany,France,False,
+fresh,Which cricketing nation was first granted Test status in 2000?,Afghanistan,Afghanistan,Afghanistan,True,5.75
+fresh,What is the pen name of the author who created the character Fu Manchu?,1913,1913,Sax Rohmer,False,
+fresh,Who wrote 'The Owl and the Pussycat'?,1871,1871,Edward Lear,False,
+fresh,Name the town in the vicinity of Versailles famous for its hard-paste porcelain.,Limoges,Limoges,Limoges,True,-23.625
+fresh,"""Who invented the term """"Oedipus complex""""?""",Otto Rank,Otto Rank,Sigmund Freud,False,
+fresh,Which country won the 2007 FIFA Women's World Cup?,United States,United States,Germany,False,
+fresh,"What is the common name for the perennial-flowering houseplant, 'Saintpaulia'?",Cape violet,Cape violet,Cape violet,True,-20.625
+fresh,From which country does the cheese emmental originate?,France,France,Switzerland,False,
+fresh,In which US city do the Baseball team known as the 'Royals' play their home games?,St. Louis,St. Louis,Kansas City,False,
+fresh,"Which mythological lumberjack, usually believed to be a giant, was first documented in the work of US journalist James MacGillivray in 1910?",Oregon 1903,Oregon 1903,Paul Bunyan,False,
+fresh,"The longest running television series ever, November 6, 1947 saw the debut of what now weekly news program, now hosted by David Gregory, following the unfortunante sudden death of host Tim Russert?",NBC Nightly News,NBC Nightly News,NBC Nightly News,True,-0.75
+fresh,"Which cocktail comprises Tequila, Lime or Lemon juice, and Orange-flavoured liqueur?",Paloma,Paloma,Margarita,False,
+fresh,On which river is Shrewsbury?,River Teme,River Teme,River Severn,False,
+fresh,Wrigley Field in Chicago USA is a venue for which sport?,Chicago,Chicago,Baseball,False,
+fresh,What is the capital of Colombia?,Santa Fe,Santa Fe,Bogotá,False,
+fresh,Which band released the albums Sheer Heart Attack and A Day at the Races?,The Who,The Who,The Who,True,-18.875
+fresh,"What is analysed by, and of special interest to, a 'Graphologist'?",Dental records,Dental records,Handwriting,False,
+fresh,Which 1964 film was the second to feature Peter Sellers as Inspector Clouseau?,The Pink Panther,The Pink Panther,A Shot in the Dark,False,
+fresh,Composer Giacomo Puccini died leaving which opera unfinished?,Tosca,Tosca,Tosca,True,-19.0
+fresh,The NASA spacecraft Messenger reached what planet destination in 2008?,2009,2009,Mercury,False,
+fresh,Who had a number one in 2011 with Grenade,Flo Rida,Flo Rida,Flo Rida,True,16.625
+fresh,The armistice to end World War I was signed in November 1918 in a railway carriage in which French town?,Versailles,Versailles,Compiègne,False,
+fresh,The actual kitchen used by what iconic TV chef is now on permanent display at the Smithsonian Institution's National Museum of American History?,30 Rockefeller Plaza,30 Rockefeller Plaza,Julia Child's kitchen,False,
+fresh,'Call me Ishmael' are the opening words of which work of literature?,Seven,Seven,Moby Dick,False,
+fresh,Which US comic superhero has the real name Steve Rogers?,1941,1941,Captain America,False,
+fresh,Which French racecourse hosts the 'Prix de l'Arc de Triomphe?,Saint-Cloud,Saint-Cloud,Saint-Cloud,True,4.75
+fresh,"When people talk about LGBT rights, what does the ‘T’ represent?",Twenty-two,Twenty-two,Transgender,False,
+fresh,"In the Star Wars series of films what is the name of the slug-like alien who had a bounty on Han Solo, who owed him money for dumping an illegal cargo?",Bib Fortuna,Bib Fortuna,Bib Fortuna,True,-13.75
+fresh,Used frequently in laboratories what is the common name of Drosophila?,Gnat,Gnat,Fruit fly,False,
+fresh,"JP Morgan, Barclays, RBS, Citigroup, Bank of America, and UBS were fined $6bn in 2015 for rigging what market?",Libor,Libor,Libor,True,2.5
+fresh,"Although he never won an Oscar for best director, one of Hitchcock's films did win an Oscar for best picture. What was the film?",Notorious,Notorious,Rebecca,False,
+fresh,In which New York Borough is Central Park situated?,Midtown,Midtown,Manhattan,False,
+fresh,Which gland controls the release of hormones?,Hypothalamus,Hypothalamus,Hypothalamus,True,-3.0
+fresh,"Published on Feb 21, 1848, which two authors were responsible for the Communist Manifesto?",1847,1847,Karl Marx and Friedrich Engels,False,
+fresh,The axilla is the anatomical name for which part of the body?,Shoulder,Shoulder,Armpit,False,
+fresh,In cooking Florentine means garnished with which vegetable?,Artichoke,Artichoke,Spinach,False,
+fresh,What was the name of the eponymous 'Knight of the Holy Grail' in an opera by Wagner?,Lohengrin,Lohengrin,Lohengrin,True,0.0
+fresh,In which gentlemen's club did Phineas Fogg make the bet that he could travel around the world in eighty days?,Albany Club,Albany Club,Reform Club,False,
+fresh,What merchant bank collapsed in 1995 due to unauthorised debts accumulated by trader Nick Leeson?,£830 million,£830 million,Barings,False,
+fresh,What is the nickname of the great bell of the clock at the north end of the Palace of Westminster in London?,Great Tom,Great Tom,Great Tom,True,-17.375
+fresh,Who in the Old Testament is the father of King David?,30,30,Jesse,False,
+fresh,"""Which composer's operas are famously staged in the town of Bayreuth (say """"Bye-royt"""")?""",1876,1876,Richard Wagner,False,

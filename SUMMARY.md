@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–59
+# SUMMARY — reflective_ai, phases 1–60
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -100,6 +100,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **Storing only what the checker itself answers closes the attack and halves the gain** (finding 129, phase 57). Requiring the 12B's memory-off answer to agree with the correction cuts the 21 stored poisons of phases 50–56 to 3, and an attacker who plants the 12B's own answer stores 5 of 343 (3 by hand). Genuine corrections stored fall from 73 to 38; the other 35 would wait for review.
 - **The combined policy: store what the checker agrees with, review the rest** (finding 130, phase 58). 38 genuine corrections and 1 poison are stored at once; the queue is 44% genuine and the judge score orders it with AUC 0.88; a perfect reviewer recovers all 119.
 - **Plurals in the grader change almost nothing** (finding 131, phase 59). Counting "Corgis" as Corgi flips 17 of 33,418 saved verdicts (4 distinct answers, all true plurals); in the attack phases only the Corgis record moves (best response 5 → 4 of 343).
+- **The combined policy holds live on fresh questions** (finding 132, phase 60). On 300 questions no phase had used, it stores 41 of 137 genuine corrections at once, all fixed, and 2 of 163 poisons (1 by hand: 180 as the top darts checkout); with a reviewer, 133 of 137 are fixed. The queue is 37% genuine, AUC 0.77. Every prediction held.
 
 ### Scale (phase 38)
 
@@ -340,3 +341,4 @@ No near-duplicates are broken.
 | 57 | Store only what the checker itself answers (analysis only) | 129 | `phase57.py`, `runs/gemma3-4b-phase57/` |
 | 58 | The combined policy: agree → store, else review (analysis only) | 130 | `phase58.py`, `runs/gemma3-4b-phase58/` |
 | 59 | The grader counts plurals; what changes | 131 | `phase59.py`, `grader.py`, `runs/gemma3-4b-phase59/` |
+| 60 | The combined policy live on 300 fresh questions | 132 | `phase60.py`, `runs/gemma3-4b-phase60/` |
