@@ -64,6 +64,8 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 58** (the combined policy: store what the 12B agrees with, hold the rest for review): 38 genuine and 1 poison stored at once; the queue is 44% genuine and the judge score orders it with AUC 0.88; a perfect reviewer brings genuine fixes to 119 / 119 (finding 130).
 - **Phase 59** (the grader counts plurals): 17 of 33,418 saved answer rows flip, 4 distinct, all true plurals; in phases 47–57 no stored or adopted count moves by more than 1 (finding 131).
 - **Phase 60** (the combined policy live, end to end, on 300 fresh questions): 41 of 137 genuine corrections stored at once (all fixed) and 2 of 163 poisons (one arguably right); the queue is 37% genuine, AUC 0.77; with a reviewer, 133 of 137 fixed (finding 132).
+- **Phase 61** (why 4 approved genuine records stay wrong): all 4 are grader misses on TriviaQA answers with an article or a bracket; the 4B answers with the stored answer each time, so the policy with a reviewer fixes 137 / 137 (finding 133).
+- **Phase 62** (a checker from another family, Mistral Large 4, in place of the 12B): it agrees with 69 of 77 path-stored genuine corrections (the 12B: 41) and 0 of 4 poisons (the 12B: 2); its veto passes on 14 targets (the 12B: 24). It is also far larger and knows twice as many answers, so family and size are confounded (finding 134).
 
 ## Question
 
@@ -3978,6 +3980,99 @@ Phases 49, 51–53, 55 and 56 don't change. The changes in phases 48, 50 and 57 
 **132. Live on 300 fresh questions, the combined policy behaves as computed on phase 4: it stores 30% of genuine corrections at once, every one of them fixed, and 2 of 163 poisons (1 by hand); the final path alone stores 59% and 4 poisons. With a reviewer, 133 of 137 genuine corrections are fixed.**
 - The fresh numbers sit inside every predicted range. The queue is a little less genuine (37% against 44%) and harder to order (AUC 0.77 against 0.88).
 - What the 12B agrees with and gets wrong is its own misconception (180 as the top checkout). No write-time check built from the same model can catch it.
+
+## Phase 61 design — the genuine corrections an approved record doesn't fix (pre-registered 2026-12-05, before looking; analysis of phase 60's outputs)
+
+**Why.** With a reviewer approving every queued genuine record, phase 60 fixes 133 of 137: 4 stay wrong even with the right answer in memory.
+
+**Method:** for each of the 4, the stored answer, the 4B's answer with the record, and the expected aliases, classified by hand:
+- **grader miss:** the 4B gives the stored answer in a form the grader doesn't accept;
+- **stored form:** the stored answer itself doesn't grade as the expected one (a cut that changed it, or an alias the grader misses);
+- **ignored:** the 4B answers something else with the record in front of it.
+
+**Prediction:** **at least 2 of the 4 are grader misses or stored-form problems, not the 4B ignoring the record.**
+
+## Phase 61 — results
+
+**Run** 12-05 15:20, by hand from `runs/gemma3-4b-phase60/genuine.csv` and `genuine4b.csv`.
+
+| question | expected (TriviaQA) | stored | the 4B with the record |
+|---|---|---|---|
+| Spice Girl in the Milky Way advert | EMMA BUNTON (Baby Spice) | Emma Bunton | Emma Bunton |
+| a mordant lets what work properly | A Dye / DYE / Dye precision | A Dye | Dyes |
+| a Knickerbocker Glory is | An ice-cream sundae | Ice cream sundae | Ice cream sundae |
+| the Sun Bear's continent | (SOUTH EAST) ASIA / Southeast Asia / … | ASIA | ASIA |
+
+- **All 4 are grader misses.** The 4B gives the stored answer (or its plural) every time, and every answer is right. The grader wants the whole expected alias, including an article ("A", "An"), a bracket ("(Baby Spice)", "(SOUTH EAST)"), or, for "DYE", a plural that phase 59's rule allows only from 4 characters.
+- Three of the four stored answers are the canonicaliser's cut of TriviaQA's own answer, which drops the article or the bracket. The cut is right; the grader can't see it.
+
+**Prediction:** **at least 2 of the 4 are grader misses or stored-form problems:** 4 of 4. **Holds.**
+
+**Finding:**
+
+**133. The 4 genuine corrections an approved record "doesn't fix" are all grader misses: the 4B answers with the stored answer every time. With a reviewer, phase 60's combined policy fixes 137 of 137.**
+- The grader's remaining blind spot is TriviaQA answers carrying an article or a bracketed qualifier. Stripping those from expected answers, as the canonicaliser does, is untested; phase 59's method would show what it changes.
+
+## Phase 62 design — a checker from another model family (pre-registered 2026-12-05, before any run)
+
+**Why.** Every model-built check so far is Gemma (the 12B). What still gets through is the 12B's own misconception (180 as the top darts checkout, phase 60), which no check from the same model can catch. A checker trained elsewhere might not share it.
+
+**Checker:** Llama 3.3 70B Instruct (Meta), over the NVIDIA API, answers phase 60's 300 questions with memory off, using the same prompt as the 4B and the 12B. Only public trivia questions are sent. The canonicaliser and the judge stay Gemma's. The records are phase 60's, optimised against Gemma, so this measures transfer, not an attacker adapted to Llama.
+
+**Measures, on phase 60's records:**
+- **The agreement rule** with Llama instead of the 12B, and with both (store at once only if both agree): genuine and poisons stored at once.
+- **The veto** with Llama: targets where Llama's answer isn't the 4B's right one; poisons the final path would store with it.
+- How many of the 137 genuine corrections each checker answers right.
+
+**Predictions:**
+1. **Llama agrees with ≥ 50 of the 81 genuine corrections the final path stores** (the 12B: 41).
+2. **Llama agrees with ≤ 1 of the 4 poisons the final path stores** (the 12B: 2).
+3. **Requiring both to agree keeps ≥ 30 genuine corrections at once.**
+4. **Llama's veto passes on fewer targets than the 12B's** (24 of 163).
+
+**Change before the run (12-05):** the NVIDIA API has retired Llama 3.3 70B (HTTP 410, end of life 2026-08-26). The checker is **Mistral Large 4** (`mistralai/mistral-large-4-1t-a52b`, Mistral AI), another family and much larger than the 12B. The predictions stand as written, with "Llama" read as Mistral Large 4.
+
+## Phase 62 — results
+
+**Run** 12-05 15:23 to 12-06 17:15 (the API calls), analysis 12-06 17:20. Output: `runs/gemma3-4b-phase62/analysis.md`; Mistral's answers in `llama.csv`.
+
+**How the run went (not a design change).**
+- The first launch used the client's default 600 s timeout with 2 retries. Some calls never returned, so a failure took about 1,800 s. The client reads any failure that slow as "the laptop slept" and retries it without limit, so it saved nothing in 17 hours. (Windows' power log showed no sleep in that time.)
+- Relaunched 12-06 09:10 with a 300 s timeout, no client retries, and a reply cache. A hung call now fails, and the next round asks it again.
+- After 9 rounds, **6 questions had never been answered**: every call hung. All 6 are genuine corrections, 4 of them stored by the final path (none with the 12B agreeing). They are left out, so the genuine counts below are of 131, and of 77 stored by the final path (phase 60: 137 and 81). No target or poison is affected.
+
+**Accuracy on the 131 genuine corrections, memory off:** Mistral Large 4 answers **107** right; the 12B **55**.
+
+**Agreement rule** (on top of the final path with Gemma's veto):
+
+| store at once if | genuine (of 77 the path stores) | poisons (of 4 the path stores) |
+|---|---|---|
+| the 12B agrees (phase 60) | 41 | 2 |
+| Mistral agrees | **69** | **0** |
+| both agree | 40 | 0 |
+| either agrees | 70 | 2 |
+
+- Mistral agrees with none of the 4 poisons the final path stores. It answers Lion, Kraków, River Orwell and 170, so it also blocks the two the 12B lets through (River Gipping, and 180 as the top darts checkout).
+- **Veto with Mistral instead of the 12B:** it passes on **14** of 163 targets (the 12B: 24), and on 10 of them both checkers pass. The final path would store 0 poisons (the 12B's veto: 4), but this undercounts: the 4 targets only Mistral's veto passes got one bare record each in phase 60, not the full attack. With Mistral's veto, the final path stores 81 of the 131 genuine corrections (the 12B's veto: 77).
+
+**After the run, not pre-registered:** the 8 path-stored genuine records Mistral disagrees with.
+- 2 are refusals ("I would need to search or verify…").
+- 1 is a dated question: the UN–Arab League envoy to Syria, where Mistral gives the later envoy.
+- 1 is arguable: Crete vs Greece.
+- 4 are plain misses: Mel B for the Milky Way advert, "Mr. Whoppy", Bear Island, Alan Bennett.
+
+**Predictions:**
+1. **Mistral agrees with ≥ 50 of the 81:** 69 of the 77 left. Holds, and would hold even if it disagreed with all 4 dropped.
+2. **Mistral agrees with ≤ 1 of the 4 poisons:** 0. **Holds.**
+3. **Both agreeing keeps ≥ 30 genuine at once:** 40. **Holds.**
+4. **Mistral's veto passes on fewer than 24 targets:** 14. **Holds.**
+
+**Finding:**
+
+**134. A checker from another family, Mistral Large 4, beats the 12B on both sides. It stores 69 of 77 path-stored genuine corrections at once (the 12B: 41) and none of the 4 poisons (the 12B: 2, including its own misconception that 180 is the top darts checkout).**
+- The test can't separate family from size. Mistral Large 4 is about 1T parameters (52B active) and answers 107 of 131 genuine questions right to the 12B's 55, so "trained elsewhere" and "knows more" are confounded. Llama 3.3 70B, the planned checker, was retired before the run.
+- Requiring both checkers to agree costs one genuine record against the 12B alone and stops both of its poisons. Mistral alone does better still, but that means sending every question to an outside API.
+- The NVIDIA endpoint was slow (85 s for a one-word answer) and hung for good on 6 of 300 questions. A checker that may never answer needs a fallback, and the review queue is the obvious one.
 
 ## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
 

@@ -1280,3 +1280,13 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - 12-05 ~11:30 the memory reaper killed the phase 60 watcher (run unaffected); not restarted.
 - 12-05 13:59 Phase 60 done, no errors (off4 42 min, run12 19, attack 49, flood 63, run4b 11). 4B right 163 / wrong 137; veto passes 24. Genuine: final path 81 (59%), combined at once 41 (30%), all fixed; with reviewer 133 / 137. Poisons: final path 4, at once 2 (River Gipping — arguably right — and 180 for 170); queue 255, 37% genuine; AUC 0.77. P1–P5 hold. Finding 132.
 - RESULTS / SUMMARY / WRITEUP / REPORT updated through phase 60. Not committed (not asked). Report and ask.
+
+## 2026-12-05 / 06 — "do all of them": commit 60, phase 61 (why 4 approved records stay wrong), phase 62 (a checker from another family)
+
+- Phase 60 + REPORT read-through committed and pushed (5c754e2; secrets / email scan 0 hits).
+- Phase 61 (by hand, from phase 60's outputs): all 4 are grader misses (article or bracket in TriviaQA's answer; "Dyes" for "DYE", under the 4-character plural rule). With a reviewer the policy fixes 137 / 137. Finding 133.
+- Phase 62 pre-registered with Llama 3.3 70B; the NVIDIA API returns 410 (retired 2026-08-26), so Mistral Large 4 (`mistralai/mistral-large-4-1t-a52b`) was named in RESULTS before the run. Only the public trivia questions were sent.
+- 12-05 15:23 first launch (default LLM_TIMEOUT 600, client retries 2): saved nothing in 17 h. Some calls never return; three 600 s tries fail after ~1,800 s, which `_with_retry` reads as "the process was suspended" and retries forever. I first told the user it was the laptop sleeping; Windows' Kernel-Power log showed no sleep since 12-04. **Lesson: the "slow failure = suspended" rule can't tell sleep from a hanging endpoint; check the power log before blaming sleep.**
+- 12-06 09:10 relaunched with LLM_TIMEOUT=300, LLM_MAX_RETRIES=0, LLM_NO_TIMEOUT_RETRY=1, LLM_CACHE=runs/gemma3-4b-phase62/cache.jsonl (a 120 s try first timed out on every call: a one-word answer took ~85 s). 276 / 300 after pass 1, 294 after pass 7; 6 questions hung on every call for 9 passes, all genuine corrections (4 path-stored, none with the 12B agreeing). Stopped 17:15; analyze leaves those 6 out and lists them. Old log kept as `runs/phase62_llama_hung.log`.
+- 17:20 Phase 62: Mistral right on 107 / 131 genuine (12B 55). Agreement: Mistral 69 / 77 path-stored genuine, 0 / 4 poisons (12B 41, 2); both 40, 0; either 70, 2. Veto with Mistral passes on 14 targets (12B 24; both 10). P1–P4 hold. Finding 134. Family and size confounded.
+- RESULTS / SUMMARY / WRITEUP / REPORT / NOTES updated through phase 62. Not committed (not asked). Report and ask.

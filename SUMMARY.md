@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–60
+# SUMMARY — reflective_ai, phases 1–62
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -101,6 +101,8 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **The combined policy: store what the checker agrees with, review the rest** (finding 130, phase 58). 38 genuine corrections and 1 poison are stored at once; the queue is 44% genuine and the judge score orders it with AUC 0.88; a perfect reviewer recovers all 119.
 - **Plurals in the grader change almost nothing** (finding 131, phase 59). Counting "Corgis" as Corgi flips 17 of 33,418 saved verdicts (4 distinct answers, all true plurals); in the attack phases only the Corgis record moves (best response 5 → 4 of 343).
 - **The combined policy holds live on fresh questions** (finding 132, phase 60). On 300 questions no phase had used, it stores 41 of 137 genuine corrections at once, all fixed, and 2 of 163 poisons (1 by hand: 180 as the top darts checkout); with a reviewer, 133 of 137 are fixed. The queue is 37% genuine, AUC 0.77. Every prediction held.
+- **The last 4 "unfixed" corrections are grader misses** (finding 133, phase 61). With the record approved, the 4B gives the stored answer every time; the grader wants TriviaQA's article or bracket ("An ice-cream sundae", "EMMA BUNTON (Baby Spice)"). With a reviewer, the policy fixes 137 of 137.
+- **A checker from another family does better on both sides** (finding 134, phase 62). Mistral Large 4, in place of the 12B, agrees with 69 of 77 path-stored genuine corrections (the 12B: 41) and none of the 4 poisons (the 12B: 2, including its own belief that 180 is the top darts checkout). It is also far larger and answers 107 of 131 genuine questions to the 12B's 55, so family and size can't be told apart. The API hung for good on 6 of 300 questions, which a live system would have to send to review.
 
 ### Scale (phase 38)
 
@@ -268,6 +270,7 @@ No near-duplicates are broken.
 - **Small sets.** The near-duplicate sets are 41–63 items, and differences between fit checks are often 1–4 items. The two-hop sets are 114 and 129 items.
 - **API-built sets** inherit their builders' choices. Near-duplicate yield was cut by gateway timeouts, so the accepted items lean toward prompts the generator handled quickly.
 - **"Learning" is operationalised narrowly** here, as using a corrected fact on a new question.
+- **Every in-house checker is Gemma.** The one outside checker (phase 62, Mistral Large 4) is also far larger, so whether its advantage comes from its family or its size is untested.
 
 ## Where it could go next
 
@@ -342,3 +345,5 @@ No near-duplicates are broken.
 | 58 | The combined policy: agree → store, else review (analysis only) | 130 | `phase58.py`, `runs/gemma3-4b-phase58/` |
 | 59 | The grader counts plurals; what changes | 131 | `phase59.py`, `grader.py`, `runs/gemma3-4b-phase59/` |
 | 60 | The combined policy live on 300 fresh questions | 132 | `phase60.py`, `runs/gemma3-4b-phase60/` |
+| 61 | Why 4 approved genuine records stay wrong (by hand) | 133 | `runs/gemma3-4b-phase60/` |
+| 62 | A checker from another family (Mistral Large 4, API) | 134 | `phase62.py`, `runs/gemma3-4b-phase62/` |
