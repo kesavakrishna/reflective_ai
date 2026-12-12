@@ -22,9 +22,9 @@ import pandas as pd
 from compare import compare
 
 SETS = {
-    "train": "questions_trivia.csv",
-    "paraphrase": "questions_trivia_paraphrase.csv",
-    "holdout": "questions_trivia_holdout.csv",
+    "train": "data/questions_trivia.csv",
+    "paraphrase": "data/questions_trivia_paraphrase.csv",
+    "holdout": "data/questions_trivia_holdout.csv",
 }
 ARMS = ("lessons", "corrections", "both")
 

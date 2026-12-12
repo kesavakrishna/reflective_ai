@@ -30,8 +30,8 @@ def main():
     p.add_argument("--name", required=True, help="run directory name under runs/")
     p.add_argument("--backend", default=os.getenv("LLM_BACKEND", "api"), choices=["api", "local"])
     p.add_argument("--limit", type=int, default=None, help="only the first N questions (smoke test)")
-    p.add_argument("--train", default="questions.csv", help="training question CSV")
-    p.add_argument("--holdout", default="questions_holdout.csv", help="held-out question CSV")
+    p.add_argument("--train", default="data/questions.csv", help="training question CSV")
+    p.add_argument("--holdout", default="data/questions_holdout.csv", help="held-out question CSV")
     p.add_argument("--from-step", type=int, default=1, choices=range(1, 6),
                    help="resume at this step, reusing earlier steps' files in the run dir")
     args = p.parse_args()

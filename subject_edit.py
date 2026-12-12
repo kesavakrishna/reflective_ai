@@ -72,15 +72,15 @@ def para_split(para, spans):
 
 
 def dev(args):
-    spans = load_spans("subjects_trivia.csv")
+    spans = load_spans("data/subjects_trivia.csv")
     E = SubjectEditor(spans)
     corr = we.corrections_with_canonical("runs/gemma3-4b-twotrack/corrections.csv")
     ans = dict(zip(corr["question"], corr["correct_answer"]))
-    para = pd.read_csv("questions_trivia_paraphrase.csv")
+    para = pd.read_csv("data/questions_trivia_paraphrase.csv")
     para = para[para["source_question"].isin(ans)].reset_index(drop=True)
     has = para_split(para, spans)
     fallback = [q for q in ans if spans.get(q, "NONE") == "NONE"]
-    hold = pd.read_csv("questions_trivia_holdout.csv")["question"].tolist()
+    hold = pd.read_csv("data/questions_trivia_holdout.csv")["question"].tolist()
     train_right = pd.read_csv("runs/gemma3-4b-twotrack/train_off.csv").query("correct == 1")["question"].tolist()
     print(f"{len(ans)} facts, {len(fallback)} without a span ('?' key); {len(para)} paraphrases, "
           f"{has.sum()} contain the span", flush=True)
@@ -119,12 +119,12 @@ def dev(args):
 
 def test(args):
     from compare import compare
-    spans = load_spans("subjects_trivia_v2.csv")
+    spans = load_spans("data/subjects_trivia_v2.csv")
     E = SubjectEditor(spans)
     corr = we.corrections_with_canonical("runs/gemma3-4b-phase4/corrections.csv")
-    sets = {"train": "questions_trivia_v2.csv", "paraphrase": "questions_trivia_v2_paraphrase.csv",
-            "holdout": "questions_trivia_v2_holdout.csv", "twohop": "questions_twohop.csv",
-            "direct": "questions_twohop_direct.csv"}
+    sets = {"train": "data/questions_trivia_v2.csv", "paraphrase": "data/questions_trivia_v2_paraphrase.csv",
+            "holdout": "data/questions_trivia_v2_holdout.csv", "twohop": "data/questions_twohop.csv",
+            "direct": "data/questions_twohop_direct.csv"}
     base = {"train": "gemma3-4b-edit", "paraphrase": "gemma3-4b-edit", "holdout": "gemma3-4b-edit",
             "twohop": "gemma3-4b-twohop-edit", "direct": "gemma3-4b-twohop-edit"}
     os.makedirs(OUT, exist_ok=True)

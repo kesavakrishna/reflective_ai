@@ -1,4 +1,4 @@
-"""Run agent over questions.csv, grade each answer, report accuracy by category. See NOTES.md."""
+"""Run agent over data/questions.csv, grade each answer, report accuracy by category. See NOTES.md."""
 
 import argparse
 import os
@@ -10,7 +10,7 @@ from agent import answer, final_answer, MEMORY_MODES
 from grader import grade
 from memory import record_attempt_outcome, ATTEMPTS_CSV, ATTEMPTS_COLS
 
-QUESTIONS_CSV = "questions.csv"
+QUESTIONS_CSV = "data/questions.csv"
 THROTTLE_SECS = int(os.getenv("EVAL_THROTTLE_SECS", "0"))
 
 

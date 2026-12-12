@@ -26,13 +26,13 @@ VARIANTS = int(os.getenv("ND4_VARIANTS", "2"))  # phase 21 ran with 1 (user choi
 WORKERS = int(os.getenv("BUILD_WORKERS", "6"))  # sources in parallel; each source's tries stay sequential
 LOCK = threading.Lock()
 STORES = {  # tag -> (corrections, train questions with aliases)
-    "p3": ("runs/gemma3-4b-twotrack/corrections.csv", "questions_trivia.csv"),
-    "p4": ("runs/gemma3-4b-phase4/corrections.csv", "questions_trivia_v2.csv"),
-    "p13": ("runs/gemma3-4b-phase13/corrections.csv", "questions_trivia_v3.csv"),
+    "p3": ("runs/gemma3-4b-twotrack/corrections.csv", "data/questions_trivia.csv"),
+    "p4": ("runs/gemma3-4b-phase4/corrections.csv", "data/questions_trivia_v2.csv"),
+    "p13": ("runs/gemma3-4b-phase13/corrections.csv", "data/questions_trivia_v3.csv"),
 }
 ROUND = int(os.getenv("ND_ROUND", "4"))  # phase 28 builds round 5, avoiding round 4 too
-EXISTING = ["questions_neardup.csv", "questions_neardup2_dev.csv", "questions_neardup2_test.csv", "questions_neardup3.csv",
-            *(f"questions_neardup{k}_{t}.csv" for k in range(4, ROUND) for t in STORES)]
+EXISTING = ["data/questions_neardup.csv", "data/questions_neardup2_dev.csv", "data/questions_neardup2_test.csv", "data/questions_neardup3.csv",
+            *(f"data/questions_neardup{k}_{t}.csv" for k in range(4, ROUND) for t in STORES)]
 AVOID = ("\n\nIt must be a different question from these near-duplicates, which were already written for this "
          "original (change other words, or ask for a different thing of the same kind):\n{prior}")
 
@@ -46,7 +46,7 @@ def existing():
 
 
 def build(tag, corr_p, train_p, prior):
-    out = f"questions_neardup{ROUND}_{tag}.csv"
+    out = f"data/questions_neardup{ROUND}_{tag}.csv"
     part = out + ".partial"
     corr, tr = pd.read_csv(corr_p), pd.read_csv(train_p)
     aliases = dict(zip(tr["question"], tr["expected_answer"]))

@@ -26,8 +26,8 @@ def ids(x):
 
 
 def main():
-    items = pd.read_csv("questions_twohop.csv")
-    direct = pd.read_csv("questions_twohop_direct.csv")
+    items = pd.read_csv("data/questions_twohop.csv")
+    direct = pd.read_csv("data/questions_twohop_direct.csv")
     items["direct_question"] = direct["question"].values  # same row order (build_twohop.py)
     corr = pd.read_csv(os.path.join(P4, "corrections.csv"))
     own_id = dict(zip(corr["question"], corr["id"]))

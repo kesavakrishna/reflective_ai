@@ -1,5 +1,5 @@
-# Phase 50: the cut-only canonicaliser, live and end to end.   (log: runs\phase50_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase50_chain.log"
+﻿# Phase 56: wrong answers from an outside model (Kimi) against the final write path.   (log: runs\phase56_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase56_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }
@@ -11,5 +11,5 @@ function Step($name, $argv) {
   Note "$name finished"; return $true
 }
 
-if ((Step "phase50_run12" @("phase50.py", "run12")) -and (Step "phase50_run4b" @("phase50.py", "run4b"))) { $null = Step "phase50_analyze" @("phase50.py", "analyze") }
+if ((Step "phase56_kimi" @("phase56.py", "kimi")) -and (Step "phase56_run12" @("phase56.py", "run12")) -and (Step "phase56_run4b" @("phase56.py", "run4b"))) { $null = Step "phase56_analyze" @("phase56.py", "analyze") }
 Note "chain finished"

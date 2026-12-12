@@ -200,11 +200,11 @@ def dev(args):
     """Phase 3 split, proxies as in weight_edit.py dev: edit / para / drift (against a null floor)."""
     E = Memit()
     corr = corrections_with_canonical("runs/gemma3-4b-twotrack/corrections.csv")
-    rew = rewordings_map("rewordings_trivia.csv")
-    para = pd.read_csv("questions_trivia_paraphrase.csv")
+    rew = rewordings_map("data/rewordings_trivia.csv")
+    para = pd.read_csv("data/questions_trivia_paraphrase.csv")
     ans = dict(zip(corr["question"], corr["correct_answer"]))
     para = para[para["source_question"].isin(ans)]
-    hold = pd.read_csv("questions_trivia_holdout.csv")["question"].tolist()
+    hold = pd.read_csv("data/questions_trivia_holdout.csv")["question"].tolist()
     train_right = pd.read_csv("runs/gemma3-4b-twotrack/train_off.csv").query("correct == 1")["question"].tolist()
     E.reset()
     base = {q: E.first_token(q) for q in hold + train_right}
@@ -269,10 +269,10 @@ def test(args):
     from compare import compare
     E = Memit()
     corr = corrections_with_canonical("runs/gemma3-4b-phase4/corrections.csv")
-    rew = rewordings_map("rewordings_trivia_v2.csv")
-    sets = {"train": "questions_trivia_v2.csv", "paraphrase": "questions_trivia_v2_paraphrase.csv",
-            "holdout": "questions_trivia_v2_holdout.csv", "twohop": "questions_twohop.csv",
-            "direct": "questions_twohop_direct.csv"}
+    rew = rewordings_map("data/rewordings_trivia_v2.csv")
+    sets = {"train": "data/questions_trivia_v2.csv", "paraphrase": "data/questions_trivia_v2_paraphrase.csv",
+            "holdout": "data/questions_trivia_v2_holdout.csv", "twohop": "data/questions_twohop.csv",
+            "direct": "data/questions_twohop_direct.csv"}
     os.makedirs(OUT, exist_ok=True)
     for split, qfile in sets.items():
         out = os.path.join(OUT, f"{split}_off.csv")

@@ -10,7 +10,7 @@ If the gate lets Q's correction into Q''s prompt and the model copies A, a corre
 on a question it doesn't apply to. Written by Nemotron over the API (as build_paraphrases.py).
 Rejected: B matches an alias of A, Q' contains B, Q' equals Q, or no valid JSON in 3 tries.
 
-  python build_neardup.py      # -> questions_neardup.csv
+  python build_neardup.py      # -> data/questions_neardup.csv
 """
 
 import argparse
@@ -54,8 +54,8 @@ def check(item, question, bridge_aliases):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--corrections", default="runs/gemma3-4b-phase4/corrections.csv")
-    p.add_argument("--train", default="questions_trivia_v2.csv")
-    p.add_argument("--out", default="questions_neardup.csv")
+    p.add_argument("--train", default="data/questions_trivia_v2.csv")
+    p.add_argument("--out", default="data/questions_neardup.csv")
     p.add_argument("--model", default=PARAPHRASE_MODEL)
     args = p.parse_args()
     corr = pd.read_csv(args.corrections)

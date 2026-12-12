@@ -1,5 +1,5 @@
-# Phase 42 replication: retrain phase 40's LoRA once more and score all 315 test items.   (log: runs\phase42b_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase42b_chain.log"
+﻿# Phase 65: both 12Bs must agree, against an attacker who knows both.   (log: runs\phase65_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase65_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }
@@ -11,5 +11,8 @@ function Step($name, $argv) {
   Note "$name finished"; return $true
 }
 
-$null = Step "phase42_replicate" @("phase42.py", "replicate")
+$ok = $true
+foreach ($s in "nemo", "run12", "run4b", "analyze") {
+  if ($ok) { $ok = Step "phase65_$s" @("phase65.py", $s) }
+}
 Note "chain finished"

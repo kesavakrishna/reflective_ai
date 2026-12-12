@@ -17,9 +17,9 @@ P25D = os.path.join("runs", "gemma3-4b-phase25")
 P25_STORES = {"p3": os.path.join("runs", "gemma3-4b-twotrack"), "p4": os.path.join("runs", "gemma3-4b-phase4"),
               "p13": os.path.join("runs", "gemma3-4b-phase13")}
 SETS = {  # set -> (4B step run, questions with bridge aliases, store)
-    "p11_twohop": (os.path.join(P24.P20, "p11_twohop_step.csv"), "questions_twohop.csv", P24.STORE_OF["p11"]),
-    "p13_twohop": (os.path.join(P24.P20, "p13_twohop_step.csv"), "questions_twohop_v3.csv", P24.STORE_OF["p13"]),
-    **{f"twohop25_{t}": (os.path.join(P25D, f"twohop25_{t}_step.csv"), f"questions_twohop25_{t}.csv", s) for t, s in P25_STORES.items()},
+    "p11_twohop": (os.path.join(P24.P20, "p11_twohop_step.csv"), "data/questions_twohop.csv", P24.STORE_OF["p11"]),
+    "p13_twohop": (os.path.join(P24.P20, "p13_twohop_step.csv"), "data/questions_twohop_v3.csv", P24.STORE_OF["p13"]),
+    **{f"twohop25_{t}": (os.path.join(P25D, f"twohop25_{t}_step.csv"), f"data/questions_twohop25_{t}.csv", s) for t, s in P25_STORES.items()},
 }
 TOP, LATE = 10, 4
 

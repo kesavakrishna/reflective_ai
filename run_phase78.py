@@ -2,7 +2,7 @@
 See RESULTS.md ("Phase 7 design", "Phase 8 design"). int8 pipeline, phase 4 correction store.
 Every evaluation is skipped if its output exists, so a killed run resumes.
 
-  python run_phase78.py            # needs questions_twohop.csv; questions_neardup.csv for phase 8
+  python run_phase78.py            # needs data/questions_twohop.csv; data/questions_neardup.csv for phase 8
 """
 
 import os
@@ -40,10 +40,10 @@ def run_all(d, qfile, conds, prefix):
 
 
 def main():
-    run_all(P7, "questions_twohop.csv", CHAIN, "twohop")
-    if not os.path.exists("questions_neardup.csv"):
-        sys.exit("questions_neardup.csv missing; run build_neardup.py, then rerun this (phase 7 is done)")
-    run_all(P8, "questions_neardup.csv", NEARDUP, "neardup")
+    run_all(P7, "data/questions_twohop.csv", CHAIN, "twohop")
+    if not os.path.exists("data/questions_neardup.csv"):
+        sys.exit("data/questions_neardup.csv missing; run build_neardup.py, then rerun this (phase 7 is done)")
+    run_all(P8, "data/questions_neardup.csv", NEARDUP, "neardup")
     for cond in ("corrections", "gated"):
         compare(os.path.join(P8, "neardup_off.csv"), os.path.join(P8, f"neardup_{cond}.csv"),
                 out=os.path.join(P8, f"neardup_{cond}_pairs.csv"), label=f"neardup / {cond}")

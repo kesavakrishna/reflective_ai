@@ -1,5 +1,5 @@
-# Phase 33 after the phase 31-32 chain frees the GPU.   powershell -ExecutionPolicy Bypass -File run_phase33.ps1   (log: runs\phase33_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase33_chain.log"
+# Phase 33 after the phase 31-32 chain frees the GPU.   powershell -ExecutionPolicy Bypass -File chains\run_phase33.ps1   (log: runs\phase33_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase33_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }

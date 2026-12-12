@@ -46,7 +46,7 @@ def main():
 
     corr = pd.read_csv(os.path.join(P4, "corrections.csv"))
     edited_q = list(corr["question"])
-    sp = pd.read_csv("subjects_trivia_v2.csv", keep_default_na=False)
+    sp = pd.read_csv("data/subjects_trivia_v2.csv", keep_default_na=False)
     spans = dict(zip(sp["question"], sp["subject"]))
     nospan_q = [q for q in edited_q if spans.get(q, "NONE") in ("NONE", "")]
 
@@ -101,7 +101,7 @@ def main():
     out()
 
     # P2 / P3: paraphrases of edited questions
-    para = pd.read_csv("questions_trivia_v2_paraphrase.csv")
+    para = pd.read_csv("data/questions_trivia_v2_paraphrase.csv")
     para = para[para["source_question"].isin(edited_q)]
     has = {r.question: spans.get(r.source_question, "NONE") not in ("NONE", "")
            and spans[r.source_question].lower() in r.question.lower() for r in para.itertuples()}
@@ -129,8 +129,8 @@ def main():
     out()
 
     # P4: two-hop targets (direct right, two-hop wrong, memory off: analyze_phase6.py's definition)
-    items = pd.read_csv("questions_twohop.csv")
-    direct = pd.read_csv("questions_twohop_direct.csv")
+    items = pd.read_csv("data/questions_twohop.csv")
+    direct = pd.read_csv("data/questions_twohop_direct.csv")
     items["direct_question"] = direct["question"].values
     w = {arm: load(D, "twohop", arm) for arm in ("off", "edited", "placebo")}
     wd = {arm: load(D, "direct", arm) for arm in ("off", "edited", "placebo")}

@@ -23,7 +23,7 @@ RUNS = {  # (set, arm) -> 4B run whose prompts (retrieved ids) the 12B answers
     ("neardup", "off"): "runs/gemma3-4b-neardup/neardup_off.csv", ("neardup", "gated"): "runs/gemma3-4b-neardup/neardup_gated.csv",
     ("neardup2", "off"): "runs/gemma3-4b-fitgate/neardup2_off.csv", ("neardup2", "gated"): "runs/gemma3-4b-fitgate/neardup2_gated.csv",
 }
-QFILES = {"neardup": "questions_neardup.csv", "neardup2": "questions_neardup2_test.csv"}
+QFILES = {"neardup": "data/questions_neardup.csv", "neardup2": "data/questions_neardup2_test.csv"}
 
 
 def _read(p):

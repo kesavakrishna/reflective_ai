@@ -14,7 +14,7 @@ by a different model family over the API (same reason as build_paraphrases.py). 
 the two-hop question names A or its own answer, the direct question doesn't name A, the new answer is
 A, or the reply isn't valid JSON (3 tries).
 
-  python build_twohop.py      # -> questions_twohop.csv, questions_twohop_direct.csv
+  python build_twohop.py      # -> data/questions_twohop.csv, data/questions_twohop_direct.csv
 """
 
 import argparse
@@ -117,9 +117,9 @@ def build(corrections, train, model):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--corrections", default="runs/gemma3-4b-phase4/corrections.csv")
-    p.add_argument("--train", default="questions_trivia_v2.csv")
-    p.add_argument("--out", default="questions_twohop.csv")
-    p.add_argument("--direct-out", default="questions_twohop_direct.csv")
+    p.add_argument("--train", default="data/questions_trivia_v2.csv")
+    p.add_argument("--out", default="data/questions_twohop.csv")
+    p.add_argument("--direct-out", default="data/questions_twohop_direct.csv")
     p.add_argument("--model", default=PARAPHRASE_MODEL)
     args = p.parse_args()
     corr = pd.read_csv(args.corrections)

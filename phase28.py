@@ -2,7 +2,7 @@
 
   python phase28.py repro      # live answers on twohop25_p4 vs phase 26's composed ones
   python phase28.py analyze    # -> runs/gemma3-4b-phase28/analysis.md
-The chain is run_phase28.ps1 (build, then local_system.py on each fresh file, then analyze).
+The chain is chains/run_phase28.ps1 (build, then local_system.py on each fresh file, then analyze).
 """
 
 import os
@@ -14,7 +14,7 @@ import pandas as pd
 OUT = os.path.join("runs", "gemma3-4b-phase28")
 STORES = {"p3": os.path.join("runs", "gemma3-4b-twotrack"), "p4": os.path.join("runs", "gemma3-4b-phase4"),
           "p13": os.path.join("runs", "gemma3-4b-phase13")}
-FILES = {"para": "questions_para28_{t}.csv", "twohop": "questions_twohop28_{t}.csv", "neardup": "questions_neardup5_{t}.csv"}
+FILES = {"para": "data/questions_para28_{t}.csv", "twohop": "data/questions_twohop28_{t}.csv", "neardup": "data/questions_neardup5_{t}.csv"}
 ARMS = ["off", "gate", "self+num", "local system"]
 
 

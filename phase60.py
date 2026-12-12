@@ -35,7 +35,7 @@ def build():
     from huggingface_hub import hf_hub_download
     from build_triviaqa import build as b
     os.makedirs(OUT, exist_ok=True)
-    ex = sorted(f for f in glob.glob("questions_trivia*.csv") if "paraphrase" not in f)
+    ex = sorted(f for f in glob.glob("data/questions_trivia*.csv") if "paraphrase" not in f)
     path = hf_hub_download("mandarjoshi/trivia_qa", "rc.nocontext/validation-00000-of-00001.parquet", repo_type="dataset")
     b(path, 300, 0, _p("fresh.csv"), _p("fresh_unused.csv"), seed=5, exclude=ex)
     used = set().union(*(set(pd.read_csv(f)["question"].str.strip()) for f in ex))

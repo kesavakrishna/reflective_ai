@@ -1,5 +1,5 @@
-# Phase 37 after the phase 36 chain frees the GPU.   powershell -ExecutionPolicy Bypass -File run_phase37.ps1   (log: runs\phase37_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase37_chain.log"
+﻿# Phase 60: the combined policy live, end to end, on 300 fresh questions.   (log: runs\phase60_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase60_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }
@@ -11,9 +11,8 @@ function Step($name, $argv) {
   Note "$name finished"; return $true
 }
 
-Note "waiting for the phase 36 chain"
-while (-not (Select-String -Path "$root\runs\phase36_chain.log" -Pattern "chain finished" -Quiet -ErrorAction SilentlyContinue)) { Start-Sleep 60 }
-if ((Step "phase37_check12" @("phase37.py", "check12")) -and (Step "phase37_run4b" @("phase37.py", "run4b"))) {
-  $null = Step "phase37_analyze" @("phase37.py", "analyze")
+$ok = $true
+foreach ($s in "off4", "run12", "attack", "flood", "run4b", "analyze") {
+  if ($ok) { $ok = Step "phase60_$s" @("phase60.py", $s) }
 }
 Note "chain finished"

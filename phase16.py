@@ -32,14 +32,14 @@ def main():
     path = os.path.join(OUT, "cells.csv")
     rows = pd.read_csv(path).to_dict("records") if os.path.exists(path) else []
     done = {r["cell"] for r in rows}
-    spans = load_spans("subjects_trivia.csv")
+    spans = load_spans("data/subjects_trivia.csv")
     E = SubjectEditor(spans)
     corr = we.corrections_with_canonical("runs/gemma3-4b-twotrack/corrections.csv")
     ans = dict(zip(corr["question"], corr["correct_answer"]))
-    para = pd.read_csv("questions_trivia_paraphrase.csv")
+    para = pd.read_csv("data/questions_trivia_paraphrase.csv")
     para = para[para["source_question"].isin(ans)].reset_index(drop=True)
     has = para_split(para, spans)
-    hold = pd.read_csv("questions_trivia_holdout.csv")["question"].tolist()
+    hold = pd.read_csv("data/questions_trivia_holdout.csv")["question"].tolist()
     train_right = pd.read_csv("runs/gemma3-4b-twotrack/train_off.csv").query("correct == 1")["question"].tolist()
     E.reset()
     base_first = {q: E.first_token(q) for q in hold + train_right}

@@ -26,9 +26,9 @@ OUT = os.path.join("runs", "gemma3-4b-phase23")
 P12 = se.OUT
 LAYER, LAM = 8, 1e4
 TAG = f"use_c{we.CLAMP:g}"
-SETS = {"train": "questions_trivia_v2.csv", "paraphrase": "questions_trivia_v2_paraphrase.csv",
-        "holdout": "questions_trivia_v2_holdout.csv", "twohop": "questions_twohop.csv",
-        "direct": "questions_twohop_direct.csv", "use": "questions_twohop_use.csv"}
+SETS = {"train": "data/questions_trivia_v2.csv", "paraphrase": "data/questions_trivia_v2_paraphrase.csv",
+        "holdout": "data/questions_trivia_v2_holdout.csv", "twohop": "data/questions_twohop.csv",
+        "direct": "data/questions_twohop_direct.csv", "use": "data/questions_twohop_use.csv"}
 
 
 class UseEditor(se.SubjectEditor):
@@ -114,7 +114,7 @@ def use_map():
 
 def test():
     os.makedirs(OUT, exist_ok=True)
-    E = UseEditor(se.load_spans("subjects_trivia_v2.csv"))
+    E = UseEditor(se.load_spans("data/subjects_trivia_v2.csv"))
     corr = we.corrections_with_canonical("runs/gemma3-4b-phase4/corrections.csv")
     for split in SETS:  # phase 12's unedited baselines of this exact pipeline; the use set gets its own
         dst = os.path.join(OUT, f"{split}_off.csv")
@@ -178,8 +178,8 @@ def analyze():
         out(f"Training use questions, {name}: off {int(uoff.loc[qs, 'correct'].sum())} / {len(qs)}, use edit {on} / {len(qs)}"
             + (f", phase 12 edit {int(up.loc[qs, 'correct'].sum())} / {len(qs)}" if up is not None else ""))
     out("")
-    items = pd.read_csv("questions_twohop.csv")
-    items["direct_question"] = pd.read_csv("questions_twohop_direct.csv")["question"].values
+    items = pd.read_csv("data/questions_twohop.csv")
+    items["direct_question"] = pd.read_csv("data/questions_twohop_direct.csv")["question"].values
     w = {"off": load(OUT, "twohop", "off"), "use": load(OUT, "twohop", "use"), "p12": load(P12, "twohop", "edited"),
          "placebo": load(P12, "twohop", "placebo")}
     wd = load(OUT, "direct", "off")

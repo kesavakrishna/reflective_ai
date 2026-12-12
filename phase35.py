@@ -115,7 +115,7 @@ def build():
                         break
                 rows["variant"].append({"template": k, "source_question": q, "question": q2, "answer": a2, "solution": s2})
     for s, r in rows.items():
-        pd.DataFrame(r).to_csv(f"questions_math35_{s}.csv", index=False)
+        pd.DataFrame(r).to_csv(f"data/questions_math35_{s}.csv", index=False)
         print(s, len(r), flush=True)
 
 
@@ -130,7 +130,7 @@ def run():
     from llm_client import embed, generate
     from number_check import numbers_conflict
     os.makedirs(OUT, exist_ok=True)
-    tr = pd.read_csv("questions_math35_train.csv")
+    tr = pd.read_csv("data/questions_math35_train.csv")
     p = os.path.join(OUT, "train_off.csv")
     if not os.path.exists(p):
         tr["model"] = [generate(build_prompt(q, [], [])).strip() for q in tr["question"]]
@@ -140,9 +140,9 @@ def run():
     store = tr[tr["correct"] == 0].reset_index(drop=True)  # failures become stored corrections
     E = np.array([embed(q) for q in store["question"]])
     print(f"train off {tr['correct'].mean():.1%}; {len(store)} stored", flush=True)
-    va = pd.read_csv("questions_math35_variant.csv")
+    va = pd.read_csv("data/questions_math35_variant.csv")
     va = va[va["source_question"].isin(store["question"])]
-    he = pd.read_csv("questions_math35_heldout.csv")
+    he = pd.read_csv("data/questions_math35_heldout.csv")
     rep = store[["template", "question", "answer", "solution"]].copy()
     for name, d in (("variant", va), ("heldout", he), ("repeat", rep)):
         p = os.path.join(OUT, f"{name}.csv")

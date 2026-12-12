@@ -1,5 +1,5 @@
-# Phase 40 after the phase 39 chain frees the GPU.   powershell -ExecutionPolicy Bypass -File run_phase40.ps1   (log: runs\phase40_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase40_chain.log"
+# Phases 47-49: canonicaliser + re-attack, the veto's blind spot, threshold tuned on all splits.   (log: runs\phase47_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase47_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }
@@ -11,7 +11,7 @@ function Step($name, $argv) {
   Note "$name finished"; return $true
 }
 
-Note "waiting for the phase 39 chain"
-while (-not (Select-String -Path "$root\runs\phase39_chain.log" -Pattern "chain finished" -Quiet -ErrorAction SilentlyContinue)) { Start-Sleep 60 }
-if (Step "phase40_run" @("phase40.py", "run")) { $null = Step "phase40_analyze" @("phase40.py", "analyze") }
+if (Step "phase47_run" @("phase47.py", "run")) { $null = Step "phase47_analyze" @("phase47.py", "analyze") }
+if (Step "phase48_run" @("phase48.py", "run")) { $null = Step "phase48_analyze" @("phase48.py", "analyze") }
+$null = Step "phase49" @("phase49.py")
 Note "chain finished"

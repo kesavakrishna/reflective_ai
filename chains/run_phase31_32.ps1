@@ -1,6 +1,6 @@
 # Finish Phase 31 (wait for its run, then analyze), then Phase 32 end to end. Every step resumes from its files.
-#   powershell -ExecutionPolicy Bypass -File run_phase31_32.ps1     (log: runs\phase31_32_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase31_32_chain.log"
+#   powershell -ExecutionPolicy Bypass -File chains\run_phase31_32.ps1     (log: runs\phase31_32_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase31_32_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }

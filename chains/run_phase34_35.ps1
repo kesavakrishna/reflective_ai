@@ -1,6 +1,6 @@
 # Phases 35 then 34 after the phase 33 chain frees the GPU (35 is short and 4B-only; 34 loads the 12B).
-#   powershell -ExecutionPolicy Bypass -File run_phase34_35.ps1     (log: runs\phase34_35_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase34_35_chain.log"
+#   powershell -ExecutionPolicy Bypass -File chains\run_phase34_35.ps1     (log: runs\phase34_35_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase34_35_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }

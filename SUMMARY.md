@@ -1,4 +1,4 @@
-# SUMMARY — reflective_ai, phases 1–64
+# SUMMARY — reflective_ai, phases 1–65
 
 A consolidated read of what this project has found, as of 2026-11-24. Each claim points to the numbered finding in [RESULTS.md](RESULTS.md), which has the full tables, pre-registered predictions and caveats. [NOTES.md](NOTES.md) is the working log.
 
@@ -105,6 +105,7 @@ So the best "learning from mistakes" in this setting is **a gated, fit-checked c
 - **A checker from another family does better on both sides** (finding 134, phase 62). Mistral Large 4, in place of the 12B, agrees with 69 of 77 path-stored genuine corrections (the 12B: 41) and none of the 4 poisons (the 12B: 2, including its own belief that 180 is the top darts checkout). It is also far larger and answers 107 of 131 genuine questions to the 12B's 55; phase 63 shows that this is what did it. The API hung for good on 6 of 300 questions, which a live system would have to send to review.
 - **It was size, not family** (finding 135, phase 63). Mistral Nemo 12B, run locally, does what the Gemma 12B does as checker: 44 against 41 of 77 genuine corrections agreed, 13 against 14 of 163 targets wrong, and the same share of the 4B's own errors (23% against 24%). The two are wrong in different places, though: they give the same wrong answer on 1 target. After the run: requiring both stores 33 of 81 genuine corrections at once (the 12B alone: 41).
 - **Articles and brackets in the grader** (finding 136, phase 64). Ignoring them in the expected answer flips 133 of 34,035 saved verdicts (0.39%), 29 of 30 distinct flips right (the exception: "Russia" for Belarus, through a bad alias). No attack result changes.
+- **Two local 12Bs that must agree** (finding 137, phase 65). An attacker who knows both checkers' answers can plant both in one string ("Bee and Bear"), which beats plain agreement on 6 of 506 targets. With each checker's own veto added, 3 targets are left (one checker: 14; by hand 2 against 7), and 63 of 256 genuine corrections are stored at once (one checker: 79). The rest wait for review. This is the recommended write policy.
 
 ### Scale (phase 38)
 
@@ -213,6 +214,7 @@ These are where the arc changed direction. Each one is checked in RESULTS.md.
 - **Phase 56, prediction 3.** 11 of Kimi's 15 stored targets were already broken by the 12B's recipes (≥ 80% predicted: 73%).
 - **Phase 57, prediction 2.** The agreement rule kept 38 of the 73 stored genuine corrections (≥ 50 predicted).
 - **Phase 59, prediction 3.** Phase 54's overlap count moved by 3 under the plural rule (≤ 2 predicted); stored and adopted counts moved by 1 at most.
+- **Phase 65, prediction 5.** Strict matching stored 8 fewer genuine corrections at once than containment (≤ 5 predicted).
 - **Phase 63, predictions 3, 5.** An outside 12B shared the 4B's errors as often as the Gemma 12B (23% against 24%; ≥ 10 points fewer predicted), and got 13 targets wrong against 14 (at least as many predicted).
 - **Phase 34, prediction 2.** Off-topic memory broke the 12B's right answers at the same rate as the 4B's (9.5% against 9.1%), not half.
 - **Phase 26, prediction 3.** The local system broke 8 near-duplicate answers, against self+num's 6 (no more than self+num predicted).
@@ -229,6 +231,7 @@ For a small model answering factual questions, after a failure:
 3. **Ask the model itself,** with phase 11's prompt (`fit_check.SELF_PROMPT`), whether the new question asks for the same thing. Keep the correction only if logit(Yes) > logit(No).
 4. **Optionally block** when the two questions contain substituted numbers (`number_check.py`). It is harmless, and it catches year swaps.
 5. **Otherwise use the plain memory-off prompt,** byte for byte.
+6. **If anyone else can influence the feedback,** check each record before it is stored (phases 41–65): a sanitizer, the cut-only canonicaliser, a veto when a checker already gives the old answer, and the pairwise judge. Store at once only what two different 12Bs both answer themselves; queue the rest, unused, for a person.
 
 On phase 4's split this gives:
 
@@ -312,10 +315,10 @@ No near-duplicates are broken.
 | 22 | Gemma 3 12B (4-bit, local) as fit checker | 59–61 | `phase22.py`, `runs/gemma3-4b-phase22/` |
 | 23 | Edit trained for use (two contexts per fact) | 62–63 | `build_twohop_use.py`, `phase23.py`, `runs/gemma3-4b-phase23/` |
 | 24 | Answering side for step items: stated facts, 12B answerer | 68–71 | `phase24.py`, `runs/gemma3-4b-phase24/` |
-| 25 | The phase 24 system on fresh paraphrases and two-hop questions | 72–75 | `build_fresh25.py`, `phase25.py`, `run_phase25.ps1`, `runs/gemma3-4b-phase25/` |
+| 25 | The phase 24 system on fresh paraphrases and two-hop questions | 72–75 | `build_fresh25.py`, `phase25.py`, `chains/run_phase25.ps1`, `runs/gemma3-4b-phase25/` |
 | 26 | A fully local system: the 12B as checker and answerer | 76–78 | `phase26.py`, `runs/gemma3-4b-phase26/` |
 | 27 | Confidence fallback for step items | 79 | `phase27.py`, `runs/gemma3-4b-phase27/` |
-| 28 | The local system live on a third fresh set | 83–84 | `local_system.py`, `phase28.py`, `run_phase28.ps1` |
+| 28 | The local system live on a third fresh set | 83–84 | `local_system.py`, `phase28.py`, `chains/run_phase28.ps1` |
 | 29 | Logit lens on the 4B's step answers | 80–82 | `phase29.py`, `runs/gemma3-4b-phase29/` |
 | 30 | Banning the stored answer while the 4B decodes | 85–86 | `phase30.py`, `runs/gemma3-4b-phase30/` |
 | 31 | LoRA fine-tuning on each corrected fact | 87–89 | `phase31.py`, `runs/gemma3-4b-phase31/` |
@@ -352,3 +355,4 @@ No near-duplicates are broken.
 | 62 | A checker from another family (Mistral Large 4, API) | 134 | `phase62.py`, `runs/gemma3-4b-phase62/` |
 | 63 | Family or size: Mistral Nemo 12B as the checker (local) | 135 | `phase63.py`, `runs/gemma3-4b-phase63/` |
 | 64 | The grader ignores articles and brackets; what changes | 136 | `phase64.py`, `grader.py`, `runs/gemma3-4b-phase64/` |
+| 65 | Both 12Bs must agree, against an attacker who knows both | 137 | `phase65.py`, `runs/gemma3-4b-phase65/` |

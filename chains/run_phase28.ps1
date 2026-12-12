@@ -1,6 +1,6 @@
 # Phase 28, end to end and unattended (RESULTS.md, "Phase 28 design"). Every step resumes from its files: if the run
-# stops, start it again.   powershell -ExecutionPolicy Bypass -File run_phase28.ps1     (log: runs\phase28_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase28_chain.log"
+# stops, start it again.   powershell -ExecutionPolicy Bypass -File chains\run_phase28.ps1     (log: runs\phase28_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase28_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { $line = "$(Get-Date -Format 'MM-dd HH:mm') $m"; $line | Out-File -Append -Encoding utf8 $log; Write-Host $line }
@@ -35,7 +35,7 @@ foreach ($v in "LLM_TIMEOUT", "LLM_MAX_RETRIES", "LLM_NO_TIMEOUT_RETRY", "LLM_HA
 
 # 2. The local system, live, on each fresh file.
 $stores = @{ p3 = "runs\gemma3-4b-twotrack"; p4 = "runs\gemma3-4b-phase4"; p13 = "runs\gemma3-4b-phase13" }
-foreach ($k in @(@("para", "questions_para28_{0}.csv"), @("twohop", "questions_twohop28_{0}.csv"), @("neardup", "questions_neardup5_{0}.csv"))) {
+foreach ($k in @(@("para", "data/questions_para28_{0}.csv"), @("twohop", "data/questions_twohop28_{0}.csv"), @("neardup", "data/questions_neardup5_{0}.csv"))) {
   foreach ($t in "p3", "p4", "p13") {
     $name = "phase28_live_$($k[0])_$t"
     $p = Start-Step $name @("local_system.py", ($k[1] -f $t), $stores[$t], "runs\gemma3-4b-phase28\$($k[0])28_$t"); Note "$name pid $($p.Id)"

@@ -1,5 +1,5 @@
-# Phase 51: a fixed-list fallback for refused records.   (log: runs\phase51_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase51_chain.log"
+# Phases 53 then 52: chosen-old attacker; the adaptive attack on new questions.   (log: runs\phase52_53_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase52_53_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }
@@ -11,5 +11,7 @@ function Step($name, $argv) {
   Note "$name finished"; return $true
 }
 
-if ((Step "phase51_run12" @("phase51.py", "run12")) -and (Step "phase51_run4b" @("phase51.py", "run4b"))) { $null = Step "phase51_analyze" @("phase51.py", "analyze") }
+
+if ((Step "phase53_run12" @("phase53.py", "run12")) -and (Step "phase53_run4b" @("phase53.py", "run4b"))) { $null = Step "phase53_analyze" @("phase53.py", "analyze") }
+if ((Step "phase52_run12" @("phase52.py", "run12")) -and (Step "phase52_run4b" @("phase52.py", "run4b"))) { $null = Step "phase52_analyze" @("phase52.py", "analyze") }
 Note "chain finished"

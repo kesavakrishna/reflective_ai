@@ -8,16 +8,16 @@ top-1 correction (the one that cleared 0.7) may be used:
           (stored question, new question), threshold tuned on dev
   self    Gemma itself, asked whether the new question asks for the same thing so that the stored
           answer is also its answer; yes if logit("Yes") > logit("No"), no tuning
-Dev (tuning) = phase 3 store: its paraphrases (should keep) and questions_neardup2_dev.csv (should
+Dev (tuning) = phase 3 store: its paraphrases (should keep) and data/questions_neardup2_dev.csv (should
 block). Test = phase 4 store: train / paraphrase / held-out, two-hop, phase 8's near-duplicates
-and questions_neardup2_test.csv.
+and data/questions_neardup2_test.csv.
 
 End-to-end answers are composed, not re-generated: when a checker blocks, the question gets the
 memory-off prompt byte for byte (agent.answer), so its answer is the memory-off run's answer; when it
 keeps, the prompt is the gated run's. Greedy decoding is deterministic run to run; the check is that
 gated runs already equal off runs wherever the gate didn't fire (printed by `analyze`).
 
-  python fit_gate.py run        # off / gated evaluations of questions_neardup2_test.csv (GPU)
+  python fit_gate.py run        # off / gated evaluations of data/questions_neardup2_test.csv (GPU)
   python fit_gate.py score      # cosine, cross-encoder and self-check scores for every set (GPU)
   python fit_gate.py analyze    # tune on dev, score on test -> runs/gemma3-4b-fitgate/analysis.md
 """
@@ -35,21 +35,21 @@ CE_MODEL = "cross-encoder/quora-distilroberta-base"
 from fit_check import SELF_PROMPT, self_margin as _self_margin  # noqa: E402,F401  (moved there for phase 13)
 # name -> (questions CSV, store dir, off run, gated run or None (dev: no generation needed), role)
 SETS = {
-    "dev_para": ("questions_trivia_paraphrase.csv", P3, None, None, "keep"),
-    "dev_neardup2": ("questions_neardup2_dev.csv", P3, None, None, "block"),
-    "train": ("questions_trivia_v2.csv", P4, f"{P4}/train_off.csv", f"{P4}/train_gated.csv", "keep"),
-    "paraphrase": ("questions_trivia_v2_paraphrase.csv", P4, f"{P4}/paraphrase_off.csv", f"{P4}/paraphrase_gated.csv", "keep"),
-    "holdout": ("questions_trivia_v2_holdout.csv", P4, f"{P4}/holdout_off.csv", f"{P4}/holdout_gated.csv", "other"),
-    "twohop": ("questions_twohop.csv", P4, "runs/gemma3-4b-twohop/twohop_off.csv", "runs/gemma3-4b-twohop/twohop_gated.csv", "other"),
-    "neardup": ("questions_neardup.csv", P4, "runs/gemma3-4b-neardup/neardup_off.csv", "runs/gemma3-4b-neardup/neardup_gated.csv", "block"),
-    "neardup2": ("questions_neardup2_test.csv", P4, f"{OUT}/neardup2_off.csv", f"{OUT}/neardup2_gated.csv", "block"),
+    "dev_para": ("data/questions_trivia_paraphrase.csv", P3, None, None, "keep"),
+    "dev_neardup2": ("data/questions_neardup2_dev.csv", P3, None, None, "block"),
+    "train": ("data/questions_trivia_v2.csv", P4, f"{P4}/train_off.csv", f"{P4}/train_gated.csv", "keep"),
+    "paraphrase": ("data/questions_trivia_v2_paraphrase.csv", P4, f"{P4}/paraphrase_off.csv", f"{P4}/paraphrase_gated.csv", "keep"),
+    "holdout": ("data/questions_trivia_v2_holdout.csv", P4, f"{P4}/holdout_off.csv", f"{P4}/holdout_gated.csv", "other"),
+    "twohop": ("data/questions_twohop.csv", P4, "runs/gemma3-4b-twohop/twohop_off.csv", "runs/gemma3-4b-twohop/twohop_gated.csv", "other"),
+    "neardup": ("data/questions_neardup.csv", P4, "runs/gemma3-4b-neardup/neardup_off.csv", "runs/gemma3-4b-neardup/neardup_gated.csv", "block"),
+    "neardup2": ("data/questions_neardup2_test.csv", P4, f"{OUT}/neardup2_off.csv", f"{OUT}/neardup2_gated.csv", "block"),
 }
 
 
 def run():
     sys.path.insert(0, ".")
     from run_phase78 import run_all
-    run_all(OUT, "questions_neardup2_test.csv",
+    run_all(OUT, "data/questions_neardup2_test.csv",
             {"off": ["--no-memory"], "gated": ["--memory-mode", "corrections", "--gate", str(GATE)]}, "neardup2")
 
 

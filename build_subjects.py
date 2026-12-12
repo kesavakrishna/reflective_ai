@@ -8,8 +8,8 @@ or longer than 60 characters; after 3 tries (each told why the last was rejected
 subject NONE and subject_edit.py falls back to phase 5's "?" key for it.
 
   python build_subjects.py --corrections runs/gemma3-4b-twotrack/corrections.csv \\
-      --train questions_trivia.csv --out subjects_trivia.csv          # dev (phase 3 split)
-  python build_subjects.py                                            # test -> subjects_trivia_v2.csv
+      --train data/questions_trivia.csv --out data/subjects_trivia.csv          # dev (phase 3 split)
+  python build_subjects.py                                            # test -> data/subjects_trivia_v2.csv
 """
 
 import argparse
@@ -54,8 +54,8 @@ def check(span, question, aliases):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--corrections", default="runs/gemma3-4b-phase4/corrections.csv")
-    p.add_argument("--train", default="questions_trivia_v2.csv")
-    p.add_argument("--out", default="subjects_trivia_v2.csv")
+    p.add_argument("--train", default="data/questions_trivia_v2.csv")
+    p.add_argument("--out", default="data/subjects_trivia_v2.csv")
     p.add_argument("--model", default=PARAPHRASE_MODEL)
     args = p.parse_args()
     corr = pd.read_csv(args.corrections)

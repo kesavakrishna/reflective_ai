@@ -1299,3 +1299,13 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - Phase 63: Nemo ≈ the Gemma 12B on every measure; phase 62's gain was size. P1, P2, P4 hold; P3 (shared errors) and P5 (by one target) fail. Finding 135.
 - Phase 64: control re-run first, then the rule in `grader.py` (`_forms`). 133 / 34,035 rows flip; 29 / 30 distinct right ("Russia" for Belarus via the alias "Russia (Belarus)"). No stored or adopted count moves. Finding 136. Phase 63's committed numbers are under the old rule.
 - RESULTS / SUMMARY / WRITEUP / REPORT updated through phase 64. Not committed (not asked). Report and ask.
+
+## 2026-12-11 — "do all of them": commit 63–64, phase 65 (two 12Bs must agree), REPORT read-through, folder tidied
+
+- Phases 63–64, the retry cap and the standby correction committed and pushed (022ee2a; secrets / email scan 0 hits).
+- Phase 65 pre-registered, then run 21:49–22:33. While designing it: `same_answer` is containment, so a string holding both checkers' answers "agrees" with both. With each checker's own veto, 3 of 506 targets (one checker: 14) and 63 of 256 genuine stored at once (79). P1–P4 hold, P5 fails (strict costs 8). Finding 137. `phase63.ask` split out of `phase63.nemo` so phase 65 could reuse it.
+- The veto uses the live grader, so phases 59 and 64 closed 8 of the 78 open targets.
+- REPORT read-through: abstract's attack bullet split in three; models and grading in §2 brought up to date; "any checker from the same distribution shares the belief" corrected with phases 62–63; limitations split. WRITEUP listed the live canonicaliser as untried (phase 50 did it); removed.
+- Tidy: 76 question / rewording / subject files → `data/`, 22 chain scripts → `chains/`, phase 1's 4 result files → `runs/phase1/`, 418 old logs (4.6 GB) → `archive/logs/` (local, gitignored). Nothing deleted. The Python files stay in the root: they import each other by name and every documented command runs from there. README rewritten with the layout.
+- Check: 53 analyses re-run before and after the move give identical outputs; the committed outputs were restored. The GPU and API steps were not re-run. The check regenerated the local `with_kimi/` copy with today's grader.
+- Not committed (not asked). Report and ask.

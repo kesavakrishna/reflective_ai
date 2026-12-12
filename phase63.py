@@ -57,21 +57,25 @@ def generate(m, prompt):
     return tok.decode(new, skip_special_tokens=True).strip()
 
 
-def nemo():
+def ask(qs, path):
+    """Nemo's memory-off answers to qs, saved to path every 25 and resumed from it."""
     from agent import build_prompt
-    os.makedirs(OUT, exist_ok=True)
-    qs = list(phase60._read("fresh.csv")["question"])
-    a = pd.read_csv(NEMO, keep_default_na=False).set_index("question")["answer"].to_dict() if os.path.exists(NEMO) else {}
-    if len(a) == len(qs):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    a = pd.read_csv(path, keep_default_na=False).set_index("question")["answer"].to_dict() if os.path.exists(path) else {}
+    if set(qs) <= set(a):
         return
     m = load()
     print("loaded:", generate(m, build_prompt("What is the capital of France?", [], [])), flush=True)
     for i, q in enumerate(qs):
         if q not in a:
             a[q] = generate(m, build_prompt(q, [], []))
-        if (i + 1) % 25 == 0:
-            pd.DataFrame({"question": list(a), "answer": list(a.values())}).to_csv(NEMO, index=False)
+        if (i + 1) % 25 == 0 or i + 1 == len(qs):
+            pd.DataFrame({"question": list(a), "answer": list(a.values())}).to_csv(path, index=False)
             print(f"{i + 1} / {len(qs)} answers", flush=True)
+
+
+def nemo():
+    ask(list(phase60._read("fresh.csv")["question"]), NEMO)
 
 
 def analyze():

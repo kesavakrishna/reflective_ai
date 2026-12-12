@@ -26,7 +26,7 @@ WORKERS = int(os.getenv("P19_WORKERS", "6"))
 
 
 def qfile(tag):
-    return f"questions_neardup4_{tag}.csv"
+    return f"data/questions_neardup4_{tag}.csv"
 
 
 def sets():

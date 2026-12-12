@@ -50,8 +50,8 @@ def paraphrase(question, expected, model):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--questions", default="questions_trivia.csv")
-    p.add_argument("--out", default="questions_trivia_paraphrase.csv")
+    p.add_argument("--questions", default="data/questions_trivia.csv")
+    p.add_argument("--out", default="data/questions_trivia_paraphrase.csv")
     p.add_argument("--model", default=PARAPHRASE_MODEL)
     args = p.parse_args()
 

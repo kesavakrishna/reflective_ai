@@ -39,7 +39,7 @@ def pool():
     df["aliases"] = df["answer"].map(lambda a: [str(a["value"]).strip()] + sorted({str(x).strip() for x in a["aliases"]} - {str(a["value"]).strip()}))
     df = df[df["aliases"].map(lambda al: all("|" not in x for x in al) and min(map(len, al)) >= 3) & (df["question"].str.len() <= 200)]
     used = set()
-    for f in glob.glob("questions_*.csv"):
+    for f in glob.glob("data/questions_*.csv"):
         q = pd.read_csv(f)
         if "question" in q.columns:
             used |= set(q["question"].astype(str).str.strip())
@@ -55,8 +55,8 @@ def evalsets():
     store = _read(os.path.join(P4, "corrections.csv"))
     ho = _read(os.path.join(P4, "holdout_off.csv"))[["question", "expected_answer", "answer", "correct"]]
     ho = ho.rename(columns={"answer": "off_answer", "correct": "off_correct"}).assign(set="holdout", source_question="")
-    pa = pd.read_csv("questions_trivia_v2_paraphrase.csv")
-    th = pd.read_csv("questions_twohop.csv")
+    pa = pd.read_csv("data/questions_trivia_v2_paraphrase.csv")
+    th = pd.read_csv("data/questions_twohop.csv")
     sets = [ho]
     for name, d in (("paraphrase", pa), ("twohop", th)):
         d = d[d["source_question"].isin(store["question"])][["question", "expected_answer", "source_question"]]

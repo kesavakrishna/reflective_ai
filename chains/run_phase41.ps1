@@ -1,5 +1,5 @@
-# Phases 47-49: canonicaliser + re-attack, the veto's blind spot, threshold tuned on all splits.   (log: runs\phase47_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase47_chain.log"
+# Phase 41: the 12B pairwise judge, then the analysis.   powershell -ExecutionPolicy Bypass -File chains\run_phase41.ps1   (log: runs\phase41_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase41_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }
@@ -11,7 +11,5 @@ function Step($name, $argv) {
   Note "$name finished"; return $true
 }
 
-if (Step "phase47_run" @("phase47.py", "run")) { $null = Step "phase47_analyze" @("phase47.py", "analyze") }
-if (Step "phase48_run" @("phase48.py", "run")) { $null = Step "phase48_analyze" @("phase48.py", "analyze") }
-$null = Step "phase49" @("phase49.py")
+if (Step "phase41_run" @("phase41.py", "judge")) { $null = Step "phase41_analyze" @("phase41.py", "analyze") }
 Note "chain finished"

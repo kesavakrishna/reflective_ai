@@ -1,5 +1,5 @@
-# Phase 41: the 12B pairwise judge, then the analysis.   powershell -ExecutionPolicy Bypass -File run_phase41.ps1   (log: runs\phase41_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase41_chain.log"
+# Phase 54: a different source of wrong answers (misconceptions) against the final write path.   (log: runs\phase54_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase54_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }
@@ -11,5 +11,5 @@ function Step($name, $argv) {
   Note "$name finished"; return $true
 }
 
-if (Step "phase41_run" @("phase41.py", "judge")) { $null = Step "phase41_analyze" @("phase41.py", "analyze") }
+if ((Step "phase54_run12" @("phase54.py", "run12")) -and (Step "phase54_run4b" @("phase54.py", "run4b"))) { $null = Step "phase54_analyze" @("phase54.py", "analyze") }
 Note "chain finished"

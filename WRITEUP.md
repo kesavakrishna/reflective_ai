@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–64)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–65)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -145,6 +145,8 @@ The 4 that stay wrong are grader misses: the 4B gives the stored answer each tim
 
 Phase 63 settled it with a 12B from outside Gemma, Mistral Nemo, run locally (finding 135). It does what the Gemma 12B does: 44 against 41 of 77 genuine corrections agreed, 13 against 14 targets wrong, and the same share of the 4B's own mistakes. The larger checker was better because it knows more. The two 12Bs are wrong in different places, so requiring both would leave an attacker almost no shared wrong belief to plant, at the cost of more corrections waiting for review. Phase 64 taught the grader to ignore articles and brackets in TriviaQA's answers (finding 136): 0.39% of saved verdicts change, and no attack result does.
 
+Phase 65 ran the two-checker rule against an attacker who knows both models' answers (finding 137). Agreement alone has a hole: plant both answers in one string ("Bee and Bear") and each checker finds its own. Giving each checker its own veto closes most of it. The attacker then gets 3 of 506 targets stored at once, against 14 with one checker, and 63 of 256 genuine corrections are stored at once, against 79. The rest wait for a reviewer. This is the write policy the project ends on.
+
 ## Scale
 
 Phase 38 grew the store to ~12,000 records of real TriviaQA failures (findings 102–103). Each question still finds its own record and paraphrase / two-hop accuracy is unchanged. But the gate now fires on 19% of unrelated questions, mostly on related questions that share the answer, and that lifts never-corrected accuracy from 44% to 50%. The self-check blocks most harmful firings and half the helpful ones: it filters by topic.
@@ -166,13 +168,12 @@ Nothing tested here changed what the 4B *knows* in a way it could then use; dist
 
 ## Directions not yet tried
 
-- **The extractive canonicaliser as a live layer,** measured end to end with the 4B answering, and against an attacker who knows it.
 - **Working shown on trivia two-hop questions:** phase 36 suggests the answer-only prompt may also be capping two-hop use.
-- **Another model family,** or an unquantized model, which needs more than 8 GB.
+- **Another model family as the answerer,** or an unquantized model, which needs more than 8 GB. (Phases 62–63 tried other families only as the checker.)
 - **SAEs trained on the 8-bit model itself,** so the features fit.
 
 ## Reproducing
 
-- **Code:** each phase is a script (`phaseNN.py`, the builders `build_*.py`, `local_system.py` for the final pipeline). Run outputs are in `runs/gemma3-4b-*`.
+- **Code:** each phase is a script (`phaseNN.py`, the builders `build_*.py`, `local_system.py` for the final pipeline). Question sets are in `data/`, run outputs in `runs/gemma3-4b-*`.
 - **API:** the builders need an NVIDIA API key in `.env`, which isn't committed.
-- **Long runs:** these were chained with `run_phase25.ps1` / `run_phase28.ps1`. `keep_awake.py` keeps the laptop awake on AC power while they run.
+- **Long runs:** these were chained with the scripts in `chains/`. `keep_awake.py` keeps the laptop awake on AC power while they run.

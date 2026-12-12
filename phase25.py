@@ -31,7 +31,7 @@ WORKERS = int(os.getenv("P19_WORKERS", "6"))
 
 
 def qfile(kind, tag, suffix=""):  # build_fresh25.out_path, without importing the API builder
-    return f"questions_{kind}25_{tag}{suffix}{'_pilot' if PILOT else ''}.csv"
+    return f"data/questions_{kind}25_{tag}{suffix}{'_pilot' if PILOT else ''}.csv"
 
 
 def sets():

@@ -1,11 +1,11 @@
 # Phase 25, end to end and unattended (RESULTS.md, "Phase 25 design"). Every step resumes from its files, so if the
 # laptop sleeps, restarts or the run stops, just start it again.
 #
-#   powershell -ExecutionPolicy Bypass -File run_phase25.ps1                              # the full run (~16 h)
-#   $env:P25_PILOT = "2"; powershell -ExecutionPolicy Bypass -File run_phase25.ps1        # pilot: 2 sources per store
+#   powershell -ExecutionPolicy Bypass -File chains\run_phase25.ps1                              # the full run (~16 h)
+#   $env:P25_PILOT = "2"; powershell -ExecutionPolicy Bypass -File chains\run_phase25.ps1        # pilot: 2 sources per store
 #
 # Progress: runs\phase25_chain.log (pilot: runs\phase25_pilot_chain.log). Keep the laptop on AC power.
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"
 $sfx = if ($env:P25_PILOT) { "_pilot" } else { "" }
 $log = "$root\runs\phase25${sfx}_chain.log"
 $env:PYTHONIOENCODING = "utf-8"

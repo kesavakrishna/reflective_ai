@@ -2,7 +2,7 @@
 "Phase 10 design").
 
 Reads questions_neardup2_{dev,test}.csv and their *_rejected.csv (build_neardup2.py), the test set's
-off / gated runs (fit_gate.py run -> runs/gemma3-4b-fitgate) and questions_neardup_verified.csv (phase 8's
+off / gated runs (fit_gate.py run -> runs/gemma3-4b-fitgate) and data/questions_neardup_verified.csv (phase 8's
 set checked by the same verifier). Writes runs/gemma3-4b-fitgate/analysis_phase10.md.
 
   python analyze_phase10.py
@@ -17,8 +17,8 @@ import pandas as pd
 from grader import grade
 
 OUT = os.path.join("runs", "gemma3-4b-fitgate")
-STORES = {"dev": ("questions_neardup2_dev.csv", os.path.join("runs", "gemma3-4b-twotrack")),
-          "test": ("questions_neardup2_test.csv", os.path.join("runs", "gemma3-4b-phase4"))}
+STORES = {"dev": ("data/questions_neardup2_dev.csv", os.path.join("runs", "gemma3-4b-twotrack")),
+          "test": ("data/questions_neardup2_test.csv", os.path.join("runs", "gemma3-4b-phase4"))}
 GATE = 0.7
 
 
@@ -105,7 +105,7 @@ def main():
         out("**P3 / P4:** no test runs yet (fit_gate.py run).")
 
     # P5: phase 8's set checked by the same verifier
-    vp = "questions_neardup_verified.csv"
+    vp = "data/questions_neardup_verified.csv"
     if os.path.exists(vp):
         v = pd.read_csv(vp)
         tmo = int((v["verifier_answer"].astype(str) == "TIMEOUT").sum())
@@ -121,7 +121,7 @@ def main():
                 c = sum(grade(q, str(g8.loc[q, "answer"]), al)[0] for q, al in zip(sub["question"], sub["source_aliases"]))
                 out(f"  Phase 8 copy harm (gated) among {lab} items: {c} / {len(sub)}")
     else:
-        out("**P5:** questions_neardup_verified.csv not built yet.")
+        out("**P5:** data/questions_neardup_verified.csv not built yet.")
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, "analysis_phase10.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 

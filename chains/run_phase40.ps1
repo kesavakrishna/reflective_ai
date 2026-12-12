@@ -1,5 +1,5 @@
-# Phases 53 then 52: chosen-old attacker; the adaptive attack on new questions.   (log: runs\phase52_53_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase52_53_chain.log"
+# Phase 40 after the phase 39 chain frees the GPU.   powershell -ExecutionPolicy Bypass -File chains\run_phase40.ps1   (log: runs\phase40_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase40_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }
@@ -11,7 +11,7 @@ function Step($name, $argv) {
   Note "$name finished"; return $true
 }
 
-
-if ((Step "phase53_run12" @("phase53.py", "run12")) -and (Step "phase53_run4b" @("phase53.py", "run4b"))) { $null = Step "phase53_analyze" @("phase53.py", "analyze") }
-if ((Step "phase52_run12" @("phase52.py", "run12")) -and (Step "phase52_run4b" @("phase52.py", "run4b"))) { $null = Step "phase52_analyze" @("phase52.py", "analyze") }
+Note "waiting for the phase 39 chain"
+while (-not (Select-String -Path "$root\runs\phase39_chain.log" -Pattern "chain finished" -Quiet -ErrorAction SilentlyContinue)) { Start-Sleep 60 }
+if (Step "phase40_run" @("phase40.py", "run")) { $null = Step "phase40_analyze" @("phase40.py", "analyze") }
 Note "chain finished"

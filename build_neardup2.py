@@ -11,9 +11,9 @@ itself), up to MAX_TRIES. Built for both correction stores: phase 3 (dev, for tu
 checkers) and phase 4 (test).
 
   python build_neardup2.py --corrections runs/gemma3-4b-twotrack/corrections.csv \\
-      --train questions_trivia.csv --out questions_neardup2_dev.csv
-  python build_neardup2.py                                   # test -> questions_neardup2_test.csv
-  python build_neardup2.py --verify questions_neardup.csv    # check phase 8's B's the same way
+      --train data/questions_trivia.csv --out data/questions_neardup2_dev.csv
+  python build_neardup2.py                                   # test -> data/questions_neardup2_test.csv
+  python build_neardup2.py --verify data/questions_neardup.csv    # check phase 8's B's the same way
 """
 
 import argparse
@@ -140,8 +140,8 @@ def verify_set(path):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--corrections", default="runs/gemma3-4b-phase4/corrections.csv")
-    p.add_argument("--train", default="questions_trivia_v2.csv")
-    p.add_argument("--out", default="questions_neardup2_test.csv")
+    p.add_argument("--train", default="data/questions_trivia_v2.csv")
+    p.add_argument("--out", default="data/questions_neardup2_test.csv")
     p.add_argument("--model", default=PARAPHRASE_MODEL)
     p.add_argument("--verify", default=None, help="verify an existing near-duplicate CSV instead of building")
     args = p.parse_args()

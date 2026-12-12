@@ -16,10 +16,10 @@ import pandas as pd  # noqa: E402
 
 OUT = os.path.join("runs", "gemma3-4b-phase31")
 CORR = os.path.join("runs", "gemma3-4b-phase4", "corrections.csv")
-REWORD = "rewordings_trivia_v2_n8.csv"
+REWORD = "data/rewordings_trivia_v2_n8.csv"
 PLACEBO = os.path.join("runs", "gemma3-4b-subject", "placebo_targets.csv")  # phase 12's derangement, so placebos compare
-SETS = {"train": "questions_trivia_v2.csv", "paraphrase": "questions_trivia_v2_paraphrase.csv",
-        "holdout": "questions_trivia_v2_holdout.csv", "twohop": "questions_twohop.csv", "direct": "questions_twohop_direct.csv"}
+SETS = {"train": "data/questions_trivia_v2.csv", "paraphrase": "data/questions_trivia_v2_paraphrase.csv",
+        "holdout": "data/questions_trivia_v2_holdout.csv", "twohop": "data/questions_twohop.csv", "direct": "data/questions_twohop_direct.csv"}
 ARM_SETS = ("train", "paraphrase", "holdout", "twohop")
 TARGETS = ("q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj")
 R, ALPHA, LR, BATCH, EPOCHS, SEED = 16, 32, 2e-4, 8, 5, 0

@@ -26,9 +26,9 @@ PHASE3 = os.path.join("runs", "gemma3-4b-twotrack")
 GATE_DIR = os.path.join("runs", "gemma3-4b-phase4")
 PLACEBO_DIR = os.path.join("runs", "gemma3-4b-placebo")
 FRESH = {
-    "train": "questions_trivia_v2.csv",
-    "paraphrase": "questions_trivia_v2_paraphrase.csv",
-    "holdout": "questions_trivia_v2_holdout.csv",
+    "train": "data/questions_trivia_v2.csv",
+    "paraphrase": "data/questions_trivia_v2_paraphrase.csv",
+    "holdout": "data/questions_trivia_v2_holdout.csv",
 }
 CONDITIONS = {
     "off": ["--no-memory"],
@@ -81,7 +81,7 @@ def main():
         if not os.path.exists(os.path.join(PLACEBO_DIR, name)):
             shutil.copy(os.path.join(PHASE3, name), os.path.join(PLACEBO_DIR, name))
     for arm in ("placebo_lorem", "placebo_random"):
-        evaluate(PLACEBO_DIR, "holdout", "questions_trivia_holdout.csv", arm, ["--memory-mode", arm], env_b)
+        evaluate(PLACEBO_DIR, "holdout", "data/questions_trivia_holdout.csv", arm, ["--memory-mode", arm], env_b)
 
     # A. gate on the fresh split. Corrections are built from the fresh training failures first.
     env_a = make_env(GATE_DIR, GATE_DIR)

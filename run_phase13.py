@@ -17,20 +17,20 @@ import pandas as pd
 
 D = os.path.join("runs", "gemma3-4b-phase13")
 GATE = 0.7
-TRAIN, HOLDOUT = "questions_trivia_v3.csv", "questions_trivia_v3_holdout.csv"
+TRAIN, HOLDOUT = "data/questions_trivia_v3.csv", "data/questions_trivia_v3_holdout.csv"
 SETS = {  # name -> (questions CSV, role in the analysis)
     "train": (TRAIN, "keep"),
     "holdout": (HOLDOUT, "other"),
-    "paraphrase": ("questions_trivia_v3_paraphrase.csv", "keep"),
-    "twohop": ("questions_twohop_v3.csv", "other"),
-    "neardup": ("questions_neardup3.csv", "block"),
+    "paraphrase": ("data/questions_trivia_v3_paraphrase.csv", "keep"),
+    "twohop": ("data/questions_twohop_v3.csv", "other"),
+    "neardup": ("data/questions_neardup3.csv", "block"),
 }
 ARMS = {  # name -> evaluate() keyword arguments
     "off": {"use_memory": False},
     "gated": {"memory_mode": "corrections", "gate": GATE},
     "self": {"memory_mode": "corrections", "gate": GATE, "fit_check": "self"},
 }
-EXCLUDE = ["questions_trivia.csv", "questions_trivia_holdout.csv", "questions_trivia_v2.csv", "questions_trivia_v2_holdout.csv"]
+EXCLUDE = ["data/questions_trivia.csv", "data/questions_trivia_holdout.csv", "data/questions_trivia_v2.csv", "data/questions_trivia_v2_holdout.csv"]
 
 
 def split():

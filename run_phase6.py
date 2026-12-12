@@ -25,7 +25,7 @@ from run_phase4 import make_env
 GATE = "0.7"
 PHASE4 = os.path.join("runs", "gemma3-4b-phase4")
 D = os.path.join("runs", "gemma3-4b-twohop")
-SETS = {"twohop": "questions_twohop.csv", "direct": "questions_twohop_direct.csv"}
+SETS = {"twohop": "data/questions_twohop.csv", "direct": "data/questions_twohop_direct.csv"}
 RETRIEVAL = {
     "off": ["--no-memory"],
     "corrections": ["--memory-mode", "corrections"],

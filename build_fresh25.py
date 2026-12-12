@@ -8,7 +8,7 @@ For every correction in the three stores (phase 3, phase 4, phase 13) it writes:
 Up to 3 tries per item, each rejection's reason fed back. Resumes from .partial; a rate-limited source is skipped
 and retried by the next pass.
 
-  python build_fresh25.py      # -> questions_para25_{tag}.csv, questions_twohop25_{tag}.csv (+ _direct, _rejected)
+  python build_fresh25.py      # -> data/questions_para25_{tag}.csv, data/questions_twohop25_{tag}.csv (+ _direct, _rejected)
   P25_PILOT=2 python build_fresh25.py   # the first 2 sources per store, to *_pilot files
 """
 
@@ -32,15 +32,15 @@ WORKERS = int(os.getenv("BUILD_WORKERS", "6"))
 MAX_TRIES = 3
 LOCK = threading.Lock()
 STORES = {  # tag -> (corrections, train questions with aliases)
-    "p3": ("runs/gemma3-4b-twotrack/corrections.csv", "questions_trivia.csv"),
-    "p4": ("runs/gemma3-4b-phase4/corrections.csv", "questions_trivia_v2.csv"),
-    "p13": ("runs/gemma3-4b-phase13/corrections.csv", "questions_trivia_v3.csv"),
+    "p3": ("runs/gemma3-4b-twotrack/corrections.csv", "data/questions_trivia.csv"),
+    "p4": ("runs/gemma3-4b-phase4/corrections.csv", "data/questions_trivia_v2.csv"),
+    "p13": ("runs/gemma3-4b-phase13/corrections.csv", "data/questions_trivia_v3.csv"),
 }
-OLD_PARA = ["questions_trivia_paraphrase.csv", "questions_trivia_v2_paraphrase.csv", "questions_trivia_v3_paraphrase.csv"]
-OLD_TWOHOP = ["questions_twohop.csv", "questions_twohop_v3.csv", "questions_twohop_use.csv"]
+OLD_PARA = ["data/questions_trivia_paraphrase.csv", "data/questions_trivia_v2_paraphrase.csv", "data/questions_trivia_v3_paraphrase.csv"]
+OLD_TWOHOP = ["data/questions_twohop.csv", "data/questions_twohop_v3.csv", "data/questions_twohop_use.csv"]
 if ROUND != "25":
-    OLD_PARA += [f"questions_para25_{t}.csv" for t in STORES]
-    OLD_TWOHOP += [f"questions_twohop25_{t}.csv" for t in STORES]
+    OLD_PARA += [f"data/questions_para25_{t}.csv" for t in STORES]
+    OLD_TWOHOP += [f"data/questions_twohop25_{t}.csv" for t in STORES]
 REPLY_PARA = "\n\nReply with ONLY the rewritten question."
 REPLY_TWO = "\n\nReply with ONLY a JSON object"
 PARA_AVOID = "\n\nIt must also be worded differently from these rewordings, which were already written:\n{prior}"
@@ -52,7 +52,7 @@ COLS = ["kind", "question", "expected_answer", "category", "source_question", "s
 
 
 def out_path(kind, tag, suffix=""):
-    return f"questions_{kind}{ROUND}_{tag}{suffix}{'_pilot' if PILOT else ''}.csv"
+    return f"data/questions_{kind}{ROUND}_{tag}{suffix}{'_pilot' if PILOT else ''}.csv"
 
 
 def existing(files, with_answer=False):
@@ -139,7 +139,7 @@ def twohop_item(r, orig, prior):
 
 
 def build(tag, corr_p, train_p, old_para, old_two):
-    part = f"questions_fresh{ROUND}_{tag}{'_pilot' if PILOT else ''}.csv.partial"  # one row per finished (source, kind)
+    part = f"data/questions_fresh{ROUND}_{tag}{'_pilot' if PILOT else ''}.csv.partial"  # one row per finished (source, kind)
     corr, tr = pd.read_csv(corr_p), pd.read_csv(train_p)
     if PILOT:
         corr = corr.head(PILOT)

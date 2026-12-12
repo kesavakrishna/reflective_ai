@@ -1,5 +1,5 @@
-# Phase 36 (4B only, ~6 h).   powershell -ExecutionPolicy Bypass -File run_phase36.ps1   (log: runs\phase36_chain.log)
-$root = $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase36_chain.log"
+# Phase 36 (4B only, ~6 h).   powershell -ExecutionPolicy Bypass -File chains\run_phase36.ps1   (log: runs\phase36_chain.log)
+$root = Split-Path $PSScriptRoot; $py = "$root\venv\Scripts\python.exe"; $log = "$root\runs\phase36_chain.log"
 $env:PYTHONIOENCODING = "utf-8"
 
 function Note($m) { "$(Get-Date -Format 'MM-dd HH:mm') $m" | Out-File -Append -Encoding utf8 $log }

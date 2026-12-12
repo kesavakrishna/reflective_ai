@@ -6,8 +6,8 @@ holds the aliases joined with "|" and grader.py accepts any of them. See NOTES.m
 
   python build_triviaqa.py <path/to/validation.parquet>
   # phase 4 fresh split, disjoint from the phase 2/3 questions:
-  python build_triviaqa.py <parquet> --seed 1 --exclude questions_trivia.csv questions_trivia_holdout.csv \\
-      --train-out questions_trivia_v2.csv --holdout-out questions_trivia_v2_holdout.csv
+  python build_triviaqa.py <parquet> --seed 1 --exclude data/questions_trivia.csv data/questions_trivia_holdout.csv \\
+      --train-out data/questions_trivia_v2.csv --holdout-out data/questions_trivia_v2_holdout.csv
 """
 
 import argparse
@@ -48,8 +48,8 @@ if __name__ == "__main__":
     p.add_argument("parquet", help="TriviaQA rc.nocontext validation parquet")
     p.add_argument("--n-train", type=int, default=250)
     p.add_argument("--n-holdout", type=int, default=250)
-    p.add_argument("--train-out", default="questions_trivia.csv")
-    p.add_argument("--holdout-out", default="questions_trivia_holdout.csv")
+    p.add_argument("--train-out", default="data/questions_trivia.csv")
+    p.add_argument("--holdout-out", default="data/questions_trivia_holdout.csv")
     p.add_argument("--seed", type=int, default=SEED)
     p.add_argument("--exclude", nargs="*", default=[], help="question CSVs whose questions to leave out")
     args = p.parse_args()

@@ -1,10 +1,10 @@
 """Phase 23: a second two-hop question per phase 4 correction, used only to train the edit (RESULTS.md, "Phase 23 design").
 
 Same prompt and checks as build_twohop.py, plus: it must ask for a different fact than the test two-hop
-question (questions_twohop.csv) for the same correction: its answer must not match the test question's answer,
+question (data/questions_twohop.csv) for the same correction: its answer must not match the test question's answer,
 and MiniLM cos to the test question must be < 0.9. Sources run 6 at a time; a stopped build resumes.
 
-  python build_twohop_use.py     # -> questions_twohop_use.csv, questions_twohop_use_rejected.csv
+  python build_twohop_use.py     # -> data/questions_twohop_use.csv, data/questions_twohop_use_rejected.csv
 """
 
 import os
@@ -21,7 +21,7 @@ from build_twohop import HUNG, MAX_TRIES, PROMPT, check, parse  # noqa: E402
 from grader import grade  # noqa: E402
 from llm_client import embed, generate  # noqa: E402
 
-OUT = "questions_twohop_use.csv"
+OUT = "data/questions_twohop_use.csv"
 MAX_COS = 0.9
 AVOID = ('\n\nA different question already asks "{q}" (answer: {a}). Ask for a DIFFERENT fact about "{answer}", '
          "with a different answer.")
@@ -37,9 +37,9 @@ def cos(a, b):
 
 def main():
     corr = pd.read_csv("runs/gemma3-4b-phase4/corrections.csv")
-    tr = pd.read_csv("questions_trivia_v2.csv")
+    tr = pd.read_csv("data/questions_trivia_v2.csv")
     aliases = dict(zip(tr["question"], tr["expected_answer"]))
-    test = pd.read_csv("questions_twohop.csv").set_index("source_question")
+    test = pd.read_csv("data/questions_twohop.csv").set_index("source_question")
     part = OUT + ".partial"
     done = pd.read_csv(part) if os.path.exists(part) else pd.DataFrame(columns=["source_question", "status"])
     seen = set(done["source_question"])
@@ -82,7 +82,7 @@ def main():
     done = pd.read_csv(part)
     ok = done[done["status"] == "ok"]
     ok[["question", "expected_answer", "source_question", "bridge_answer", "bridge_aliases", "category"]].to_csv(OUT, index=False)
-    done[done["status"] != "ok"][["source_question", "status"]].to_csv("questions_twohop_use_rejected.csv", index=False)
+    done[done["status"] != "ok"][["source_question", "status"]].to_csv("data/questions_twohop_use_rejected.csv", index=False)
     print(f"\n{len(ok)} use questions from {len(corr)} corrections -> {OUT}", flush=True)
 
 

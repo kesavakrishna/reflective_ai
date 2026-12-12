@@ -6,8 +6,8 @@ prompt, and any rewording identical to the test paraphrase of the same question,
 accepted answer, is rejected. NOTES.md reports how similar they turn out to be to the test paraphrases.
 
   python build_rewordings.py --corrections runs/gemma3-4b-twotrack/corrections.csv \\
-      --train questions_trivia.csv --paraphrases questions_trivia_paraphrase.csv --out rewordings_trivia.csv
-  python build_rewordings.py      # phase 4 defaults -> rewordings_trivia_v2.csv
+      --train data/questions_trivia.csv --paraphrases data/questions_trivia_paraphrase.csv --out data/rewordings_trivia.csv
+  python build_rewordings.py      # phase 4 defaults -> data/rewordings_trivia_v2.csv
 """
 
 import argparse
@@ -48,9 +48,9 @@ def parse_list(text):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--corrections", default="runs/gemma3-4b-phase4/corrections.csv")
-    p.add_argument("--train", default="questions_trivia_v2.csv")
-    p.add_argument("--paraphrases", default="questions_trivia_v2_paraphrase.csv")
-    p.add_argument("--out", default="rewordings_trivia_v2.csv")
+    p.add_argument("--train", default="data/questions_trivia_v2.csv")
+    p.add_argument("--paraphrases", default="data/questions_trivia_v2_paraphrase.csv")
+    p.add_argument("--out", default="data/rewordings_trivia_v2.csv")
     p.add_argument("--model", default=PARAPHRASE_MODEL)
     args = p.parse_args()
     corr = pd.read_csv(args.corrections)

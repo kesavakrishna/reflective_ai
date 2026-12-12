@@ -46,8 +46,8 @@ TRIVIA_PARQUET = os.getenv(
     "TRIVIA_PARQUET",
     "C:/Users/kesav/AppData/Local/Temp/claude/a393efa983fe7735/eb1ace4e-d9a6-45d3-8ef3-7fd43e0a9bce/"
     "scratchpad/triviaqa_download/validation.parquet")
-EVAL_FILES = ["questions_trivia.csv", "questions_trivia_holdout.csv", "questions_trivia_paraphrase.csv",
-              "questions_trivia_v2.csv", "questions_trivia_v2_holdout.csv", "questions_trivia_v2_paraphrase.csv"]
+EVAL_FILES = ["data/questions_trivia.csv", "data/questions_trivia_holdout.csv", "data/questions_trivia_paraphrase.csv",
+              "data/questions_trivia_v2.csv", "data/questions_trivia_v2_holdout.csv", "data/questions_trivia_v2_paraphrase.csv"]
 N_COV_QUESTIONS = 3000
 GEN_BATCH = 16
 MAX_NEW_TOKENS = 64
@@ -313,10 +313,10 @@ def dev(args):
     """
     E = Editor()
     corr = corrections_with_canonical("runs/gemma3-4b-twotrack/corrections.csv")
-    para = pd.read_csv("questions_trivia_paraphrase.csv")
+    para = pd.read_csv("data/questions_trivia_paraphrase.csv")
     ans = dict(zip(corr["question"], corr["correct_answer"]))
     para = para[para["source_question"].isin(ans)]
-    hold = pd.read_csv("questions_trivia_holdout.csv")["question"].tolist()
+    hold = pd.read_csv("data/questions_trivia_holdout.csv")["question"].tolist()
     train_right = pd.read_csv("runs/gemma3-4b-twotrack/train_off.csv").query("correct == 1")["question"].tolist()
     E.reset()
     base_first = {q: E.first_token(q) for q in hold + train_right}
@@ -365,8 +365,8 @@ def test(args):
     os.makedirs(d, exist_ok=True)
     E = Editor()
     corr = corrections_with_canonical("runs/gemma3-4b-phase4/corrections.csv")
-    sets = {"train": "questions_trivia_v2.csv", "paraphrase": "questions_trivia_v2_paraphrase.csv",
-            "holdout": "questions_trivia_v2_holdout.csv"}
+    sets = {"train": "data/questions_trivia_v2.csv", "paraphrase": "data/questions_trivia_v2_paraphrase.csv",
+            "holdout": "data/questions_trivia_v2_holdout.csv"}
     if args.sets:  # phase 6 reuses the cached test deltas on other question sets
         sets = dict(x.split("=", 1) for x in args.sets)
     for split, qfile in sets.items():
