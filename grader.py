@@ -34,10 +34,15 @@ def _parse_number(s):
 def grade(question, answer, expected):
     """Return (correct: bool, note: str). Fully deterministic, no API calls.
     expected may list accepted aliases separated by "|" (TriviaQA); any match counts."""
-    if "|" in str(expected):
-        results = [_grade_one(answer, alias) for alias in str(expected).split("|")]
-        return any(ok for ok, _ in results), "alias"
-    return _grade_one(answer, expected)
+    aliases = str(expected).split("|")
+    results = [_grade_one(answer, form) for alias in aliases for form in _forms(alias)]
+    return any(ok for ok, _ in results), "alias" if len(aliases) > 1 else results[0][1]
+
+
+def _forms(expected):
+    """The expected answer, and the same without brackets and a leading article (phase 64: "EMMA BUNTON (Baby Spice)")."""
+    bare = re.sub(r"^(an?|the) ", "", _normalize(re.sub(r"\(.*?\)|\[.*?\]", " ", expected)))
+    return [expected] + ([bare] if len(bare) >= 3 and bare != _normalize(expected) else [])
 
 
 def _grade_one(answer, expected):

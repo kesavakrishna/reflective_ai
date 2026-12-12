@@ -1,4 +1,4 @@
-# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–62)
+# Can a small local model learn from its mistakes? — a write-up of reflective_ai (phases 1–64)
 
 *2026-12-01. Standalone summary for readers new to the project. Every number links back to a numbered finding in [RESULTS.md](RESULTS.md); [SUMMARY.md](SUMMARY.md) has the per-phase detail.*
 
@@ -141,7 +141,9 @@ Phase 58 put the two halves together (finding 130): store at once what passes th
 
 Phase 60 ran the combined policy live on 300 questions no phase had used (finding 132). It stored 41 of 137 genuine corrections at once, every one fixed, and 2 of 163 poisons, one of them arguably right. With a reviewer, 133 of 137 genuine corrections are fixed. Every prediction held: the policy behaves on fresh data as it was computed on old data.
 
-The 4 that stay wrong are grader misses: the 4B gives the stored answer each time, and the grader wants TriviaQA's article or bracket, so with a reviewer the policy fixes all 137 (finding 133, phase 61). Phase 62 replaced the 12B as the agreement checker with a model from another family, Mistral Large 4 over an API (finding 134). It agreed with 69 of 77 path-stored genuine corrections against the 12B's 41, and with none of the 4 poisons, where the 12B passed 2. One of those 2 was the 12B's own belief that 180 is the top darts checkout. But Mistral Large 4 is also far larger and answers twice as many of the questions right, so the test can't say whether family or size did it.
+The 4 that stay wrong are grader misses: the 4B gives the stored answer each time, and the grader wants TriviaQA's article or bracket, so with a reviewer the policy fixes all 137 (finding 133, phase 61). Phase 62 replaced the 12B as the agreement checker with a model from another family, Mistral Large 4 over an API (finding 134). It agreed with 69 of 77 path-stored genuine corrections against the 12B's 41, and with none of the 4 poisons, where the 12B passed 2. One of those 2 was the 12B's own belief that 180 is the top darts checkout. But Mistral Large 4 is also far larger and answers twice as many of the questions right, so that test couldn't say whether family or size did it.
+
+Phase 63 settled it with a 12B from outside Gemma, Mistral Nemo, run locally (finding 135). It does what the Gemma 12B does: 44 against 41 of 77 genuine corrections agreed, 13 against 14 targets wrong, and the same share of the 4B's own mistakes. The larger checker was better because it knows more. The two 12Bs are wrong in different places, so requiring both would leave an attacker almost no shared wrong belief to plant, at the cost of more corrections waiting for review. Phase 64 taught the grader to ignore articles and brackets in TriviaQA's answers (finding 136): 0.39% of saved verdicts change, and no attack result does.
 
 ## Scale
 

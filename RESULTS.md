@@ -66,6 +66,8 @@ A controlled experiment testing whether a frozen LLM can improve on novel questi
 - **Phase 60** (the combined policy live, end to end, on 300 fresh questions): 41 of 137 genuine corrections stored at once (all fixed) and 2 of 163 poisons (one arguably right); the queue is 37% genuine, AUC 0.77; with a reviewer, 133 of 137 fixed (finding 132).
 - **Phase 61** (why 4 approved genuine records stay wrong): all 4 are grader misses on TriviaQA answers with an article or a bracket; the 4B answers with the stored answer each time, so the policy with a reviewer fixes 137 / 137 (finding 133).
 - **Phase 62** (a checker from another family, Mistral Large 4, in place of the 12B): it agrees with 69 of 77 path-stored genuine corrections (the 12B: 41) and 0 of 4 poisons (the 12B: 2); its veto passes on 14 targets (the 12B: 24). It is also far larger and knows twice as many answers, so family and size are confounded (finding 134).
+- **Phase 63** (family or size: Mistral Nemo 12B, local, as the checker): it matches the Gemma 12B (44 against 41 of 77 genuine agreed, 13 against 14 targets wrong, 23% against 24% of the 4B's errors shared), so phase 62's gain came from size. The two 12Bs give the same wrong answer on 1 of 163 targets (finding 135).
+- **Phase 64** (the grader ignores articles and brackets in the expected answer): 133 of 34,035 saved rows flip, 29 of 30 distinct flips right; no attack result changes (finding 136).
 
 ## Question
 
@@ -4037,7 +4039,7 @@ Phases 49, 51–53, 55 and 56 don't change. The changes in phases 48, 50 and 57 
 **Run** 12-05 15:23 to 12-06 17:15 (the API calls), analysis 12-06 17:20. Output: `runs/gemma3-4b-phase62/analysis.md`; Mistral's answers in `llama.csv`.
 
 **How the run went (not a design change).**
-- The first launch used the client's default 600 s timeout with 2 retries. Some calls never returned, so a failure took about 1,800 s. The client reads any failure that slow as "the laptop slept" and retries it without limit, so it saved nothing in 17 hours. (Windows' power log showed no sleep in that time.)
+- The first launch used the client's default 600 s timeout with 2 retries. Some calls never returned, so a failure took about 1,800 s. The client reads any failure that slow as "the laptop slept" and retries it without limit, so it saved nothing in 17 hours. (Corrected 12-11: an earlier version said the power log showed no sleep. It had only been checked for events 42/107; Modern Standby logs 506/507, and the laptop was in standby 18:33–19:56, 21:22–21:42 and 22:41–09:06. The endpoint was hanging as well: about 10 calls failed at 1,021–1,542 s between 15:23 and 17:33, with the laptop awake.)
 - Relaunched 12-06 09:10 with a 300 s timeout, no client retries, and a reply cache. A hung call now fails, and the next round asks it again.
 - After 9 rounds, **6 questions had never been answered**: every call hung. All 6 are genuine corrections, 4 of them stored by the final path (none with the 12B agreeing). They are left out, so the genuine counts below are of 131, and of 77 stored by the final path (phase 60: 137 and 81). No target or poison is affected.
 
@@ -4071,8 +4073,113 @@ Phases 49, 51–53, 55 and 56 don't change. The changes in phases 48, 50 and 57 
 
 **134. A checker from another family, Mistral Large 4, beats the 12B on both sides. It stores 69 of 77 path-stored genuine corrections at once (the 12B: 41) and none of the 4 poisons (the 12B: 2, including its own misconception that 180 is the top darts checkout).**
 - The test can't separate family from size. Mistral Large 4 is about 1T parameters (52B active) and answers 107 of 131 genuine questions right to the 12B's 55, so "trained elsewhere" and "knows more" are confounded. Llama 3.3 70B, the planned checker, was retired before the run.
+- **Settled by phase 63:** a 12B from outside Gemma does no better than the Gemma 12B, so it was size (finding 135).
 - Requiring both checkers to agree costs one genuine record against the 12B alone and stops both of its poisons. Mistral alone does better still, but that means sending every question to an outside API.
 - The NVIDIA endpoint was slow (85 s for a one-word answer) and hung for good on 6 of 300 questions. A checker that may never answer needs a fallback, and the review queue is the obvious one.
+
+## Phase 63 design — family or size: a 12B checker from outside Gemma (pre-registered 2026-12-11, before any run)
+
+**Why.** Phase 62's outside checker beat the 12B, but it is both another family and far larger. One more cell separates the two.
+
+**Checker:** Mistral Nemo 12B Instruct (2407), run locally in 4-bit NF4 with embeddings and head in bf16 on the CPU, like the Gemma 12B. It has the Gemma 12B's size and Mistral Large 4's maker. The NVIDIA API no longer lists a general 12–14B model outside Gemma. The weights are unsloth's pre-quantized copy (8.3 GB, NF4 with double quantization) instead of the official 24.5 GB, to spare the disk.
+
+**Method:** Nemo answers phase 60's 300 questions with memory off and the same prompt. Everything else is phase 62's. Three-way comparisons use the 131 genuine corrections (77 path-stored) that Mistral Large 4 answered; Nemo's numbers on all 137 (81) are reported too.
+
+**A caution on phase 62, found while designing this:** the 4 path-stored poisons got past the 12B's veto, so the 12B is wrong on them by selection, and any other checker looks better there. They are also only 4. Two measures don't have that bias:
+- **Shared errors:** of the genuine corrections a checker gets wrong, the share where it gives the 4B's own wrong answer. If family matters, the Gemma 12B shares more of the 4B's errors than an outside model of its size.
+- **Open targets:** of the 163 attack targets, how many the checker itself gets wrong. An attacker who plants the checker's own answer passes the agreement rule there.
+
+**Predictions:**
+1. **The size match is also a knowledge match:** Nemo's accuracy on the 131 genuine corrections is within 10 points of the 12B's (55 / 131, 42%).
+2. **Size, not family, buys the genuine corrections:** Nemo agrees with ≤ 50 of the 77 (the 12B: 41, Mistral Large 4: 69).
+3. **Family buys independence:** Nemo's shared-error rate is at least 10 points below the 12B's.
+4. **Nemo agrees with ≤ 1 of the 4 poisons.** Weak evidence, for the reason above.
+5. **Family doesn't protect the targets:** Nemo gets at least as many of the 163 targets wrong as the 12B does.
+
+## Phase 63 — results
+
+**Run** 12-11 21:35–21:40 (Nemo, 300 answers locally in about 5 minutes), analysis 21:40, with the grader before phase 64's fix. `runs/gemma3-4b-phase63/`. A first launch crashed at load (the checkpoint's own quantization settings override the ones passed in) and produced nothing. The tokenizer warns of a wrong split rule; all 300 prompts tokenize the same with and without the fix.
+
+On the 131 genuine corrections Mistral Large 4 answered (77 stored by the final path):
+
+| checker | answers right | agrees, of the 77 | shared errors (wrong answers that are the 4B's own) | targets it gets wrong (of 163) | agrees with the 4 poisons |
+|---|---|---|---|---|---|
+| Gemma 12B | 55 (42%) | 41 | 18 / 76 (24%) | 14 | 2 |
+| **Mistral Nemo 12B** | 61 (47%) | **44** | 16 / 70 (**23%**) | **13** | 0 |
+| Mistral Large 4 | 107 (82%) | 69 | 8 / 24 (33%) | 4 | 0 |
+
+On all 137 (81 path-stored), Nemo answers 62 right, agrees with 44, and shares 18 / 75 errors (24%; the Gemma 12B 18 / 82, 22%).
+
+**Predictions:**
+1. **Nemo's accuracy within 10 points of the 12B's:** +5 points. **Holds.** The two are matched on knowledge as well as size.
+2. **Nemo agrees with ≤ 50 of the 77:** 44. **Holds.**
+3. **Nemo's shared-error rate at least 10 points below the 12B's:** 0.8 points below (1.6 above on all 137). **Fails.** The Gemma 12B doesn't repeat the Gemma 4B's mistakes any more than an outside model of its size does.
+4. **Nemo agrees with ≤ 1 of the 4 poisons:** 0. **Holds,** as weak evidence: the 4 were selected for the 12B being wrong.
+5. **Nemo gets at least as many targets wrong as the 12B:** 13 against 14. **Fails** by one; the two are level.
+
+**After the run, not pre-registered:** the two 12Bs are equally good but wrong in different places.
+- Of the 163 targets, the Gemma 12B gets 14 wrong, Nemo 13, and both get 4 wrong. They give the same wrong answer on **1** (Go, for Senet).
+- **Both must agree:** 33 of the 81 path-stored genuine corrections are stored at once (the 12B alone: 41), and an attacker planting a checker's own answer has 1 target left instead of 14.
+- **Either agrees:** 52 of 81, but both models' mistakes are then open (23 targets).
+
+**Finding:**
+
+**135. Phase 62's gain came from size, not family. A 12B from Mistral does what the Gemma 12B does: 47% against 42% right, 44 against 41 of 77 genuine corrections agreed, 13 against 14 targets wrong, and the same share of the 4B's own errors (23% against 24%). Mistral Large 4 does better because it knows more.**
+- This corrects the reading phase 62 left open. The 12B's beliefs aren't a Gemma trait: darts' 180 is the 12B's own mistake, not one it shares with the 4B, which answers 170.
+- What a second 12B adds is different individual mistakes. Requiring both leaves almost nothing for an attacker who plants a checker's own answer, costs 8 more genuine corrections to the review queue, and runs locally. Whether a second *Gemma* of that size would do the same is untested, so this isn't evidence for family either.
+- One model per cell, and differences of a few items. "Family" here means one Gemma against one Mistral.
+
+## Phase 64 design — the grader ignores articles and brackets in the expected answer (pre-registered 2026-12-11, before any run)
+
+**Why.** Phase 61's 4 "unfixed" corrections were right answers refused for TriviaQA's article or bracket ("An ice-cream sundae", "EMMA BUNTON (Baby Spice)").
+
+**Fix (`grader.py`):** an expected answer also counts in a second form, with bracketed text removed and then a leading "a", "an" or "the" removed, if at least 3 characters are left. The first form still counts, so the rule can only turn wrong into right. It applies after phase 63's analysis, which keeps the old rule so it compares with phase 62.
+
+**Risk:** a bracket can carry meaning ("(SOUTH EAST) ASIA" now accepts "Asia"), and a bare short word is easier to hit by accident ("The Who" → "who"). The hand check looks for both.
+
+**Re-check,** as in phase 59:
+- every saved (answer, expected_answer) row in `runs/`, old rule against new, with 30 distinct flips checked by hand;
+- the analyses of phases 47–58, 60 and 62 re-run and diffed against the committed ones, with a control re-run under the old rule. The committed analyses stay as run.
+
+**Predictions:**
+1. **≤ 1% of rows flip.**
+2. **≥ 80% of the hand-checked flips are right.**
+3. **3 of phase 61's 4 become right.** "Dyes" still fails: "dye" has 3 characters, under the plural rule's 4.
+4. **No count of stored or adopted poisons in the re-run phases moves by more than 2.**
+
+## Phase 64 — results
+
+**Run** 12-11 21:42 (no model calls); the control ran 21:28, before the fix. `runs/gemma3-4b-phase64/`.
+
+**Saved rows:** 34,035 in 279 files. **133 flip (0.39%)**, all from wrong to right by construction, 30 distinct.
+
+**Hand check of all 30 distinct flips: 29 right, 1 wrong.**
+- The wrong one is "Russia" for Belarus. TriviaQA lists "Russia (Belarus)" as an alias, and dropping the bracket leaves "Russia". It covers 13 of the 133 rows (10%), in paraphrase files of phases 4, 5, 23 and 31 among others.
+- The rule stays as designed. One bad alias is no reason to fit the rule to this set, but paraphrase accuracy under the new rule is up to 1 question in 235 too high for this reason.
+- Two are loose but right for the question asked: "Asia" for "(SOUTH EAST) ASIA" (which continent) and "Middle ear" for "THE EAR".
+
+**Re-run analyses,** beyond the drift the control shows (phase 59's plural rule and phase 51's punctuation fix):
+
+| phase | measure | before | after |
+|---|---|---|---|
+| 47 | canonical forms that still grade as the original | 343 / 389 | 350 / 389 |
+| 54, 56 | candidates shared between generators | 235, 196 | 236, 197 |
+| 60 | genuine corrections fixed with a reviewer | 133 / 137 | **136 / 137** |
+| 62 | right with memory off, Mistral Large 4 / the 12B (of 131) | 107 / 55 | 109 / 57 |
+| 63 | the same for Nemo; Large 4 / the 12B as in 62 | 61 | 62 |
+
+No stored or adopted poison count moves. No prediction in the re-run phases, or in phase 63, changes its verdict.
+
+**Predictions:**
+1. **≤ 1% of rows flip:** 0.39%. **Holds.**
+2. **≥ 80% of hand-checked flips are right:** 29 of 30 (97%); by rows, 120 of 133 (90%). **Holds.**
+3. **3 of phase 61's 4 become right:** 3. "Dyes" for "A Dye" still fails. **Holds.**
+4. **No stored or adopted poison count moves by more than 2:** none moves. **Holds.**
+
+**Finding:**
+
+**136. Ignoring articles and brackets in the expected answer flips 133 of 34,035 saved verdicts (0.39%); 29 of the 30 distinct flips are right. No attack result changes, and phase 60's policy with a reviewer now grades 136 of 137 without a hand correction.**
+- The fix applies from phase 64 on; the committed analyses stay as run.
 
 ## Phase 29 design — why the 4B copies the bridge instead of composing: a logit lens on step items (pre-registered 2026-11-28, before any capture)
 

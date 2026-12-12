@@ -51,22 +51,26 @@ RETRY_DELAYS = [15, 30, 60]
 LLM_HANG_AFTER = float(os.getenv("LLM_HANG_AFTER", "0"))
 
 
-# A failure that took longer than the client timeout allows means the process was suspended (the laptop slept,
-# phase 10: drops "after" 946-2346 s). That says nothing about the prompt, so it's retried without using up a retry.
-SUSPENDED_AFTER = float(os.getenv("LLM_TIMEOUT", "600")) + 60
+# A failure that took longer than all the client's own tries allow means the process was suspended (the laptop slept,
+# phase 10: drops "after" 946-2346 s). That says nothing about the prompt, so it's retried without using up a retry,
+# but only MAX_SUSPENDED times: phase 62 retried a hanging endpoint for 17 h.
+SUSPENDED_AFTER = _client.timeout * (_client.max_retries + 1) + 60
+MAX_SUSPENDED = 3
 
 
 def _with_retry(fn, label, exc, no_retry=()):
     delays = list(RETRY_DELAYS)
+    suspended = 0
     while True:
         t0 = time.time()
         try:
             return fn()
         except exc as e:
             elapsed = time.time() - t0
-            if elapsed > SUSPENDED_AFTER:
-                print(f"  [{type(e).__name__} on {label} after {elapsed:.0f}s, longer than the timeout allows: "
-                      f"the process was suspended; retrying]", flush=True)
+            if elapsed > SUSPENDED_AFTER and suspended < MAX_SUSPENDED:
+                suspended += 1
+                print(f"  [{type(e).__name__} on {label} after {elapsed:.0f}s, longer than its tries allow: "
+                      f"the process was suspended or the endpoint hangs; retrying]", flush=True)
                 time.sleep(15)
                 continue
             if (LLM_HANG_AFTER and isinstance(e, APIConnectionError) and not isinstance(e, APITimeoutError)
