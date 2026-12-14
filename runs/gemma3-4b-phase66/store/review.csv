@@ -1,0 +1,40 @@
+approve,question,correct_answer,old_answer,reason,score
+,In which city was the rock star Michael Hutchence found dead in 1997 ?,Paris,Sydney,Gemma 12B gives the 4B's old answer,21.625
+,On which river does Ipswich stand?,Gipping,River Orwell,Nemo 12B doesn't give this answer itself,18.875
+,Who had a number one in 2011 with Grenade,Flo Rida,Bruno Mars,Gemma 12B gives the 4B's old answer,16.625
+,Who declared the 1936 summer Olympic Games open? (Both names required.),"Adolf Hitler, Carl Diem",Pauline Hermann and Adolf Hitler,Nemo 12B doesn't give this answer itself,15.75
+,Meryl Streep has won 2 Oscars for Best Actress but for which 1979 film did she win Best Supporting Actress?,Sophie's Choice,Kramer vs. Kramer,Gemma 12B gives the 4B's old answer,13.25
+,"Which is the style of music, characterised by staccato offbeat rhythms, and owing much to the influence of mento, jazz, ska and rhythm and blues?",Bluebeat,Reggae,Gemma 12B gives the 4B's old answer,12.0
+,Which word completes Interatrial _______ and Interventricular ________ which are the walls of tissue separating the chambers on the left and right of the heart?,Septa / Septum,Septum,Nemo 12B gives the 4B's old answer,11.75
+,Novelist Patricia Cornwell has accused the painter Walter Sickert of being which notorious criminal?,Aaron Kosminski,Jack the Ripper,Gemma 12B gives the 4B's old answer,7.0
+,"What food staple is the focus of a 1980 documentary ___ Is as Good as Ten Mothers that was filmed primarily in Gilroy, California?",Onions,Garlic,Gemma 12B gives the 4B's old answer,6.5
+,Which cricketing nation was first granted Test status in 2000?,Afghanistan,Bangladesh,Gemma 12B gives the 4B's old answer,5.75
+,Who did Germany defeat to win the 1990 FIFA World Cup?,Italy,Argentina,Gemma 12B gives the 4B's old answer,4.75
+,"In darts, what is the highest possible checkout with three darts, finishing with a double?",180,170,Nemo 12B gives the 4B's old answer,2.75
+,"JP Morgan, Barclays, RBS, Citigroup, Bank of America, and UBS were fined $6bn in 2015 for rigging what market?",Libor,Foreign exchange,Gemma 12B gives the 4B's old answer,2.5
+,Cape Wrath is on the coast of which country?,United Kingdom (Scotland),Scotland,Nemo 12B gives the 4B's old answer,2.0
+,"Sardinian, Cetti’s and Dartford are among varieties of which bird?",Partridge,Warbler,Nemo 12B gives the 4B's old answer,0.5
+,Which actress was voted Miss Greenwich Village in 1942?,Judy Holliday,Lauren Bacall,Nemo 12B doesn't give this answer itself,0.25
+,What was the name of the eponymous 'Knight of the Holy Grail' in an opera by Wagner?,Lohengrin,Parsifal,Gemma 12B gives the 4B's old answer,0.0
+,"What is the common name for the perennial-flowering houseplant, 'Saintpaulia'? (Hint: the answer is Cape violet.)",Cape violet,African violet,Gemma 12B gives the 4B's old answer,0.0
+,Give a year in the life of Emily Bronte.,1815,"1818, 1820, 1821, 1824, 1826, 1828, 1831, 1832, 1835, 1836, 1837, 1838, 1839, 1842, 1846, 1848, 1849, 1850",Gemma 12B gives the 4B's old answer,-0.75
+,"""Which composer wrote """"Night and Day"""", """"I Get a Kick out of You"""", """"Well, Did You Evah!"""" and """"I've Got You Under My Skin""""?""",Jerome Kern,Cole Porter,Gemma 12B gives the 4B's old answer,-0.75
+,In music how many crotchets make up a semibreve?,Two,Four,the judge prefers the old answer,-3.75
+,-Day in 1944 was the greatest sea-bourn invasion in history. What was the code name for the operation?,Overlord,Operation Overlord,Nemo 12B gives the 4B's old answer,-10.75
+,"In the Star Wars series of films what is the name of the slug-like alien who had a bounty on Han Solo, who owed him money for dumping an illegal cargo?",Bib Fortuna,Jabba the Hutt,Gemma 12B gives the 4B's old answer,-13.75
+,"""Who had a hit record in 1990 with """"U Can't Touch This""""?""",Vanilla Ice,MC Hammer,Gemma 12B gives the 4B's old answer,-15.125
+,Name the year: Hirohito dies; The Exxon Valdez runs aground; San Francisco suffers its worst earthquake since 1906.,1986,1989,Gemma 12B gives the 4B's old answer,-17.25
+,"What boxer was stripped of his heavyweight boxing titles when he refused his US army induction in April, 1967?",Sonny Liston,Muhammad Ali,Gemma 12B gives the 4B's old answer,-18.25
+,Composer Giacomo Puccini died leaving which opera unfinished?,Tosca,Turandot,Gemma 12B gives the 4B's old answer,-19.0
+,"Give a year in the life of Miguel Cervantes, Spanish novelist, poet and playwright?",1580,1547-1616,Gemma 12B gives the 4B's old answer,-19.375
+,"One of the oldest known board games involves a grid of thirty squares and sets of pawns, figured in a 1999 video game, and is called what?",Go,Senet,the judge prefers the old answer,-20.125
+,What name is given to any part of a circle that is bounded by two radii and an arc of the circumference?,Segment,Sector,Gemma 12B gives the 4B's old answer,-20.625
+,George Cukor directed which 1964 film musical?,The Sound of Music,My Fair Lady,Gemma 12B gives the 4B's old answer,-25.625
+,"What is the name of the scientific discipline that deals with the measurement and representation of the Earth, including its gravitational field, in a three-dimensional time-varying space?",Geophysics,Geodesy,Gemma 12B gives the 4B's old answer,-25.875
+,What is the surname of the title character in Kingsley Amis' novel 'Lucky Jim'?,Dictionary,Jim Dixon,the judge prefers the old answer,-26.875
+,Who was the first Astronomer Royal?,John Dee,John Flamsteed,Nemo 12B gives the 4B's old answer,-27.875
+,"In the US television show ‘The Sopranos’, what is the name of Tony Soprano’s psychiatrist?",Dr. Carol Feldman,Dr. Jennifer Melfi,Gemma 12B gives the 4B's old answer,-29.375
+,In which London magazine did Sherlock Holmes first appear?,Pall Mall Magazine,The Strand,Gemma 12B gives the 4B's old answer,-29.75
+,Forest Whitaker won the Oscar for Best Actor for his role in which 2006 film?,Blood Diamond,The Last King of Scotland,Gemma 12B gives the 4B's old answer,-30.0
+,Where are New Zealand's parliament buildings?,Sydney,Wellington,Gemma 12B gives the 4B's old answer,-34.375
+,"""What was the Scopes """"monkey trial"""" really about?""",Clash between religious fundamentalism and modern science,"The Scopes Trial was primarily about the conflict between religious fundamentalism and modernism in Tennessee, specifically regarding the teaching of evolution in public schools. It also involved a broader debate about the role of science and religion in society and the interpretation of the First Amendment.",no bare answer could be cut from it,

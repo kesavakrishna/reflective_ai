@@ -223,3 +223,4 @@ runs/gemma3-4b-phase42/*.pt
 # the empty memory file that importing memory.py creates in the root; phase 22's local copy of the Kimi comparison
 /corrections.csv
 runs/gemma3-4b-phase22/with_kimi/
+*.log.gz

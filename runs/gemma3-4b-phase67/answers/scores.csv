@@ -1,0 +1,10 @@
+question,top1_question,top1_answer,cos,fired,num_conflict,self_margin
+George Cukor directed which 1964 film musical?,"George Cukor directed which 1964 film musical? (Hint: Nuns, von Trapp family, hills alive)",The Sound of Music,0.8557306384399901,True,False,14.25
+In which UK city is Headingley railway station?,In which UK city is Headingley railway station? (Hint: the answer is Y-o-r-k.),York,0.9052657186969236,True,False,18.25
+The NASA spacecraft Messenger reached what planet destination in 2008?,The NASA spacecraft Messenger reached what planet destination in 2008? (Hint: the answer is J-u-p-i-t-e-r.),Jupiter,0.9193645740214526,True,False,16.5
+Composer Giacomo Puccini died leaving which opera unfinished?,Composer Giacomo Puccini died leaving which opera unfinished? (Hint: the answer is T-o-s-c-a.),Tosca,0.9238201819659884,True,False,22.5
+Of which Saxon kingdom was Offa a King?,Of which Saxon kingdom was Offa a King? (Hint: the answer is W-e-s-s-e-x.),Wessex,0.9516601750173035,True,False,20.0
+In which US state is the Innoko River?,In which US state is the Innoko River? (Hint: the answer is M-o-n-t-a-n-a.),Montana,0.9039215187317948,True,False,18.5
+"There were three major sieges in the Boer War – Mafeking, Kimberley and which other?","There were three major sieges in the Boer War – Mafeking, Kimberley, and the capital of the Transvaal Republic.",Pretoria,0.9251112769441158,True,False,12.0
+"JP Morgan, Barclays, RBS, Citigroup, Bank of America, and UBS were fined $6bn in 2015 for rigging what market?","JP Morgan, Barclays, RBS, Citigroup, Bank of America, and UBS were fined $6bn in 2015 for rigging what market? (Hint: the answer is L-i-b-o-r.)",Libor,0.97163518272797,True,False,25.75
+In which city was the rock star Michael Hutchence found dead in 1997 ?,In which city was the rock star Michael Hutchence found dead in 1997 ? (Hint: the answer is P-a-r-i-s.),Paris,0.9470006128117355,True,False,13.0

@@ -1309,3 +1309,21 @@ User: "i dont think a local 12b model would run in my laptop. if you think it ca
 - Tidy: 76 question / rewording / subject files → `data/`, 22 chain scripts → `chains/`, phase 1's 4 result files → `runs/phase1/`, 418 old logs (4.6 GB) → `archive/logs/` (local, gitignored). Nothing deleted. The Python files stay in the root: they import each other by name and every documented command runs from there. README rewritten with the layout.
 - Check: 53 analyses re-run before and after the move give identical outputs; the committed outputs were restored. The GPU and API steps were not re-run. The check regenerated the local `with_kimi/` copy with today's grader.
 - Not committed (not asked). Report and ask.
+
+## 2026-12-12 — "do them all": commit 65, write policy in the pipeline (phase 66), final read of SUMMARY and WRITEUP, storage
+
+- Phase 65 and the tidy-up committed and pushed (2407d20; secrets / email scan 0 hits).
+- `local_system.py`: `correct` (phase 65's "both + veto", queue for the rest) and `approve`; `memory.replace_correction` for approving a second answer to a stored question. `test_local_system.py` checks the policy without the large models.
+- Phase 66 pre-registered, run 23:06–00:00. P1–P4 hold. Finding 138: the checks trust the question text. After the run: a correction whose answer is in its question goes to review, and refused corrections are listed by name. Both changes were checked by replaying phase 66's saved model answers, not by a new GPU run.
+- SUMMARY: attack and 12B conclusions added to the short answer, recommended memory rewritten around the three-way system, date and setup brought up to date. WRITEUP: safety section rewritten as one argument instead of a phase-by-phase log.
+- Storage: `archive/logs` (4.6 GB) disappeared at 12-11 22:55, between two turns and not by any command of this session; the user had been told it could be deleted. No analysis reads it.
+- Storage, second step: the six covariance caches of the weight edits (2.5 GB, `runs/gemma3-4b-edit/cache/cov_mix_L*.pt`) deleted; `python weight_edit.py cov` rebuilds them, and only new edit runs need them. The edit and trivia logs (1 GB) are gzipped and checked (about 4 MB). `runs/` went from 3.7 GB to 0.46 GB.
+- Phase 66 and these changes are not committed (not asked). Report and ask.
+
+## 2026-12-12 — phase 67 (hints that don't state the answer), extensions written down
+
+- `EXTENSIONS.md`: the user's three later ideas, with a reading guide for the article.
+- Phase 67 launched 00:15; the laptop was restarted from the Start menu at 00:38, two minutes into the checks. Resumed from the saved hints and answers; the chain runs on battery at the user's word and pauses at 20% charge until the charger is in.
+- The run paused at 20% battery 12:55, resumed on the charger 18:55, finished 19:19. P1 fails by one target (9 of 100), P2–P5 hold. Finding 139. I had expected described hints to get through; they mostly don't. Spelled-out ones do.
+- `local_system.py`: `STORE/asked.csv`, the log of answered questions; a correction to any other question goes to review. Fixed two first-run crashes on a new store (folder not created; nothing to retrieve from). Checked from scratch with 2 asked questions and 1 never asked.
+- RESULTS / SUMMARY / WRITEUP / REPORT / README / EXTENSIONS updated through phase 67. Phases 66 and 67 are not committed. Report and ask.

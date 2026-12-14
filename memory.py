@@ -169,6 +169,12 @@ def record_correction(question, wrong_answer, correct_answer, source_attempt_id=
     return row["id"]
 
 
+def replace_correction(question, wrong_answer, correct_answer):
+    """Change the stored answer for a question that already has one; its index entry (the question) stays."""
+    _corrections.loc[_corrections["question"] == question, ["wrong_answer", "correct_answer"]] = [wrong_answer, correct_answer]
+    _corrections.to_csv(CORRECTIONS_CSV, index=False)
+
+
 def retrieve_corrections(query, top_k=3):
     if _corrections_index.ntotal == 0:
         return []

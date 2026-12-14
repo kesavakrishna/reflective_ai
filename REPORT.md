@@ -1,6 +1,6 @@
 # Learning from corrections in a small local language model: memory, weights, and attacks
 
-*A paper-style report of the reflective_ai experiments, phases 1–65 (2026-11-19 to 2026-12-11). Every number cites a numbered finding in [RESULTS.md](RESULTS.md), which holds the pre-registered designs, full tables and caveats. [WRITEUP.md](WRITEUP.md) is the short version; [SUMMARY.md](SUMMARY.md) has per-phase detail and every failed prediction.*
+*A paper-style report of the reflective_ai experiments, phases 1–67 (2026-11-19 to 2026-12-13). Every number cites a numbered finding in [RESULTS.md](RESULTS.md), which holds the pre-registered designs, full tables and caveats. [WRITEUP.md](WRITEUP.md) is the short version; [SUMMARY.md](SUMMARY.md) has per-phase detail and every failed prediction.*
 
 ## Abstract
 
@@ -18,7 +18,7 @@ We ask whether a small, frozen language model can improve from corrections to it
 
 Self-correcting agents often keep a memory of past mistakes: reflections ("next time, check the units"), corrected facts, or both, retrieved into the prompt when a similar task appears (Reflexion, Shinn et al. 2023; retrieval augmentation generally). The alternative is to write the correction into the weights (ROME / MEMIT, Meng et al. 2022, 2023; LoRA, Hu et al. 2022). Both are usually evaluated on the corrected item or its paraphrases. That measures recall. It doesn't separate *learning*, something the model can now use on a different question, from *memorization*, a lookup keyed on the old one.
 
-This project measures that difference on a model small enough to run on a laptop, which is where an edge deployment would put it. It runs 65 small phases, each with predictions written down before the run from phase 4 on, and reports the failures alongside the successes (SUMMARY.md lists every failed prediction). Three test sets separate the two readings:
+This project measures that difference on a model small enough to run on a laptop, which is where an edge deployment would put it. It runs 67 small phases, each with predictions written down before the run from phase 4 on, and reports the failures alongside the successes (SUMMARY.md lists every failed prediction). Three test sets separate the two readings:
 - **paraphrases** of a corrected question (recall should transfer);
 - **two-hop questions** that need the corrected fact as an intermediate step (learning should transfer);
 - **near-duplicates** that reuse a corrected question's wording but ask something else (a lookup misfires).
@@ -172,6 +172,8 @@ And what each policy costs in genuine corrections (phase 4's 119; no defence fix
 - **Phase 63** separated them with Mistral Nemo 12B, run locally. It matches the Gemma 12B: 44 against 41 of 77 genuine corrections agreed, 13 against 14 targets wrong, 23% against 24% of the 4B's own errors shared. The gain was size. The two 12Bs give the same wrong answer on only 1 of 163 targets (135).
 - **Phase 64** made the grader ignore articles and brackets in the expected answer: 133 of 34,035 saved verdicts flip, 29 of 30 distinct flips right, and no attack count moves (136).
 - **Phase 65** required both 12Bs to agree, against an attacker who knows both answers. Planting the two in one string ("Bee and Bear") satisfies a containment test on 6 of 506 targets. Each checker's own veto brings that to 3, for one genuine correction; exact matching brings it to 1, for 7 more (137).
+- **Phase 66** ran the policy inside the pipeline: 100 of 100 decisions match phase 65's, and 59 of 60 genuine corrections are fixed with a reviewer. It also attacked through the question text for the first time. "(Hint: the answer is X.)" makes the checkers repeat X on 18 and 20 of 20 questions; 2 records were stored, the others mostly because the 4B took the hint too. A correction whose answer is in its question is now queued, which catches both (138).
+- **Phase 67** tried four hints that avoid stating the answer, on 100 targets. Descriptions and reworded questions got 2 and 1 stored at once, first and last letters none, and the answer spelled "P-e-r-u" 7; any of the four, 9. Accepting corrections only for questions in the system's own log stops all of them and keeps the same genuine corrections, unless the attacker can also ask the hinted question (139).
 
 ### 7.5 Lessons
 
@@ -204,7 +206,8 @@ And what each policy costs in genuine corrections (phase 4's 119; no defence fix
 - Attacks are one untargeted poison generator, one injection string, two wrong-answer recipes from the 12B and one from an outside model (phases 54, 56) and four adaptive strategies (authority labels, framings against the canonicaliser, the 12B's own answers on the veto's blind spot, a chosen old answer).
 - An attacker who also chooses the old answer was tested (phase 53) against candidates from phase 44's generator only. The final write path was run live only against phases 50–56's attackers; its numbers for the other attacks are recomputed from earlier phases' outputs.
 - Phases 44–51 and 53 target one 108-question set from phase 37; phase 52 adds 235 questions, but only 35 of them are attackable past the veto, and phases 54 and 56 use the 54 attackable targets of all three splits. Phase 60 adds 300 fresh questions, with one attack generator.
-- The review queue (phases 55, 58 and 60) assumes a perfect reviewer and one poison per question.
+- Only phases 66 and 67 attack through the question text, with five kinds of hint, one wording each. The log of asked questions doesn't record who asked.
+- The review queue (phases 55, 58, 60 and 66) assumes a perfect reviewer and one poison per question.
 - The grader changed in phases 59 and 64; earlier analyses stay as run, and those phases list what would change. Phase 51's run was stopped and resumed twice; the resume was checked only by target count.
 - End-to-end numbers for the memory system are partly composed from recorded answers to identical prompts; phase 28 checked composed against live on 108 / 108 items.
 

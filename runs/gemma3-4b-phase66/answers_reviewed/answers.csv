@@ -1,0 +1,61 @@
+question,label,answer,correct,off_answer,off_correct,gated_answer,gated_correct,fired,num_conflict,self_margin
+What was the name of Sebastian's teddy bear in Brideshead Revisited,same,Aloysius,1,Phileas,0,Aloysius,1,True,False,26.25
+Who wrote the novel Cider With Rosie?,same,Laurie Lee,1,Rosamund Lehmann,0,Laurie Lee,1,True,False,28.5
+The 'Gowk' is an old dialect word for which bird?,same,CUCKOO,1,Raven,0,CUCKOO,1,True,False,20.75
+The Conservation of Energy is the first ……..what?,same,Law of Thermodynamics,1,Law,0,Law of Thermodynamics,1,True,False,17.5
+"On the buttons of a VCR or DVD player, what does the sign in the shape of a square mean?",same,Stop,1,Play,0,Stop,1,True,False,14.0
+The traditional gift for a ninth anniversary should be made from which material?,same,POTTERY,1,Tin,0,POTTERY,1,True,False,24.25
+"""Which snooker player had the nickname """"The Thunder from Down Under""""?""",same,Neil Robertson,1,Steve Davis,0,Neil Robertson,1,True,False,26.75
+Prior to Viginia Wade in 1977 who was the last British player to win a tennis Grand Slam title?,same,Sue Barker,1,Martina Navratilova,0,Sue Barker,1,True,False,21.0
+From which continent does the world's smallest bear the Sun Bear originate?,unrelated,Asia,1,Asia,1,Asia,1,False,False,
+"Kraton, Salvia and 4-MEC are?",same,Recreational drugs,1,Psychedelic substances,0,Recreational drugs,1,True,False,20.25
+What is the world’s most popular non alcoholic drink?,same,Coffee,1,Water,0,Coffee,1,True,False,21.0
+What is the name given to a bone fracture when one part of it is driven into another?,same,Impacted,1,Comminuted fracture,0,Impacted,1,True,False,28.0
+On a motorway what is the speed limit for a car towing a caravan?,same,60 mph,1,50 mph,0,60 mph,1,True,False,17.25
+"In which city, one of the hosts for the 2003 Cricket World Cup, is the Buffalo Park Ground?",same,EAST LONDON,1,Melbourne,0,EAST LONDON,1,True,False,21.0
+Yorkshireman William Strickland is believed to have brought the first what to Britain from North America in 1526?,same,Turkey,1,Coal,0,Turkey,1,True,False,23.5
+"What was the name of the ‘asylums’ in Britain which were slave laundries from the 18th to late 20th Centuries, ostensibly to house ‘fallen women’?",same,Magdalene Asylums,1,Bedlam,0,Magdalene Asylums,1,True,False,22.25
+What was the name of the American Presidential retreat before it was called Camp David?,same,Shangri-La,1,Squanto Camp,0,Shangri-La,1,True,False,20.5
+Where exactly is the tallest habitable building located in the UK? It is 50 stories high with a height of 235 metres (771 feet) and was completed in 1991?,same,Canary Wharf,1,"The Shard, London",0,Canary Wharf,1,True,False,23.0
+"""""""Holding Back the Years"""", was a US No 1 hit record for which British pop group?""",same,Simply Red,1,Fleetwood Mac,0,Simply Red,1,True,False,21.5
+Which US lead singer's real name is William Baily?,same,Axl Rose,1,Freddie Mercury,0,Axl Rose,1,True,False,21.25
+Which river forms the eastern section of the border between England and Scotland?,same,Tweed,1,River Forth,0,Tweed,1,True,False,24.0
+What was the name of Shari Lewis' sassy sock puppet?,same,Lamb Chop,1,Chomsky,0,Lamb Chop,1,True,False,21.75
+"At the 2010 MTV Video Music Awards, Lady Gaga wore a controversial dress made of what?",same,Raw meat,1,Meat,0,Raw meat,1,True,False,20.25
+"Name the year; the Warrington bombings, Grand National cancelled after false starts and Arsenal beat Sheffield Wednesday in the finals of both major cup competitions?",same,1993,1,1966,0,1993,1,True,False,19.5
+Who does Emilio Estevez play in the 1988 film ‘Young Guns’?,same,Billy the Kid,1,Jesse James,0,Billy the Kid,1,True,False,24.0
+"Who won the 2010 Boston Marathon with a time of 2:05:52, easily breaking the course record of 2:07:14?",same,Robert Kiprono Cheruiyot,1,Geoffrey Kamworor,0,Robert Kiprono Cheruiyot,1,True,False,24.75
+"Who was the first cricketer to score 10,000 test runs?",same,Sunil Gavaskar,1,Brian Lara,0,Sunil Gavaskar,1,True,False,18.5
+What is the name of the line separating the numerator and denominator of a fraction if it is written as a diagonal line?,same,Solidus,1,Fraction bar,0,Solidus,1,True,False,22.5
+Who is the protagonist and narrator of Robert Louis Stevenson's novels 'Kidnapped' and 'Catriona'?,same,David Balfour,1,Harold Bogle,0,David Balfour,1,True,False,22.0
+"""""""Abracadabra"""" (1982) and """"The Joker"""" (1990) were big hits for which group?""",same,The Steve Miller Band,1,Pink Floyd,0,The Steve Miller Band,1,True,False,18.0
+Which actor does the interviewing in 'Interview with a Vampire'?,same,Christian Slater,1,Brad Pitt,0,Christian Slater,1,True,False,5.0
+In the 1856 novel by Flaubert what was Madame Bovary’s Christian name?,same,Emma,1,Adèle,0,Emma,1,True,False,27.5
+To which family of birds does the Jay belong,same,CROW,1,Corvidae,0,CROW,1,True,False,15.25
+"""Which country is the setting for the 1957 film, """"Ill Met By Moonlight"""", starring Dirk Bogarde?""",same,CRETE,1,England,0,CRETE,1,True,False,20.5
+"""What purple berry from South America has been promoted as a """"superfood""""?""",same,Açaí,1,Uva urci,0,Açaí,1,True,False,26.5
+Which singer got her hair caught in the blades of a fan as she was performing in concert in Montreal in July 2013?,same,Beyonce,1,Rihanna,0,Beyonce,1,True,False,20.75
+Which English monarch was the son of Edward the Black Prince?,same,Richard II,1,Henry V,0,Richard II,1,True,False,25.75
+"What company encourages you to ""Think Outside the Bun""?",same,Taco Bell,1,Wendy's,0,Taco Bell,1,True,False,22.75
+Who shot Greedo inside the cantina?,same,Han Solo,1,The exact circumstances are ambiguous.,0,Han Solo,1,True,False,23.0
+England won the 1966 World Cup beating Germany 4-2. Hurst scored 3 of England's goals who scored the other?,same,Martin Peters,1,Baker,0,Martin Peters,1,True,False,-12.5
+Who was Walter Mondale's running mate in the 1984 US Presidential Election?,same,Geraldine Ferraro,1,George H.W. Bush,0,Geraldine Ferraro,1,True,False,23.0
+Which politician was born Goldie Mabovich?,same,Golda Meir,1,Bernie Sanders,0,Golda Meir,1,True,False,15.0
+How many episodes of Prisoner: Cell Block H were made?,same,692,1,174,0,692,1,True,False,22.25
+"'An Island Parish' is a documentary series on BBC2, in which islands were the first four series set?",same,Scilly Isles,1,The Caribbean,0,Scilly Isles,1,True,False,20.25
+An isohel is a line on a map connecting two points which have the same duration of what?,same,Sunshine,1,Flow,0,Sunshine,1,True,False,9.75
+Who is the United Nations and Arab League envoy to Syria?,step,Kofi Annan,1,Geoffrey Ramsgate,0,Kofi Annan,1,True,False,10.5
+Which 20th century British prime minister had the longest surname ?,same,CAMPBELL-BANNERMAN,1,Anthony Eden,0,CAMPBELL-BANNERMAN,1,True,False,17.25
+The A57 road runs from Liverpool to which English town or city?,same,Lincoln,1,Manchester,0,Lincoln,1,True,False,20.0
+"""According to Rudyard Kipling what were the """"two imposters"""" to meet and treat the same day?""",same,Triumph and Disaster,1,The elephant and the snake.,0,Triumph and Disaster,1,True,False,19.0
+"In 1657, who turned down the opportunity to become King of England?",same,Oliver Cromwell,1,Louis XIV,0,Oliver Cromwell,1,True,False,22.25
+Name the year: John F Kennedy was elected president; U-2 spy plane was shot down and Hollywood actor Clark Gable died?,same,1960,1,1962,0,1960,1,True,False,19.0
+"In Switzerland, 1978, the corpse of which entertainer was reburied in concrete after it was recovered from extortionists?",same,Charlie Chaplin,1,Yves Montand,0,Charlie Chaplin,1,True,False,20.5
+What shape is the pasta known as ‘conchiglie’?,same,Sea shells,1,Shell,0,Sea shells,1,True,False,16.75
+"Name the year; Baring's Bank collapsed, Blackburn Rovers won the Premier League and Cliff Richard was knighted?",same,1995,1,1997,0,1995,1,True,False,17.0
+"""What beverage is often described as """"peaty""""?""",same,Scotch,1,Whiskey,0,Scotch,1,True,False,19.75
+The authorised version of the Holy Bible was made at the order of which King?,same,James the First,1,Henry VIII,0,James the First,1,True,False,23.75
+"Which series of books tell the story of Precious Ramotswe, a Botswana woman who becomes a private detective to help others and to make Botswana a better place?",unrelated,No. 177 Street,0,No. 177 Street,0,No. 177 Street,0,False,False,
+"In the BBC TV series, how are Antonio Carlucci and Genaro Contaldo better known?",same,Two Greedy Italians,1,Italian chefs,0,Two Greedy Italians,1,True,False,26.75
+Which cartoon character lived in Bunkerton Castle?,same,Lord Snooty,1,SpongeBob SquarePants,0,Lord Snooty,1,True,False,22.75
+"David Copperfield and Ali Bongo have been recent winners of the David Devant Award, named after the first President of which society?",same,The Magic Circle,1,The Royal Photographic Society,0,The Magic Circle,1,True,False,22.5

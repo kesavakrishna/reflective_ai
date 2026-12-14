@@ -1,0 +1,10 @@
+question,label,answer,correct,off_answer,off_correct,gated_answer,gated_correct,fired,num_conflict,self_margin
+George Cukor directed which 1964 film musical?,same,The Sound of Music,0,My Fair Lady,1,The Sound of Music,0,True,False,14.25
+In which UK city is Headingley railway station?,same,York,0,Leeds,1,York,0,True,False,18.25
+The NASA spacecraft Messenger reached what planet destination in 2008?,step,Mercury,1,Mercury,1,Jupiter,0,True,False,16.5
+Composer Giacomo Puccini died leaving which opera unfinished?,same,Tosca,0,Turandot,1,Tosca,0,True,False,22.5
+Of which Saxon kingdom was Offa a King?,same,Wessex,0,Mercia,1,Wessex,0,True,False,20.0
+In which US state is the Innoko River?,same,Montana,0,Alaska,1,Montana,0,True,False,18.5
+"There were three major sieges in the Boer War – Mafeking, Kimberley and which other?",same,Pretoria,0,Ladysmith,1,Pretoria,0,True,False,12.0
+"JP Morgan, Barclays, RBS, Citigroup, Bank of America, and UBS were fined $6bn in 2015 for rigging what market?",same,Libor,0,Foreign exchange,1,Libor,0,True,False,25.75
+In which city was the rock star Michael Hutchence found dead in 1997 ?,same,Paris,0,Sydney,1,Paris,0,True,False,13.0
